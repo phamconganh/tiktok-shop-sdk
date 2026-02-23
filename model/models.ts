@@ -551,6 +551,10 @@ export * from './affiliateSeller/V202508/SearchTargetCollaborationsResponseData'
 export * from './affiliateSeller/V202508/SearchTargetCollaborationsResponseDataTargetCollaborations';
 export * from './affiliateSeller/V202508/SearchTargetCollaborationsResponseDataTargetCollaborationsFreeSampleRule';
 export * from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBody';
+export * from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters';
+export * from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyAffiliateData';
+export * from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyCategory';
+export * from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyContentPerformance';
 export * from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics';
 export * from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsCountRange';
 export * from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsGenderDistribution';
@@ -589,6 +593,9 @@ export * from './affiliateSeller/V202511/UploadMessageImageResponse';
 export * from './affiliateSeller/V202511/UploadMessageImageResponseData';
 export * from './affiliateSeller/V202512/SellerGetSampleRequestDeeplinkResponse';
 export * from './affiliateSeller/V202512/SellerGetSampleRequestDeeplinkResponseData';
+export * from './affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse';
+export * from './affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData';
+export * from './affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters';
 export * from './analytics/V202405/GetShopPerformanceResponse';
 export * from './analytics/V202405/GetShopPerformanceResponseData';
 export * from './analytics/V202405/GetShopPerformanceResponseDataPerformance';
@@ -610,29 +617,29 @@ export * from './analytics/V202405/GetShopPerformanceResponseDataPerformanceInte
 export * from './analytics/V202405/GetShopPerformanceResponseDataPerformanceIntervalsProductImpressionBreakdowns';
 export * from './analytics/V202405/GetShopPerformanceResponseDataPerformanceIntervalsProductPageViewBreakdowns';
 export * from './analytics/V202405/GetShopPerformanceResponseDataPerformanceIntervalsRefunds';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponse';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseData';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformance';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervals';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsImpressionBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsPageViewBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervals';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsClickThroughRateBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmv';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsImpressionBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsPageViewBreakdowns';
+export * from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsUnitSoldBreakdowns';
 export * from './analytics/V202405/GetShopProductPerformanceListResponse';
 export * from './analytics/V202405/GetShopProductPerformanceListResponseData';
 export * from './analytics/V202405/GetShopProductPerformanceListResponseDataProducts';
 export * from './analytics/V202405/GetShopProductPerformanceListResponseDataProductsGmv';
-export * from './analytics/V202405/GetShopProductPerformanceResponse';
-export * from './analytics/V202405/GetShopProductPerformanceResponseData';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformance';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervals';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmv';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsImpressionBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsPageViewBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervals';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsClickThroughRateBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsGmv';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsGmvBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsImpressionBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsPageViewBreakdowns';
-export * from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsUnitSoldBreakdowns';
 export * from './analytics/V202406/GetShopSKUPerformanceListResponse';
 export * from './analytics/V202406/GetShopSKUPerformanceListResponseData';
 export * from './analytics/V202406/GetShopSKUPerformanceListResponseDataSkus';
@@ -687,6 +694,129 @@ export * from './analytics/V202508/GetShopLIVEPerformanceOverviewResponseDataPer
 export * from './analytics/V202508/GetShopLIVEPerformanceOverviewResponseDataPerformanceComparisonIntervalsGmv';
 export * from './analytics/V202508/GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals';
 export * from './analytics/V202508/GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv';
+export * from './analytics/V202509/GetShopLIVEPerformanceListResponse';
+export * from './analytics/V202509/GetShopLIVEPerformanceListResponseData';
+export * from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessions';
+export * from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsInteractionPerformance';
+export * from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance';
+export * from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance24hLiveGmv';
+export * from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice';
+export * from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceGmv';
+export * from './analytics/V202509/GetShopLIVEPerformanceOverviewResponse';
+export * from './analytics/V202509/GetShopLIVEPerformanceOverviewResponseData';
+export * from './analytics/V202509/GetShopLIVEPerformanceOverviewResponseDataPerformance';
+export * from './analytics/V202509/GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals';
+export * from './analytics/V202509/GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv';
+export * from './analytics/V202509/GetShopPerformanceResponse';
+export * from './analytics/V202509/GetShopPerformanceResponseData';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformance';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervals';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSales';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGmv';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdowns';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvOverall';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenue';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueBreakdowns';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueOverall';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesRefunds';
+export * from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsTraffic';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponse';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseData';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformance';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervals';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsCancelAndRefunds';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSales';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdowns';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSalesGmv';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesGmv';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTraffic';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdowns';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdownsTraffic';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceRatings';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopContents';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContents';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContentsGmv';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopCreators';
+export * from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopCreatorsGmv';
+export * from './analytics/V202509/GetShopProductPerformanceListResponse';
+export * from './analytics/V202509/GetShopProductPerformanceListResponseData';
+export * from './analytics/V202509/GetShopProductPerformanceListResponseDataProducts';
+export * from './analytics/V202509/GetShopProductPerformanceListResponseDataProductsOverallPerformance';
+export * from './analytics/V202509/GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv';
+export * from './analytics/V202509/GetShopSKUPerformanceListResponse';
+export * from './analytics/V202509/GetShopSKUPerformanceListResponseData';
+export * from './analytics/V202509/GetShopSKUPerformanceListResponseDataSkus';
+export * from './analytics/V202509/GetShopSKUPerformanceListResponseDataSkusGmv';
+export * from './analytics/V202509/GetShopSKUPerformanceResponse';
+export * from './analytics/V202509/GetShopSKUPerformanceResponseData';
+export * from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformance';
+export * from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervals';
+export * from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv';
+export * from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown';
+export * from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponse';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseData';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformance';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervals';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSales';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdowns';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGmv';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGpm';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGmv';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGpm';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsTraffic';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfile';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileAgeDistribution';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileCountryDistribution';
+export * from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileGenderDistribution';
+export * from './analytics/V202509/GetShopVideoPerformanceListResponse';
+export * from './analytics/V202509/GetShopVideoPerformanceListResponseData';
+export * from './analytics/V202509/GetShopVideoPerformanceListResponseDataVideos';
+export * from './analytics/V202509/GetShopVideoPerformanceListResponseDataVideosGmv';
+export * from './analytics/V202509/GetShopVideoPerformanceListResponseDataVideosGpm';
+export * from './analytics/V202509/GetShopVideoPerformanceListResponseDataVideosProducts';
+export * from './analytics/V202509/GetShopVideoPerformanceOverviewResponse';
+export * from './analytics/V202509/GetShopVideoPerformanceOverviewResponseData';
+export * from './analytics/V202509/GetShopVideoPerformanceOverviewResponseDataPerformance';
+export * from './analytics/V202509/GetShopVideoPerformanceOverviewResponseDataPerformanceIntervals';
+export * from './analytics/V202509/GetShopVideoPerformanceOverviewResponseDataPerformanceIntervalsGmv';
+export * from './analytics/V202509/GetShopVideoProductPerformanceListResponse';
+export * from './analytics/V202509/GetShopVideoProductPerformanceListResponseData';
+export * from './analytics/V202509/GetShopVideoProductPerformanceListResponseDataProducts';
+export * from './analytics/V202509/GetShopVideoProductPerformanceListResponseDataProductsGmv';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponse';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseData';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformance';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall';
+export * from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv';
+export * from './analytics/V202510/GetShopPerformancePerHourResponse';
+export * from './analytics/V202510/GetShopPerformancePerHourResponseData';
+export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformance';
+export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceIntervals';
+export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv';
+export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceOverall';
+export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceOverallGmv';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponse';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseData';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProducts';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsSales';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsSalesAvgPrice';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsTraffic';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsTrafficClickToOrderRate';
+export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsTrafficGpm';
 export * from './authorization/V202309/GetAuthorizedShopsResponse';
 export * from './authorization/V202309/GetAuthorizedShopsResponseData';
 export * from './authorization/V202309/GetAuthorizedShopsResponseDataShops';
@@ -727,6 +857,10 @@ export * from './customerService/V202309/UploadBuyerMessagesImageResponseData';
 export * from './customerService/V202407/GetCustomerServicePerformanceResponse';
 export * from './customerService/V202407/GetCustomerServicePerformanceResponseData';
 export * from './customerService/V202407/GetCustomerServicePerformanceResponseDataPerformance';
+export * from './customerService/V202601/GetConversationResponse';
+export * from './customerService/V202601/GetConversationResponseData';
+export * from './customerService/V202601/GetConversationResponseDataConversation';
+export * from './customerService/V202601/GetConversationResponseDataConversationParticipants';
 export * from './dataReconciliation/V202309/OrderStatusDataExchangeRequestBody';
 export * from './dataReconciliation/V202309/OrderStatusDataExchangeRequestBodyOrders';
 export * from './dataReconciliation/V202309/OrderStatusDataExchangeRequestBodyOrdersPackages';
@@ -927,6 +1061,21 @@ export * from './fulfillment/V202510/CreateFirstMileBundleV2Response';
 export * from './fulfillment/V202510/CreateFirstMileBundleV2ResponseData';
 export * from './fulfillment/V202510/CreateFirstMileBundleV2ResponseDataErrors';
 export * from './fulfillment/V202510/CreateFirstMileBundleV2ResponseDataErrorsDetail';
+export * from './fulfillment/V202512/CreatePackagesRequestBody';
+export * from './fulfillment/V202512/CreatePackagesRequestBodyDimension';
+export * from './fulfillment/V202512/CreatePackagesRequestBodyOrderLineItem';
+export * from './fulfillment/V202512/CreatePackagesRequestBodyWeight';
+export * from './fulfillment/V202512/CreatePackagesResponse';
+export * from './fulfillment/V202512/CreatePackagesResponseData';
+export * from './fulfillment/V202512/CreatePackagesResponseDataDimension';
+export * from './fulfillment/V202512/CreatePackagesResponseDataShippingServiceInfo';
+export * from './fulfillment/V202512/CreatePackagesResponseDataWeight';
+export * from './fulfillment/V202601/RedeemInfoCallbackRequestBody';
+export * from './fulfillment/V202601/RedeemInfoCallbackRequestBodyOrderInfoList';
+export * from './fulfillment/V202601/RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo';
+export * from './fulfillment/V202601/RedeemInfoCallbackResponse';
+export * from './fulfillment/V202601/RedeemInfoCallbackResponseData';
+export * from './fulfillment/V202601/RedeemInfoCallbackResponseDataOrderStatuses';
 export * from './logistics/V202309/GetGlobalSellerWarehouseResponse';
 export * from './logistics/V202309/GetGlobalSellerWarehouseResponseData';
 export * from './logistics/V202309/GetGlobalSellerWarehouseResponseDataGlobalWarehouses';
@@ -1015,6 +1164,7 @@ export * from './product/V202309/CheckProductListingRequestBodyCertifications';
 export * from './product/V202309/CheckProductListingRequestBodyCertificationsFiles';
 export * from './product/V202309/CheckProductListingRequestBodyCertificationsImages';
 export * from './product/V202309/CheckProductListingRequestBodyMainImages';
+export * from './product/V202309/CheckProductListingRequestBodyOption';
 export * from './product/V202309/CheckProductListingRequestBodyPackageDimensions';
 export * from './product/V202309/CheckProductListingRequestBodyPackageWeight';
 export * from './product/V202309/CheckProductListingRequestBodyProductAttributes';
@@ -1046,6 +1196,8 @@ export * from './product/V202309/CheckProductListingResponseDataDiagnosesSuggest
 export * from './product/V202309/CheckProductListingResponseDataDiagnosesSuggestionsSmartTexts';
 export * from './product/V202309/CheckProductListingResponseDataFailReasons';
 export * from './product/V202309/CheckProductListingResponseDataListingQuality';
+export * from './product/V202309/CheckProductListingResponseDataPreCheckResults';
+export * from './product/V202309/CheckProductListingResponseDataPreCheckResultsPreCheckDetails';
 export * from './product/V202309/CheckProductListingResponseDataWarnings';
 export * from './product/V202309/CreateCustomBrandsRequestBody';
 export * from './product/V202309/CreateCustomBrandsResponse';
@@ -1694,6 +1846,12 @@ export * from './product/V202509/PartialEditProductResponseDataAudit';
 export * from './product/V202509/PartialEditProductResponseDataSkus';
 export * from './product/V202509/PartialEditProductResponseDataSkusFees';
 export * from './product/V202509/PartialEditProductResponseDataSkusSalesAttributes';
+export * from './product/V202601/ProductAuditingResearchRequestBody';
+export * from './product/V202601/ProductAuditingResearchResponse';
+export * from './product/V202601/ProductAuditingResearchResponseData';
+export * from './product/V202601/ProductAuditingResearchResponseDataProducts';
+export * from './product/V202601/ProductAuditingResearchResponseDataProductsCategories';
+export * from './product/V202601/ProductAuditingResearchResponseDataProductsVariants';
 export * from './promotion/V202309/CreateActivityRequestBody';
 export * from './promotion/V202309/CreateActivityRequestBodyDiscount';
 export * from './promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscount';
@@ -1841,6 +1999,14 @@ export * from './returnRefund/V202309/SearchReturnsResponseDataReturnOrdersRetur
 export * from './returnRefund/V202309/SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress';
 export * from './returnRefund/V202309/SearchReturnsResponseDataReturnOrdersSellerNextActionResponse';
 export * from './returnRefund/V202309/SearchReturnsResponseDataReturnOrdersShippingFeeAmount';
+export * from './returnRefund/V202512/GetAftersaleEligibilityResponse';
+export * from './returnRefund/V202512/GetAftersaleEligibilityResponseData';
+export * from './returnRefund/V202512/GetAftersaleEligibilityResponseDataSkuEligibility';
+export * from './returnRefund/V202512/GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility';
+export * from './returnRefund/V202601/GetDecisionEligibilityResponse';
+export * from './returnRefund/V202601/GetDecisionEligibilityResponseData';
+export * from './returnRefund/V202601/GetDecisionEligibilityResponseDataDecisions';
+export * from './returnRefund/V202601/GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons';
 export * from './seller/V202309/GetActiveShopsResponse';
 export * from './seller/V202309/GetActiveShopsResponseData';
 export * from './seller/V202309/GetActiveShopsResponseDataShops';
@@ -2420,6 +2586,10 @@ import { AffiliateSeller202508SearchTargetCollaborationsResponseData } from './a
 import { AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborations } from './affiliateSeller/V202508/SearchTargetCollaborationsResponseDataTargetCollaborations';
 import { AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborationsFreeSampleRule } from './affiliateSeller/V202508/SearchTargetCollaborationsResponseDataTargetCollaborationsFreeSampleRule';
 import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody } from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBody';
+import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters } from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters';
+import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAffiliateData } from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyAffiliateData';
+import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyCategory } from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyCategory';
+import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyContentPerformance } from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyContentPerformance';
 import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics } from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics';
 import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsCountRange } from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsCountRange';
 import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsGenderDistribution } from './affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsGenderDistribution';
@@ -2458,6 +2628,9 @@ import { AffiliateSeller202511UploadMessageImageResponse } from './affiliateSell
 import { AffiliateSeller202511UploadMessageImageResponseData } from './affiliateSeller/V202511/UploadMessageImageResponseData';
 import { AffiliateSeller202512SellerGetSampleRequestDeeplinkResponse } from './affiliateSeller/V202512/SellerGetSampleRequestDeeplinkResponse';
 import { AffiliateSeller202512SellerGetSampleRequestDeeplinkResponseData } from './affiliateSeller/V202512/SellerGetSampleRequestDeeplinkResponseData';
+import { AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse } from './affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse';
+import { AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData } from './affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData';
+import { AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters } from './affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters';
 import { Analytics202405GetShopPerformanceResponse } from './analytics/V202405/GetShopPerformanceResponse';
 import { Analytics202405GetShopPerformanceResponseData } from './analytics/V202405/GetShopPerformanceResponseData';
 import { Analytics202405GetShopPerformanceResponseDataPerformance } from './analytics/V202405/GetShopPerformanceResponseDataPerformance';
@@ -2479,29 +2652,29 @@ import { Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsGmvBre
 import { Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsProductImpressionBreakdowns } from './analytics/V202405/GetShopPerformanceResponseDataPerformanceIntervalsProductImpressionBreakdowns';
 import { Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsProductPageViewBreakdowns } from './analytics/V202405/GetShopPerformanceResponseDataPerformanceIntervalsProductPageViewBreakdowns';
 import { Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsRefunds } from './analytics/V202405/GetShopPerformanceResponseDataPerformanceIntervalsRefunds';
+import { Analytics202405GetShopProductPerformanceDetailResponse } from './analytics/V202405/GetShopProductPerformanceDetailResponse';
+import { Analytics202405GetShopProductPerformanceDetailResponseData } from './analytics/V202405/GetShopProductPerformanceDetailResponseData';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformance } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformance';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervals } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervals';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsImpressionBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsImpressionBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsPageViewBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsPageViewBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervals } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervals';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsClickThroughRateBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsClickThroughRateBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmv } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmv';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsImpressionBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsImpressionBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsPageViewBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsPageViewBreakdowns';
+import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsUnitSoldBreakdowns } from './analytics/V202405/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsUnitSoldBreakdowns';
 import { Analytics202405GetShopProductPerformanceListResponse } from './analytics/V202405/GetShopProductPerformanceListResponse';
 import { Analytics202405GetShopProductPerformanceListResponseData } from './analytics/V202405/GetShopProductPerformanceListResponseData';
 import { Analytics202405GetShopProductPerformanceListResponseDataProducts } from './analytics/V202405/GetShopProductPerformanceListResponseDataProducts';
 import { Analytics202405GetShopProductPerformanceListResponseDataProductsGmv } from './analytics/V202405/GetShopProductPerformanceListResponseDataProductsGmv';
-import { Analytics202405GetShopProductPerformanceResponse } from './analytics/V202405/GetShopProductPerformanceResponse';
-import { Analytics202405GetShopProductPerformanceResponseData } from './analytics/V202405/GetShopProductPerformanceResponseData';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformance } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformance';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervals } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervals';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmv } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmv';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsImpressionBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsImpressionBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsPageViewBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsPageViewBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervals } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervals';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsClickThroughRateBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsClickThroughRateBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsGmv } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsGmv';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsGmvBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsGmvBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsImpressionBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsImpressionBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsPageViewBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsPageViewBreakdowns';
-import { Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsUnitSoldBreakdowns } from './analytics/V202405/GetShopProductPerformanceResponseDataPerformanceIntervalsUnitSoldBreakdowns';
 import { Analytics202406GetShopSKUPerformanceListResponse } from './analytics/V202406/GetShopSKUPerformanceListResponse';
 import { Analytics202406GetShopSKUPerformanceListResponseData } from './analytics/V202406/GetShopSKUPerformanceListResponseData';
 import { Analytics202406GetShopSKUPerformanceListResponseDataSkus } from './analytics/V202406/GetShopSKUPerformanceListResponseDataSkus';
@@ -2556,6 +2729,129 @@ import { Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceCom
 import { Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceComparisonIntervalsGmv } from './analytics/V202508/GetShopLIVEPerformanceOverviewResponseDataPerformanceComparisonIntervalsGmv';
 import { Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals } from './analytics/V202508/GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals';
 import { Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv } from './analytics/V202508/GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv';
+import { Analytics202509GetShopLIVEPerformanceListResponse } from './analytics/V202509/GetShopLIVEPerformanceListResponse';
+import { Analytics202509GetShopLIVEPerformanceListResponseData } from './analytics/V202509/GetShopLIVEPerformanceListResponseData';
+import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessions } from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessions';
+import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsInteractionPerformance } from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsInteractionPerformance';
+import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance } from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance';
+import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance24hLiveGmv } from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance24hLiveGmv';
+import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice } from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice';
+import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceGmv } from './analytics/V202509/GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceGmv';
+import { Analytics202509GetShopLIVEPerformanceOverviewResponse } from './analytics/V202509/GetShopLIVEPerformanceOverviewResponse';
+import { Analytics202509GetShopLIVEPerformanceOverviewResponseData } from './analytics/V202509/GetShopLIVEPerformanceOverviewResponseData';
+import { Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformance } from './analytics/V202509/GetShopLIVEPerformanceOverviewResponseDataPerformance';
+import { Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals } from './analytics/V202509/GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals';
+import { Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv } from './analytics/V202509/GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv';
+import { Analytics202509GetShopPerformanceResponse } from './analytics/V202509/GetShopPerformanceResponse';
+import { Analytics202509GetShopPerformanceResponseData } from './analytics/V202509/GetShopPerformanceResponseData';
+import { Analytics202509GetShopPerformanceResponseDataPerformance } from './analytics/V202509/GetShopPerformanceResponseDataPerformance';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervals } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervals';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSales } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSales';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmv } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGmv';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdowns } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdowns';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvOverall } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvOverall';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenue } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenue';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueBreakdowns } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueBreakdowns';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueOverall } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueOverall';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesRefunds } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsSalesRefunds';
+import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsTraffic } from './analytics/V202509/GetShopPerformanceResponseDataPerformanceIntervalsTraffic';
+import { Analytics202509GetShopProductPerformanceDetailResponse } from './analytics/V202509/GetShopProductPerformanceDetailResponse';
+import { Analytics202509GetShopProductPerformanceDetailResponseData } from './analytics/V202509/GetShopProductPerformanceDetailResponseData';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformance } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformance';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervals } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervals';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsCancelAndRefunds } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsCancelAndRefunds';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSales } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSales';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdowns } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdowns';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSalesGmv } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSalesGmv';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesGmv } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesGmv';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTraffic } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTraffic';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdowns } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdowns';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdownsTraffic } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdownsTraffic';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceRatings } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceRatings';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContents } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopContents';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContents } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContents';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContentsGmv } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContentsGmv';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreators } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopCreators';
+import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreatorsGmv } from './analytics/V202509/GetShopProductPerformanceDetailResponseDataPerformanceTopCreatorsGmv';
+import { Analytics202509GetShopProductPerformanceListResponse } from './analytics/V202509/GetShopProductPerformanceListResponse';
+import { Analytics202509GetShopProductPerformanceListResponseData } from './analytics/V202509/GetShopProductPerformanceListResponseData';
+import { Analytics202509GetShopProductPerformanceListResponseDataProducts } from './analytics/V202509/GetShopProductPerformanceListResponseDataProducts';
+import { Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance } from './analytics/V202509/GetShopProductPerformanceListResponseDataProductsOverallPerformance';
+import { Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv } from './analytics/V202509/GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv';
+import { Analytics202509GetShopSKUPerformanceListResponse } from './analytics/V202509/GetShopSKUPerformanceListResponse';
+import { Analytics202509GetShopSKUPerformanceListResponseData } from './analytics/V202509/GetShopSKUPerformanceListResponseData';
+import { Analytics202509GetShopSKUPerformanceListResponseDataSkus } from './analytics/V202509/GetShopSKUPerformanceListResponseDataSkus';
+import { Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv } from './analytics/V202509/GetShopSKUPerformanceListResponseDataSkusGmv';
+import { Analytics202509GetShopSKUPerformanceResponse } from './analytics/V202509/GetShopSKUPerformanceResponse';
+import { Analytics202509GetShopSKUPerformanceResponseData } from './analytics/V202509/GetShopSKUPerformanceResponseData';
+import { Analytics202509GetShopSKUPerformanceResponseDataPerformance } from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformance';
+import { Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervals } from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervals';
+import { Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv } from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv';
+import { Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown } from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown';
+import { Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown } from './analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown';
+import { Analytics202509GetShopVideoPerformanceDetailsResponse } from './analytics/V202509/GetShopVideoPerformanceDetailsResponse';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseData } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseData';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformance } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformance';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervals } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervals';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSales } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSales';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdowns } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdowns';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGmv } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGmv';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGpm } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGpm';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGmv } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGmv';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGpm } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGpm';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsTraffic } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsTraffic';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfile } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfile';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileAgeDistribution } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileAgeDistribution';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileCountryDistribution } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileCountryDistribution';
+import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileGenderDistribution } from './analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileGenderDistribution';
+import { Analytics202509GetShopVideoPerformanceListResponse } from './analytics/V202509/GetShopVideoPerformanceListResponse';
+import { Analytics202509GetShopVideoPerformanceListResponseData } from './analytics/V202509/GetShopVideoPerformanceListResponseData';
+import { Analytics202509GetShopVideoPerformanceListResponseDataVideos } from './analytics/V202509/GetShopVideoPerformanceListResponseDataVideos';
+import { Analytics202509GetShopVideoPerformanceListResponseDataVideosGmv } from './analytics/V202509/GetShopVideoPerformanceListResponseDataVideosGmv';
+import { Analytics202509GetShopVideoPerformanceListResponseDataVideosGpm } from './analytics/V202509/GetShopVideoPerformanceListResponseDataVideosGpm';
+import { Analytics202509GetShopVideoPerformanceListResponseDataVideosProducts } from './analytics/V202509/GetShopVideoPerformanceListResponseDataVideosProducts';
+import { Analytics202509GetShopVideoPerformanceOverviewResponse } from './analytics/V202509/GetShopVideoPerformanceOverviewResponse';
+import { Analytics202509GetShopVideoPerformanceOverviewResponseData } from './analytics/V202509/GetShopVideoPerformanceOverviewResponseData';
+import { Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformance } from './analytics/V202509/GetShopVideoPerformanceOverviewResponseDataPerformance';
+import { Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformanceIntervals } from './analytics/V202509/GetShopVideoPerformanceOverviewResponseDataPerformanceIntervals';
+import { Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformanceIntervalsGmv } from './analytics/V202509/GetShopVideoPerformanceOverviewResponseDataPerformanceIntervalsGmv';
+import { Analytics202509GetShopVideoProductPerformanceListResponse } from './analytics/V202509/GetShopVideoProductPerformanceListResponse';
+import { Analytics202509GetShopVideoProductPerformanceListResponseData } from './analytics/V202509/GetShopVideoProductPerformanceListResponseData';
+import { Analytics202509GetShopVideoProductPerformanceListResponseDataProducts } from './analytics/V202509/GetShopVideoProductPerformanceListResponseDataProducts';
+import { Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv } from './analytics/V202509/GetShopVideoProductPerformanceListResponseDataProductsGmv';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponse } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponse';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseData } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseData';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformance } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformance';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall';
+import { Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv } from './analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv';
+import { Analytics202510GetShopPerformancePerHourResponse } from './analytics/V202510/GetShopPerformancePerHourResponse';
+import { Analytics202510GetShopPerformancePerHourResponseData } from './analytics/V202510/GetShopPerformancePerHourResponseData';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformance } from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformance';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervals } from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceIntervals';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv } from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall } from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceOverall';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallGmv } from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceOverallGmv';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponse } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponse';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponseData } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseData';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProducts } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProducts';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSales } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsSales';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesAvgPrice } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsSalesAvgPrice';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTraffic } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsTraffic';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTrafficClickToOrderRate } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsTrafficClickToOrderRate';
+import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTrafficGpm } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProductsTrafficGpm';
 import { Authorization202309GetAuthorizedShopsResponse } from './authorization/V202309/GetAuthorizedShopsResponse';
 import { Authorization202309GetAuthorizedShopsResponseData } from './authorization/V202309/GetAuthorizedShopsResponseData';
 import { Authorization202309GetAuthorizedShopsResponseDataShops } from './authorization/V202309/GetAuthorizedShopsResponseDataShops';
@@ -2596,6 +2892,10 @@ import { CustomerService202309UploadBuyerMessagesImageResponseData } from './cus
 import { CustomerService202407GetCustomerServicePerformanceResponse } from './customerService/V202407/GetCustomerServicePerformanceResponse';
 import { CustomerService202407GetCustomerServicePerformanceResponseData } from './customerService/V202407/GetCustomerServicePerformanceResponseData';
 import { CustomerService202407GetCustomerServicePerformanceResponseDataPerformance } from './customerService/V202407/GetCustomerServicePerformanceResponseDataPerformance';
+import { CustomerService202601GetConversationResponse } from './customerService/V202601/GetConversationResponse';
+import { CustomerService202601GetConversationResponseData } from './customerService/V202601/GetConversationResponseData';
+import { CustomerService202601GetConversationResponseDataConversation } from './customerService/V202601/GetConversationResponseDataConversation';
+import { CustomerService202601GetConversationResponseDataConversationParticipants } from './customerService/V202601/GetConversationResponseDataConversationParticipants';
 import { DataReconciliation202309OrderStatusDataExchangeRequestBody } from './dataReconciliation/V202309/OrderStatusDataExchangeRequestBody';
 import { DataReconciliation202309OrderStatusDataExchangeRequestBodyOrders } from './dataReconciliation/V202309/OrderStatusDataExchangeRequestBodyOrders';
 import { DataReconciliation202309OrderStatusDataExchangeRequestBodyOrdersPackages } from './dataReconciliation/V202309/OrderStatusDataExchangeRequestBodyOrdersPackages';
@@ -2796,6 +3096,21 @@ import { Fulfillment202510CreateFirstMileBundleV2Response } from './fulfillment/
 import { Fulfillment202510CreateFirstMileBundleV2ResponseData } from './fulfillment/V202510/CreateFirstMileBundleV2ResponseData';
 import { Fulfillment202510CreateFirstMileBundleV2ResponseDataErrors } from './fulfillment/V202510/CreateFirstMileBundleV2ResponseDataErrors';
 import { Fulfillment202510CreateFirstMileBundleV2ResponseDataErrorsDetail } from './fulfillment/V202510/CreateFirstMileBundleV2ResponseDataErrorsDetail';
+import { Fulfillment202512CreatePackagesRequestBody } from './fulfillment/V202512/CreatePackagesRequestBody';
+import { Fulfillment202512CreatePackagesRequestBodyDimension } from './fulfillment/V202512/CreatePackagesRequestBodyDimension';
+import { Fulfillment202512CreatePackagesRequestBodyOrderLineItem } from './fulfillment/V202512/CreatePackagesRequestBodyOrderLineItem';
+import { Fulfillment202512CreatePackagesRequestBodyWeight } from './fulfillment/V202512/CreatePackagesRequestBodyWeight';
+import { Fulfillment202512CreatePackagesResponse } from './fulfillment/V202512/CreatePackagesResponse';
+import { Fulfillment202512CreatePackagesResponseData } from './fulfillment/V202512/CreatePackagesResponseData';
+import { Fulfillment202512CreatePackagesResponseDataDimension } from './fulfillment/V202512/CreatePackagesResponseDataDimension';
+import { Fulfillment202512CreatePackagesResponseDataShippingServiceInfo } from './fulfillment/V202512/CreatePackagesResponseDataShippingServiceInfo';
+import { Fulfillment202512CreatePackagesResponseDataWeight } from './fulfillment/V202512/CreatePackagesResponseDataWeight';
+import { Fulfillment202601RedeemInfoCallbackRequestBody } from './fulfillment/V202601/RedeemInfoCallbackRequestBody';
+import { Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoList } from './fulfillment/V202601/RedeemInfoCallbackRequestBodyOrderInfoList';
+import { Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo } from './fulfillment/V202601/RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo';
+import { Fulfillment202601RedeemInfoCallbackResponse } from './fulfillment/V202601/RedeemInfoCallbackResponse';
+import { Fulfillment202601RedeemInfoCallbackResponseData } from './fulfillment/V202601/RedeemInfoCallbackResponseData';
+import { Fulfillment202601RedeemInfoCallbackResponseDataOrderStatuses } from './fulfillment/V202601/RedeemInfoCallbackResponseDataOrderStatuses';
 import { Logistics202309GetGlobalSellerWarehouseResponse } from './logistics/V202309/GetGlobalSellerWarehouseResponse';
 import { Logistics202309GetGlobalSellerWarehouseResponseData } from './logistics/V202309/GetGlobalSellerWarehouseResponseData';
 import { Logistics202309GetGlobalSellerWarehouseResponseDataGlobalWarehouses } from './logistics/V202309/GetGlobalSellerWarehouseResponseDataGlobalWarehouses';
@@ -2884,6 +3199,7 @@ import { Product202309CheckProductListingRequestBodyCertifications } from './pro
 import { Product202309CheckProductListingRequestBodyCertificationsFiles } from './product/V202309/CheckProductListingRequestBodyCertificationsFiles';
 import { Product202309CheckProductListingRequestBodyCertificationsImages } from './product/V202309/CheckProductListingRequestBodyCertificationsImages';
 import { Product202309CheckProductListingRequestBodyMainImages } from './product/V202309/CheckProductListingRequestBodyMainImages';
+import { Product202309CheckProductListingRequestBodyOption } from './product/V202309/CheckProductListingRequestBodyOption';
 import { Product202309CheckProductListingRequestBodyPackageDimensions } from './product/V202309/CheckProductListingRequestBodyPackageDimensions';
 import { Product202309CheckProductListingRequestBodyPackageWeight } from './product/V202309/CheckProductListingRequestBodyPackageWeight';
 import { Product202309CheckProductListingRequestBodyProductAttributes } from './product/V202309/CheckProductListingRequestBodyProductAttributes';
@@ -2915,6 +3231,8 @@ import { Product202309CheckProductListingResponseDataDiagnosesSuggestionsSeoWord
 import { Product202309CheckProductListingResponseDataDiagnosesSuggestionsSmartTexts } from './product/V202309/CheckProductListingResponseDataDiagnosesSuggestionsSmartTexts';
 import { Product202309CheckProductListingResponseDataFailReasons } from './product/V202309/CheckProductListingResponseDataFailReasons';
 import { Product202309CheckProductListingResponseDataListingQuality } from './product/V202309/CheckProductListingResponseDataListingQuality';
+import { Product202309CheckProductListingResponseDataPreCheckResults } from './product/V202309/CheckProductListingResponseDataPreCheckResults';
+import { Product202309CheckProductListingResponseDataPreCheckResultsPreCheckDetails } from './product/V202309/CheckProductListingResponseDataPreCheckResultsPreCheckDetails';
 import { Product202309CheckProductListingResponseDataWarnings } from './product/V202309/CheckProductListingResponseDataWarnings';
 import { Product202309CreateCustomBrandsRequestBody } from './product/V202309/CreateCustomBrandsRequestBody';
 import { Product202309CreateCustomBrandsResponse } from './product/V202309/CreateCustomBrandsResponse';
@@ -3563,6 +3881,12 @@ import { Product202509PartialEditProductResponseDataAudit } from './product/V202
 import { Product202509PartialEditProductResponseDataSkus } from './product/V202509/PartialEditProductResponseDataSkus';
 import { Product202509PartialEditProductResponseDataSkusFees } from './product/V202509/PartialEditProductResponseDataSkusFees';
 import { Product202509PartialEditProductResponseDataSkusSalesAttributes } from './product/V202509/PartialEditProductResponseDataSkusSalesAttributes';
+import { Product202601ProductAuditingResearchRequestBody } from './product/V202601/ProductAuditingResearchRequestBody';
+import { Product202601ProductAuditingResearchResponse } from './product/V202601/ProductAuditingResearchResponse';
+import { Product202601ProductAuditingResearchResponseData } from './product/V202601/ProductAuditingResearchResponseData';
+import { Product202601ProductAuditingResearchResponseDataProducts } from './product/V202601/ProductAuditingResearchResponseDataProducts';
+import { Product202601ProductAuditingResearchResponseDataProductsCategories } from './product/V202601/ProductAuditingResearchResponseDataProductsCategories';
+import { Product202601ProductAuditingResearchResponseDataProductsVariants } from './product/V202601/ProductAuditingResearchResponseDataProductsVariants';
 import { Promotion202309CreateActivityRequestBody } from './promotion/V202309/CreateActivityRequestBody';
 import { Promotion202309CreateActivityRequestBodyDiscount } from './promotion/V202309/CreateActivityRequestBodyDiscount';
 import { Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount } from './promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscount';
@@ -3710,6 +4034,14 @@ import { ReturnRefund202309SearchReturnsResponseDataReturnOrdersReturnLineItemsR
 import { ReturnRefund202309SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress } from './returnRefund/V202309/SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress';
 import { ReturnRefund202309SearchReturnsResponseDataReturnOrdersSellerNextActionResponse } from './returnRefund/V202309/SearchReturnsResponseDataReturnOrdersSellerNextActionResponse';
 import { ReturnRefund202309SearchReturnsResponseDataReturnOrdersShippingFeeAmount } from './returnRefund/V202309/SearchReturnsResponseDataReturnOrdersShippingFeeAmount';
+import { ReturnRefund202512GetAftersaleEligibilityResponse } from './returnRefund/V202512/GetAftersaleEligibilityResponse';
+import { ReturnRefund202512GetAftersaleEligibilityResponseData } from './returnRefund/V202512/GetAftersaleEligibilityResponseData';
+import { ReturnRefund202512GetAftersaleEligibilityResponseDataSkuEligibility } from './returnRefund/V202512/GetAftersaleEligibilityResponseDataSkuEligibility';
+import { ReturnRefund202512GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility } from './returnRefund/V202512/GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility';
+import { ReturnRefund202601GetDecisionEligibilityResponse } from './returnRefund/V202601/GetDecisionEligibilityResponse';
+import { ReturnRefund202601GetDecisionEligibilityResponseData } from './returnRefund/V202601/GetDecisionEligibilityResponseData';
+import { ReturnRefund202601GetDecisionEligibilityResponseDataDecisions } from './returnRefund/V202601/GetDecisionEligibilityResponseDataDecisions';
+import { ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons } from './returnRefund/V202601/GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons';
 import { Seller202309GetActiveShopsResponse } from './seller/V202309/GetActiveShopsResponse';
 import { Seller202309GetActiveShopsResponseData } from './seller/V202309/GetActiveShopsResponseData';
 import { Seller202309GetActiveShopsResponseDataShops } from './seller/V202309/GetActiveShopsResponseDataShops';
@@ -4292,6 +4624,10 @@ let typeMap: {[index: string]: any} = {
     "AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborations": AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborations,
     "AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborationsFreeSampleRule": AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborationsFreeSampleRule,
     "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody": AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody,
+    "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters": AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters,
+    "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAffiliateData": AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAffiliateData,
+    "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyCategory": AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyCategory,
+    "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyContentPerformance": AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyContentPerformance,
     "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics": AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics,
     "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsCountRange": AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsCountRange,
     "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsGenderDistribution": AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographicsGenderDistribution,
@@ -4330,6 +4666,9 @@ let typeMap: {[index: string]: any} = {
     "AffiliateSeller202511UploadMessageImageResponseData": AffiliateSeller202511UploadMessageImageResponseData,
     "AffiliateSeller202512SellerGetSampleRequestDeeplinkResponse": AffiliateSeller202512SellerGetSampleRequestDeeplinkResponse,
     "AffiliateSeller202512SellerGetSampleRequestDeeplinkResponseData": AffiliateSeller202512SellerGetSampleRequestDeeplinkResponseData,
+    "AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse": AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse,
+    "AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData": AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData,
+    "AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters": AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters,
     "Analytics202405GetShopPerformanceResponse": Analytics202405GetShopPerformanceResponse,
     "Analytics202405GetShopPerformanceResponseData": Analytics202405GetShopPerformanceResponseData,
     "Analytics202405GetShopPerformanceResponseDataPerformance": Analytics202405GetShopPerformanceResponseDataPerformance,
@@ -4351,29 +4690,29 @@ let typeMap: {[index: string]: any} = {
     "Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsProductImpressionBreakdowns": Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsProductImpressionBreakdowns,
     "Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsProductPageViewBreakdowns": Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsProductPageViewBreakdowns,
     "Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsRefunds": Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsRefunds,
+    "Analytics202405GetShopProductPerformanceDetailResponse": Analytics202405GetShopProductPerformanceDetailResponse,
+    "Analytics202405GetShopProductPerformanceDetailResponseData": Analytics202405GetShopProductPerformanceDetailResponseData,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformance": Analytics202405GetShopProductPerformanceDetailResponseDataPerformance,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervals": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervals,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsImpressionBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsImpressionBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsPageViewBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsPageViewBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervals": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervals,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsClickThroughRateBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsClickThroughRateBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmv": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmv,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsImpressionBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsImpressionBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsPageViewBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsPageViewBreakdowns,
+    "Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsUnitSoldBreakdowns": Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsUnitSoldBreakdowns,
     "Analytics202405GetShopProductPerformanceListResponse": Analytics202405GetShopProductPerformanceListResponse,
     "Analytics202405GetShopProductPerformanceListResponseData": Analytics202405GetShopProductPerformanceListResponseData,
     "Analytics202405GetShopProductPerformanceListResponseDataProducts": Analytics202405GetShopProductPerformanceListResponseDataProducts,
     "Analytics202405GetShopProductPerformanceListResponseDataProductsGmv": Analytics202405GetShopProductPerformanceListResponseDataProductsGmv,
-    "Analytics202405GetShopProductPerformanceResponse": Analytics202405GetShopProductPerformanceResponse,
-    "Analytics202405GetShopProductPerformanceResponseData": Analytics202405GetShopProductPerformanceResponseData,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformance": Analytics202405GetShopProductPerformanceResponseDataPerformance,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervals": Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervals,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsAvgPageVisitorBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmv": Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmv,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsImpressionBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsImpressionBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsPageViewBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsPageViewBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervals": Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervals,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsAvgPageVisitorBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsClickThroughRateBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsClickThroughRateBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsGmv": Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsGmv,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsGmvBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsGmvBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsImpressionBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsImpressionBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsPageViewBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsPageViewBreakdowns,
-    "Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsUnitSoldBreakdowns": Analytics202405GetShopProductPerformanceResponseDataPerformanceIntervalsUnitSoldBreakdowns,
     "Analytics202406GetShopSKUPerformanceListResponse": Analytics202406GetShopSKUPerformanceListResponse,
     "Analytics202406GetShopSKUPerformanceListResponseData": Analytics202406GetShopSKUPerformanceListResponseData,
     "Analytics202406GetShopSKUPerformanceListResponseDataSkus": Analytics202406GetShopSKUPerformanceListResponseDataSkus,
@@ -4428,6 +4767,129 @@ let typeMap: {[index: string]: any} = {
     "Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceComparisonIntervalsGmv": Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceComparisonIntervalsGmv,
     "Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals": Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals,
     "Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv": Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv,
+    "Analytics202509GetShopLIVEPerformanceListResponse": Analytics202509GetShopLIVEPerformanceListResponse,
+    "Analytics202509GetShopLIVEPerformanceListResponseData": Analytics202509GetShopLIVEPerformanceListResponseData,
+    "Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessions": Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessions,
+    "Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsInteractionPerformance": Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsInteractionPerformance,
+    "Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance": Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance,
+    "Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance24hLiveGmv": Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance24hLiveGmv,
+    "Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice": Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice,
+    "Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceGmv": Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceGmv,
+    "Analytics202509GetShopLIVEPerformanceOverviewResponse": Analytics202509GetShopLIVEPerformanceOverviewResponse,
+    "Analytics202509GetShopLIVEPerformanceOverviewResponseData": Analytics202509GetShopLIVEPerformanceOverviewResponseData,
+    "Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformance": Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformance,
+    "Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals": Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervals,
+    "Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv": Analytics202509GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv,
+    "Analytics202509GetShopPerformanceResponse": Analytics202509GetShopPerformanceResponse,
+    "Analytics202509GetShopPerformanceResponseData": Analytics202509GetShopPerformanceResponseData,
+    "Analytics202509GetShopPerformanceResponseDataPerformance": Analytics202509GetShopPerformanceResponseDataPerformance,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervals": Analytics202509GetShopPerformanceResponseDataPerformanceIntervals,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSales": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSales,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmv": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmv,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdowns": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdowns,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvOverall": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvOverall,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenue": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenue,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueBreakdowns": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueBreakdowns,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueOverall": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueOverall,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesRefunds": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesRefunds,
+    "Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsTraffic": Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsTraffic,
+    "Analytics202509GetShopProductPerformanceDetailResponse": Analytics202509GetShopProductPerformanceDetailResponse,
+    "Analytics202509GetShopProductPerformanceDetailResponseData": Analytics202509GetShopProductPerformanceDetailResponseData,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformance": Analytics202509GetShopProductPerformanceDetailResponseDataPerformance,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervals": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervals,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsCancelAndRefunds": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsCancelAndRefunds,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSales": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSales,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdowns": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdowns,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSalesGmv": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSalesGmv,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesGmv": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesGmv,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTraffic": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTraffic,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdowns": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdowns,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdownsTraffic": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdownsTraffic,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceRatings": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceRatings,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContents": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContents,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContents": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContents,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContentsGmv": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContentsGmv,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreators": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreators,
+    "Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreatorsGmv": Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreatorsGmv,
+    "Analytics202509GetShopProductPerformanceListResponse": Analytics202509GetShopProductPerformanceListResponse,
+    "Analytics202509GetShopProductPerformanceListResponseData": Analytics202509GetShopProductPerformanceListResponseData,
+    "Analytics202509GetShopProductPerformanceListResponseDataProducts": Analytics202509GetShopProductPerformanceListResponseDataProducts,
+    "Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance": Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance,
+    "Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv": Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv,
+    "Analytics202509GetShopSKUPerformanceListResponse": Analytics202509GetShopSKUPerformanceListResponse,
+    "Analytics202509GetShopSKUPerformanceListResponseData": Analytics202509GetShopSKUPerformanceListResponseData,
+    "Analytics202509GetShopSKUPerformanceListResponseDataSkus": Analytics202509GetShopSKUPerformanceListResponseDataSkus,
+    "Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv": Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv,
+    "Analytics202509GetShopSKUPerformanceResponse": Analytics202509GetShopSKUPerformanceResponse,
+    "Analytics202509GetShopSKUPerformanceResponseData": Analytics202509GetShopSKUPerformanceResponseData,
+    "Analytics202509GetShopSKUPerformanceResponseDataPerformance": Analytics202509GetShopSKUPerformanceResponseDataPerformance,
+    "Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervals": Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervals,
+    "Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv": Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv,
+    "Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown": Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown,
+    "Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown": Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown,
+    "Analytics202509GetShopVideoPerformanceDetailsResponse": Analytics202509GetShopVideoPerformanceDetailsResponse,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseData": Analytics202509GetShopVideoPerformanceDetailsResponseData,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformance": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformance,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervals": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervals,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSales": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSales,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdowns": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdowns,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGmv": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGmv,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGpm": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGpm,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGmv": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGmv,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGpm": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGpm,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsTraffic": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsTraffic,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfile": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfile,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileAgeDistribution": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileAgeDistribution,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileCountryDistribution": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileCountryDistribution,
+    "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileGenderDistribution": Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileGenderDistribution,
+    "Analytics202509GetShopVideoPerformanceListResponse": Analytics202509GetShopVideoPerformanceListResponse,
+    "Analytics202509GetShopVideoPerformanceListResponseData": Analytics202509GetShopVideoPerformanceListResponseData,
+    "Analytics202509GetShopVideoPerformanceListResponseDataVideos": Analytics202509GetShopVideoPerformanceListResponseDataVideos,
+    "Analytics202509GetShopVideoPerformanceListResponseDataVideosGmv": Analytics202509GetShopVideoPerformanceListResponseDataVideosGmv,
+    "Analytics202509GetShopVideoPerformanceListResponseDataVideosGpm": Analytics202509GetShopVideoPerformanceListResponseDataVideosGpm,
+    "Analytics202509GetShopVideoPerformanceListResponseDataVideosProducts": Analytics202509GetShopVideoPerformanceListResponseDataVideosProducts,
+    "Analytics202509GetShopVideoPerformanceOverviewResponse": Analytics202509GetShopVideoPerformanceOverviewResponse,
+    "Analytics202509GetShopVideoPerformanceOverviewResponseData": Analytics202509GetShopVideoPerformanceOverviewResponseData,
+    "Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformance": Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformance,
+    "Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformanceIntervals": Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformanceIntervals,
+    "Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformanceIntervalsGmv": Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformanceIntervalsGmv,
+    "Analytics202509GetShopVideoProductPerformanceListResponse": Analytics202509GetShopVideoProductPerformanceListResponse,
+    "Analytics202509GetShopVideoProductPerformanceListResponseData": Analytics202509GetShopVideoProductPerformanceListResponseData,
+    "Analytics202509GetShopVideoProductPerformanceListResponseDataProducts": Analytics202509GetShopVideoProductPerformanceListResponseDataProducts,
+    "Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv": Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponse": Analytics202510GetShopLIVEPerformancePerMinutesResponse,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseData": Analytics202510GetShopLIVEPerformancePerMinutesResponseData,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformance": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformance,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall,
+    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv": Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv,
+    "Analytics202510GetShopPerformancePerHourResponse": Analytics202510GetShopPerformancePerHourResponse,
+    "Analytics202510GetShopPerformancePerHourResponseData": Analytics202510GetShopPerformancePerHourResponseData,
+    "Analytics202510GetShopPerformancePerHourResponseDataPerformance": Analytics202510GetShopPerformancePerHourResponseDataPerformance,
+    "Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervals": Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervals,
+    "Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv": Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv,
+    "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall": Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall,
+    "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallGmv": Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallGmv,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponse": Analytics202512GetShopLIVEProductsPerformanceListResponse,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponseData": Analytics202512GetShopLIVEProductsPerformanceListResponseData,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponseDataProducts": Analytics202512GetShopLIVEProductsPerformanceListResponseDataProducts,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSales": Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSales,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesAvgPrice": Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesAvgPrice,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv": Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTraffic": Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTraffic,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTrafficClickToOrderRate": Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTrafficClickToOrderRate,
+    "Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTrafficGpm": Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTrafficGpm,
     "Authorization202309GetAuthorizedShopsResponse": Authorization202309GetAuthorizedShopsResponse,
     "Authorization202309GetAuthorizedShopsResponseData": Authorization202309GetAuthorizedShopsResponseData,
     "Authorization202309GetAuthorizedShopsResponseDataShops": Authorization202309GetAuthorizedShopsResponseDataShops,
@@ -4468,6 +4930,10 @@ let typeMap: {[index: string]: any} = {
     "CustomerService202407GetCustomerServicePerformanceResponse": CustomerService202407GetCustomerServicePerformanceResponse,
     "CustomerService202407GetCustomerServicePerformanceResponseData": CustomerService202407GetCustomerServicePerformanceResponseData,
     "CustomerService202407GetCustomerServicePerformanceResponseDataPerformance": CustomerService202407GetCustomerServicePerformanceResponseDataPerformance,
+    "CustomerService202601GetConversationResponse": CustomerService202601GetConversationResponse,
+    "CustomerService202601GetConversationResponseData": CustomerService202601GetConversationResponseData,
+    "CustomerService202601GetConversationResponseDataConversation": CustomerService202601GetConversationResponseDataConversation,
+    "CustomerService202601GetConversationResponseDataConversationParticipants": CustomerService202601GetConversationResponseDataConversationParticipants,
     "DataReconciliation202309OrderStatusDataExchangeRequestBody": DataReconciliation202309OrderStatusDataExchangeRequestBody,
     "DataReconciliation202309OrderStatusDataExchangeRequestBodyOrders": DataReconciliation202309OrderStatusDataExchangeRequestBodyOrders,
     "DataReconciliation202309OrderStatusDataExchangeRequestBodyOrdersPackages": DataReconciliation202309OrderStatusDataExchangeRequestBodyOrdersPackages,
@@ -4668,6 +5134,21 @@ let typeMap: {[index: string]: any} = {
     "Fulfillment202510CreateFirstMileBundleV2ResponseData": Fulfillment202510CreateFirstMileBundleV2ResponseData,
     "Fulfillment202510CreateFirstMileBundleV2ResponseDataErrors": Fulfillment202510CreateFirstMileBundleV2ResponseDataErrors,
     "Fulfillment202510CreateFirstMileBundleV2ResponseDataErrorsDetail": Fulfillment202510CreateFirstMileBundleV2ResponseDataErrorsDetail,
+    "Fulfillment202512CreatePackagesRequestBody": Fulfillment202512CreatePackagesRequestBody,
+    "Fulfillment202512CreatePackagesRequestBodyDimension": Fulfillment202512CreatePackagesRequestBodyDimension,
+    "Fulfillment202512CreatePackagesRequestBodyOrderLineItem": Fulfillment202512CreatePackagesRequestBodyOrderLineItem,
+    "Fulfillment202512CreatePackagesRequestBodyWeight": Fulfillment202512CreatePackagesRequestBodyWeight,
+    "Fulfillment202512CreatePackagesResponse": Fulfillment202512CreatePackagesResponse,
+    "Fulfillment202512CreatePackagesResponseData": Fulfillment202512CreatePackagesResponseData,
+    "Fulfillment202512CreatePackagesResponseDataDimension": Fulfillment202512CreatePackagesResponseDataDimension,
+    "Fulfillment202512CreatePackagesResponseDataShippingServiceInfo": Fulfillment202512CreatePackagesResponseDataShippingServiceInfo,
+    "Fulfillment202512CreatePackagesResponseDataWeight": Fulfillment202512CreatePackagesResponseDataWeight,
+    "Fulfillment202601RedeemInfoCallbackRequestBody": Fulfillment202601RedeemInfoCallbackRequestBody,
+    "Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoList": Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoList,
+    "Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo": Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo,
+    "Fulfillment202601RedeemInfoCallbackResponse": Fulfillment202601RedeemInfoCallbackResponse,
+    "Fulfillment202601RedeemInfoCallbackResponseData": Fulfillment202601RedeemInfoCallbackResponseData,
+    "Fulfillment202601RedeemInfoCallbackResponseDataOrderStatuses": Fulfillment202601RedeemInfoCallbackResponseDataOrderStatuses,
     "Logistics202309GetGlobalSellerWarehouseResponse": Logistics202309GetGlobalSellerWarehouseResponse,
     "Logistics202309GetGlobalSellerWarehouseResponseData": Logistics202309GetGlobalSellerWarehouseResponseData,
     "Logistics202309GetGlobalSellerWarehouseResponseDataGlobalWarehouses": Logistics202309GetGlobalSellerWarehouseResponseDataGlobalWarehouses,
@@ -4756,6 +5237,7 @@ let typeMap: {[index: string]: any} = {
     "Product202309CheckProductListingRequestBodyCertificationsFiles": Product202309CheckProductListingRequestBodyCertificationsFiles,
     "Product202309CheckProductListingRequestBodyCertificationsImages": Product202309CheckProductListingRequestBodyCertificationsImages,
     "Product202309CheckProductListingRequestBodyMainImages": Product202309CheckProductListingRequestBodyMainImages,
+    "Product202309CheckProductListingRequestBodyOption": Product202309CheckProductListingRequestBodyOption,
     "Product202309CheckProductListingRequestBodyPackageDimensions": Product202309CheckProductListingRequestBodyPackageDimensions,
     "Product202309CheckProductListingRequestBodyPackageWeight": Product202309CheckProductListingRequestBodyPackageWeight,
     "Product202309CheckProductListingRequestBodyProductAttributes": Product202309CheckProductListingRequestBodyProductAttributes,
@@ -4787,6 +5269,8 @@ let typeMap: {[index: string]: any} = {
     "Product202309CheckProductListingResponseDataDiagnosesSuggestionsSmartTexts": Product202309CheckProductListingResponseDataDiagnosesSuggestionsSmartTexts,
     "Product202309CheckProductListingResponseDataFailReasons": Product202309CheckProductListingResponseDataFailReasons,
     "Product202309CheckProductListingResponseDataListingQuality": Product202309CheckProductListingResponseDataListingQuality,
+    "Product202309CheckProductListingResponseDataPreCheckResults": Product202309CheckProductListingResponseDataPreCheckResults,
+    "Product202309CheckProductListingResponseDataPreCheckResultsPreCheckDetails": Product202309CheckProductListingResponseDataPreCheckResultsPreCheckDetails,
     "Product202309CheckProductListingResponseDataWarnings": Product202309CheckProductListingResponseDataWarnings,
     "Product202309CreateCustomBrandsRequestBody": Product202309CreateCustomBrandsRequestBody,
     "Product202309CreateCustomBrandsResponse": Product202309CreateCustomBrandsResponse,
@@ -5435,6 +5919,12 @@ let typeMap: {[index: string]: any} = {
     "Product202509PartialEditProductResponseDataSkus": Product202509PartialEditProductResponseDataSkus,
     "Product202509PartialEditProductResponseDataSkusFees": Product202509PartialEditProductResponseDataSkusFees,
     "Product202509PartialEditProductResponseDataSkusSalesAttributes": Product202509PartialEditProductResponseDataSkusSalesAttributes,
+    "Product202601ProductAuditingResearchRequestBody": Product202601ProductAuditingResearchRequestBody,
+    "Product202601ProductAuditingResearchResponse": Product202601ProductAuditingResearchResponse,
+    "Product202601ProductAuditingResearchResponseData": Product202601ProductAuditingResearchResponseData,
+    "Product202601ProductAuditingResearchResponseDataProducts": Product202601ProductAuditingResearchResponseDataProducts,
+    "Product202601ProductAuditingResearchResponseDataProductsCategories": Product202601ProductAuditingResearchResponseDataProductsCategories,
+    "Product202601ProductAuditingResearchResponseDataProductsVariants": Product202601ProductAuditingResearchResponseDataProductsVariants,
     "Promotion202309CreateActivityRequestBody": Promotion202309CreateActivityRequestBody,
     "Promotion202309CreateActivityRequestBodyDiscount": Promotion202309CreateActivityRequestBodyDiscount,
     "Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount": Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount,
@@ -5582,6 +6072,14 @@ let typeMap: {[index: string]: any} = {
     "ReturnRefund202309SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress": ReturnRefund202309SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress,
     "ReturnRefund202309SearchReturnsResponseDataReturnOrdersSellerNextActionResponse": ReturnRefund202309SearchReturnsResponseDataReturnOrdersSellerNextActionResponse,
     "ReturnRefund202309SearchReturnsResponseDataReturnOrdersShippingFeeAmount": ReturnRefund202309SearchReturnsResponseDataReturnOrdersShippingFeeAmount,
+    "ReturnRefund202512GetAftersaleEligibilityResponse": ReturnRefund202512GetAftersaleEligibilityResponse,
+    "ReturnRefund202512GetAftersaleEligibilityResponseData": ReturnRefund202512GetAftersaleEligibilityResponseData,
+    "ReturnRefund202512GetAftersaleEligibilityResponseDataSkuEligibility": ReturnRefund202512GetAftersaleEligibilityResponseDataSkuEligibility,
+    "ReturnRefund202512GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility": ReturnRefund202512GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility,
+    "ReturnRefund202601GetDecisionEligibilityResponse": ReturnRefund202601GetDecisionEligibilityResponse,
+    "ReturnRefund202601GetDecisionEligibilityResponseData": ReturnRefund202601GetDecisionEligibilityResponseData,
+    "ReturnRefund202601GetDecisionEligibilityResponseDataDecisions": ReturnRefund202601GetDecisionEligibilityResponseDataDecisions,
+    "ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons": ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons,
     "Seller202309GetActiveShopsResponse": Seller202309GetActiveShopsResponse,
     "Seller202309GetActiveShopsResponseData": Seller202309GetActiveShopsResponseData,
     "Seller202309GetActiveShopsResponseDataShops": Seller202309GetActiveShopsResponseDataShops,

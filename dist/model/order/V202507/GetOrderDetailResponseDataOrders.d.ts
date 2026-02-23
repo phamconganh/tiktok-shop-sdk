@@ -124,6 +124,10 @@ export declare class Order202507GetOrderDetailResponseDataOrders {
     */
     'fastDispatchSlaTime'?: number;
     /**
+    * Fulfillment priority value that can be used to prioritize shipping (only available in SEA) 100 = Instant 200 = Sameday 8 Hours 300 = Sameday 400 = Next Day Delivery 500 = Express 600 = Standard 700 = Economy 800 = Cargo
+    */
+    'fulfillmentPriorityLevel'?: number;
+    /**
     * Fulfillment type.  Only orders with fulfillment type can be shipped by sellers. Possible values: - `FULFILLMENT_BY_SELLER`: a method where sellers fulfill orders directly from their own inventory, without using TikTok\'s fulfillment centers. In this model, the seller is responsible for storing, packaging, and shipping the product to customers. - `FULFILLMENT_BY_TIKTOK`: a service offered by TikTok that enables sellers to send their products to TikTok\'s fulfillment centers. TikTok then takes care of storing, picking, packing, and shipping the products to customers. - `FULFILLMENT_BY_DILAYANI_TOKOPEDIA`: a method where Tokopedia GoTo Logistics provides warehousing and logistics services to sellers and charges a fee for the service.
     */
     'fulfillmentType'?: string;
@@ -165,9 +169,13 @@ export declare class Order202507GetOrderDetailResponseDataOrders {
     */
     'lineItems'?: Array<Order202507GetOrderDetailResponseDataOrdersLineItems>;
     /**
-    * Whether an invoice needs to be uploaded (only for Brazil market). - `UNKNOWN` - `NEED_INVOICE` - `NO_NEED` - `INVOICE_UPLOADED`
+    * Whether an invoice needs to be uploaded and uploaded status (only for Brazil market). - UNKNOWN: Currently unable to confirm whether an invoice is needed - NEED_INVOICE: This order requires an invoice and the invoice has not been uploaded yet - NO_NEED：This order does not require an invoice - INVOICE_UPLOADED: The invoice for this order has been uploaded and verified. If the order is split, it will be marked as \"uploaded\" once any sub-order\'s invoice is uploaded. - INVOICE_PROCESSING: The invoice for this order is currently being uploaded/cancelled. Please wait for the final result and do not repeat the operation
     */
     'needUploadInvoice'?: string;
+    /**
+    * Order tag identifier if has certain rights within the order based on the program subscribed by sellers. 1 = Shipping Fee Reimbursement Program 2 = Horizon+ Program  Applicable for SEA market only
+    */
+    'orderRights'?: Array<number>;
     /**
     * The order type. Possible values based on region: **All regions** - `NORMAL`: An item that is in stock and available for immediate purchase and fulfillment. - `ZERO_LOTTERY`: An order placed during a lottery event in TikTok LIVE. **US** - `PRE_ORDER`: An advance order for items that are not yet available or released. Fulfillment starts on a specific date in the future. - `MADE_TO_ORDER`: An order for items that are produced only after the order is received. Fulfillment starts after the product is produced. - `BACK_ORDER`: An order for items that are out of stock but expected to be restocked. Fulfillment starts after the product is restocked. Returns an empty value for standard orders or other types that don\'t fall into the above categories.
     */
@@ -202,6 +210,10 @@ export declare class Order202507GetOrderDetailResponseDataOrders {
     */
     'pickUpCutOffTime'?: number;
     'recipientAddress'?: Order202507GetOrderDetailResponseDataOrdersRecipientAddress;
+    /**
+    * Recommended time to ship based on the each LSP service type (only available in SEA)
+    */
+    'recommendedShippingTime'?: number;
     /**
     * The date on which order handling starts and the status of the order changes to [`AWAITING_SHIPMENT`](https://partner.tiktokshop.com/docv2/page/650b1b4bbace3e02b76d1011). Applicable only if the `order_type` is `PRE_ORDER`.
     */

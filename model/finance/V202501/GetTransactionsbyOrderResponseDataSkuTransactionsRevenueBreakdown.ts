@@ -18,6 +18,10 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsReven
     */
     'codServiceFeeAmount'?: string;
     /**
+    * The distance fee for items paid by the customer. With your current settings for Horizon+ Program, this fee is included in product price for orders with shipping out of Java island.
+    */
+    'distantItemFeeAmount'?: string;
+    /**
     * The refund for cash on delivery service fees. Applicable only for Saudi Arabia.
     */
     'refundCodServiceFeeAmount'?: string;
@@ -44,6 +48,11 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsReven
         {
             "name": "codServiceFeeAmount",
             "baseName": "cod_service_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "distantItemFeeAmount",
+            "baseName": "distant_item_fee_amount",
             "type": "string"
         },
         {

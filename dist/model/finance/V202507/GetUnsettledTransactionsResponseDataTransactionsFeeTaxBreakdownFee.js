@@ -71,6 +71,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee.
         "type": "string"
     },
     {
+        "name": "platformSpecialServiceFeeAmount",
+        "baseName": "platform_special_service_fee_amount",
+        "type": "string"
+    },
+    {
         "name": "referralFeeAmount",
         "baseName": "referral_fee_amount",
         "type": "string"

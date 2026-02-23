@@ -81,6 +81,11 @@ Product202309CheckProductListingRequestBody.attributeTypeMap = [
         "type": "number"
     },
     {
+        "name": "option",
+        "baseName": "option",
+        "type": "Product202309CheckProductListingRequestBodyOption"
+    },
+    {
         "name": "packageDimensions",
         "baseName": "package_dimensions",
         "type": "Product202309CheckProductListingRequestBodyPackageDimensions"

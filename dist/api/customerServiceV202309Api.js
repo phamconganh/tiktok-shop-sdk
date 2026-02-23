@@ -234,9 +234,12 @@ class CustomerServiceV202309Api {
      * @param locale System message\&#39;s display language. The messages sent by System will be returned in the setting language; The messages sent by the buyer, the shop, the CS agent will not be affected. The default value is en (English).  Possible enumerations: - de-DE (German, Germany) - en (English) - en-GB (English, United Kingdom) - es-ES (Spanish, Spain) - es-MX (Spanish, Latin America) - fr-FR (French, France) - id-ID (Indonesian, Indonesia) - it-IT (Italian, Italy) - ja-JP (Japanese) - ms-MY (Malay, Malaysia) - th-TH (Thai, Thailand) - vi-VN (Vietnamese, Vietnam) - pt-BR (Portuguese, Brazil) - zh-CN (Simplified Chinese, China)
      * @param sortOrder Sort order. Possible enumerations: - DESC(default) - ASC
      * @param sortField Sort messages by one of the following properties: - &#x60;create_time&#x60; (default) - &#x60;index&#x60;
+     * @param needData Need message.data
+     * @param needPlaintext Need message.plaintext
+     * @param timeZone Time zone for formatting date and time in messages. The timestamps in messages will be returned in the specified time zone; other message content will not be affected.  The value must follow the IANA time zone format (for example, Asia/Shanghai, America/Los_Angeles). The default value is UTC.
      * @param shopCipher
      */
-    async ConversationsConversationIdMessagesGet(conversationId, pageSize, xTtsAccessToken, contentType, pageToken, locale, sortOrder, sortField, shopCipher, options = { headers: {} }) {
+    async ConversationsConversationIdMessagesGet(conversationId, pageSize, xTtsAccessToken, contentType, pageToken, locale, sortOrder, sortField, needData, needPlaintext, timeZone, shopCipher, options = { headers: {} }) {
         const localVarPath = this.basePath + '/customer_service/202309/conversations/{conversation_id}/messages'
             .replace('{' + 'conversation_id' + '}', encodeURIComponent(String(conversationId)));
         let localVarQueryParameters = {};
@@ -280,6 +283,15 @@ class CustomerServiceV202309Api {
         }
         if (sortField !== undefined) {
             localVarQueryParameters['sort_field'] = models_1.ObjectSerializer.serialize(sortField, "string");
+        }
+        if (needData !== undefined) {
+            localVarQueryParameters['need_data'] = models_1.ObjectSerializer.serialize(needData, "boolean");
+        }
+        if (needPlaintext !== undefined) {
+            localVarQueryParameters['need_plaintext'] = models_1.ObjectSerializer.serialize(needPlaintext, "boolean");
+        }
+        if (timeZone !== undefined) {
+            localVarQueryParameters['time_zone'] = models_1.ObjectSerializer.serialize(timeZone, "string");
         }
         if (shopCipher !== undefined) {
             localVarQueryParameters['shop_cipher'] = models_1.ObjectSerializer.serialize(shopCipher, "string");

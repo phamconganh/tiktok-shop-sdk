@@ -295,7 +295,7 @@ class AnalyticsV202405Api {
     }
     /**
      * Returns performance metrics for a product.
-     * @summary GetShopProductPerformance
+     * @summary GetShopProductPerformanceDetail
      * @param productId product id
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
@@ -396,7 +396,7 @@ class AnalyticsV202405Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202405GetShopProductPerformanceResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202405GetShopProductPerformanceDetailResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

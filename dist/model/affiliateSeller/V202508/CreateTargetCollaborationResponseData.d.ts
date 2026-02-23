@@ -12,6 +12,14 @@
 import { AffiliateSeller202508CreateTargetCollaborationResponseDataTargetCollaboration } from './CreateTargetCollaborationResponseDataTargetCollaboration';
 import { AffiliateSeller202508CreateTargetCollaborationResponseDataTargetCollaborationConflicts } from './CreateTargetCollaborationResponseDataTargetCollaborationConflicts';
 export declare class AffiliateSeller202508CreateTargetCollaborationResponseData {
+    /**
+    * The list of open id that caused the create to fail.
+    */
+    'invalidOpenIdList'?: Array<string>;
+    /**
+    * The list of product id that caused the create to fail.
+    */
+    'invalidProductIdList'?: Array<string>;
     'targetCollaboration'?: AffiliateSeller202508CreateTargetCollaborationResponseDataTargetCollaboration;
     /**
     * A list of user and product identifiers with target collaboration conflicts that caused target collaboration failure.

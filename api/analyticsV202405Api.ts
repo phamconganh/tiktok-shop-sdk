@@ -16,8 +16,8 @@ import http from 'http';
 
 /* tslint:disable:no-unused-locals */
 import { Analytics202405GetShopPerformanceResponse } from '../model/analytics/V202405/GetShopPerformanceResponse';
+import { Analytics202405GetShopProductPerformanceDetailResponse } from '../model/analytics/V202405/GetShopProductPerformanceDetailResponse';
 import { Analytics202405GetShopProductPerformanceListResponse } from '../model/analytics/V202405/GetShopProductPerformanceListResponse';
-import { Analytics202405GetShopProductPerformanceResponse } from '../model/analytics/V202405/GetShopProductPerformanceResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -344,7 +344,7 @@ export class AnalyticsV202405Api {
     }
     /**
      * Returns performance metrics for a product.
-     * @summary GetShopProductPerformance
+     * @summary GetShopProductPerformanceDetail
      * @param productId product id
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
@@ -355,7 +355,7 @@ export class AnalyticsV202405Api {
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
      */
-    public async ShopProductsProductIdPerformanceGet (productId: string, startDateGe: string, endDateLt: string, shopCipher: string, xTtsAccessToken: string, contentType: string, withComparison?: boolean, granularity?: string, currency?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202405GetShopProductPerformanceResponse;  }> {
+    public async ShopProductsProductIdPerformanceGet (productId: string, startDateGe: string, endDateLt: string, shopCipher: string, xTtsAccessToken: string, contentType: string, withComparison?: boolean, granularity?: string, currency?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202405GetShopProductPerformanceDetailResponse;  }> {
         const localVarPath = this.basePath + '/analytics/202405/shop_products/{product_id}/performance'
             .replace('{' + 'product_id' + '}', encodeURIComponent(String(productId)));
         let localVarQueryParameters: any = {};
@@ -454,13 +454,13 @@ export class AnalyticsV202405Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Analytics202405GetShopProductPerformanceResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Analytics202405GetShopProductPerformanceDetailResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Analytics202405GetShopProductPerformanceResponse");
+                            body = ObjectSerializer.deserialize(body, "Analytics202405GetShopProductPerformanceDetailResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

@@ -50,6 +50,10 @@ export declare class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     */
     'isCombinedReturn'?: boolean;
     /**
+    * If the return hit the quick refund strategy, the seller cannot reject the received package
+    */
+    'isQuickRefund'?: boolean;
+    /**
     * The next return ID the current return order is edited to.
     */
     'nextReturnId'?: string;

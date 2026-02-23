@@ -11,6 +11,7 @@
  */
 import { Product202309CheckProductListingRequestBodyCertifications } from './CheckProductListingRequestBodyCertifications';
 import { Product202309CheckProductListingRequestBodyMainImages } from './CheckProductListingRequestBodyMainImages';
+import { Product202309CheckProductListingRequestBodyOption } from './CheckProductListingRequestBodyOption';
 import { Product202309CheckProductListingRequestBodyPackageDimensions } from './CheckProductListingRequestBodyPackageDimensions';
 import { Product202309CheckProductListingRequestBodyPackageWeight } from './CheckProductListingRequestBodyPackageWeight';
 import { Product202309CheckProductListingRequestBodyProductAttributes } from './CheckProductListingRequestBodyProductAttributes';
@@ -66,6 +67,7 @@ export declare class Product202309CheckProductListingRequestBody {
     * The minimum order quantity for the product. Valid range: [1, 20]  Applicable only for the Indonesia market and selected sellers in other SEA markets. Contact your account manager for more information about gaining access to this field.
     */
     'minimumOrderQuantity'?: number;
+    'option'?: Product202309CheckProductListingRequestBodyOption;
     'packageDimensions'?: Product202309CheckProductListingRequestBodyPackageDimensions;
     'packageWeight'?: Product202309CheckProductListingRequestBodyPackageWeight;
     /**

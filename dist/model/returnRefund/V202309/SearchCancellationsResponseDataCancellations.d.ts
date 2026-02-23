@@ -55,6 +55,10 @@ export declare class ReturnRefund202309SearchCancellationsResponseDataCancellati
     */
     'sellerNextActionResponse'?: Array<ReturnRefund202309SearchCancellationsResponseDataCancellationsSellerNextActionResponse>;
     /**
+    * Should seller replenish the stock when order cancelled successfully.
+    */
+    'shouldReplenishStock'?: boolean;
+    /**
     * Order cancellation update time. Unix timestamp.
     */
     'updateTime'?: number;

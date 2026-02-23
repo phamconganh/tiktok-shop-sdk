@@ -76,6 +76,11 @@ ReturnRefund202309SearchCancellationsResponseDataCancellations.attributeTypeMap 
         "type": "Array<ReturnRefund202309SearchCancellationsResponseDataCancellationsSellerNextActionResponse>"
     },
     {
+        "name": "shouldReplenishStock",
+        "baseName": "should_replenish_stock",
+        "type": "boolean"
+    },
+    {
         "name": "updateTime",
         "baseName": "update_time",
         "type": "number"

@@ -12,6 +12,7 @@
 import { Product202309CheckProductListingResponseDataDiagnoses } from './CheckProductListingResponseDataDiagnoses';
 import { Product202309CheckProductListingResponseDataFailReasons } from './CheckProductListingResponseDataFailReasons';
 import { Product202309CheckProductListingResponseDataListingQuality } from './CheckProductListingResponseDataListingQuality';
+import { Product202309CheckProductListingResponseDataPreCheckResults } from './CheckProductListingResponseDataPreCheckResults';
 import { Product202309CheckProductListingResponseDataWarnings } from './CheckProductListingResponseDataWarnings';
 export declare class Product202309CheckProductListingResponseData {
     /**
@@ -27,6 +28,10 @@ export declare class Product202309CheckProductListingResponseData {
     */
     'failReasons'?: Array<Product202309CheckProductListingResponseDataFailReasons>;
     'listingQuality'?: Product202309CheckProductListingResponseDataListingQuality;
+    /**
+    * Product Information Verification Result.
+    */
+    'preCheckResults'?: Array<Product202309CheckProductListingResponseDataPreCheckResults>;
     'warnings'?: Product202309CheckProductListingResponseDataWarnings;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

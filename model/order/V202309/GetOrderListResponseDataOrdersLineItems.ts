@@ -40,6 +40,14 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
     */
     'displayStatus'?: string;
     /**
+    * Total distance fee for Horizon+ Program. Only applicable for ID market
+    */
+    'distanceFee'?: string;
+    /**
+    * Distance shipping fee is fee that charged charged by our logistics partner and covers the separate distance-based cost for deliveries outside Java island as a part of Horizon+ Program. Only applicable in ID Market.
+    */
+    'distanceShippingFee'?: string;
+    /**
     * Retail price of the free item in orders Live giveaway, free sample and gift with purchase. For other orders, this field always returns 0.  This amount can be used for free samples and live giveaway order invoice in Brazil
     */
     'giftRetailPrice'?: string;
@@ -187,6 +195,16 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
         {
             "name": "displayStatus",
             "baseName": "display_status",
+            "type": "string"
+        },
+        {
+            "name": "distanceFee",
+            "baseName": "distance_fee",
+            "type": "string"
+        },
+        {
+            "name": "distanceShippingFee",
+            "baseName": "distance_shipping_fee",
             "type": "string"
         },
         {

@@ -41,6 +41,16 @@ AffiliateSeller202508UpdateTargetCollaborationResponseDataUpdateFailed.attribute
         "type": "number"
     },
     {
+        "name": "invalidOpenIdList",
+        "baseName": "invalid_open_id_list",
+        "type": "Array<string>"
+    },
+    {
+        "name": "invalidProductIdList",
+        "baseName": "invalid_product_id_list",
+        "type": "Array<string>"
+    },
+    {
         "name": "name",
         "baseName": "name",
         "type": "string"

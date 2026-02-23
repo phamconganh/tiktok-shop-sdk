@@ -12,8 +12,8 @@
 /// <reference types="node" />
 import http from 'http';
 import { Analytics202405GetShopPerformanceResponse } from '../model/analytics/V202405/GetShopPerformanceResponse';
+import { Analytics202405GetShopProductPerformanceDetailResponse } from '../model/analytics/V202405/GetShopProductPerformanceDetailResponse';
 import { Analytics202405GetShopProductPerformanceListResponse } from '../model/analytics/V202405/GetShopProductPerformanceListResponse';
-import { Analytics202405GetShopProductPerformanceResponse } from '../model/analytics/V202405/GetShopProductPerformanceResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AnalyticsV202405ApiApiKeys {
 }
@@ -79,7 +79,7 @@ export declare class AnalyticsV202405Api {
     }>;
     /**
      * Returns performance metrics for a product.
-     * @summary GetShopProductPerformance
+     * @summary GetShopProductPerformanceDetail
      * @param productId product id
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
@@ -96,7 +96,7 @@ export declare class AnalyticsV202405Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Analytics202405GetShopProductPerformanceResponse;
+        body: Analytics202405GetShopProductPerformanceDetailResponse;
     }>;
 }
 export declare const AnalyticsV202405ApiOperationNames: {

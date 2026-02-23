@@ -21,6 +21,26 @@ exports.AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody = Affil
 AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody.discriminator = undefined;
 AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody.attributeTypeMap = [
     {
+        "name": "advancedFilters",
+        "baseName": "advanced_filters",
+        "type": "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters"
+    },
+    {
+        "name": "affiliateData",
+        "baseName": "affiliate_data",
+        "type": "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAffiliateData"
+    },
+    {
+        "name": "category",
+        "baseName": "category",
+        "type": "Array<AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyCategory>"
+    },
+    {
+        "name": "contentPerformance",
+        "baseName": "content_performance",
+        "type": "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyContentPerformance"
+    },
+    {
         "name": "followerDemographics",
         "baseName": "follower_demographics",
         "type": "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics"

@@ -98,6 +98,10 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     */
     'platformCommissionAmount'?: string;
     /**
+    * The portion of the Distance Shipping Fee paid by the customer that exceeds the logistics service provider\'s charge, retained by TikTok Shop to support a secure fulfillment experience
+    */
+    'platformSpecialServiceFeeAmount'?: string;
+    /**
     * The service fee charged for participation in the pre-order program.
     */
     'preOrderServiceFeeAmount'?: string;
@@ -248,6 +252,11 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "platformCommissionAmount",
             "baseName": "platform_commission_amount",
+            "type": "string"
+        },
+        {
+            "name": "platformSpecialServiceFeeAmount",
+            "baseName": "platform_special_service_fee_amount",
             "type": "string"
         },
         {

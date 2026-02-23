@@ -36,6 +36,16 @@ Order202407GetPriceDetailResponseDataLineItems.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "distanceFee",
+        "baseName": "distance_fee",
+        "type": "string"
+    },
+    {
+        "name": "distanceShippingFee",
+        "baseName": "distance_shipping_fee",
+        "type": "string"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "string"

@@ -22,6 +22,14 @@ export class Order202309GetOrderDetailResponseDataOrdersPayment {
     */
     'currency'?: string;
     /**
+    * Total distance fee for Horizon+ Program. Only applicable for ID market
+    */
+    'distanceFee'?: string;
+    /**
+    * Distance shipping fee is fee that charged charged by our logistics partner and covers the separate distance-based cost for deliveries outside Java island as a part of Horizon+ Program. Only applicable in ID Market.
+    */
+    'distanceShippingFee'?: string;
+    /**
     * A fee charged to buyers to cover the additional processing/handling costs associated with the chosen payment method.
     */
     'handlingFee'?: string;
@@ -117,6 +125,16 @@ export class Order202309GetOrderDetailResponseDataOrdersPayment {
         {
             "name": "currency",
             "baseName": "currency",
+            "type": "string"
+        },
+        {
+            "name": "distanceFee",
+            "baseName": "distance_fee",
+            "type": "string"
+        },
+        {
+            "name": "distanceShippingFee",
+            "baseName": "distance_shipping_fee",
             "type": "string"
         },
         {

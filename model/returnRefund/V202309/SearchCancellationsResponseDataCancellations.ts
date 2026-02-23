@@ -58,6 +58,10 @@ export class ReturnRefund202309SearchCancellationsResponseDataCancellations {
     */
     'sellerNextActionResponse'?: Array<ReturnRefund202309SearchCancellationsResponseDataCancellationsSellerNextActionResponse>;
     /**
+    * Should seller replenish the stock when order cancelled successfully.
+    */
+    'shouldReplenishStock'?: boolean;
+    /**
     * Order cancellation update time. Unix timestamp.
     */
     'updateTime'?: number;
@@ -119,6 +123,11 @@ export class ReturnRefund202309SearchCancellationsResponseDataCancellations {
             "name": "sellerNextActionResponse",
             "baseName": "seller_next_action_response",
             "type": "Array<ReturnRefund202309SearchCancellationsResponseDataCancellationsSellerNextActionResponse>"
+        },
+        {
+            "name": "shouldReplenishStock",
+            "baseName": "should_replenish_stock",
+            "type": "boolean"
         },
         {
             "name": "updateTime",

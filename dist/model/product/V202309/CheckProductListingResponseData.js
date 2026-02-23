@@ -41,6 +41,11 @@ Product202309CheckProductListingResponseData.attributeTypeMap = [
         "type": "Product202309CheckProductListingResponseDataListingQuality"
     },
     {
+        "name": "preCheckResults",
+        "baseName": "pre_check_results",
+        "type": "Array<Product202309CheckProductListingResponseDataPreCheckResults>"
+    },
+    {
         "name": "warnings",
         "baseName": "warnings",
         "type": "Product202309CheckProductListingResponseDataWarnings"

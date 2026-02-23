@@ -14,6 +14,7 @@ import { RequestFile } from '../../models';
 import { Product202309CheckProductListingResponseDataDiagnoses } from './CheckProductListingResponseDataDiagnoses';
 import { Product202309CheckProductListingResponseDataFailReasons } from './CheckProductListingResponseDataFailReasons';
 import { Product202309CheckProductListingResponseDataListingQuality } from './CheckProductListingResponseDataListingQuality';
+import { Product202309CheckProductListingResponseDataPreCheckResults } from './CheckProductListingResponseDataPreCheckResults';
 import { Product202309CheckProductListingResponseDataWarnings } from './CheckProductListingResponseDataWarnings';
 
 export class Product202309CheckProductListingResponseData {
@@ -30,6 +31,10 @@ export class Product202309CheckProductListingResponseData {
     */
     'failReasons'?: Array<Product202309CheckProductListingResponseDataFailReasons>;
     'listingQuality'?: Product202309CheckProductListingResponseDataListingQuality;
+    /**
+    * Product Information Verification Result.
+    */
+    'preCheckResults'?: Array<Product202309CheckProductListingResponseDataPreCheckResults>;
     'warnings'?: Product202309CheckProductListingResponseDataWarnings;
 
     static discriminator: string | undefined = undefined;
@@ -54,6 +59,11 @@ export class Product202309CheckProductListingResponseData {
             "name": "listingQuality",
             "baseName": "listing_quality",
             "type": "Product202309CheckProductListingResponseDataListingQuality"
+        },
+        {
+            "name": "preCheckResults",
+            "baseName": "pre_check_results",
+            "type": "Array<Product202309CheckProductListingResponseDataPreCheckResults>"
         },
         {
             "name": "warnings",

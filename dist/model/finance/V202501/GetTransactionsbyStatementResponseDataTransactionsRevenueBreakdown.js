@@ -26,6 +26,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsRevenueBreakdown.
         "type": "string"
     },
     {
+        "name": "distantItemFeeAmount",
+        "baseName": "distant_item_fee_amount",
+        "type": "string"
+    },
+    {
         "name": "refundCodServiceFeeAmount",
         "baseName": "refund_cod_service_fee_amount",
         "type": "string"

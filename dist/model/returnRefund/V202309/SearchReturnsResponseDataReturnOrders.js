@@ -61,6 +61,11 @@ ReturnRefund202309SearchReturnsResponseDataReturnOrders.attributeTypeMap = [
         "type": "boolean"
     },
     {
+        "name": "isQuickRefund",
+        "baseName": "is_quick_refund",
+        "type": "boolean"
+    },
+    {
         "name": "nextReturnId",
         "baseName": "next_return_id",
         "type": "string"

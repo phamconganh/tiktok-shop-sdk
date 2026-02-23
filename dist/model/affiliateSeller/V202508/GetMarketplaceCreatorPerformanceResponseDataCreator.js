@@ -191,6 +191,11 @@ AffiliateSeller202508GetMarketplaceCreatorPerformanceResponseDataCreator.attribu
         "type": "string"
     },
     {
+        "name": "postRate",
+        "baseName": "post_rate",
+        "type": "string"
+    },
+    {
         "name": "pps",
         "baseName": "pps",
         "type": "string"

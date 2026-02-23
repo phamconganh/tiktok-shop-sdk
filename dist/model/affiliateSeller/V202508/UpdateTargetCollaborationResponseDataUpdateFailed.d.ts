@@ -24,6 +24,14 @@ export declare class AffiliateSeller202508UpdateTargetCollaborationResponseDataU
     */
     'endTime'?: number;
     /**
+    * The list of open id that caused the update to fail.
+    */
+    'invalidOpenIdList'?: Array<string>;
+    /**
+    * The list of product id that caused the update to fail.
+    */
+    'invalidProductIdList'?: Array<string>;
+    /**
     * The name of the target collaboration.
     */
     'name'?: string;

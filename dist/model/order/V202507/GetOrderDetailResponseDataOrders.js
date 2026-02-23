@@ -156,6 +156,11 @@ Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
         "type": "number"
     },
     {
+        "name": "fulfillmentPriorityLevel",
+        "baseName": "fulfillment_priority_level",
+        "type": "number"
+    },
+    {
         "name": "fulfillmentType",
         "baseName": "fulfillment_type",
         "type": "string"
@@ -216,6 +221,11 @@ Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "orderRights",
+        "baseName": "order_rights",
+        "type": "Array<number>"
+    },
+    {
         "name": "orderType",
         "baseName": "order_type",
         "type": "string"
@@ -264,6 +274,11 @@ Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
         "name": "recipientAddress",
         "baseName": "recipient_address",
         "type": "Order202507GetOrderDetailResponseDataOrdersRecipientAddress"
+    },
+    {
+        "name": "recommendedShippingTime",
+        "baseName": "recommended_shipping_time",
+        "type": "number"
     },
     {
         "name": "releaseDate",

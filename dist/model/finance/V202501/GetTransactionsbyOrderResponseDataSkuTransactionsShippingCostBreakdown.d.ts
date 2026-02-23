@@ -20,6 +20,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'customerPaidShippingFeeAmount'?: string;
     /**
+    * The distance fee for shipping paid by the customer. With your current settings for Horizon+ Program, this fee is included in product price for orders with shipping out of Java island.
+    */
+    'distantShippingFeeAmount'?: string;
+    /**
     * The shipping fee paid by the seller for the delivery of goods exchange. Applicable only for Indonesia.
     */
     'exchangeShippingFeeAmount'?: string;

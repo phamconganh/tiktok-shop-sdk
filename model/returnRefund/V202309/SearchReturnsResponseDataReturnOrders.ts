@@ -53,6 +53,10 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     */
     'isCombinedReturn'?: boolean;
     /**
+    * If the return hit the quick refund strategy, the seller cannot reject the received package
+    */
+    'isQuickRefund'?: boolean;
+    /**
     * The next return ID the current return order is edited to.
     */
     'nextReturnId'?: string;
@@ -177,6 +181,11 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
         {
             "name": "isCombinedReturn",
             "baseName": "is_combined_return",
+            "type": "boolean"
+        },
+        {
+            "name": "isQuickRefund",
+            "baseName": "is_quick_refund",
             "type": "boolean"
         },
         {

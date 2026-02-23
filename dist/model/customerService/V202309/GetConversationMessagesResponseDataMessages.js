@@ -31,6 +31,11 @@ CustomerService202309GetConversationMessagesResponseDataMessages.attributeTypeMa
         "type": "number"
     },
     {
+        "name": "data",
+        "baseName": "data",
+        "type": "string"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "string"
@@ -44,6 +49,11 @@ CustomerService202309GetConversationMessagesResponseDataMessages.attributeTypeMa
         "name": "isVisible",
         "baseName": "is_visible",
         "type": "boolean"
+    },
+    {
+        "name": "plaintext",
+        "baseName": "plaintext",
+        "type": "string"
     },
     {
         "name": "sender",

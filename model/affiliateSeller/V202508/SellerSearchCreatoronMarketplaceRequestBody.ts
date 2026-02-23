@@ -11,9 +11,20 @@
  */
 
 import { RequestFile } from '../../models';
+import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters } from './SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters';
+import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAffiliateData } from './SellerSearchCreatoronMarketplaceRequestBodyAffiliateData';
+import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyCategory } from './SellerSearchCreatoronMarketplaceRequestBodyCategory';
+import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyContentPerformance } from './SellerSearchCreatoronMarketplaceRequestBodyContentPerformance';
 import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics } from './SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics';
 
 export class AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody {
+    'advancedFilters'?: AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters;
+    'affiliateData'?: AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAffiliateData;
+    /**
+    * Object for category filters: [Get Categories](https://partner.tiktokshop.com/docv2/page/get-categories-202309)
+    */
+    'category'?: Array<AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyCategory>;
+    'contentPerformance'?: AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyContentPerformance;
     'followerDemographics'?: AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyFollowerDemographics;
     /**
     * Filtering by GMV range intervals which include:  GMV_RANGE_0_100: \"0-100\",  GMV_RANGE_100_1000: \"100-1000\",  GMV_RANGE_1000_10000: \"1000-10000\",  GMV_RANGE_10000_AND_ABOVE: \"10000+\" For example:  - If GMV_RANGE_0_100 is passed, it means filtering the creator data that is greater than or equal to 0 and less than or equal to 100. - If GMV_RANGE_0_100 and GMV_RANGE_100_1000 are passed, it means to filter the creator data that is greater than or equal to 0 and less than or equal to 1000.
@@ -35,6 +46,26 @@ export class AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "advancedFilters",
+            "baseName": "advanced_filters",
+            "type": "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAdvancedFilters"
+        },
+        {
+            "name": "affiliateData",
+            "baseName": "affiliate_data",
+            "type": "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyAffiliateData"
+        },
+        {
+            "name": "category",
+            "baseName": "category",
+            "type": "Array<AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyCategory>"
+        },
+        {
+            "name": "contentPerformance",
+            "baseName": "content_performance",
+            "type": "AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBodyContentPerformance"
+        },
         {
             "name": "followerDemographics",
             "baseName": "follower_demographics",

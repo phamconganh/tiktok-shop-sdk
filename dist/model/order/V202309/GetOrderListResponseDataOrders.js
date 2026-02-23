@@ -216,6 +216,11 @@ Order202309GetOrderListResponseDataOrders.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "orderRights",
+        "baseName": "order_rights",
+        "type": "Array<number>"
+    },
+    {
         "name": "orderType",
         "baseName": "order_type",
         "type": "string"

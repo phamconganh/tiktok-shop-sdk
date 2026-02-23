@@ -1,0 +1,1 @@
+cp -r /path_to_tiktok_sdk/* ./

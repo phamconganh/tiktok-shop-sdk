@@ -86,6 +86,11 @@ Fulfillment202309GetPackageDetailResponseData.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "packageSubStatus",
+        "baseName": "package_sub_status",
+        "type": "string"
+    },
+    {
         "name": "pickupSlot",
         "baseName": "pickup_slot",
         "type": "Fulfillment202309GetPackageDetailResponseDataPickupSlot"
@@ -99,6 +104,11 @@ Fulfillment202309GetPackageDetailResponseData.attributeTypeMap = [
         "name": "senderAddress",
         "baseName": "sender_address",
         "type": "Fulfillment202309GetPackageDetailResponseDataSenderAddress"
+    },
+    {
+        "name": "shipExceptionReason",
+        "baseName": "ship_exception_reason",
+        "type": "string"
     },
     {
         "name": "shippingProviderId",

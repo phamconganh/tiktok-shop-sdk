@@ -36,6 +36,16 @@ Order202407GetPriceDetailResponseData.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "distanceFee",
+        "baseName": "distance_fee",
+        "type": "string"
+    },
+    {
+        "name": "distanceShippingFee",
+        "baseName": "distance_shipping_fee",
+        "type": "string"
+    },
+    {
         "name": "lineItems",
         "baseName": "line_items",
         "type": "Array<Order202407GetPriceDetailResponseDataLineItems>"

@@ -23,6 +23,14 @@ export declare class Order202407GetPriceDetailResponseDataLineItems {
     */
     'currency'?: string;
     /**
+    * Total distance fee for Horizon+ Program. Only applicable for ID market
+    */
+    'distanceFee'?: string;
+    /**
+    * Distance shipping fee is fee that charged charged by our logistics partner and covers the separate distance-based cost for deliveries outside Java island as a part of Horizon+ Program. Only applicable in ID Market.
+    */
+    'distanceShippingFee'?: string;
+    /**
     * corresponding line_item id
     */
     'id'?: string;

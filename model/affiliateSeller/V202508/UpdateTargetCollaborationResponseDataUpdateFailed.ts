@@ -27,6 +27,14 @@ export class AffiliateSeller202508UpdateTargetCollaborationResponseDataUpdateFai
     */
     'endTime'?: number;
     /**
+    * The list of open id that caused the update to fail.
+    */
+    'invalidOpenIdList'?: Array<string>;
+    /**
+    * The list of product id that caused the update to fail.
+    */
+    'invalidProductIdList'?: Array<string>;
+    /**
     * The name of the target collaboration.
     */
     'name'?: string;
@@ -62,6 +70,16 @@ export class AffiliateSeller202508UpdateTargetCollaborationResponseDataUpdateFai
             "name": "endTime",
             "baseName": "end_time",
             "type": "number"
+        },
+        {
+            "name": "invalidOpenIdList",
+            "baseName": "invalid_open_id_list",
+            "type": "Array<string>"
+        },
+        {
+            "name": "invalidProductIdList",
+            "baseName": "invalid_product_id_list",
+            "type": "Array<string>"
         },
         {
             "name": "name",

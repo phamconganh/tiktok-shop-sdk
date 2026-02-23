@@ -135,6 +135,10 @@ export declare class AffiliateSeller202508GetMarketplaceCreatorPerformanceRespon
     */
     'nickname'?: string;
     /**
+    * The projected rate at which a creator is likely to post a shoppable video or LIVE after receiving a sample. For example, 3000 stands for 0.3 or 30%
+    */
+    'postRate'?: string;
+    /**
     * Promotion Performance Score (PPS) The score reflects the quality of a creator\'s shoppable content and product selection over the past 90 days. A high score may indicate a better shopping experience, with fewer potential refunds or negative reviews.
     */
     'pps'?: string;

@@ -35,11 +35,11 @@ export declare class Order202309GetOrderListRequestBody {
     */
     'shippingType'?: string;
     /**
-    * Filter orders to show only those that are updated on or after the specified date and time. Unix timestamp.  Note: `update_time_ge` and `update_time_lt` together define the update time filter condition. - If `update_time_ge` is filled but `update_time_lt` is empty, `update_time_lt` will default to the current time. - If `update_time_lt` is filled but `update_time_ge` is empty, `update_time_ge` will default to the earliest shop time.
+    * Filter orders to show only those that are updated on or after the specified date and time. Unix timestamp.  Note: `update_time_ge` and `update_time_lt` together define the update time filter condition. - If `update_time_ge` is filled but `update_time_lt` is empty, `update_time_lt` will default to the current time. - If `update_time_lt` is filled but `update_time_ge` is empty, `update_time_ge` will default to the earliest shop time.  Update times may exceed the selected search range due to ongoing data refreshes during the search process.
     */
     'updateTimeGe'?: number;
     /**
-    * Filter orders to show only those that are updated before the specified date and time. Unix timestamp. Refer to notes in `update_time_ge` for more usage information.
+    * Filter orders to show only those that are updated before the specified date and time. Unix timestamp. Refer to notes in `update_time_ge` for more usage information.  Update times may exceed the selected search range due to ongoing data refreshes during the search process.
     */
     'updateTimeLt'?: number;
     /**

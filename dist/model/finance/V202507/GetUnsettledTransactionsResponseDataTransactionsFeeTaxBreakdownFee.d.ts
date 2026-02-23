@@ -51,6 +51,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'platformCommissionAmount'?: string;
     /**
+    * The portion of the Distance Shipping Fee paid by the customer that exceeds the logistics service provider\'s charge, retained by TikTok Shop to support a secure fulfillment experience
+    */
+    'platformSpecialServiceFeeAmount'?: string;
+    /**
     * The referral fee charged for processing successful orders. Applicable only for the US.
     */
     'referralFeeAmount'?: string;

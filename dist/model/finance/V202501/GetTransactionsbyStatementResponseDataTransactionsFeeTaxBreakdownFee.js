@@ -126,6 +126,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
         "type": "string"
     },
     {
+        "name": "platformSpecialServiceFeeAmount",
+        "baseName": "platform_special_service_fee_amount",
+        "type": "string"
+    },
+    {
         "name": "preOrderServiceFeeAmount",
         "baseName": "pre_order_service_fee_amount",
         "type": "string"

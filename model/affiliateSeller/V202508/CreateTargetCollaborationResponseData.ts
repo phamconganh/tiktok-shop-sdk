@@ -15,6 +15,14 @@ import { AffiliateSeller202508CreateTargetCollaborationResponseDataTargetCollabo
 import { AffiliateSeller202508CreateTargetCollaborationResponseDataTargetCollaborationConflicts } from './CreateTargetCollaborationResponseDataTargetCollaborationConflicts';
 
 export class AffiliateSeller202508CreateTargetCollaborationResponseData {
+    /**
+    * The list of open id that caused the create to fail.
+    */
+    'invalidOpenIdList'?: Array<string>;
+    /**
+    * The list of product id that caused the create to fail.
+    */
+    'invalidProductIdList'?: Array<string>;
     'targetCollaboration'?: AffiliateSeller202508CreateTargetCollaborationResponseDataTargetCollaboration;
     /**
     * A list of user and product identifiers with target collaboration conflicts that caused target collaboration failure. 
@@ -24,6 +32,16 @@ export class AffiliateSeller202508CreateTargetCollaborationResponseData {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "invalidOpenIdList",
+            "baseName": "invalid_open_id_list",
+            "type": "Array<string>"
+        },
+        {
+            "name": "invalidProductIdList",
+            "baseName": "invalid_product_id_list",
+            "type": "Array<string>"
+        },
         {
             "name": "targetCollaboration",
             "baseName": "target_collaboration",

@@ -63,12 +63,20 @@ export class Fulfillment202309GetPackageDetailResponseData {
     */
     'packageId'?: string;
     /**
-    * Possible values: - `PROCESSING`: Package has been arranged by seller. Waiting for carrier to collect the parcel. - `FULFILLING`: Package has been collected by carrier and in transit. - `COMPLETED`: Package has been delivered. - `CANCELLED`: Package has been canceled. Normally, the package is canceled due to the package being lost or damaged.
+    * Possible values: - `TO FULFILL`：Waiting for the merchant or warehouse to ship the package. - `PROCESSING`: Package has been arranged by seller. Waiting for carrier to collect the parcel. - `FULFILLING`: Package has been collected by carrier and in transit. - `COMPLETED`: Package has been delivered. - `CANCELLED`: Package has been canceled. Normally, the package is canceled due to the package being lost or damaged.
     */
     'packageStatus'?: string;
+    /**
+    * -ISSUE：Package allocation failed, need to contact the platform. -CREATED：Package has been created -STOCKING：Platform verification completed, waiting for the merchant to ship -RTSING：Purchasing shipping label and waiting for the carrier to return results. -RTS_success：Purchasing shipping label success,seller can print label. -HBW:Only for FBT order ,has been create to the warehouse -HBWING:Only for FBT order ,creating to the warehouse -TTS：Carriers pickup the package. -Delivery：The package has been delivered to the buyer. -Ship_exception：Cannot delivered to buyer, maybe damaged or lost.
+    */
+    'packageSubStatus'?: string;
     'pickupSlot'?: Fulfillment202309GetPackageDetailResponseDataPickupSlot;
     'recipientAddress'?: Fulfillment202309GetPackageDetailResponseDataRecipientAddress;
     'senderAddress'?: Fulfillment202309GetPackageDetailResponseDataSenderAddress;
+    /**
+    * -PACKAGE_DAMAGAED -PACKAGE_LOST -RETURNED_TO_SHIPPER -PACKAGE_SCRAP
+    */
+    'shipExceptionReason'?: string;
     /**
     * Package shipping provider ID.
     */
@@ -164,6 +172,11 @@ export class Fulfillment202309GetPackageDetailResponseData {
             "type": "string"
         },
         {
+            "name": "packageSubStatus",
+            "baseName": "package_sub_status",
+            "type": "string"
+        },
+        {
             "name": "pickupSlot",
             "baseName": "pickup_slot",
             "type": "Fulfillment202309GetPackageDetailResponseDataPickupSlot"
@@ -177,6 +190,11 @@ export class Fulfillment202309GetPackageDetailResponseData {
             "name": "senderAddress",
             "baseName": "sender_address",
             "type": "Fulfillment202309GetPackageDetailResponseDataSenderAddress"
+        },
+        {
+            "name": "shipExceptionReason",
+            "baseName": "ship_exception_reason",
+            "type": "string"
         },
         {
             "name": "shippingProviderId",

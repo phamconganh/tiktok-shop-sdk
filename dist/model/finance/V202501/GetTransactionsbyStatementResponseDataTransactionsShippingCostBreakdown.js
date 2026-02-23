@@ -31,6 +31,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsShippingCostBreak
         "type": "string"
     },
     {
+        "name": "distantShippingFeeAmount",
+        "baseName": "distant_shipping_fee_amount",
+        "type": "string"
+    },
+    {
         "name": "exchangeShippingFeeAmount",
         "baseName": "exchange_shipping_fee_amount",
         "type": "string"

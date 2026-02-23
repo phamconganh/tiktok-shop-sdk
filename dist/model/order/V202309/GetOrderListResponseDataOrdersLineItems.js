@@ -51,6 +51,16 @@ Order202309GetOrderListResponseDataOrdersLineItems.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "distanceFee",
+        "baseName": "distance_fee",
+        "type": "string"
+    },
+    {
+        "name": "distanceShippingFee",
+        "baseName": "distance_shipping_fee",
+        "type": "string"
+    },
+    {
         "name": "giftRetailPrice",
         "baseName": "gift_retail_price",
         "type": "string"
