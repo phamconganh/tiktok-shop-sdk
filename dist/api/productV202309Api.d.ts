@@ -218,7 +218,7 @@ export declare class ProductV202309Api {
      * @summary RecommendCategory
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
+     * @param shopCipher
      * @param RecommendCategoryRequestBody
      */
     CategoriesRecommendPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, RecommendCategoryRequestBody?: Product202309RecommendCategoryRequestBody, options?: {

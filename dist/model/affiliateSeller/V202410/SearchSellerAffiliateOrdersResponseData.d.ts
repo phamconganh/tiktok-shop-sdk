@@ -20,7 +20,7 @@ export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDat
     */
     'orders'?: Array<AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrders>;
     /**
-    * The total number of orders that matches the query conditions.
+    * The total number of sku orders that matches the query conditions.
     */
     'totalCount'?: number;
     static discriminator: string | undefined;

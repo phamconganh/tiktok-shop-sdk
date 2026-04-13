@@ -46,6 +46,11 @@ Product202309SearchProductsResponseDataProducts.attributeTypeMap = [
         "type": "Array<string>"
     },
     {
+        "name": "scheduledSale",
+        "baseName": "scheduled_sale",
+        "type": "Product202309SearchProductsResponseDataProductsScheduledSale"
+    },
+    {
         "name": "skus",
         "baseName": "skus",
         "type": "Array<Product202309SearchProductsResponseDataProductsSkus>"

@@ -26,6 +26,11 @@ Fulfillment202309MarkPackageAsShippedRequestBody.attributeTypeMap = [
         "type": "Array<string>"
     },
     {
+        "name": "orderLineList",
+        "baseName": "order_line_list",
+        "type": "Array<Fulfillment202309MarkPackageAsShippedRequestBodyOrderLineList>"
+    },
+    {
         "name": "shippingProviderId",
         "baseName": "shipping_provider_id",
         "type": "string"

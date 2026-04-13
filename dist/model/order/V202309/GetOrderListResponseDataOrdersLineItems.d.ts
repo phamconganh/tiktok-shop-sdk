@@ -11,6 +11,7 @@
  */
 import { Order202309GetOrderListResponseDataOrdersLineItemsCombinedListingSkus } from './GetOrderListResponseDataOrdersLineItemsCombinedListingSkus';
 import { Order202309GetOrderListResponseDataOrdersLineItemsItemTax } from './GetOrderListResponseDataOrdersLineItemsItemTax';
+import { Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo } from './GetOrderListResponseDataOrdersLineItemsSubItemInfo';
 export declare class Order202309GetOrderListResponseDataOrdersLineItems {
     /**
     * A service fee is charged on every transaction made. The charge is applied from the fifth order onwards and collected directly from customers during checkout.   **Note**: Only available in the Indonesia market.
@@ -152,6 +153,10 @@ export declare class Order202309GetOrderListResponseDataOrdersLineItems {
     * Small order fee for Thailand (TH).
     */
     'smallOrderFee'?: string;
+    /**
+    * Sub items represent skus that belong to a \"virtual bundle\" that has been defined by a seller. The sub_item_info will include all relevant information about each item that is required to be fulfilled as part of the virtual bundle. Note: Each quantity of any sku has a unique sub_item_info \"id\", which allows the seller to perform line-level fulfillments, in the event the items are split across different warehouse locations.
+    */
+    'subItemInfo'?: Array<Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo>;
     /**
     * Tracking number. Available after package has been shipped.
     */

@@ -35,9 +35,9 @@ export declare class ProductV202601Api {
     setApiKey(key: ProductV202601ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Description of [POST]/product/:version/product_auditing_research
+     * For compliant vendor to rescan all of the product information so that the compliant vendor can issue a compliance testing report.
      * @summary ProductAuditingResearch
-     * @param pageSize max is 20
+     * @param pageSize The number of results to be returned per page.  Valid range: [1-50]
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken returned by the current page, and for the first page, it is an empty string.

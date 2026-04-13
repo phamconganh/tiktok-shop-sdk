@@ -21,6 +21,16 @@ exports.Promotion202309RemoveActivityProductRequestBody = Promotion202309RemoveA
 Promotion202309RemoveActivityProductRequestBody.discriminator = undefined;
 Promotion202309RemoveActivityProductRequestBody.attributeTypeMap = [
     {
+        "name": "benefitProductIds",
+        "baseName": "benefit_product_ids",
+        "type": "Array<string>"
+    },
+    {
+        "name": "excludeProductIds",
+        "baseName": "exclude_product_ids",
+        "type": "Array<string>"
+    },
+    {
         "name": "productIds",
         "baseName": "product_ids",
         "type": "Array<string>"

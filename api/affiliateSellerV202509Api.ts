@@ -92,11 +92,11 @@ export class AffiliateSellerV202509Api {
      * Generate a Target Collaboration Link that the seller can share with the creator. This link directs the creator to a guided flow to review details and formally accept the target collaboration
      * @summary GenerateTargetCollaborationLink
      * @param targetCollaborationId Target collaboration ID. 
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
+     * @param shopCipher 
      */
-    public async TargetCollaborationTargetCollaborationIdLinkPost (targetCollaborationId: string, shopCipher: string, xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202509GenerateTargetCollaborationLinkResponse;  }> {
+    public async TargetCollaborationTargetCollaborationIdLinkPost (targetCollaborationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202509GenerateTargetCollaborationLinkResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_seller/202509/target_collaboration/{target_collaboration_id}/link'
             .replace('{' + 'target_collaboration_id' + '}', encodeURIComponent(String(targetCollaborationId)));
         let localVarQueryParameters: any = {};
@@ -113,11 +113,6 @@ export class AffiliateSellerV202509Api {
         // verify required parameter 'targetCollaborationId' is not null or undefined
         if (targetCollaborationId === null || targetCollaborationId === undefined) {
             throw new Error('Required parameter targetCollaborationId was null or undefined when calling TargetCollaborationTargetCollaborationIdLinkPost.');
-        }
-
-        // verify required parameter 'shopCipher' is not null or undefined
-        if (shopCipher === null || shopCipher === undefined) {
-            throw new Error('Required parameter shopCipher was null or undefined when calling TargetCollaborationTargetCollaborationIdLinkPost.');
         }
 
         // verify required parameter 'xTtsAccessToken' is not null or undefined

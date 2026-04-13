@@ -106,6 +106,11 @@ Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownFee
         "type": "string"
     },
     {
+        "name": "gmvMaxAdFeeAmount",
+        "baseName": "gmv_max_ad_fee_amount",
+        "type": "string"
+    },
+    {
         "name": "installationServiceFee",
         "baseName": "installation_service_fee",
         "type": "string"
@@ -123,6 +128,16 @@ Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownFee
     {
         "name": "platformCommissionAmount",
         "baseName": "platform_commission_amount",
+        "type": "string"
+    },
+    {
+        "name": "platformSemiManagedCommissionFee",
+        "baseName": "platform_semi_managed_commission_fee",
+        "type": "string"
+    },
+    {
+        "name": "platformSemiManagedCommissionFeeTax",
+        "baseName": "platform_semi_managed_commission_fee_tax",
         "type": "string"
     },
     {
@@ -158,6 +173,11 @@ Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownFee
     {
         "name": "shippingFeeGuaranteeServiceFee",
         "baseName": "shipping_fee_guarantee_service_fee",
+        "type": "string"
+    },
+    {
+        "name": "smartPromotionFeeAmount",
+        "baseName": "smart_promotion_fee_amount",
         "type": "string"
     },
     {

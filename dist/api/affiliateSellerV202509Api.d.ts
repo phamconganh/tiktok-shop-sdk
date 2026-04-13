@@ -37,11 +37,11 @@ export declare class AffiliateSellerV202509Api {
      * Generate a Target Collaboration Link that the seller can share with the creator. This link directs the creator to a guided flow to review details and formally accept the target collaboration
      * @summary GenerateTargetCollaborationLink
      * @param targetCollaborationId Target collaboration ID.
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
+     * @param shopCipher
      */
-    TargetCollaborationTargetCollaborationIdLinkPost(targetCollaborationId: string, shopCipher: string, xTtsAccessToken: string, contentType: string, options?: {
+    TargetCollaborationTargetCollaborationIdLinkPost(targetCollaborationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };

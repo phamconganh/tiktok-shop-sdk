@@ -17,6 +17,22 @@ export class AffiliateSeller202508UpdateTargetCollaborationRequestBodySellerCont
     * Seller\'s email contact information
     */
     'email'?: string;
+    /**
+    * The phone number used by the seller to register for the Line app
+    */
+    'line'?: string;
+    /**
+    * The phone number of the seller.
+    */
+    'phoneNumber'?: string;
+    /**
+    * The  seller\'s Telegram username or phone number.
+    */
+    'telegram'?: string;
+    /**
+    * The phone number used by the seller to register for WhatsApp.
+    */
+    'whatsapp'?: string;
 
     static discriminator: string | undefined = undefined;
 
@@ -24,6 +40,26 @@ export class AffiliateSeller202508UpdateTargetCollaborationRequestBodySellerCont
         {
             "name": "email",
             "baseName": "email",
+            "type": "string"
+        },
+        {
+            "name": "line",
+            "baseName": "line",
+            "type": "string"
+        },
+        {
+            "name": "phoneNumber",
+            "baseName": "phone_number",
+            "type": "string"
+        },
+        {
+            "name": "telegram",
+            "baseName": "telegram",
+            "type": "string"
+        },
+        {
+            "name": "whatsapp",
+            "baseName": "whatsapp",
             "type": "string"
         }    ];
 

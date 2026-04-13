@@ -56,6 +56,16 @@ Fulfillment202309GetEligibleShippingServiceResponseDataShippingServices.attribut
         "type": "string"
     },
     {
+        "name": "shippingAppServiceFee",
+        "baseName": "shipping_app_service_fee",
+        "type": "string"
+    },
+    {
+        "name": "shippingFee",
+        "baseName": "shipping_fee",
+        "type": "string"
+    },
+    {
         "name": "shippingProviderId",
         "baseName": "shipping_provider_id",
         "type": "string"
@@ -63,6 +73,11 @@ Fulfillment202309GetEligibleShippingServiceResponseDataShippingServices.attribut
     {
         "name": "shippingProviderName",
         "baseName": "shipping_provider_name",
+        "type": "string"
+    },
+    {
+        "name": "signatureFee",
+        "baseName": "signature_fee",
         "type": "string"
     }
 ];

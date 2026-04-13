@@ -473,7 +473,7 @@ export class AffiliateSellerV202409Api {
     /**
      * This API allows the seller to approve or reject the creator\'s sample application in an open collaboration. When rejecting an application, the seller must provide a specific reason. This API facilitates the management of sample applications by giving sellers the ability to review and update applications according to their criteria and requirements.
      * @summary SellerReviewSampleApplications
-     * @param applicationId 
+     * @param applicationId The id of the sample application
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 

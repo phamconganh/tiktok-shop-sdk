@@ -12,11 +12,13 @@
 
 import { RequestFile } from '../../models';
 import { Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount } from './CreateActivityRequestBodyDiscountBmsmDiscount';
+import { Promotion202309CreateActivityRequestBodyDiscountBxgyDiscount } from './CreateActivityRequestBodyDiscountBxgyDiscount';
 import { Promotion202309CreateActivityRequestBodyDiscountGiftDiscount } from './CreateActivityRequestBodyDiscountGiftDiscount';
 import { Promotion202309CreateActivityRequestBodyDiscountShippingDiscount } from './CreateActivityRequestBodyDiscountShippingDiscount';
 
 export class Promotion202309CreateActivityRequestBodyDiscount {
     'bmsmDiscount'?: Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount;
+    'bxgyDiscount'?: Promotion202309CreateActivityRequestBodyDiscountBxgyDiscount;
     'giftDiscount'?: Promotion202309CreateActivityRequestBodyDiscountGiftDiscount;
     'shippingDiscount'?: Promotion202309CreateActivityRequestBodyDiscountShippingDiscount;
 
@@ -27,6 +29,11 @@ export class Promotion202309CreateActivityRequestBodyDiscount {
             "name": "bmsmDiscount",
             "baseName": "bmsm_discount",
             "type": "Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount"
+        },
+        {
+            "name": "bxgyDiscount",
+            "baseName": "bxgy_discount",
+            "type": "Promotion202309CreateActivityRequestBodyDiscountBxgyDiscount"
         },
         {
             "name": "giftDiscount",

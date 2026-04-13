@@ -51,6 +51,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdo
         "type": "string"
     },
     {
+        "name": "shippingAppServiceFeeAmount",
+        "baseName": "shipping_app_service_fee_amount",
+        "type": "string"
+    },
+    {
         "name": "shippingFeeDiscountAmount",
         "baseName": "shipping_fee_discount_amount",
         "type": "string"

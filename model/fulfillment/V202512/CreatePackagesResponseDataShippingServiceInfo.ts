@@ -18,7 +18,7 @@ export class Fulfillment202512CreatePackagesResponseDataShippingServiceInfo {
     */
     'currency'?: string;
     /**
-    * The minimum estimated duration required for package delivery.
+    * The minimum estimated duration required for package delivery.US only.
     */
     'earliestDeliveryDays'?: number;
     /**
@@ -26,7 +26,7 @@ export class Fulfillment202512CreatePackagesResponseDataShippingServiceInfo {
     */
     'id'?: string;
     /**
-    * The maximum estimated duration required for package delivery.
+    * The maximum estimated duration required for package delivery.US only.
     */
     'latestDeliveryDays'?: number;
     /**
@@ -38,11 +38,11 @@ export class Fulfillment202512CreatePackagesResponseDataShippingServiceInfo {
     */
     'price'?: string;
     /**
-    * Shipping provider ID.
+    * Shipping provider ID.US only.
     */
     'shippingProviderId'?: string;
     /**
-    * Shipping provider name.
+    * Shipping provider name.US only.
     */
     'shippingProviderName'?: string;
 

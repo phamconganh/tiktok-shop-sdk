@@ -17,6 +17,7 @@ import { Product202509PartialEditProductRequestBodyPackageDimensions } from './P
 import { Product202509PartialEditProductRequestBodyPackageWeight } from './PartialEditProductRequestBodyPackageWeight';
 import { Product202509PartialEditProductRequestBodyProductAttributes } from './PartialEditProductRequestBodyProductAttributes';
 import { Product202509PartialEditProductRequestBodyReplicatedProducts } from './PartialEditProductRequestBodyReplicatedProducts';
+import { Product202509PartialEditProductRequestBodyScheduledSale } from './PartialEditProductRequestBodyScheduledSale';
 import { Product202509PartialEditProductRequestBodySizeChart } from './PartialEditProductRequestBodySizeChart';
 import { Product202509PartialEditProductRequestBodySkus } from './PartialEditProductRequestBodySkus';
 import { Product202509PartialEditProductRequestBodySubscribeInfoEdit } from './PartialEditProductRequestBodySubscribeInfoEdit';
@@ -73,6 +74,7 @@ export class Product202509PartialEditProductRequestBody {
     * Indicates how the product should be saved. Possible values: - AS_DRAFT: Save the product as a draft for future editing. - LISTING: Immediately list the product in the shop. Default: LISTING  **Note**:  - Saving as draft is not supported in the following cases:   - The product status is `DELETED`.   - The product status is `PENDING` or `FREEZE` on any listing platform. - If you are saving a post-live draft with `save_mode=AS_DRAFT`, `inventory` and `delivery_option_ids` fields are **not supported** and will not be saved.
     */
     'saveMode'?: string;
+    'scheduledSale'?: Product202509PartialEditProductRequestBodyScheduledSale;
     'sizeChart'?: Product202509PartialEditProductRequestBodySizeChart;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.  **Note**: - Max SKUs for BR, EU, JP, MX, UK, US: 300 - Max SKUs for other regions: 100  **Recommendations**: Place the most important variant at the beginning of the array.
@@ -157,6 +159,11 @@ export class Product202509PartialEditProductRequestBody {
             "name": "saveMode",
             "baseName": "save_mode",
             "type": "string"
+        },
+        {
+            "name": "scheduledSale",
+            "baseName": "scheduled_sale",
+            "type": "Product202509PartialEditProductRequestBodyScheduledSale"
         },
         {
             "name": "sizeChart",

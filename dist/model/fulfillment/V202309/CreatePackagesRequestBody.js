@@ -36,6 +36,11 @@ Fulfillment202309CreatePackagesRequestBody.attributeTypeMap = [
         "type": "Array<string>"
     },
     {
+        "name": "orderLineList",
+        "baseName": "order_line_list",
+        "type": "Array<Fulfillment202309CreatePackagesRequestBodyOrderLineList>"
+    },
+    {
         "name": "shippingServiceId",
         "baseName": "shipping_service_id",
         "type": "string"

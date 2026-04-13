@@ -116,6 +116,11 @@ Product202509EditProductRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "scheduledSale",
+        "baseName": "scheduled_sale",
+        "type": "Product202509EditProductRequestBodyScheduledSale"
+    },
+    {
         "name": "shippingInsuranceRequirement",
         "baseName": "shipping_insurance_requirement",
         "type": "string"

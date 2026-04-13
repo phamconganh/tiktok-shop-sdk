@@ -51,6 +51,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee.
         "type": "string"
     },
     {
+        "name": "dynamicCommissionAmount",
+        "baseName": "dynamic_commission_amount",
+        "type": "string"
+    },
+    {
         "name": "liveSpecialsFeeAmount",
         "baseName": "live_specials_fee_amount",
         "type": "string"
@@ -106,8 +111,18 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee.
         "type": "string"
     },
     {
+        "name": "smartPromotionFeeAmount",
+        "baseName": "smart_promotion_fee_amount",
+        "type": "string"
+    },
+    {
         "name": "transactionFeeAmount",
         "baseName": "transaction_fee_amount",
+        "type": "string"
+    },
+    {
+        "name": "vnFixInfrastructureFee",
+        "baseName": "vn_fix_infrastructure_fee",
         "type": "string"
     }
 ];

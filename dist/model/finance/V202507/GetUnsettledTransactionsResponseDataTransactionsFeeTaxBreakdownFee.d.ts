@@ -35,6 +35,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'creditCardHandlingFeeAmount'?: string;
     /**
+    * The dynamic commission fee is the amount that the platform charges to all sellers for every successfully delivered order. Applicable only for Indonesia.
+    */
+    'dynamicCommissionAmount'?: string;
+    /**
     * The service fee charged for participation in the [LIVE Specials Programme].
     */
     'liveSpecialsFeeAmount'?: string;
@@ -79,9 +83,17 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'sfpServiceFeeAmount'?: string;
     /**
+    * This fee includes funds from TikTok Shop to help provide promotions to customers
+    */
+    'smartPromotionFeeAmount'?: string;
+    /**
     * The transaction fee charged for processing successful orders.
     */
     'transactionFeeAmount'?: string;
+    /**
+    * Infrastructure fees are a fixed service fee that TikTok Shop charges for providing, maintaining, and developing infrastructure for delivery services. It applies to delivered orders on the main order level.
+    */
+    'vnFixInfrastructureFee'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

@@ -21,7 +21,7 @@ export declare class Product202309PartialEditProductRequestBodyReplicatedProduct
     */
     'id'?: string;
     /**
-    * SKU inventory information per warehouse.
+    * SKU inventory information per warehouse. This field is mandatory for other regions. But when syncing products from the US to MX, the MX product inventory field is optional.
     */
     'inventory'?: Array<Product202309PartialEditProductRequestBodyReplicatedProductsSkusInventory>;
     'price'?: Product202309PartialEditProductRequestBodyReplicatedProductsSkusPrice;

@@ -17,7 +17,7 @@ export declare class AffiliateCreator202508GetCreatorProfileResponseData {
     */
     'creatorUserOpenId'?: string;
     /**
-    * A list of product promotion permissions for the creator. The list can include zero or more of the following permissions: - LIVE_STREAM_PERMISSION - SELF_SALE_PERMISSION - ADD_AFFILIATE_PERMISSION - PHOTO_SHOPPABLE_PERMISSION
+    * A list of product promotion permissions for the creator. The list can include zero or more of the following permissions: - LIVE_STREAM_PERMISSION - SELF_SALE_PERMISSION - ADD_AFFILIATE_PERMISSION - PHOTO_SHOPPABLE_PERMISSION_PRODUCT - PHOTO_SHOPPABLE_PERMISSION_SHOP
     */
     'permissions'?: Array<string>;
     /**

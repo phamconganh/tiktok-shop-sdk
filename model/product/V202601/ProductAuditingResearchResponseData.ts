@@ -19,11 +19,11 @@ export class Product202601ProductAuditingResearchResponseData {
     */
     'nextPageToken'?: string;
     /**
-    * product information
+    * Product information
     */
     'products'?: Array<Product202601ProductAuditingResearchResponseDataProducts>;
     /**
-    * total product count
+    * The total count of product in the search filter.
     */
     'totalCount'?: number;
 

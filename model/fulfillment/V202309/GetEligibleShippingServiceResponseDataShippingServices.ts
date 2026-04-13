@@ -18,7 +18,7 @@ export class Fulfillment202309GetEligibleShippingServiceResponseDataShippingServ
     */
     'currency'?: string;
     /**
-    * The minimum estimated duration required for parcel delivery. 
+    * The minimum estimated duration required for parcel delivery.US only. 
     */
     'earliestDeliveryDays'?: number;
     /**
@@ -30,7 +30,7 @@ export class Fulfillment202309GetEligibleShippingServiceResponseDataShippingServ
     */
     'isDefault'?: boolean;
     /**
-    * The maximum estimated duration required for parcel delivery.
+    * The maximum estimated duration required for parcel delivery.US only.
     */
     'latestDeliveryDays'?: number;
     /**
@@ -38,17 +38,29 @@ export class Fulfillment202309GetEligibleShippingServiceResponseDataShippingServ
     */
     'name'?: string;
     /**
-    * Estimated price for this service.
+    * Estimated total price for this Shipping services 
     */
     'price'?: string;
     /**
-    * The ID of shipping provider
+    * Shipping surcharge paid to the ERPs
+    */
+    'shippingAppServiceFee'?: string;
+    /**
+    * Shipping fee 
+    */
+    'shippingFee'?: string;
+    /**
+    * The ID of shipping provider.US only.
     */
     'shippingProviderId'?: string;
     /**
-    * The name of shipping provider
+    * The name of shipping provider.US only.
     */
     'shippingProviderName'?: string;
+    /**
+    * Signature service fee
+    */
+    'signatureFee'?: string;
 
     static discriminator: string | undefined = undefined;
 
@@ -89,6 +101,16 @@ export class Fulfillment202309GetEligibleShippingServiceResponseDataShippingServ
             "type": "string"
         },
         {
+            "name": "shippingAppServiceFee",
+            "baseName": "shipping_app_service_fee",
+            "type": "string"
+        },
+        {
+            "name": "shippingFee",
+            "baseName": "shipping_fee",
+            "type": "string"
+        },
+        {
             "name": "shippingProviderId",
             "baseName": "shipping_provider_id",
             "type": "string"
@@ -96,6 +118,11 @@ export class Fulfillment202309GetEligibleShippingServiceResponseDataShippingServ
         {
             "name": "shippingProviderName",
             "baseName": "shipping_provider_name",
+            "type": "string"
+        },
+        {
+            "name": "signatureFee",
+            "baseName": "signature_fee",
             "type": "string"
         }    ];
 

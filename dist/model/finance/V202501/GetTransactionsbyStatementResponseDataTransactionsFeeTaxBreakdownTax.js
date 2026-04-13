@@ -26,6 +26,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownTa
         "type": "string"
     },
     {
+        "name": "cedularTax",
+        "baseName": "cedular_tax",
+        "type": "string"
+    },
+    {
         "name": "customsClearanceAmount",
         "baseName": "customs_clearance_amount",
         "type": "string"
@@ -63,6 +68,16 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownTa
     {
         "name": "pitAmount",
         "baseName": "pit_amount",
+        "type": "string"
+    },
+    {
+        "name": "salesTaxReferralFeeAmount",
+        "baseName": "sales_tax_referral_fee_amount",
+        "type": "string"
+    },
+    {
+        "name": "smartPromotionFeeTaxAmount",
+        "baseName": "smart_promotion_fee_tax_amount",
         "type": "string"
     },
     {

@@ -26,6 +26,16 @@ Promotion202309UpdateActivityProductRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "benefitProductIds",
+        "baseName": "benefit_product_ids",
+        "type": "Array<string>"
+    },
+    {
+        "name": "excludeProductIds",
+        "baseName": "exclude_product_ids",
+        "type": "Array<string>"
+    },
+    {
         "name": "products",
         "baseName": "products",
         "type": "Array<Promotion202309UpdateActivityProductRequestBodyProducts>"

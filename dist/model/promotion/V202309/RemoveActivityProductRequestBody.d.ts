@@ -11,6 +11,14 @@
  */
 export declare class Promotion202309RemoveActivityProductRequestBody {
     /**
+    * IDs of the BXGY benefit products to remove. Max count: 100.
+    */
+    'benefitProductIds'?: Array<string>;
+    /**
+    * IDs of the BXGY exclude products to remove. Max count: 100.
+    */
+    'excludeProductIds'?: Array<string>;
+    /**
     * IDs of the products to remove. Max count: 300.
     */
     'productIds'?: Array<string>;

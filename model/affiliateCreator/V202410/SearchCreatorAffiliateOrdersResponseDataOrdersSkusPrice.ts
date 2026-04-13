@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice {
     /**
-    * The value of the price associated with the product. 
+    * The value of the price associated with the product.
     */
     'amount'?: string;
     /**

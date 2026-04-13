@@ -31,7 +31,7 @@ export class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrders 
     */
     'skus'?: Array<AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus>;
     /**
-    * The order status. This is an enumerated type with values: * ALL  * PROCESSING  * COMPLETED  * CANCELLED  * FROZEN  * DEDUCTED
+    * Field depreciated, we won\'t return the value. For your skus settlement status, please find below settle_status.
     */
     'status'?: string;
 

@@ -94,9 +94,10 @@ export class CustomerServiceV202601Api {
      * @param conversationId Conversation ID
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
+     * @param needSessionId Set to true when session id is required.
      * @param shopCipher 
      */
-    public async ConversationsConversationIdGet (conversationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202601GetConversationResponse;  }> {
+    public async ConversationsConversationIdGet (conversationId: string, xTtsAccessToken: string, contentType: string, needSessionId?: boolean, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202601GetConversationResponse;  }> {
         const localVarPath = this.basePath + '/customer_service/202601/conversations/{conversation_id}'
             .replace('{' + 'conversation_id' + '}', encodeURIComponent(String(conversationId)));
         let localVarQueryParameters: any = {};
@@ -123,6 +124,10 @@ export class CustomerServiceV202601Api {
         // verify required parameter 'contentType' is not null or undefined
         if (contentType === null || contentType === undefined) {
             throw new Error('Required parameter contentType was null or undefined when calling ConversationsConversationIdGet.');
+        }
+
+        if (needSessionId !== undefined) {
+            localVarQueryParameters['need_session_id'] = ObjectSerializer.serialize(needSessionId, "boolean");
         }
 
         if (shopCipher !== undefined) {

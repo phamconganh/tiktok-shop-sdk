@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Product202509EditProductRequestBodyReplicatedProductsSkusInventory {
     /**
-    * The SKU quantity available in the warehouse. Valid range: [1, 999,999]
+    * The SKU quantity available in the warehouse. Valid range: [1, 999,999]. This field is mandatory for other regions. But when syncing products from the US to MX, the MX product inventory field is optional.
     */
     'quantity'?: number;
     /**
-    * The warehouse ID. Retrieve this value from the [Get Warehouse List API](650aa418defece02be6e66b6) or Get Inventory Rules API.
+    * The warehouse ID. Retrieve this value from the [Get Warehouse List API](650aa418defece02be6e66b6) or Get Inventory Rules API. This field is mandatory for other regions. But when syncing products from the US to MX, the MX product inventory field is optional.
     */
     'warehouseId'?: string;
 

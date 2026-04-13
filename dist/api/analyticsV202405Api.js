@@ -74,14 +74,14 @@ class AnalyticsV202405Api {
      * @summary GetShopPerformance
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param withComparison Whether previous period data is returned for comparison. Available values: true, false Default value: false The previous period has the same length and granularity as the current period with end time being the same as the start time of the current period. Example: If start_time_ge &#x3D; 2024-04-01 and end_time_lt &#x3D; 2024-04-08, the previous period data will be from 2024-03-25 to 2024-04-01.
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
+     * @param shopCipher
      */
-    async ShopPerformanceGet(startDateGe, endDateLt, shopCipher, xTtsAccessToken, contentType, withComparison, granularity, currency, options = { headers: {} }) {
+    async ShopPerformanceGet(startDateGe, endDateLt, xTtsAccessToken, contentType, withComparison, granularity, currency, shopCipher, options = { headers: {} }) {
         const localVarPath = this.basePath + '/analytics/202405/shop/performance';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -101,10 +101,6 @@ class AnalyticsV202405Api {
         // verify required parameter 'endDateLt' is not null or undefined
         if (endDateLt === null || endDateLt === undefined) {
             throw new Error('Required parameter endDateLt was null or undefined when calling ShopPerformanceGet.');
-        }
-        // verify required parameter 'shopCipher' is not null or undefined
-        if (shopCipher === null || shopCipher === undefined) {
-            throw new Error('Required parameter shopCipher was null or undefined when calling ShopPerformanceGet.');
         }
         // verify required parameter 'xTtsAccessToken' is not null or undefined
         if (xTtsAccessToken === null || xTtsAccessToken === undefined) {
@@ -182,7 +178,6 @@ class AnalyticsV202405Api {
      * @summary GetShopProductPerformanceList
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageSize Number of products per page. Max value: 100 Default value: 10
@@ -190,8 +185,9 @@ class AnalyticsV202405Api {
      * @param sortOrder Sort direction. Available values: ASC, DESC Default value: DESC * ASC: ascending * DESC: descending
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
      * @param pageToken Page token, indicating the current position. Used for requesting next page data. Leave this field empty for first time queries.
+     * @param shopCipher
      */
-    async ShopProductsPerformanceGet(startDateGe, endDateLt, shopCipher, xTtsAccessToken, contentType, pageSize, sortField, sortOrder, currency, pageToken, options = { headers: {} }) {
+    async ShopProductsPerformanceGet(startDateGe, endDateLt, xTtsAccessToken, contentType, pageSize, sortField, sortOrder, currency, pageToken, shopCipher, options = { headers: {} }) {
         const localVarPath = this.basePath + '/analytics/202405/shop_products/performance';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -211,10 +207,6 @@ class AnalyticsV202405Api {
         // verify required parameter 'endDateLt' is not null or undefined
         if (endDateLt === null || endDateLt === undefined) {
             throw new Error('Required parameter endDateLt was null or undefined when calling ShopProductsPerformanceGet.');
-        }
-        // verify required parameter 'shopCipher' is not null or undefined
-        if (shopCipher === null || shopCipher === undefined) {
-            throw new Error('Required parameter shopCipher was null or undefined when calling ShopProductsPerformanceGet.');
         }
         // verify required parameter 'xTtsAccessToken' is not null or undefined
         if (xTtsAccessToken === null || xTtsAccessToken === undefined) {
@@ -299,14 +291,14 @@ class AnalyticsV202405Api {
      * @param productId product id
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param withComparison Whether previous period data is returned for comparison. Available values: true, false Default value: false The previous period has the same length and granularity as the current period with end time being the same as the start time of the current period. Example: If start_time_ge &#x3D; 2024-04-01 and end_time_lt &#x3D; 2024-04-08, the previous period data will be from 2024-03-25 to 2024-04-01.
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
+     * @param shopCipher
      */
-    async ShopProductsProductIdPerformanceGet(productId, startDateGe, endDateLt, shopCipher, xTtsAccessToken, contentType, withComparison, granularity, currency, options = { headers: {} }) {
+    async ShopProductsProductIdPerformanceGet(productId, startDateGe, endDateLt, xTtsAccessToken, contentType, withComparison, granularity, currency, shopCipher, options = { headers: {} }) {
         const localVarPath = this.basePath + '/analytics/202405/shop_products/{product_id}/performance'
             .replace('{' + 'product_id' + '}', encodeURIComponent(String(productId)));
         let localVarQueryParameters = {};
@@ -331,10 +323,6 @@ class AnalyticsV202405Api {
         // verify required parameter 'endDateLt' is not null or undefined
         if (endDateLt === null || endDateLt === undefined) {
             throw new Error('Required parameter endDateLt was null or undefined when calling ShopProductsProductIdPerformanceGet.');
-        }
-        // verify required parameter 'shopCipher' is not null or undefined
-        if (shopCipher === null || shopCipher === undefined) {
-            throw new Error('Required parameter shopCipher was null or undefined when calling ShopProductsProductIdPerformanceGet.');
         }
         // verify required parameter 'xTtsAccessToken' is not null or undefined
         if (xTtsAccessToken === null || xTtsAccessToken === undefined) {

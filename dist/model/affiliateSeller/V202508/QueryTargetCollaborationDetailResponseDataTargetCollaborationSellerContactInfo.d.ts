@@ -14,6 +14,22 @@ export declare class AffiliateSeller202508QueryTargetCollaborationDetailResponse
     * Seller\'s email contact information.
     */
     'email'?: string;
+    /**
+    * The phone number used by the seller to register for the Line app
+    */
+    'line'?: string;
+    /**
+    * The phone number of the seller.
+    */
+    'phoneNumber'?: string;
+    /**
+    * The  seller\'s Telegram username or phone number.
+    */
+    'telegram'?: string;
+    /**
+    * The phone number used by the seller to register for WhatsApp.
+    */
+    'whatsapp'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

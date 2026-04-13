@@ -41,6 +41,11 @@ Promotion202309GetActivityResponseData.attributeTypeMap = [
         "type": "number"
     },
     {
+        "name": "benefitProducts",
+        "baseName": "benefit_products",
+        "type": "Array<Promotion202309GetActivityResponseDataBenefitProducts>"
+    },
+    {
         "name": "createTime",
         "baseName": "create_time",
         "type": "number"

@@ -90,7 +90,7 @@ export class FulfillmentV202601Api {
     }
 
     /**
-     * Description of [POST]/fulfillment/:version/redeem_info/callback
+     * Send the redeem info related to the order to the TTS to complete the fulfillment. 
      * @summary RedeemInfoCallback
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json

@@ -220,7 +220,7 @@ export class AnalyticsV202509Api {
         });
     }
     /**
-     * Returns a list of LIVE stream sessions and associated metrics for a shop.
+     * Returns a list of LIVE stream sessions and associated metrics for a shop. Sellers can only query room ID data for their own official creator accounts.
      * @summary GetShopLIVEPerformanceList
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)

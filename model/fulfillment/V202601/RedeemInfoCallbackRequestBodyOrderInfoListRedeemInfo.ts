@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo {
     /**
-    * Redeem type is \'CODE\', set redeem code to this field. Redeem type is \'URL\', set redeem url to this field.
+    * Set the redeem data to this field with the maximum number of characters 1200. The example of each type is shown below, CODE: abc12344 URL: https://{your_domain}/abc CODE_PIN(json format):  {\"type\": \"CODE_PIN\",\"code\": \"12345\",\"pin\": \"abc\"}
     */
     'redeemData'?: string;
     /**
-    * What redeem type that you callback. \'CODE\' - type code \'URL\' - type url
+    * What redeem type that you callback. \'CODE\' - type code \'URL\' - type url \'CODE_PIN\' - type pin and code
     */
     'redeemType'?: string;
 

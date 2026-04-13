@@ -39,6 +39,10 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsShippi
     */
     'returnShippingFeeAmount'?: string;
     /**
+    * Shipping App Service Fee for using shipping fee to generate shipping labels
+    */
+    'shippingAppServiceFeeAmount'?: string;
+    /**
     * The shipping fee subsidies and incentives provided by the platform. This includes all subsidies regardless of fulfillment channels or policies. For details, check ` shipping_cost_breakdown.supplementary_component`.
     */
     'shippingFeeDiscountAmount'?: string;
@@ -83,6 +87,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsShippi
         {
             "name": "returnShippingFeeAmount",
             "baseName": "return_shipping_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "shippingAppServiceFeeAmount",
+            "baseName": "shipping_app_service_fee_amount",
             "type": "string"
         },
         {

@@ -14,6 +14,14 @@ import { RequestFile } from '../../models';
 
 export class Promotion202309RemoveActivityProductRequestBody {
     /**
+    * IDs of the BXGY benefit products to remove. Max count: 100.
+    */
+    'benefitProductIds'?: Array<string>;
+    /**
+    * IDs of the BXGY exclude products to remove. Max count: 100.
+    */
+    'excludeProductIds'?: Array<string>;
+    /**
     * IDs of the products to remove. Max count: 300.
     */
     'productIds'?: Array<string>;
@@ -25,6 +33,16 @@ export class Promotion202309RemoveActivityProductRequestBody {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "benefitProductIds",
+            "baseName": "benefit_product_ids",
+            "type": "Array<string>"
+        },
+        {
+            "name": "excludeProductIds",
+            "baseName": "exclude_product_ids",
+            "type": "Array<string>"
+        },
         {
             "name": "productIds",
             "baseName": "product_ids",

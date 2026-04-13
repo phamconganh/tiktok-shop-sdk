@@ -11,6 +11,10 @@
  */
 export declare class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax {
     /**
+    * The Mexican Guanajuato cedular tax
+    */
+    'cedularTax'?: string;
+    /**
     * The fees charged by logistic suppliers for customs clearance services.  Applicable only for cross-border shop orders.
     */
     'customsClearanceAmount'?: string;
@@ -35,9 +39,17 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'salesTaxPaymentAmount'?: string;
     /**
+    * Some U.S. states consider referral fees taxable. To comply with state tax laws, TikTok Inc. collects and remits applicable sales tax when a taxable fee is charged.
+    */
+    'salesTaxReferralFeeAmount'?: string;
+    /**
     * The sales tax amount returned to the customer in the event of a refund.
     */
     'salesTaxRefundAmount'?: string;
+    /**
+    * smart_promotion_fee_tax_amount
+    */
+    'smartPromotionFeeTaxAmount'?: string;
     /**
     * The sales and service tax (SST) collected and remitted to the tax authority by the platform for low-value goods imported into Malaysia, effective January 1, 2024.
     */

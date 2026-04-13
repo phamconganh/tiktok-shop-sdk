@@ -12,16 +12,19 @@
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission';
+import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission';
+import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice';
 export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus {
     'actualCofundedCreatorBonusAmount'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount;
     'actualCommissionBase'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase;
     'actualPaidCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission;
+    'actualPaidPartnerCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission;
     'actualPaidShopAdsCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission;
     /**
     * The ID of the TAP campaign in which the product is enrolled.
@@ -32,7 +35,7 @@ export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDat
     */
     'commissionModel'?: string;
     /**
-    * The commission rate established by the seller to be paid to creators involved in the collaboration, expressed in hundredths of a percent. For example, 1550 represents a commission rate of 15.50%.
+    * The commission rate established by the seller to be paid to creators involved in the collaboration, expressed in hundredths of a percent. For example, 1550 represents a commission rate of 15.50%. Please note that we only return the value when this order is directly generated from your creator. If you are working with partner, please refer to partner_commission_rate.
     */
     'commissionRate'?: string;
     /**
@@ -54,11 +57,20 @@ export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDat
     'estimatedCofundedCreatorBonusAmount'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount;
     'estimatedCommissionBase'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase;
     'estimatedPaidCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission;
+    'estimatedPaidPartnerCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission;
     'estimatedPaidShopAdsCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission;
+    /**
+    * Return yes when this sku is fully returned/refunded. No commission given when full return/refund
+    */
+    'fullyReturn'?: string;
     /**
     * The ID of the open collaboration in which the product is enrolled.
     */
     'openCollaborationId'?: string;
+    /**
+    * The commission rate established by the seller to be paid to affiliate partner involved in the collaboration, expressed in hundredths of a percent. For example, 1550 represents a commission rate of 15.50%.
+    */
+    'partnerCommissionRate'?: string;
     'price'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice;
     /**
     * The product  ID in TikTok Shop.
@@ -69,17 +81,25 @@ export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDat
     */
     'quantity'?: number;
     /**
-    * The number of SKUs refunded.
+    * Field depreciated, no value return.please refer to fully_return.
     */
     'refundedQuantity'?: number;
     /**
-    * The number of SKUs returned.
+    * Field depreciated, no value return.please refer to fully_return.
     */
     'returnedQuantity'?: number;
+    /**
+    * The current settlement status of the sku order. Possible options are: - Unknown: The status of the order is undefined. It might be updated later. - AWAITING PAYMENT：The order hasn\'t been paid by customer yet, only estimated commission is available - To-SETTLE：The order is waiting for settlement, only estimated commission is available - SETTLED: The commission of the order is already settled. - INELIGIBLE: The order has been returned/refunded/canceled by the buyer, and no commission will be settled.
+    */
+    'settlementStatus'?: string;
     /**
     * The commission rate for orders generated through Shop Ads.
     */
     'shopAdsCommissionRate'?: string;
+    /**
+    * The ID of your SKU
+    */
+    'skuId'?: string;
     /**
     * The ID of the target collaboration in which the product is enrolled.
     */

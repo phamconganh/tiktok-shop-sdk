@@ -93,11 +93,11 @@ export class CustomerServiceV202407Api {
      * @summary GetCustomerServicePerformance
      * @param supportDateGe The start date (YYYY-MM-DD) of the period for selecting chat support sessions to be included in the performance evaluation.
      * @param supportDateLt The end date (YYYY-MM-DD) of the period for selecting chat support sessions to be included in the performance evaluation.
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
+     * @param shopCipher 
      */
-    public async PerformanceGet (supportDateGe: string, supportDateLt: string, shopCipher: string, xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202407GetCustomerServicePerformanceResponse;  }> {
+    public async PerformanceGet (supportDateGe: string, supportDateLt: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202407GetCustomerServicePerformanceResponse;  }> {
         const localVarPath = this.basePath + '/customer_service/202407/performance';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -118,11 +118,6 @@ export class CustomerServiceV202407Api {
         // verify required parameter 'supportDateLt' is not null or undefined
         if (supportDateLt === null || supportDateLt === undefined) {
             throw new Error('Required parameter supportDateLt was null or undefined when calling PerformanceGet.');
-        }
-
-        // verify required parameter 'shopCipher' is not null or undefined
-        if (shopCipher === null || shopCipher === undefined) {
-            throw new Error('Required parameter shopCipher was null or undefined when calling PerformanceGet.');
         }
 
         // verify required parameter 'xTtsAccessToken' is not null or undefined

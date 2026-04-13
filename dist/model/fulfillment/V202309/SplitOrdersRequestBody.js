@@ -24,6 +24,11 @@ Fulfillment202309SplitOrdersRequestBody.attributeTypeMap = [
         "name": "splittableGroups",
         "baseName": "splittable_groups",
         "type": "Array<Fulfillment202309SplitOrdersRequestBodySplittableGroups>"
+    },
+    {
+        "name": "splittableGroupsV2",
+        "baseName": "splittable_groups_v2",
+        "type": "Array<Fulfillment202309SplitOrdersRequestBodySplittableGroupsV2>"
     }
 ];
 //# sourceMappingURL=SplitOrdersRequestBody.js.map

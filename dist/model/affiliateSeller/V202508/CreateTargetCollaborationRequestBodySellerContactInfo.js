@@ -24,6 +24,26 @@ AffiliateSeller202508CreateTargetCollaborationRequestBodySellerContactInfo.attri
         "name": "email",
         "baseName": "email",
         "type": "string"
+    },
+    {
+        "name": "line",
+        "baseName": "line",
+        "type": "string"
+    },
+    {
+        "name": "phoneNumber",
+        "baseName": "phone_number",
+        "type": "string"
+    },
+    {
+        "name": "telegram",
+        "baseName": "telegram",
+        "type": "string"
+    },
+    {
+        "name": "whatsapp",
+        "baseName": "whatsapp",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=CreateTargetCollaborationRequestBodySellerContactInfo.js.map

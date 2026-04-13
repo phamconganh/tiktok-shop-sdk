@@ -11,11 +11,11 @@
  */
 export declare class AffiliateSeller202405SellerSearchAffiliateOpenCollaborationProductRequestBodyCommissionRateRange {
     /**
-    * The commission rate must be greater than this value in order to be included in the search results. The commission rate is expressed in hundredths of a percent. For example, `3587` is a commission rate of `35.87%`. This value must a minimum of `1000`.
+    * The commission rate must be greater than this value in order to be included in the search results. The commission rate is expressed in hundredths of a percent. For example, `3587` is a commission rate of `35.87%`. This value must a minimum of `100`.
     */
     'rateGe'?: number;
     /**
-    * The commission rate must be less than this value in order to be included in the search results. The commission rate is expressed in hundredths of a percent. For example, `3587` is a commission rate of `35.87%`. This value must a minimum of `1000`.
+    * The commission rate must be less than this value in order to be included in the search results. The commission rate is expressed in hundredths of a percent. For example, `3587` is a commission rate of `35.87%`. This value must a minimum of `100`.
     */
     'rateLt'?: number;
     static discriminator: string | undefined;

@@ -79,6 +79,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'flashSalesServiceFeeAmount'?: string;
     /**
+    * A percentage deducted from your net sales per order for GMV Max (net sales performance goal) advertising.
+    */
+    'gmvMaxAdFeeAmount'?: string;
+    /**
     * The fee TikTok Shop charges you for using platform installation service
     */
     'installationServiceFee'?: string;
@@ -94,6 +98,14 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * The commission amount charged by TikTok Shop.
     */
     'platformCommissionAmount'?: string;
+    /**
+    * Calculated as a percentage of (original price − seller discount + customer-paid shipping fee).
+    */
+    'platformSemiManagedCommissionFee'?: string;
+    /**
+    * This amount is collected on behalf of the government.
+    */
+    'platformSemiManagedCommissionFeeTax'?: string;
     /**
     * The portion of the Distance Shipping Fee paid by the customer that exceeds the logistics service provider\'s charge, retained by TikTok Shop to support a secure fulfillment experience
     */
@@ -122,6 +134,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * A flat service fee charged for each order under the Shipping Fee Guarantee Program
     */
     'shippingFeeGuaranteeServiceFee'?: string;
+    /**
+    * This fee includes funds from TikTok Shop to help provide promotions to customers
+    */
+    'smartPromotionFeeAmount'?: string;
     /**
     * The advertising commission cost a merchant pays to TikTok Shop Affiliate Partner (TAP).
     */

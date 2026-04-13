@@ -170,7 +170,7 @@ export declare class FulfillmentV202309Api {
         body: Fulfillment202309UpdateShippingInfoResponse;
     }>;
     /**
-     * Use this API ( for US ) to query the list of available shipping services when specifying packages\' size or weight. The shipping fee and delivery time is an estimate only and is based on the package dimensions and weight you provided. Options listed may differ if you change the package attributes at the time of shipping.
+     * Use this API ( for US ) to query the list of available shipping services when specifying packages\' size or weight. Use this API ( for JP ) to query the list of available shipping services when specifying packages\' size or weight.The shipping fee and delivery time is an estimate only and is based on the package dimensions and weight you provided. Options listed may differ if you change the package attributes at the time of shipping.
      * @summary GetEligibleShippingService
      * @param orderId TikTok Shop order ID
      * @param xTtsAccessToken

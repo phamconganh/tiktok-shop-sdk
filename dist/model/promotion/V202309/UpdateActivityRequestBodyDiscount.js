@@ -26,6 +26,11 @@ Promotion202309UpdateActivityRequestBodyDiscount.attributeTypeMap = [
         "type": "Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscount"
     },
     {
+        "name": "bxgyDiscount",
+        "baseName": "bxgy_discount",
+        "type": "Promotion202309UpdateActivityRequestBodyDiscountBxgyDiscount"
+    },
+    {
         "name": "giftDiscount",
         "baseName": "gift_discount",
         "type": "Promotion202309UpdateActivityRequestBodyDiscountGiftDiscount"

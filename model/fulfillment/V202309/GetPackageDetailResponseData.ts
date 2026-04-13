@@ -21,6 +21,10 @@ import { Fulfillment202309GetPackageDetailResponseDataWeight } from './GetPackag
 
 export class Fulfillment202309GetPackageDetailResponseData {
     /**
+    * Special tags for current package if any. - `NON_MCF`: whether this package was shipped as a MCF order while in fact it is not.
+    */
+    'bizExtensionTags'?: Array<string>;
+    /**
     * Package creation time. Unix timestamp.
     */
     'createTime'?: number;
@@ -106,6 +110,11 @@ export class Fulfillment202309GetPackageDetailResponseData {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "bizExtensionTags",
+            "baseName": "biz_extension_tags",
+            "type": "Array<string>"
+        },
         {
             "name": "createTime",
             "baseName": "create_time",

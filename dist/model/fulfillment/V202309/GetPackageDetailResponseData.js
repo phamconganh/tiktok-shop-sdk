@@ -21,6 +21,11 @@ exports.Fulfillment202309GetPackageDetailResponseData = Fulfillment202309GetPack
 Fulfillment202309GetPackageDetailResponseData.discriminator = undefined;
 Fulfillment202309GetPackageDetailResponseData.attributeTypeMap = [
     {
+        "name": "bizExtensionTags",
+        "baseName": "biz_extension_tags",
+        "type": "Array<string>"
+    },
+    {
         "name": "createTime",
         "baseName": "create_time",
         "type": "number"

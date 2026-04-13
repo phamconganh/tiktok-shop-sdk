@@ -13,6 +13,7 @@
 import { RequestFile } from '../../models';
 import { Order202309GetOrderListResponseDataOrdersLineItemsCombinedListingSkus } from './GetOrderListResponseDataOrdersLineItemsCombinedListingSkus';
 import { Order202309GetOrderListResponseDataOrdersLineItemsItemTax } from './GetOrderListResponseDataOrdersLineItemsItemTax';
+import { Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo } from './GetOrderListResponseDataOrdersLineItemsSubItemInfo';
 
 export class Order202309GetOrderListResponseDataOrdersLineItems {
     /**
@@ -155,6 +156,10 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
     * Small order fee for Thailand (TH).
     */
     'smallOrderFee'?: string;
+    /**
+    * Sub items represent skus that belong to a \"virtual bundle\" that has been defined by a seller. The sub_item_info will include all relevant information about each item that is required to be fulfilled as part of the virtual bundle. Note: Each quantity of any sku has a unique sub_item_info \"id\", which allows the seller to perform line-level fulfillments, in the event the items are split across different warehouse locations. 
+    */
+    'subItemInfo'?: Array<Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo>;
     /**
     * Tracking number. Available after package has been shipped.
     */
@@ -341,6 +346,11 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
             "name": "smallOrderFee",
             "baseName": "small_order_fee",
             "type": "string"
+        },
+        {
+            "name": "subItemInfo",
+            "baseName": "sub_item_info",
+            "type": "Array<Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo>"
         },
         {
             "name": "trackingNumber",

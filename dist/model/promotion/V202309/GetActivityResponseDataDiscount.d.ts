@@ -10,10 +10,12 @@
  * Do not edit the class manually.
  */
 import { Promotion202309GetActivityResponseDataDiscountBmsmDiscount } from './GetActivityResponseDataDiscountBmsmDiscount';
+import { Promotion202309GetActivityResponseDataDiscountBxgyDiscount } from './GetActivityResponseDataDiscountBxgyDiscount';
 import { Promotion202309GetActivityResponseDataDiscountGiftDiscount } from './GetActivityResponseDataDiscountGiftDiscount';
 import { Promotion202309GetActivityResponseDataDiscountShippingDiscount } from './GetActivityResponseDataDiscountShippingDiscount';
 export declare class Promotion202309GetActivityResponseDataDiscount {
     'bmsmDiscount'?: Promotion202309GetActivityResponseDataDiscountBmsmDiscount;
+    'bxgyDiscount'?: Promotion202309GetActivityResponseDataDiscountBxgyDiscount;
     'giftDiscount'?: Promotion202309GetActivityResponseDataDiscountGiftDiscount;
     'shippingDiscount'?: Promotion202309GetActivityResponseDataDiscountShippingDiscount;
     static discriminator: string | undefined;

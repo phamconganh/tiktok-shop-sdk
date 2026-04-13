@@ -196,6 +196,11 @@ Order202309GetOrderListResponseDataOrdersLineItems.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "subItemInfo",
+        "baseName": "sub_item_info",
+        "type": "Array<Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo>"
+    },
+    {
         "name": "trackingNumber",
         "baseName": "tracking_number",
         "type": "string"

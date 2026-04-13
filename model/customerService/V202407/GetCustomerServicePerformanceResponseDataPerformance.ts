@@ -14,6 +14,18 @@ import { RequestFile } from '../../models';
 
 export class CustomerService202407GetCustomerServicePerformanceResponseDataPerformance {
     /**
+    * The percentage of successfully converted customers based on the total number of potential customers.
+    */
+    'conversionRate'?: string;
+    /**
+    * The revenue generated from orders placed by customers within 7 days of your response to their chat.
+    */
+    'csGuidedGmv'?: string;
+    /**
+    * Currency Type. Three-letter code, see [Currency Codes](https://www.iso.org/iso-4217-currency-codes.html).
+    */
+    'currency'?: string;
+    /**
     * The percentage of chat support sessions of which the first response happens within 24 hours. The sessions which started in the specified time slot are included in calculation. - Automated responses such as FAQ cards are regarded as responses within 24 hours. - Sessions initiated during vacation mode are excluded from this calculation.
     */
     'responsePercentage'?: string;
@@ -33,6 +45,21 @@ export class CustomerService202407GetCustomerServicePerformanceResponseDataPerfo
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "conversionRate",
+            "baseName": "conversion_rate",
+            "type": "string"
+        },
+        {
+            "name": "csGuidedGmv",
+            "baseName": "cs_guided_gmv",
+            "type": "string"
+        },
+        {
+            "name": "currency",
+            "baseName": "currency",
+            "type": "string"
+        },
         {
             "name": "responsePercentage",
             "baseName": "response_percentage",

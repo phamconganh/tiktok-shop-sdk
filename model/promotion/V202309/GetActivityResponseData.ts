@@ -11,6 +11,7 @@
  */
 
 import { RequestFile } from '../../models';
+import { Promotion202309GetActivityResponseDataBenefitProducts } from './GetActivityResponseDataBenefitProducts';
 import { Promotion202309GetActivityResponseDataDiscount } from './GetActivityResponseDataDiscount';
 import { Promotion202309GetActivityResponseDataParticipationLimit } from './GetActivityResponseDataParticipationLimit';
 import { Promotion202309GetActivityResponseDataProducts } from './GetActivityResponseDataProducts';
@@ -33,6 +34,10 @@ export class Promotion202309GetActivityResponseData {
     * Activity start time. UNIX timestamp. The value must be greater than the value of the current time.
     */
     'beginTime'?: number;
+    /**
+    * Benefit products in BXGY promotions
+    */
+    'benefitProducts'?: Array<Promotion202309GetActivityResponseDataBenefitProducts>;
     /**
     * Activity creation time. UNIX timestamp.
     */
@@ -94,6 +99,11 @@ export class Promotion202309GetActivityResponseData {
             "name": "beginTime",
             "baseName": "begin_time",
             "type": "number"
+        },
+        {
+            "name": "benefitProducts",
+            "baseName": "benefit_products",
+            "type": "Array<Promotion202309GetActivityResponseDataBenefitProducts>"
         },
         {
             "name": "createTime",

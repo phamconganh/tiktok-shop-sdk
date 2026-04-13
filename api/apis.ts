@@ -26,6 +26,8 @@ export * from './affiliatePartnerV202505Api';
 import { AffiliatePartnerV202505Api, AffiliatePartnerV202505ApiOperationNames, AffiliatePartnerV202505ApiOperationTypes } from './affiliatePartnerV202505Api';
 export * from './affiliatePartnerV202508Api';
 import { AffiliatePartnerV202508Api, AffiliatePartnerV202508ApiOperationNames, AffiliatePartnerV202508ApiOperationTypes } from './affiliatePartnerV202508Api';
+export * from './affiliatePartnerV202603Api';
+import { AffiliatePartnerV202603Api, AffiliatePartnerV202603ApiOperationNames, AffiliatePartnerV202603ApiOperationTypes } from './affiliatePartnerV202603Api';
 export * from './affiliateSellerV202405Api';
 import { AffiliateSellerV202405Api, AffiliateSellerV202405ApiOperationNames, AffiliateSellerV202405ApiOperationTypes } from './affiliateSellerV202405Api';
 export * from './affiliateSellerV202406Api';
@@ -50,6 +52,8 @@ export * from './affiliateSellerV202512Api';
 import { AffiliateSellerV202512Api, AffiliateSellerV202512ApiOperationNames, AffiliateSellerV202512ApiOperationTypes } from './affiliateSellerV202512Api';
 export * from './affiliateSellerV202601Api';
 import { AffiliateSellerV202601Api, AffiliateSellerV202601ApiOperationNames, AffiliateSellerV202601ApiOperationTypes } from './affiliateSellerV202601Api';
+export * from './affiliateSellerV202603Api';
+import { AffiliateSellerV202603Api, AffiliateSellerV202603ApiOperationNames, AffiliateSellerV202603ApiOperationTypes } from './affiliateSellerV202603Api';
 export * from './affiliateV202309Api';
 import { AffiliateV202309Api, AffiliateV202309ApiOperationNames, AffiliateV202309ApiOperationTypes } from './affiliateV202309Api';
 export * from './affiliateV202402Api';
@@ -86,6 +90,8 @@ export * from './customerServiceV202407Api';
 import { CustomerServiceV202407Api, CustomerServiceV202407ApiOperationNames, CustomerServiceV202407ApiOperationTypes } from './customerServiceV202407Api';
 export * from './customerServiceV202601Api';
 import { CustomerServiceV202601Api, CustomerServiceV202601ApiOperationNames, CustomerServiceV202601ApiOperationTypes } from './customerServiceV202601Api';
+export * from './customerServiceV202602Api';
+import { CustomerServiceV202602Api, CustomerServiceV202602ApiOperationNames, CustomerServiceV202602ApiOperationTypes } from './customerServiceV202602Api';
 export * from './dataReconciliationV202309Api';
 import { DataReconciliationV202309Api, DataReconciliationV202309ApiOperationNames, DataReconciliationV202309ApiOperationTypes } from './dataReconciliationV202309Api';
 export * from './dataReconciliationV202310Api';
@@ -104,6 +110,8 @@ export * from './fulfillmentV202309Api';
 import { FulfillmentV202309Api, FulfillmentV202309ApiOperationNames, FulfillmentV202309ApiOperationTypes } from './fulfillmentV202309Api';
 export * from './fulfillmentV202407Api';
 import { FulfillmentV202407Api, FulfillmentV202407ApiOperationNames, FulfillmentV202407ApiOperationTypes } from './fulfillmentV202407Api';
+export * from './fulfillmentV202408Api';
+import { FulfillmentV202408Api, FulfillmentV202408ApiOperationNames, FulfillmentV202408ApiOperationTypes } from './fulfillmentV202408Api';
 export * from './fulfillmentV202502Api';
 import { FulfillmentV202502Api, FulfillmentV202502ApiOperationNames, FulfillmentV202502ApiOperationTypes } from './fulfillmentV202502Api';
 export * from './fulfillmentV202508Api';
@@ -158,6 +166,8 @@ export * from './productV202509Api';
 import { ProductV202509Api, ProductV202509ApiOperationNames, ProductV202509ApiOperationTypes } from './productV202509Api';
 export * from './productV202601Api';
 import { ProductV202601Api, ProductV202601ApiOperationNames, ProductV202601ApiOperationTypes } from './productV202601Api';
+export * from './productV202602Api';
+import { ProductV202602Api, ProductV202602ApiOperationNames, ProductV202602ApiOperationTypes } from './productV202602Api';
 export * from './promotionV202309Api';
 import { PromotionV202309Api, PromotionV202309ApiOperationNames, PromotionV202309ApiOperationTypes } from './promotionV202309Api';
 export * from './promotionV202406Api';
@@ -168,8 +178,12 @@ export * from './returnRefundV202512Api';
 import { ReturnRefundV202512Api, ReturnRefundV202512ApiOperationNames, ReturnRefundV202512ApiOperationTypes } from './returnRefundV202512Api';
 export * from './returnRefundV202601Api';
 import { ReturnRefundV202601Api, ReturnRefundV202601ApiOperationNames, ReturnRefundV202601ApiOperationTypes } from './returnRefundV202601Api';
+export * from './returnRefundV202602Api';
+import { ReturnRefundV202602Api, ReturnRefundV202602ApiOperationNames, ReturnRefundV202602ApiOperationTypes } from './returnRefundV202602Api';
 export * from './sellerV202309Api';
 import { SellerV202309Api, SellerV202309ApiOperationNames, SellerV202309ApiOperationTypes } from './sellerV202309Api';
+export * from './sellerV202601Api';
+import { SellerV202601Api, SellerV202601ApiOperationNames, SellerV202601ApiOperationTypes } from './sellerV202601Api';
 export * from './supplyChainV202309Api';
 import { SupplyChainV202309Api, SupplyChainV202309ApiOperationNames, SupplyChainV202309ApiOperationTypes } from './supplyChainV202309Api';
 import * as http from 'http';
@@ -183,7 +197,7 @@ this.name = 'HttpError';
 
 export { RequestFile } from '../model/models';
 
-export const APIS = [AffiliateCreatorV202405Api, AffiliateCreatorV202407Api, AffiliateCreatorV202409Api, AffiliateCreatorV202410Api, AffiliateCreatorV202412Api, AffiliateCreatorV202501Api, AffiliateCreatorV202508Api, AffiliateCreatorV202509Api, AffiliateCreatorV202512Api, AffiliatePartnerV202405Api, AffiliatePartnerV202411Api, AffiliatePartnerV202501Api, AffiliatePartnerV202505Api, AffiliatePartnerV202508Api, AffiliateSellerV202405Api, AffiliateSellerV202406Api, AffiliateSellerV202409Api, AffiliateSellerV202410Api, AffiliateSellerV202412Api, AffiliateSellerV202505Api, AffiliateSellerV202507Api, AffiliateSellerV202508Api, AffiliateSellerV202509Api, AffiliateSellerV202511Api, AffiliateSellerV202512Api, AffiliateSellerV202601Api, AffiliateV202309Api, AffiliateV202402Api, AffiliateV202403Api, AnalyticsV202405Api, AnalyticsV202406Api, AnalyticsV202409Api, AnalyticsV202508Api, AnalyticsV202509Api, AnalyticsV202510Api, AnalyticsV202512Api, AuthorizationV202309Api, AuthorizationV202312Api, AuthorizationV202401Api, AuthorizationV202403Api, AuthorizationV202405Api, CustomerServiceV202309Api, CustomerServiceV202407Api, CustomerServiceV202601Api, DataReconciliationV202309Api, DataReconciliationV202310Api, DataReconciliationV202401Api, EventV202309Api, FinanceV202309Api, FinanceV202501Api, FinanceV202507Api, FulfillmentV202309Api, FulfillmentV202407Api, FulfillmentV202502Api, FulfillmentV202508Api, FulfillmentV202510Api, FulfillmentV202512Api, FulfillmentV202601Api, LogisticsV202309Api, LogisticsV202510Api, OpenV202512Api, OrderV202309Api, OrderV202407Api, OrderV202507Api, OrderV202511Api, ProductV202309Api, ProductV202312Api, ProductV202401Api, ProductV202404Api, ProductV202405Api, ProductV202407Api, ProductV202409Api, ProductV202411Api, ProductV202501Api, ProductV202502Api, ProductV202505Api, ProductV202506Api, ProductV202507Api, ProductV202509Api, ProductV202601Api, PromotionV202309Api, PromotionV202406Api, ReturnRefundV202309Api, ReturnRefundV202512Api, ReturnRefundV202601Api, SellerV202309Api, SupplyChainV202309Api];
+export const APIS = [AffiliateCreatorV202405Api, AffiliateCreatorV202407Api, AffiliateCreatorV202409Api, AffiliateCreatorV202410Api, AffiliateCreatorV202412Api, AffiliateCreatorV202501Api, AffiliateCreatorV202508Api, AffiliateCreatorV202509Api, AffiliateCreatorV202512Api, AffiliatePartnerV202405Api, AffiliatePartnerV202411Api, AffiliatePartnerV202501Api, AffiliatePartnerV202505Api, AffiliatePartnerV202508Api, AffiliatePartnerV202603Api, AffiliateSellerV202405Api, AffiliateSellerV202406Api, AffiliateSellerV202409Api, AffiliateSellerV202410Api, AffiliateSellerV202412Api, AffiliateSellerV202505Api, AffiliateSellerV202507Api, AffiliateSellerV202508Api, AffiliateSellerV202509Api, AffiliateSellerV202511Api, AffiliateSellerV202512Api, AffiliateSellerV202601Api, AffiliateSellerV202603Api, AffiliateV202309Api, AffiliateV202402Api, AffiliateV202403Api, AnalyticsV202405Api, AnalyticsV202406Api, AnalyticsV202409Api, AnalyticsV202508Api, AnalyticsV202509Api, AnalyticsV202510Api, AnalyticsV202512Api, AuthorizationV202309Api, AuthorizationV202312Api, AuthorizationV202401Api, AuthorizationV202403Api, AuthorizationV202405Api, CustomerServiceV202309Api, CustomerServiceV202407Api, CustomerServiceV202601Api, CustomerServiceV202602Api, DataReconciliationV202309Api, DataReconciliationV202310Api, DataReconciliationV202401Api, EventV202309Api, FinanceV202309Api, FinanceV202501Api, FinanceV202507Api, FulfillmentV202309Api, FulfillmentV202407Api, FulfillmentV202408Api, FulfillmentV202502Api, FulfillmentV202508Api, FulfillmentV202510Api, FulfillmentV202512Api, FulfillmentV202601Api, LogisticsV202309Api, LogisticsV202510Api, OpenV202512Api, OrderV202309Api, OrderV202407Api, OrderV202507Api, OrderV202511Api, ProductV202309Api, ProductV202312Api, ProductV202401Api, ProductV202404Api, ProductV202405Api, ProductV202407Api, ProductV202409Api, ProductV202411Api, ProductV202501Api, ProductV202502Api, ProductV202505Api, ProductV202506Api, ProductV202507Api, ProductV202509Api, ProductV202601Api, ProductV202602Api, PromotionV202309Api, PromotionV202406Api, ReturnRefundV202309Api, ReturnRefundV202512Api, ReturnRefundV202601Api, ReturnRefundV202602Api, SellerV202309Api, SellerV202601Api, SupplyChainV202309Api];
 
 export enum API_ENUM {
     AffiliateCreatorV202405Api='AffiliateCreatorV202405Api', 
@@ -200,6 +214,7 @@ export enum API_ENUM {
     AffiliatePartnerV202501Api='AffiliatePartnerV202501Api', 
     AffiliatePartnerV202505Api='AffiliatePartnerV202505Api', 
     AffiliatePartnerV202508Api='AffiliatePartnerV202508Api', 
+    AffiliatePartnerV202603Api='AffiliatePartnerV202603Api', 
     AffiliateSellerV202405Api='AffiliateSellerV202405Api', 
     AffiliateSellerV202406Api='AffiliateSellerV202406Api', 
     AffiliateSellerV202409Api='AffiliateSellerV202409Api', 
@@ -212,6 +227,7 @@ export enum API_ENUM {
     AffiliateSellerV202511Api='AffiliateSellerV202511Api', 
     AffiliateSellerV202512Api='AffiliateSellerV202512Api', 
     AffiliateSellerV202601Api='AffiliateSellerV202601Api', 
+    AffiliateSellerV202603Api='AffiliateSellerV202603Api', 
     AffiliateV202309Api='AffiliateV202309Api', 
     AffiliateV202402Api='AffiliateV202402Api', 
     AffiliateV202403Api='AffiliateV202403Api', 
@@ -230,6 +246,7 @@ export enum API_ENUM {
     CustomerServiceV202309Api='CustomerServiceV202309Api', 
     CustomerServiceV202407Api='CustomerServiceV202407Api', 
     CustomerServiceV202601Api='CustomerServiceV202601Api', 
+    CustomerServiceV202602Api='CustomerServiceV202602Api', 
     DataReconciliationV202309Api='DataReconciliationV202309Api', 
     DataReconciliationV202310Api='DataReconciliationV202310Api', 
     DataReconciliationV202401Api='DataReconciliationV202401Api', 
@@ -239,6 +256,7 @@ export enum API_ENUM {
     FinanceV202507Api='FinanceV202507Api', 
     FulfillmentV202309Api='FulfillmentV202309Api', 
     FulfillmentV202407Api='FulfillmentV202407Api', 
+    FulfillmentV202408Api='FulfillmentV202408Api', 
     FulfillmentV202502Api='FulfillmentV202502Api', 
     FulfillmentV202508Api='FulfillmentV202508Api', 
     FulfillmentV202510Api='FulfillmentV202510Api', 
@@ -266,12 +284,15 @@ export enum API_ENUM {
     ProductV202507Api='ProductV202507Api', 
     ProductV202509Api='ProductV202509Api', 
     ProductV202601Api='ProductV202601Api', 
+    ProductV202602Api='ProductV202602Api', 
     PromotionV202309Api='PromotionV202309Api', 
     PromotionV202406Api='PromotionV202406Api', 
     ReturnRefundV202309Api='ReturnRefundV202309Api', 
     ReturnRefundV202512Api='ReturnRefundV202512Api', 
     ReturnRefundV202601Api='ReturnRefundV202601Api', 
+    ReturnRefundV202602Api='ReturnRefundV202602Api', 
     SellerV202309Api='SellerV202309Api', 
+    SellerV202601Api='SellerV202601Api', 
     SupplyChainV202309Api='SupplyChainV202309Api'
 }
 
@@ -290,6 +311,7 @@ export const API_OBJECT = {
     AffiliatePartnerV202501Api:AffiliatePartnerV202501Api, 
     AffiliatePartnerV202505Api:AffiliatePartnerV202505Api, 
     AffiliatePartnerV202508Api:AffiliatePartnerV202508Api, 
+    AffiliatePartnerV202603Api:AffiliatePartnerV202603Api, 
     AffiliateSellerV202405Api:AffiliateSellerV202405Api, 
     AffiliateSellerV202406Api:AffiliateSellerV202406Api, 
     AffiliateSellerV202409Api:AffiliateSellerV202409Api, 
@@ -302,6 +324,7 @@ export const API_OBJECT = {
     AffiliateSellerV202511Api:AffiliateSellerV202511Api, 
     AffiliateSellerV202512Api:AffiliateSellerV202512Api, 
     AffiliateSellerV202601Api:AffiliateSellerV202601Api, 
+    AffiliateSellerV202603Api:AffiliateSellerV202603Api, 
     AffiliateV202309Api:AffiliateV202309Api, 
     AffiliateV202402Api:AffiliateV202402Api, 
     AffiliateV202403Api:AffiliateV202403Api, 
@@ -320,6 +343,7 @@ export const API_OBJECT = {
     CustomerServiceV202309Api:CustomerServiceV202309Api, 
     CustomerServiceV202407Api:CustomerServiceV202407Api, 
     CustomerServiceV202601Api:CustomerServiceV202601Api, 
+    CustomerServiceV202602Api:CustomerServiceV202602Api, 
     DataReconciliationV202309Api:DataReconciliationV202309Api, 
     DataReconciliationV202310Api:DataReconciliationV202310Api, 
     DataReconciliationV202401Api:DataReconciliationV202401Api, 
@@ -329,6 +353,7 @@ export const API_OBJECT = {
     FinanceV202507Api:FinanceV202507Api, 
     FulfillmentV202309Api:FulfillmentV202309Api, 
     FulfillmentV202407Api:FulfillmentV202407Api, 
+    FulfillmentV202408Api:FulfillmentV202408Api, 
     FulfillmentV202502Api:FulfillmentV202502Api, 
     FulfillmentV202508Api:FulfillmentV202508Api, 
     FulfillmentV202510Api:FulfillmentV202510Api, 
@@ -356,12 +381,15 @@ export const API_OBJECT = {
     ProductV202507Api:ProductV202507Api, 
     ProductV202509Api:ProductV202509Api, 
     ProductV202601Api:ProductV202601Api, 
+    ProductV202602Api:ProductV202602Api, 
     PromotionV202309Api:PromotionV202309Api, 
     PromotionV202406Api:PromotionV202406Api, 
     ReturnRefundV202309Api:ReturnRefundV202309Api, 
     ReturnRefundV202512Api:ReturnRefundV202512Api, 
     ReturnRefundV202601Api:ReturnRefundV202601Api, 
+    ReturnRefundV202602Api:ReturnRefundV202602Api, 
     SellerV202309Api:SellerV202309Api, 
+    SellerV202601Api:SellerV202601Api, 
     SupplyChainV202309Api:SupplyChainV202309Api
 } as const;
 
@@ -380,6 +408,7 @@ export const API_OPERATION_NAME_MAP = {
     AffiliatePartnerV202501Api:AffiliatePartnerV202501ApiOperationNames, 
     AffiliatePartnerV202505Api:AffiliatePartnerV202505ApiOperationNames, 
     AffiliatePartnerV202508Api:AffiliatePartnerV202508ApiOperationNames, 
+    AffiliatePartnerV202603Api:AffiliatePartnerV202603ApiOperationNames, 
     AffiliateSellerV202405Api:AffiliateSellerV202405ApiOperationNames, 
     AffiliateSellerV202406Api:AffiliateSellerV202406ApiOperationNames, 
     AffiliateSellerV202409Api:AffiliateSellerV202409ApiOperationNames, 
@@ -392,6 +421,7 @@ export const API_OPERATION_NAME_MAP = {
     AffiliateSellerV202511Api:AffiliateSellerV202511ApiOperationNames, 
     AffiliateSellerV202512Api:AffiliateSellerV202512ApiOperationNames, 
     AffiliateSellerV202601Api:AffiliateSellerV202601ApiOperationNames, 
+    AffiliateSellerV202603Api:AffiliateSellerV202603ApiOperationNames, 
     AffiliateV202309Api:AffiliateV202309ApiOperationNames, 
     AffiliateV202402Api:AffiliateV202402ApiOperationNames, 
     AffiliateV202403Api:AffiliateV202403ApiOperationNames, 
@@ -410,6 +440,7 @@ export const API_OPERATION_NAME_MAP = {
     CustomerServiceV202309Api:CustomerServiceV202309ApiOperationNames, 
     CustomerServiceV202407Api:CustomerServiceV202407ApiOperationNames, 
     CustomerServiceV202601Api:CustomerServiceV202601ApiOperationNames, 
+    CustomerServiceV202602Api:CustomerServiceV202602ApiOperationNames, 
     DataReconciliationV202309Api:DataReconciliationV202309ApiOperationNames, 
     DataReconciliationV202310Api:DataReconciliationV202310ApiOperationNames, 
     DataReconciliationV202401Api:DataReconciliationV202401ApiOperationNames, 
@@ -419,6 +450,7 @@ export const API_OPERATION_NAME_MAP = {
     FinanceV202507Api:FinanceV202507ApiOperationNames, 
     FulfillmentV202309Api:FulfillmentV202309ApiOperationNames, 
     FulfillmentV202407Api:FulfillmentV202407ApiOperationNames, 
+    FulfillmentV202408Api:FulfillmentV202408ApiOperationNames, 
     FulfillmentV202502Api:FulfillmentV202502ApiOperationNames, 
     FulfillmentV202508Api:FulfillmentV202508ApiOperationNames, 
     FulfillmentV202510Api:FulfillmentV202510ApiOperationNames, 
@@ -446,12 +478,15 @@ export const API_OPERATION_NAME_MAP = {
     ProductV202507Api:ProductV202507ApiOperationNames, 
     ProductV202509Api:ProductV202509ApiOperationNames, 
     ProductV202601Api:ProductV202601ApiOperationNames, 
+    ProductV202602Api:ProductV202602ApiOperationNames, 
     PromotionV202309Api:PromotionV202309ApiOperationNames, 
     PromotionV202406Api:PromotionV202406ApiOperationNames, 
     ReturnRefundV202309Api:ReturnRefundV202309ApiOperationNames, 
     ReturnRefundV202512Api:ReturnRefundV202512ApiOperationNames, 
     ReturnRefundV202601Api:ReturnRefundV202601ApiOperationNames, 
+    ReturnRefundV202602Api:ReturnRefundV202602ApiOperationNames, 
     SellerV202309Api:SellerV202309ApiOperationNames, 
+    SellerV202601Api:SellerV202601ApiOperationNames, 
     SupplyChainV202309Api:SupplyChainV202309ApiOperationNames
 } as const;
 
@@ -470,6 +505,7 @@ export type API_OPERATION_TYPE_MAP = {
     AffiliatePartnerV202501Api:AffiliatePartnerV202501ApiOperationTypes;
     AffiliatePartnerV202505Api:AffiliatePartnerV202505ApiOperationTypes;
     AffiliatePartnerV202508Api:AffiliatePartnerV202508ApiOperationTypes;
+    AffiliatePartnerV202603Api:AffiliatePartnerV202603ApiOperationTypes;
     AffiliateSellerV202405Api:AffiliateSellerV202405ApiOperationTypes;
     AffiliateSellerV202406Api:AffiliateSellerV202406ApiOperationTypes;
     AffiliateSellerV202409Api:AffiliateSellerV202409ApiOperationTypes;
@@ -482,6 +518,7 @@ export type API_OPERATION_TYPE_MAP = {
     AffiliateSellerV202511Api:AffiliateSellerV202511ApiOperationTypes;
     AffiliateSellerV202512Api:AffiliateSellerV202512ApiOperationTypes;
     AffiliateSellerV202601Api:AffiliateSellerV202601ApiOperationTypes;
+    AffiliateSellerV202603Api:AffiliateSellerV202603ApiOperationTypes;
     AffiliateV202309Api:AffiliateV202309ApiOperationTypes;
     AffiliateV202402Api:AffiliateV202402ApiOperationTypes;
     AffiliateV202403Api:AffiliateV202403ApiOperationTypes;
@@ -500,6 +537,7 @@ export type API_OPERATION_TYPE_MAP = {
     CustomerServiceV202309Api:CustomerServiceV202309ApiOperationTypes;
     CustomerServiceV202407Api:CustomerServiceV202407ApiOperationTypes;
     CustomerServiceV202601Api:CustomerServiceV202601ApiOperationTypes;
+    CustomerServiceV202602Api:CustomerServiceV202602ApiOperationTypes;
     DataReconciliationV202309Api:DataReconciliationV202309ApiOperationTypes;
     DataReconciliationV202310Api:DataReconciliationV202310ApiOperationTypes;
     DataReconciliationV202401Api:DataReconciliationV202401ApiOperationTypes;
@@ -509,6 +547,7 @@ export type API_OPERATION_TYPE_MAP = {
     FinanceV202507Api:FinanceV202507ApiOperationTypes;
     FulfillmentV202309Api:FulfillmentV202309ApiOperationTypes;
     FulfillmentV202407Api:FulfillmentV202407ApiOperationTypes;
+    FulfillmentV202408Api:FulfillmentV202408ApiOperationTypes;
     FulfillmentV202502Api:FulfillmentV202502ApiOperationTypes;
     FulfillmentV202508Api:FulfillmentV202508ApiOperationTypes;
     FulfillmentV202510Api:FulfillmentV202510ApiOperationTypes;
@@ -536,12 +575,15 @@ export type API_OPERATION_TYPE_MAP = {
     ProductV202507Api:ProductV202507ApiOperationTypes;
     ProductV202509Api:ProductV202509ApiOperationTypes;
     ProductV202601Api:ProductV202601ApiOperationTypes;
+    ProductV202602Api:ProductV202602ApiOperationTypes;
     PromotionV202309Api:PromotionV202309ApiOperationTypes;
     PromotionV202406Api:PromotionV202406ApiOperationTypes;
     ReturnRefundV202309Api:ReturnRefundV202309ApiOperationTypes;
     ReturnRefundV202512Api:ReturnRefundV202512ApiOperationTypes;
     ReturnRefundV202601Api:ReturnRefundV202601ApiOperationTypes;
+    ReturnRefundV202602Api:ReturnRefundV202602ApiOperationTypes;
     SellerV202309Api:SellerV202309ApiOperationTypes;
+    SellerV202601Api:SellerV202601ApiOperationTypes;
     SupplyChainV202309Api:SupplyChainV202309ApiOperationTypes;
 };
 

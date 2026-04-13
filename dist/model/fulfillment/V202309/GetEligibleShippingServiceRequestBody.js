@@ -31,6 +31,11 @@ Fulfillment202309GetEligibleShippingServiceRequestBody.attributeTypeMap = [
         "type": "Array<string>"
     },
     {
+        "name": "orderLineList",
+        "baseName": "order_line_list",
+        "type": "Array<Fulfillment202309GetEligibleShippingServiceRequestBodyOrderLineList>"
+    },
+    {
         "name": "weight",
         "baseName": "weight",
         "type": "Fulfillment202309GetEligibleShippingServiceRequestBodyWeight"

@@ -82,6 +82,10 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     */
     'flashSalesServiceFeeAmount'?: string;
     /**
+    * A percentage deducted from your net sales per order for GMV Max (net sales performance goal) advertising.
+    */
+    'gmvMaxAdFeeAmount'?: string;
+    /**
     * The fee TikTok Shop charges you for using platform installation service
     */
     'installationServiceFee'?: string;
@@ -97,6 +101,14 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     * The commission amount charged by the platform.
     */
     'platformCommissionAmount'?: string;
+    /**
+    * Calculated as a percentage of (original price − seller discount + customer-paid shipping fee).
+    */
+    'platformSemiManagedCommissionFee'?: string;
+    /**
+    * This amount is collected on behalf of the government.
+    */
+    'platformSemiManagedCommissionFeeTax'?: string;
     /**
     * The portion of the Distance Shipping Fee paid by the customer that exceeds the logistics service provider\'s charge, retained by TikTok Shop to support a secure fulfillment experience
     */
@@ -125,6 +137,10 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     * A flat service fee charged for each order under the Shipping Fee Guarantee Program
     */
     'shippingFeeGuaranteeServiceFee'?: string;
+    /**
+    * This fee includes funds from TikTok Shop to help provide promotions to customers
+    */
+    'smartPromotionFeeAmount'?: string;
     /**
     * The advertising commission cost a merchant pays to TikTok Shop Affiliate Partner (TAP).
     */
@@ -235,6 +251,11 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
             "type": "string"
         },
         {
+            "name": "gmvMaxAdFeeAmount",
+            "baseName": "gmv_max_ad_fee_amount",
+            "type": "string"
+        },
+        {
             "name": "installationServiceFee",
             "baseName": "installation_service_fee",
             "type": "string"
@@ -252,6 +273,16 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "platformCommissionAmount",
             "baseName": "platform_commission_amount",
+            "type": "string"
+        },
+        {
+            "name": "platformSemiManagedCommissionFee",
+            "baseName": "platform_semi_managed_commission_fee",
+            "type": "string"
+        },
+        {
+            "name": "platformSemiManagedCommissionFeeTax",
+            "baseName": "platform_semi_managed_commission_fee_tax",
             "type": "string"
         },
         {
@@ -287,6 +318,11 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "shippingFeeGuaranteeServiceFee",
             "baseName": "shipping_fee_guarantee_service_fee",
+            "type": "string"
+        },
+        {
+            "name": "smartPromotionFeeAmount",
+            "baseName": "smart_promotion_fee_amount",
             "type": "string"
         },
         {

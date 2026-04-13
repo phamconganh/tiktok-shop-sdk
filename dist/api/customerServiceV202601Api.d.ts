@@ -39,9 +39,10 @@ export declare class CustomerServiceV202601Api {
      * @param conversationId Conversation ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
+     * @param needSessionId Set to true when session id is required.
      * @param shopCipher
      */
-    ConversationsConversationIdGet(conversationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options?: {
+    ConversationsConversationIdGet(conversationId: string, xTtsAccessToken: string, contentType: string, needSessionId?: boolean, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };

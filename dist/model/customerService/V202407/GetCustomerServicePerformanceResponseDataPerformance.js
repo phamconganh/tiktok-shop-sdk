@@ -21,6 +21,21 @@ exports.CustomerService202407GetCustomerServicePerformanceResponseDataPerformanc
 CustomerService202407GetCustomerServicePerformanceResponseDataPerformance.discriminator = undefined;
 CustomerService202407GetCustomerServicePerformanceResponseDataPerformance.attributeTypeMap = [
     {
+        "name": "conversionRate",
+        "baseName": "conversion_rate",
+        "type": "string"
+    },
+    {
+        "name": "csGuidedGmv",
+        "baseName": "cs_guided_gmv",
+        "type": "string"
+    },
+    {
+        "name": "currency",
+        "baseName": "currency",
+        "type": "string"
+    },
+    {
         "name": "responsePercentage",
         "baseName": "response_percentage",
         "type": "string"

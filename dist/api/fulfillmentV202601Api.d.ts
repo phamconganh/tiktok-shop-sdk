@@ -35,7 +35,7 @@ export declare class FulfillmentV202601Api {
     setApiKey(key: FulfillmentV202601ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Description of [POST]/fulfillment/:version/redeem_info/callback
+     * Send the redeem info related to the order to the TTS to complete the fulfillment.
      * @summary RedeemInfoCallback
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

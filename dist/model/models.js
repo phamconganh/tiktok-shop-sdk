@@ -122,12 +122,19 @@ __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersRes
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase"), exports);
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee"), exports);
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission"), exports);
+__exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission"), exports);
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission"), exports);
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission"), exports);
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase"), exports);
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee"), exports);
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission"), exports);
+__exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission"), exports);
+__exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr"), exports);
+__exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva"), exports);
+__exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit"), exports);
 __exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice"), exports);
+__exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner"), exports);
+__exportStar(require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo"), exports);
 __exportStar(require("./affiliateCreator/V202412/GetCreatorApplicableSampleLabelResponse"), exports);
 __exportStar(require("./affiliateCreator/V202412/GetCreatorApplicableSampleLabelResponseData"), exports);
 __exportStar(require("./affiliateCreator/V202412/GetCreatorApplicableSampleLabelResponseDataLabel"), exports);
@@ -261,6 +268,29 @@ __exportStar(require("./affiliatePartner/V202508/GetAffiliateCampaignCreatorProd
 __exportStar(require("./affiliatePartner/V202508/GetAffiliateCampaignCreatorProductSampleStatusResponseData"), exports);
 __exportStar(require("./affiliatePartner/V202508/GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus"), exports);
 __exportStar(require("./affiliatePartner/V202508/GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatusTrackingResults"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersRequestBody"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponse"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseData"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrders"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission"), exports);
+__exportStar(require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersPrice"), exports);
 __exportStar(require("./affiliateSeller/V202405/CreateOpenCollaborationRequestBody"), exports);
 __exportStar(require("./affiliateSeller/V202405/CreateOpenCollaborationResponse"), exports);
 __exportStar(require("./affiliateSeller/V202405/CreateOpenCollaborationResponseData"), exports);
@@ -404,10 +434,12 @@ __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersRespo
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount"), exports);
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase"), exports);
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission"), exports);
+__exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission"), exports);
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission"), exports);
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount"), exports);
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase"), exports);
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission"), exports);
+__exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission"), exports);
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission"), exports);
 __exportStar(require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice"), exports);
 __exportStar(require("./affiliateSeller/V202412/CreateConversationwithcreatorRequestBody"), exports);
@@ -611,6 +643,16 @@ __exportStar(require("./affiliateSeller/V202512/SellerGetSampleRequestDeeplinkRe
 __exportStar(require("./affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse"), exports);
 __exportStar(require("./affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData"), exports);
 __exportStar(require("./affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters"), exports);
+__exportStar(require("./affiliateSeller/V202603/CreateCompassOfflineExportTaskRequestBody"), exports);
+__exportStar(require("./affiliateSeller/V202603/CreateCompassOfflineExportTaskResponse"), exports);
+__exportStar(require("./affiliateSeller/V202603/CreateCompassOfflineExportTaskResponseData"), exports);
+__exportStar(require("./affiliateSeller/V202603/CreateCompassOfflineExportTaskResponseDataTask"), exports);
+__exportStar(require("./affiliateSeller/V202603/DownloadCompassTaskFileResponse"), exports);
+__exportStar(require("./affiliateSeller/V202603/DownloadCompassTaskFileResponseData"), exports);
+__exportStar(require("./affiliateSeller/V202603/DownloadCompassTaskFileResponseDataFile"), exports);
+__exportStar(require("./affiliateSeller/V202603/GetCompassTaskListResponse"), exports);
+__exportStar(require("./affiliateSeller/V202603/GetCompassTaskListResponseData"), exports);
+__exportStar(require("./affiliateSeller/V202603/GetCompassTaskListResponseDataTasks"), exports);
 __exportStar(require("./analytics/V202405/GetShopPerformanceResponse"), exports);
 __exportStar(require("./analytics/V202405/GetShopPerformanceResponseData"), exports);
 __exportStar(require("./analytics/V202405/GetShopPerformanceResponseDataPerformance"), exports);
@@ -876,6 +918,10 @@ __exportStar(require("./customerService/V202601/GetConversationResponse"), expor
 __exportStar(require("./customerService/V202601/GetConversationResponseData"), exports);
 __exportStar(require("./customerService/V202601/GetConversationResponseDataConversation"), exports);
 __exportStar(require("./customerService/V202601/GetConversationResponseDataConversationParticipants"), exports);
+__exportStar(require("./customerService/V202602/SearchSessionsRequestBody"), exports);
+__exportStar(require("./customerService/V202602/SearchSessionsResponse"), exports);
+__exportStar(require("./customerService/V202602/SearchSessionsResponseData"), exports);
+__exportStar(require("./customerService/V202602/SearchSessionsResponseDataSessions"), exports);
 __exportStar(require("./dataReconciliation/V202309/OrderStatusDataExchangeRequestBody"), exports);
 __exportStar(require("./dataReconciliation/V202309/OrderStatusDataExchangeRequestBodyOrders"), exports);
 __exportStar(require("./dataReconciliation/V202309/OrderStatusDataExchangeRequestBodyOrdersPackages"), exports);
@@ -973,6 +1019,7 @@ __exportStar(require("./fulfillment/V202309/CombinePackageResponseDataErrorsDeta
 __exportStar(require("./fulfillment/V202309/CombinePackageResponseDataPackages"), exports);
 __exportStar(require("./fulfillment/V202309/CreatePackagesRequestBody"), exports);
 __exportStar(require("./fulfillment/V202309/CreatePackagesRequestBodyDimension"), exports);
+__exportStar(require("./fulfillment/V202309/CreatePackagesRequestBodyOrderLineList"), exports);
 __exportStar(require("./fulfillment/V202309/CreatePackagesRequestBodyWeight"), exports);
 __exportStar(require("./fulfillment/V202309/CreatePackagesResponse"), exports);
 __exportStar(require("./fulfillment/V202309/CreatePackagesResponseData"), exports);
@@ -985,6 +1032,7 @@ __exportStar(require("./fulfillment/V202309/FulfillmentUploadDeliveryImageRespon
 __exportStar(require("./fulfillment/V202309/FulfillmentUploadDeliveryImageResponseData"), exports);
 __exportStar(require("./fulfillment/V202309/GetEligibleShippingServiceRequestBody"), exports);
 __exportStar(require("./fulfillment/V202309/GetEligibleShippingServiceRequestBodyDimension"), exports);
+__exportStar(require("./fulfillment/V202309/GetEligibleShippingServiceRequestBodyOrderLineList"), exports);
 __exportStar(require("./fulfillment/V202309/GetEligibleShippingServiceRequestBodyWeight"), exports);
 __exportStar(require("./fulfillment/V202309/GetEligibleShippingServiceResponse"), exports);
 __exportStar(require("./fulfillment/V202309/GetEligibleShippingServiceResponseData"), exports);
@@ -1017,6 +1065,7 @@ __exportStar(require("./fulfillment/V202309/GetTrackingResponse"), exports);
 __exportStar(require("./fulfillment/V202309/GetTrackingResponseData"), exports);
 __exportStar(require("./fulfillment/V202309/GetTrackingResponseDataTracking"), exports);
 __exportStar(require("./fulfillment/V202309/MarkPackageAsShippedRequestBody"), exports);
+__exportStar(require("./fulfillment/V202309/MarkPackageAsShippedRequestBodyOrderLineList"), exports);
 __exportStar(require("./fulfillment/V202309/MarkPackageAsShippedResponse"), exports);
 __exportStar(require("./fulfillment/V202309/MarkPackageAsShippedResponseData"), exports);
 __exportStar(require("./fulfillment/V202309/MarkPackageAsShippedResponseDataWarning"), exports);
@@ -1041,6 +1090,8 @@ __exportStar(require("./fulfillment/V202309/ShipPackageRequestBodySelfShipment")
 __exportStar(require("./fulfillment/V202309/ShipPackageResponse"), exports);
 __exportStar(require("./fulfillment/V202309/SplitOrdersRequestBody"), exports);
 __exportStar(require("./fulfillment/V202309/SplitOrdersRequestBodySplittableGroups"), exports);
+__exportStar(require("./fulfillment/V202309/SplitOrdersRequestBodySplittableGroupsV2"), exports);
+__exportStar(require("./fulfillment/V202309/SplitOrdersRequestBodySplittableGroupsV2OrderLineList"), exports);
 __exportStar(require("./fulfillment/V202309/SplitOrdersResponse"), exports);
 __exportStar(require("./fulfillment/V202309/SplitOrdersResponseData"), exports);
 __exportStar(require("./fulfillment/V202309/SplitOrdersResponseDataPackages"), exports);
@@ -1063,6 +1114,12 @@ __exportStar(require("./fulfillment/V202407/CreateFirstMileBundleResponse"), exp
 __exportStar(require("./fulfillment/V202407/CreateFirstMileBundleResponseData"), exports);
 __exportStar(require("./fulfillment/V202407/CreateFirstMileBundleResponseDataErrors"), exports);
 __exportStar(require("./fulfillment/V202407/CreateFirstMileBundleResponseDataErrorsDetail"), exports);
+__exportStar(require("./fulfillment/V202408/CreateLastMileBundleRequestBody"), exports);
+__exportStar(require("./fulfillment/V202408/CreateLastMileBundleRequestBodyLastMileBundle"), exports);
+__exportStar(require("./fulfillment/V202408/CreateLastMileBundleRequestBodyLastMileBundleDimensions"), exports);
+__exportStar(require("./fulfillment/V202408/CreateLastMileBundleRequestBodyLastMileBundleWeight"), exports);
+__exportStar(require("./fulfillment/V202408/CreateLastMileBundleResponse"), exports);
+__exportStar(require("./fulfillment/V202408/CreateLastMileBundleResponseData"), exports);
 __exportStar(require("./fulfillment/V202502/UploadInvoiceRequestBody"), exports);
 __exportStar(require("./fulfillment/V202502/UploadInvoiceRequestBodyInvoices"), exports);
 __exportStar(require("./fulfillment/V202502/UploadInvoiceResponse"), exports);
@@ -1127,6 +1184,8 @@ __exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersHandlingDu
 __exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersLineItems"), exports);
 __exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus"), exports);
 __exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersLineItemsItemTax"), exports);
+__exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersLineItemsSubItemInfo"), exports);
+__exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax"), exports);
 __exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersPackages"), exports);
 __exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersPayment"), exports);
 __exportStar(require("./order/V202309/GetOrderDetailResponseDataOrdersRecipientAddress"), exports);
@@ -1140,6 +1199,8 @@ __exportStar(require("./order/V202309/GetOrderListResponseDataOrdersHandlingDura
 __exportStar(require("./order/V202309/GetOrderListResponseDataOrdersLineItems"), exports);
 __exportStar(require("./order/V202309/GetOrderListResponseDataOrdersLineItemsCombinedListingSkus"), exports);
 __exportStar(require("./order/V202309/GetOrderListResponseDataOrdersLineItemsItemTax"), exports);
+__exportStar(require("./order/V202309/GetOrderListResponseDataOrdersLineItemsSubItemInfo"), exports);
+__exportStar(require("./order/V202309/GetOrderListResponseDataOrdersLineItemsSubItemInfoItemTax"), exports);
 __exportStar(require("./order/V202309/GetOrderListResponseDataOrdersPackages"), exports);
 __exportStar(require("./order/V202309/GetOrderListResponseDataOrdersPayment"), exports);
 __exportStar(require("./order/V202309/GetOrderListResponseDataOrdersRecipientAddress"), exports);
@@ -1155,6 +1216,8 @@ __exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersHandlingDu
 __exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersLineItems"), exports);
 __exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus"), exports);
 __exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersLineItemsItemTax"), exports);
+__exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersLineItemsSubItemInfo"), exports);
+__exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax"), exports);
 __exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersPackages"), exports);
 __exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersPayment"), exports);
 __exportStar(require("./order/V202507/GetOrderDetailResponseDataOrdersRecipientAddress"), exports);
@@ -1184,6 +1247,7 @@ __exportStar(require("./product/V202309/CheckProductListingRequestBodyPackageDim
 __exportStar(require("./product/V202309/CheckProductListingRequestBodyPackageWeight"), exports);
 __exportStar(require("./product/V202309/CheckProductListingRequestBodyProductAttributes"), exports);
 __exportStar(require("./product/V202309/CheckProductListingRequestBodyProductAttributesValues"), exports);
+__exportStar(require("./product/V202309/CheckProductListingRequestBodyScheduledSale"), exports);
 __exportStar(require("./product/V202309/CheckProductListingRequestBodySizeChart"), exports);
 __exportStar(require("./product/V202309/CheckProductListingRequestBodySizeChartImage"), exports);
 __exportStar(require("./product/V202309/CheckProductListingRequestBodySizeChartTemplate"), exports);
@@ -1250,6 +1314,7 @@ __exportStar(require("./product/V202309/CreateProductRequestBodyPackageDimension
 __exportStar(require("./product/V202309/CreateProductRequestBodyPackageWeight"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodyProductAttributes"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodyProductAttributesValues"), exports);
+__exportStar(require("./product/V202309/CreateProductRequestBodyScheduledSale"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodySizeChart"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodySizeChartImage"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodySizeChartTemplate"), exports);
@@ -1328,6 +1393,7 @@ __exportStar(require("./product/V202309/EditProductRequestBodyReplicatedProducts
 __exportStar(require("./product/V202309/EditProductRequestBodyReplicatedProductsSkus"), exports);
 __exportStar(require("./product/V202309/EditProductRequestBodyReplicatedProductsSkusInventory"), exports);
 __exportStar(require("./product/V202309/EditProductRequestBodyReplicatedProductsSkusPrice"), exports);
+__exportStar(require("./product/V202309/EditProductRequestBodyScheduledSale"), exports);
 __exportStar(require("./product/V202309/EditProductRequestBodySizeChart"), exports);
 __exportStar(require("./product/V202309/EditProductRequestBodySizeChartImage"), exports);
 __exportStar(require("./product/V202309/EditProductRequestBodySizeChartTemplate"), exports);
@@ -1441,6 +1507,7 @@ __exportStar(require("./product/V202309/GetProductResponseDataProductAttributesV
 __exportStar(require("./product/V202309/GetProductResponseDataProductFamilies"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataProductFamiliesProducts"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataRecommendedCategories"), exports);
+__exportStar(require("./product/V202309/GetProductResponseDataScheduledSale"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataSizeChart"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataSizeChartImage"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataSizeChartTemplate"), exports);
@@ -1495,6 +1562,7 @@ __exportStar(require("./product/V202309/PartialEditProductRequestBodyReplicatedP
 __exportStar(require("./product/V202309/PartialEditProductRequestBodyReplicatedProductsSkus"), exports);
 __exportStar(require("./product/V202309/PartialEditProductRequestBodyReplicatedProductsSkusInventory"), exports);
 __exportStar(require("./product/V202309/PartialEditProductRequestBodyReplicatedProductsSkusPrice"), exports);
+__exportStar(require("./product/V202309/PartialEditProductRequestBodyScheduledSale"), exports);
 __exportStar(require("./product/V202309/PartialEditProductRequestBodySizeChart"), exports);
 __exportStar(require("./product/V202309/PartialEditProductRequestBodySizeChartImage"), exports);
 __exportStar(require("./product/V202309/PartialEditProductRequestBodySizeChartTemplate"), exports);
@@ -1559,6 +1627,7 @@ __exportStar(require("./product/V202309/SearchProductsResponse"), exports);
 __exportStar(require("./product/V202309/SearchProductsResponseData"), exports);
 __exportStar(require("./product/V202309/SearchProductsResponseDataProducts"), exports);
 __exportStar(require("./product/V202309/SearchProductsResponseDataProductsRecommendedCategories"), exports);
+__exportStar(require("./product/V202309/SearchProductsResponseDataProductsScheduledSale"), exports);
 __exportStar(require("./product/V202309/SearchProductsResponseDataProductsSkus"), exports);
 __exportStar(require("./product/V202309/SearchProductsResponseDataProductsSkusFees"), exports);
 __exportStar(require("./product/V202309/SearchProductsResponseDataProductsSkusInventory"), exports);
@@ -1600,6 +1669,7 @@ __exportStar(require("./product/V202312/SearchProductsResponseDataProducts"), ex
 __exportStar(require("./product/V202312/SearchProductsResponseDataProductsAudit"), exports);
 __exportStar(require("./product/V202312/SearchProductsResponseDataProductsIntegratedPlatformStatuses"), exports);
 __exportStar(require("./product/V202312/SearchProductsResponseDataProductsRecommendedCategories"), exports);
+__exportStar(require("./product/V202312/SearchProductsResponseDataProductsScheduledSale"), exports);
 __exportStar(require("./product/V202312/SearchProductsResponseDataProductsSkus"), exports);
 __exportStar(require("./product/V202312/SearchProductsResponseDataProductsSkusExternalListPrices"), exports);
 __exportStar(require("./product/V202312/SearchProductsResponseDataProductsSkusFees"), exports);
@@ -1723,6 +1793,7 @@ __exportStar(require("./product/V202502/SearchProductsResponseDataProductsIntegr
 __exportStar(require("./product/V202502/SearchProductsResponseDataProductsProductFamilies"), exports);
 __exportStar(require("./product/V202502/SearchProductsResponseDataProductsProductFamiliesProducts"), exports);
 __exportStar(require("./product/V202502/SearchProductsResponseDataProductsRecommendedCategories"), exports);
+__exportStar(require("./product/V202502/SearchProductsResponseDataProductsScheduledSale"), exports);
 __exportStar(require("./product/V202502/SearchProductsResponseDataProductsSkus"), exports);
 __exportStar(require("./product/V202502/SearchProductsResponseDataProductsSkusExternalListPrices"), exports);
 __exportStar(require("./product/V202502/SearchProductsResponseDataProductsSkusFees"), exports);
@@ -1771,6 +1842,7 @@ __exportStar(require("./product/V202509/EditProductRequestBodyReplicatedProducts
 __exportStar(require("./product/V202509/EditProductRequestBodyReplicatedProductsSkus"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodyReplicatedProductsSkusInventory"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodyReplicatedProductsSkusPrice"), exports);
+__exportStar(require("./product/V202509/EditProductRequestBodyScheduledSale"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodySizeChart"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodySizeChartImage"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodySizeChartTemplate"), exports);
@@ -1837,6 +1909,7 @@ __exportStar(require("./product/V202509/PartialEditProductRequestBodyReplicatedP
 __exportStar(require("./product/V202509/PartialEditProductRequestBodyReplicatedProductsSkus"), exports);
 __exportStar(require("./product/V202509/PartialEditProductRequestBodyReplicatedProductsSkusInventory"), exports);
 __exportStar(require("./product/V202509/PartialEditProductRequestBodyReplicatedProductsSkusPrice"), exports);
+__exportStar(require("./product/V202509/PartialEditProductRequestBodyScheduledSale"), exports);
 __exportStar(require("./product/V202509/PartialEditProductRequestBodySizeChart"), exports);
 __exportStar(require("./product/V202509/PartialEditProductRequestBodySizeChartImage"), exports);
 __exportStar(require("./product/V202509/PartialEditProductRequestBodySizeChartTemplate"), exports);
@@ -1867,10 +1940,21 @@ __exportStar(require("./product/V202601/ProductAuditingResearchResponseData"), e
 __exportStar(require("./product/V202601/ProductAuditingResearchResponseDataProducts"), exports);
 __exportStar(require("./product/V202601/ProductAuditingResearchResponseDataProductsCategories"), exports);
 __exportStar(require("./product/V202601/ProductAuditingResearchResponseDataProductsVariants"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageRequestBody"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponse"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponseData"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponseDataProducts"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendation"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendationHeight"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendationLength"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponseDataProductsWeightRecommendation"), exports);
+__exportStar(require("./product/V202602/GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight"), exports);
 __exportStar(require("./promotion/V202309/CreateActivityRequestBody"), exports);
 __exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscount"), exports);
 __exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscount"), exports);
 __exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscountDetails"), exports);
+__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountBxgyDiscount"), exports);
 __exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscount"), exports);
 __exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscountGiftInfos"), exports);
 __exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails"), exports);
@@ -1884,9 +1968,11 @@ __exportStar(require("./promotion/V202309/DeactivateActivityResponse"), exports)
 __exportStar(require("./promotion/V202309/DeactivateActivityResponseData"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponse"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseData"), exports);
+__exportStar(require("./promotion/V202309/GetActivityResponseDataBenefitProducts"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseDataDiscount"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseDataDiscountBmsmDiscount"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseDataDiscountBmsmDiscountDetails"), exports);
+__exportStar(require("./promotion/V202309/GetActivityResponseDataDiscountBxgyDiscount"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseDataDiscountGiftDiscount"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseDataDiscountGiftDiscountGiftInfos"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseDataDiscountGiftDiscountGiftInfosGiftDetails"), exports);
@@ -1908,6 +1994,7 @@ __exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivities
 __exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscount"), exports);
 __exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount"), exports);
 __exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails"), exports);
+__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount"), exports);
 __exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscount"), exports);
 __exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos"), exports);
 __exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails"), exports);
@@ -1923,6 +2010,7 @@ __exportStar(require("./promotion/V202309/UpdateActivityRequestBody"), exports);
 __exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscount"), exports);
 __exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountBmsmDiscount"), exports);
 __exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountBmsmDiscountDetails"), exports);
+__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountBxgyDiscount"), exports);
 __exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscount"), exports);
 __exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos"), exports);
 __exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails"), exports);
@@ -2022,11 +2110,65 @@ __exportStar(require("./returnRefund/V202601/GetDecisionEligibilityResponse"), e
 __exportStar(require("./returnRefund/V202601/GetDecisionEligibilityResponseData"), exports);
 __exportStar(require("./returnRefund/V202601/GetDecisionEligibilityResponseDataDecisions"), exports);
 __exportStar(require("./returnRefund/V202601/GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons"), exports);
+__exportStar(require("./returnRefund/V202602/CalculateRefundRequestBody"), exports);
+__exportStar(require("./returnRefund/V202602/CalculateRefundRequestBodyOrderLineList"), exports);
+__exportStar(require("./returnRefund/V202602/CalculateRefundRequestBodySkus"), exports);
+__exportStar(require("./returnRefund/V202602/CalculateRefundResponse"), exports);
+__exportStar(require("./returnRefund/V202602/CalculateRefundResponseData"), exports);
+__exportStar(require("./returnRefund/V202602/CalculateRefundResponseDataOrderRefundAmount"), exports);
+__exportStar(require("./returnRefund/V202602/CancelOrderRequestBody"), exports);
+__exportStar(require("./returnRefund/V202602/CancelOrderRequestBodyOrderLineList"), exports);
+__exportStar(require("./returnRefund/V202602/CancelOrderRequestBodySkus"), exports);
+__exportStar(require("./returnRefund/V202602/CancelOrderResponse"), exports);
+__exportStar(require("./returnRefund/V202602/CancelOrderResponseData"), exports);
+__exportStar(require("./returnRefund/V202602/CreateReturnRequestBody"), exports);
+__exportStar(require("./returnRefund/V202602/CreateReturnRequestBodyOrderLineList"), exports);
+__exportStar(require("./returnRefund/V202602/CreateReturnRequestBodySkus"), exports);
+__exportStar(require("./returnRefund/V202602/CreateReturnResponse"), exports);
+__exportStar(require("./returnRefund/V202602/CreateReturnResponseData"), exports);
+__exportStar(require("./returnRefund/V202602/GetAftersaleEligibilityResponse"), exports);
+__exportStar(require("./returnRefund/V202602/GetAftersaleEligibilityResponseData"), exports);
+__exportStar(require("./returnRefund/V202602/GetAftersaleEligibilityResponseDataSkuEligibility"), exports);
+__exportStar(require("./returnRefund/V202602/GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility"), exports);
+__exportStar(require("./returnRefund/V202602/GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibilityOrderLineList"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsRequestBody"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponse"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseData"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellations"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItems"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItems"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsProductImage"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsRefundAmount"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsProductImage"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsRefundAmount"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsRefundAmount"), exports);
+__exportStar(require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsSellerNextActionResponse"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsRequestBody"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponse"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseData"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrders"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersDiscountAmount"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersPartialRefund"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersRefundAmount"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItems"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsProductImage"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsRefundAmount"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItems"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsProductImage"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsRefundAmount"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersSellerNextActionResponse"), exports);
+__exportStar(require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersShippingFeeAmount"), exports);
 __exportStar(require("./seller/V202309/GetActiveShopsResponse"), exports);
 __exportStar(require("./seller/V202309/GetActiveShopsResponseData"), exports);
 __exportStar(require("./seller/V202309/GetActiveShopsResponseDataShops"), exports);
 __exportStar(require("./seller/V202309/GetSellerPermissionsResponse"), exports);
 __exportStar(require("./seller/V202309/GetSellerPermissionsResponseData"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupResponse"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupResponseData"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupResponseDataShopGroupData"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupResponseDataShopGroupDataShopGroup"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupResponseDataShopGroupDataShops"), exports);
 __exportStar(require("./supplyChain/V202309/ConfirmPackageShipmentRequestBody"), exports);
 __exportStar(require("./supplyChain/V202309/ConfirmPackageShipmentRequestBodyPackages"), exports);
 __exportStar(require("./supplyChain/V202309/ConfirmPackageShipmentRequestBodyPackagesDimension"), exports);
@@ -2143,12 +2285,19 @@ const SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommission_1 = req
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase");
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee");
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission");
+const SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission");
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission");
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission");
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase");
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee");
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission");
+const SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission");
+const SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr");
+const SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva");
+const SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit");
 const SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice");
+const SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner");
+const SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo_1 = require("./affiliateCreator/V202410/SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo");
 const GetCreatorApplicableSampleLabelResponse_1 = require("./affiliateCreator/V202412/GetCreatorApplicableSampleLabelResponse");
 const GetCreatorApplicableSampleLabelResponseData_1 = require("./affiliateCreator/V202412/GetCreatorApplicableSampleLabelResponseData");
 const GetCreatorApplicableSampleLabelResponseDataLabel_1 = require("./affiliateCreator/V202412/GetCreatorApplicableSampleLabelResponseDataLabel");
@@ -2282,6 +2431,29 @@ const GetAffiliateCampaignCreatorProductSampleStatusResponse_2 = require("./affi
 const GetAffiliateCampaignCreatorProductSampleStatusResponseData_2 = require("./affiliatePartner/V202508/GetAffiliateCampaignCreatorProductSampleStatusResponseData");
 const GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus_2 = require("./affiliatePartner/V202508/GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus");
 const GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatusTrackingResults_2 = require("./affiliatePartner/V202508/GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatusTrackingResults");
+const SearchTapAffiliateOrdersRequestBody_2 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersRequestBody");
+const SearchTapAffiliateOrdersResponse_2 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponse");
+const SearchTapAffiliateOrdersResponseData_2 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseData");
+const SearchTapAffiliateOrdersResponseDataSkuOrders_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrders");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission");
+const SearchTapAffiliateOrdersResponseDataSkuOrdersPrice_1 = require("./affiliatePartner/V202603/SearchTapAffiliateOrdersResponseDataSkuOrdersPrice");
 const CreateOpenCollaborationRequestBody_1 = require("./affiliateSeller/V202405/CreateOpenCollaborationRequestBody");
 const CreateOpenCollaborationResponse_1 = require("./affiliateSeller/V202405/CreateOpenCollaborationResponse");
 const CreateOpenCollaborationResponseData_1 = require("./affiliateSeller/V202405/CreateOpenCollaborationResponseData");
@@ -2425,10 +2597,12 @@ const SearchSellerAffiliateOrdersResponseDataOrdersSkus_1 = require("./affiliate
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount");
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase");
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission");
+const SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission");
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission");
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount");
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase");
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission");
+const SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission");
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission");
 const SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice_1 = require("./affiliateSeller/V202410/SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice");
 const CreateConversationwithcreatorRequestBody_1 = require("./affiliateSeller/V202412/CreateConversationwithcreatorRequestBody");
@@ -2632,6 +2806,16 @@ const SellerGetSampleRequestDeeplinkResponseData_1 = require("./affiliateSeller/
 const GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse_1 = require("./affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse");
 const GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData_1 = require("./affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData");
 const GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters_1 = require("./affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters");
+const CreateCompassOfflineExportTaskRequestBody_1 = require("./affiliateSeller/V202603/CreateCompassOfflineExportTaskRequestBody");
+const CreateCompassOfflineExportTaskResponse_1 = require("./affiliateSeller/V202603/CreateCompassOfflineExportTaskResponse");
+const CreateCompassOfflineExportTaskResponseData_1 = require("./affiliateSeller/V202603/CreateCompassOfflineExportTaskResponseData");
+const CreateCompassOfflineExportTaskResponseDataTask_1 = require("./affiliateSeller/V202603/CreateCompassOfflineExportTaskResponseDataTask");
+const DownloadCompassTaskFileResponse_1 = require("./affiliateSeller/V202603/DownloadCompassTaskFileResponse");
+const DownloadCompassTaskFileResponseData_1 = require("./affiliateSeller/V202603/DownloadCompassTaskFileResponseData");
+const DownloadCompassTaskFileResponseDataFile_1 = require("./affiliateSeller/V202603/DownloadCompassTaskFileResponseDataFile");
+const GetCompassTaskListResponse_1 = require("./affiliateSeller/V202603/GetCompassTaskListResponse");
+const GetCompassTaskListResponseData_1 = require("./affiliateSeller/V202603/GetCompassTaskListResponseData");
+const GetCompassTaskListResponseDataTasks_1 = require("./affiliateSeller/V202603/GetCompassTaskListResponseDataTasks");
 const GetShopPerformanceResponse_1 = require("./analytics/V202405/GetShopPerformanceResponse");
 const GetShopPerformanceResponseData_1 = require("./analytics/V202405/GetShopPerformanceResponseData");
 const GetShopPerformanceResponseDataPerformance_1 = require("./analytics/V202405/GetShopPerformanceResponseDataPerformance");
@@ -2897,6 +3081,10 @@ const GetConversationResponse_1 = require("./customerService/V202601/GetConversa
 const GetConversationResponseData_1 = require("./customerService/V202601/GetConversationResponseData");
 const GetConversationResponseDataConversation_1 = require("./customerService/V202601/GetConversationResponseDataConversation");
 const GetConversationResponseDataConversationParticipants_1 = require("./customerService/V202601/GetConversationResponseDataConversationParticipants");
+const SearchSessionsRequestBody_1 = require("./customerService/V202602/SearchSessionsRequestBody");
+const SearchSessionsResponse_1 = require("./customerService/V202602/SearchSessionsResponse");
+const SearchSessionsResponseData_1 = require("./customerService/V202602/SearchSessionsResponseData");
+const SearchSessionsResponseDataSessions_1 = require("./customerService/V202602/SearchSessionsResponseDataSessions");
 const OrderStatusDataExchangeRequestBody_1 = require("./dataReconciliation/V202309/OrderStatusDataExchangeRequestBody");
 const OrderStatusDataExchangeRequestBodyOrders_1 = require("./dataReconciliation/V202309/OrderStatusDataExchangeRequestBodyOrders");
 const OrderStatusDataExchangeRequestBodyOrdersPackages_1 = require("./dataReconciliation/V202309/OrderStatusDataExchangeRequestBodyOrdersPackages");
@@ -2994,6 +3182,7 @@ const CombinePackageResponseDataErrorsDetail_1 = require("./fulfillment/V202309/
 const CombinePackageResponseDataPackages_1 = require("./fulfillment/V202309/CombinePackageResponseDataPackages");
 const CreatePackagesRequestBody_1 = require("./fulfillment/V202309/CreatePackagesRequestBody");
 const CreatePackagesRequestBodyDimension_1 = require("./fulfillment/V202309/CreatePackagesRequestBodyDimension");
+const CreatePackagesRequestBodyOrderLineList_1 = require("./fulfillment/V202309/CreatePackagesRequestBodyOrderLineList");
 const CreatePackagesRequestBodyWeight_1 = require("./fulfillment/V202309/CreatePackagesRequestBodyWeight");
 const CreatePackagesResponse_1 = require("./fulfillment/V202309/CreatePackagesResponse");
 const CreatePackagesResponseData_1 = require("./fulfillment/V202309/CreatePackagesResponseData");
@@ -3006,6 +3195,7 @@ const FulfillmentUploadDeliveryImageResponse_1 = require("./fulfillment/V202309/
 const FulfillmentUploadDeliveryImageResponseData_1 = require("./fulfillment/V202309/FulfillmentUploadDeliveryImageResponseData");
 const GetEligibleShippingServiceRequestBody_1 = require("./fulfillment/V202309/GetEligibleShippingServiceRequestBody");
 const GetEligibleShippingServiceRequestBodyDimension_1 = require("./fulfillment/V202309/GetEligibleShippingServiceRequestBodyDimension");
+const GetEligibleShippingServiceRequestBodyOrderLineList_1 = require("./fulfillment/V202309/GetEligibleShippingServiceRequestBodyOrderLineList");
 const GetEligibleShippingServiceRequestBodyWeight_1 = require("./fulfillment/V202309/GetEligibleShippingServiceRequestBodyWeight");
 const GetEligibleShippingServiceResponse_1 = require("./fulfillment/V202309/GetEligibleShippingServiceResponse");
 const GetEligibleShippingServiceResponseData_1 = require("./fulfillment/V202309/GetEligibleShippingServiceResponseData");
@@ -3038,6 +3228,7 @@ const GetTrackingResponse_1 = require("./fulfillment/V202309/GetTrackingResponse
 const GetTrackingResponseData_1 = require("./fulfillment/V202309/GetTrackingResponseData");
 const GetTrackingResponseDataTracking_1 = require("./fulfillment/V202309/GetTrackingResponseDataTracking");
 const MarkPackageAsShippedRequestBody_1 = require("./fulfillment/V202309/MarkPackageAsShippedRequestBody");
+const MarkPackageAsShippedRequestBodyOrderLineList_1 = require("./fulfillment/V202309/MarkPackageAsShippedRequestBodyOrderLineList");
 const MarkPackageAsShippedResponse_1 = require("./fulfillment/V202309/MarkPackageAsShippedResponse");
 const MarkPackageAsShippedResponseData_1 = require("./fulfillment/V202309/MarkPackageAsShippedResponseData");
 const MarkPackageAsShippedResponseDataWarning_1 = require("./fulfillment/V202309/MarkPackageAsShippedResponseDataWarning");
@@ -3062,6 +3253,8 @@ const ShipPackageRequestBodySelfShipment_1 = require("./fulfillment/V202309/Ship
 const ShipPackageResponse_1 = require("./fulfillment/V202309/ShipPackageResponse");
 const SplitOrdersRequestBody_1 = require("./fulfillment/V202309/SplitOrdersRequestBody");
 const SplitOrdersRequestBodySplittableGroups_1 = require("./fulfillment/V202309/SplitOrdersRequestBodySplittableGroups");
+const SplitOrdersRequestBodySplittableGroupsV2_1 = require("./fulfillment/V202309/SplitOrdersRequestBodySplittableGroupsV2");
+const SplitOrdersRequestBodySplittableGroupsV2OrderLineList_1 = require("./fulfillment/V202309/SplitOrdersRequestBodySplittableGroupsV2OrderLineList");
 const SplitOrdersResponse_1 = require("./fulfillment/V202309/SplitOrdersResponse");
 const SplitOrdersResponseData_1 = require("./fulfillment/V202309/SplitOrdersResponseData");
 const SplitOrdersResponseDataPackages_1 = require("./fulfillment/V202309/SplitOrdersResponseDataPackages");
@@ -3084,6 +3277,12 @@ const CreateFirstMileBundleResponse_1 = require("./fulfillment/V202407/CreateFir
 const CreateFirstMileBundleResponseData_1 = require("./fulfillment/V202407/CreateFirstMileBundleResponseData");
 const CreateFirstMileBundleResponseDataErrors_1 = require("./fulfillment/V202407/CreateFirstMileBundleResponseDataErrors");
 const CreateFirstMileBundleResponseDataErrorsDetail_1 = require("./fulfillment/V202407/CreateFirstMileBundleResponseDataErrorsDetail");
+const CreateLastMileBundleRequestBody_1 = require("./fulfillment/V202408/CreateLastMileBundleRequestBody");
+const CreateLastMileBundleRequestBodyLastMileBundle_1 = require("./fulfillment/V202408/CreateLastMileBundleRequestBodyLastMileBundle");
+const CreateLastMileBundleRequestBodyLastMileBundleDimensions_1 = require("./fulfillment/V202408/CreateLastMileBundleRequestBodyLastMileBundleDimensions");
+const CreateLastMileBundleRequestBodyLastMileBundleWeight_1 = require("./fulfillment/V202408/CreateLastMileBundleRequestBodyLastMileBundleWeight");
+const CreateLastMileBundleResponse_1 = require("./fulfillment/V202408/CreateLastMileBundleResponse");
+const CreateLastMileBundleResponseData_1 = require("./fulfillment/V202408/CreateLastMileBundleResponseData");
 const UploadInvoiceRequestBody_1 = require("./fulfillment/V202502/UploadInvoiceRequestBody");
 const UploadInvoiceRequestBodyInvoices_1 = require("./fulfillment/V202502/UploadInvoiceRequestBodyInvoices");
 const UploadInvoiceResponse_1 = require("./fulfillment/V202502/UploadInvoiceResponse");
@@ -3148,6 +3347,8 @@ const GetOrderDetailResponseDataOrdersHandlingDuration_1 = require("./order/V202
 const GetOrderDetailResponseDataOrdersLineItems_1 = require("./order/V202309/GetOrderDetailResponseDataOrdersLineItems");
 const GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus_1 = require("./order/V202309/GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus");
 const GetOrderDetailResponseDataOrdersLineItemsItemTax_1 = require("./order/V202309/GetOrderDetailResponseDataOrdersLineItemsItemTax");
+const GetOrderDetailResponseDataOrdersLineItemsSubItemInfo_1 = require("./order/V202309/GetOrderDetailResponseDataOrdersLineItemsSubItemInfo");
+const GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax_1 = require("./order/V202309/GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax");
 const GetOrderDetailResponseDataOrdersPackages_1 = require("./order/V202309/GetOrderDetailResponseDataOrdersPackages");
 const GetOrderDetailResponseDataOrdersPayment_1 = require("./order/V202309/GetOrderDetailResponseDataOrdersPayment");
 const GetOrderDetailResponseDataOrdersRecipientAddress_1 = require("./order/V202309/GetOrderDetailResponseDataOrdersRecipientAddress");
@@ -3161,6 +3362,8 @@ const GetOrderListResponseDataOrdersHandlingDuration_1 = require("./order/V20230
 const GetOrderListResponseDataOrdersLineItems_1 = require("./order/V202309/GetOrderListResponseDataOrdersLineItems");
 const GetOrderListResponseDataOrdersLineItemsCombinedListingSkus_1 = require("./order/V202309/GetOrderListResponseDataOrdersLineItemsCombinedListingSkus");
 const GetOrderListResponseDataOrdersLineItemsItemTax_1 = require("./order/V202309/GetOrderListResponseDataOrdersLineItemsItemTax");
+const GetOrderListResponseDataOrdersLineItemsSubItemInfo_1 = require("./order/V202309/GetOrderListResponseDataOrdersLineItemsSubItemInfo");
+const GetOrderListResponseDataOrdersLineItemsSubItemInfoItemTax_1 = require("./order/V202309/GetOrderListResponseDataOrdersLineItemsSubItemInfoItemTax");
 const GetOrderListResponseDataOrdersPackages_1 = require("./order/V202309/GetOrderListResponseDataOrdersPackages");
 const GetOrderListResponseDataOrdersPayment_1 = require("./order/V202309/GetOrderListResponseDataOrdersPayment");
 const GetOrderListResponseDataOrdersRecipientAddress_1 = require("./order/V202309/GetOrderListResponseDataOrdersRecipientAddress");
@@ -3176,6 +3379,8 @@ const GetOrderDetailResponseDataOrdersHandlingDuration_2 = require("./order/V202
 const GetOrderDetailResponseDataOrdersLineItems_2 = require("./order/V202507/GetOrderDetailResponseDataOrdersLineItems");
 const GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus_2 = require("./order/V202507/GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus");
 const GetOrderDetailResponseDataOrdersLineItemsItemTax_2 = require("./order/V202507/GetOrderDetailResponseDataOrdersLineItemsItemTax");
+const GetOrderDetailResponseDataOrdersLineItemsSubItemInfo_2 = require("./order/V202507/GetOrderDetailResponseDataOrdersLineItemsSubItemInfo");
+const GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax_2 = require("./order/V202507/GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax");
 const GetOrderDetailResponseDataOrdersPackages_2 = require("./order/V202507/GetOrderDetailResponseDataOrdersPackages");
 const GetOrderDetailResponseDataOrdersPayment_2 = require("./order/V202507/GetOrderDetailResponseDataOrdersPayment");
 const GetOrderDetailResponseDataOrdersRecipientAddress_2 = require("./order/V202507/GetOrderDetailResponseDataOrdersRecipientAddress");
@@ -3205,6 +3410,7 @@ const CheckProductListingRequestBodyPackageDimensions_1 = require("./product/V20
 const CheckProductListingRequestBodyPackageWeight_1 = require("./product/V202309/CheckProductListingRequestBodyPackageWeight");
 const CheckProductListingRequestBodyProductAttributes_1 = require("./product/V202309/CheckProductListingRequestBodyProductAttributes");
 const CheckProductListingRequestBodyProductAttributesValues_1 = require("./product/V202309/CheckProductListingRequestBodyProductAttributesValues");
+const CheckProductListingRequestBodyScheduledSale_1 = require("./product/V202309/CheckProductListingRequestBodyScheduledSale");
 const CheckProductListingRequestBodySizeChart_1 = require("./product/V202309/CheckProductListingRequestBodySizeChart");
 const CheckProductListingRequestBodySizeChartImage_1 = require("./product/V202309/CheckProductListingRequestBodySizeChartImage");
 const CheckProductListingRequestBodySizeChartTemplate_1 = require("./product/V202309/CheckProductListingRequestBodySizeChartTemplate");
@@ -3271,6 +3477,7 @@ const CreateProductRequestBodyPackageDimensions_1 = require("./product/V202309/C
 const CreateProductRequestBodyPackageWeight_1 = require("./product/V202309/CreateProductRequestBodyPackageWeight");
 const CreateProductRequestBodyProductAttributes_1 = require("./product/V202309/CreateProductRequestBodyProductAttributes");
 const CreateProductRequestBodyProductAttributesValues_1 = require("./product/V202309/CreateProductRequestBodyProductAttributesValues");
+const CreateProductRequestBodyScheduledSale_1 = require("./product/V202309/CreateProductRequestBodyScheduledSale");
 const CreateProductRequestBodySizeChart_1 = require("./product/V202309/CreateProductRequestBodySizeChart");
 const CreateProductRequestBodySizeChartImage_1 = require("./product/V202309/CreateProductRequestBodySizeChartImage");
 const CreateProductRequestBodySizeChartTemplate_1 = require("./product/V202309/CreateProductRequestBodySizeChartTemplate");
@@ -3349,6 +3556,7 @@ const EditProductRequestBodyReplicatedProducts_1 = require("./product/V202309/Ed
 const EditProductRequestBodyReplicatedProductsSkus_1 = require("./product/V202309/EditProductRequestBodyReplicatedProductsSkus");
 const EditProductRequestBodyReplicatedProductsSkusInventory_1 = require("./product/V202309/EditProductRequestBodyReplicatedProductsSkusInventory");
 const EditProductRequestBodyReplicatedProductsSkusPrice_1 = require("./product/V202309/EditProductRequestBodyReplicatedProductsSkusPrice");
+const EditProductRequestBodyScheduledSale_1 = require("./product/V202309/EditProductRequestBodyScheduledSale");
 const EditProductRequestBodySizeChart_1 = require("./product/V202309/EditProductRequestBodySizeChart");
 const EditProductRequestBodySizeChartImage_1 = require("./product/V202309/EditProductRequestBodySizeChartImage");
 const EditProductRequestBodySizeChartTemplate_1 = require("./product/V202309/EditProductRequestBodySizeChartTemplate");
@@ -3462,6 +3670,7 @@ const GetProductResponseDataProductAttributesValues_1 = require("./product/V2023
 const GetProductResponseDataProductFamilies_1 = require("./product/V202309/GetProductResponseDataProductFamilies");
 const GetProductResponseDataProductFamiliesProducts_1 = require("./product/V202309/GetProductResponseDataProductFamiliesProducts");
 const GetProductResponseDataRecommendedCategories_1 = require("./product/V202309/GetProductResponseDataRecommendedCategories");
+const GetProductResponseDataScheduledSale_1 = require("./product/V202309/GetProductResponseDataScheduledSale");
 const GetProductResponseDataSizeChart_1 = require("./product/V202309/GetProductResponseDataSizeChart");
 const GetProductResponseDataSizeChartImage_1 = require("./product/V202309/GetProductResponseDataSizeChartImage");
 const GetProductResponseDataSizeChartTemplate_1 = require("./product/V202309/GetProductResponseDataSizeChartTemplate");
@@ -3516,6 +3725,7 @@ const PartialEditProductRequestBodyReplicatedProducts_1 = require("./product/V20
 const PartialEditProductRequestBodyReplicatedProductsSkus_1 = require("./product/V202309/PartialEditProductRequestBodyReplicatedProductsSkus");
 const PartialEditProductRequestBodyReplicatedProductsSkusInventory_1 = require("./product/V202309/PartialEditProductRequestBodyReplicatedProductsSkusInventory");
 const PartialEditProductRequestBodyReplicatedProductsSkusPrice_1 = require("./product/V202309/PartialEditProductRequestBodyReplicatedProductsSkusPrice");
+const PartialEditProductRequestBodyScheduledSale_1 = require("./product/V202309/PartialEditProductRequestBodyScheduledSale");
 const PartialEditProductRequestBodySizeChart_1 = require("./product/V202309/PartialEditProductRequestBodySizeChart");
 const PartialEditProductRequestBodySizeChartImage_1 = require("./product/V202309/PartialEditProductRequestBodySizeChartImage");
 const PartialEditProductRequestBodySizeChartTemplate_1 = require("./product/V202309/PartialEditProductRequestBodySizeChartTemplate");
@@ -3580,6 +3790,7 @@ const SearchProductsResponse_1 = require("./product/V202309/SearchProductsRespon
 const SearchProductsResponseData_1 = require("./product/V202309/SearchProductsResponseData");
 const SearchProductsResponseDataProducts_1 = require("./product/V202309/SearchProductsResponseDataProducts");
 const SearchProductsResponseDataProductsRecommendedCategories_1 = require("./product/V202309/SearchProductsResponseDataProductsRecommendedCategories");
+const SearchProductsResponseDataProductsScheduledSale_1 = require("./product/V202309/SearchProductsResponseDataProductsScheduledSale");
 const SearchProductsResponseDataProductsSkus_1 = require("./product/V202309/SearchProductsResponseDataProductsSkus");
 const SearchProductsResponseDataProductsSkusFees_1 = require("./product/V202309/SearchProductsResponseDataProductsSkusFees");
 const SearchProductsResponseDataProductsSkusInventory_1 = require("./product/V202309/SearchProductsResponseDataProductsSkusInventory");
@@ -3621,6 +3832,7 @@ const SearchProductsResponseDataProducts_2 = require("./product/V202312/SearchPr
 const SearchProductsResponseDataProductsAudit_1 = require("./product/V202312/SearchProductsResponseDataProductsAudit");
 const SearchProductsResponseDataProductsIntegratedPlatformStatuses_1 = require("./product/V202312/SearchProductsResponseDataProductsIntegratedPlatformStatuses");
 const SearchProductsResponseDataProductsRecommendedCategories_2 = require("./product/V202312/SearchProductsResponseDataProductsRecommendedCategories");
+const SearchProductsResponseDataProductsScheduledSale_2 = require("./product/V202312/SearchProductsResponseDataProductsScheduledSale");
 const SearchProductsResponseDataProductsSkus_2 = require("./product/V202312/SearchProductsResponseDataProductsSkus");
 const SearchProductsResponseDataProductsSkusExternalListPrices_1 = require("./product/V202312/SearchProductsResponseDataProductsSkusExternalListPrices");
 const SearchProductsResponseDataProductsSkusFees_2 = require("./product/V202312/SearchProductsResponseDataProductsSkusFees");
@@ -3744,6 +3956,7 @@ const SearchProductsResponseDataProductsIntegratedPlatformStatuses_2 = require("
 const SearchProductsResponseDataProductsProductFamilies_1 = require("./product/V202502/SearchProductsResponseDataProductsProductFamilies");
 const SearchProductsResponseDataProductsProductFamiliesProducts_1 = require("./product/V202502/SearchProductsResponseDataProductsProductFamiliesProducts");
 const SearchProductsResponseDataProductsRecommendedCategories_3 = require("./product/V202502/SearchProductsResponseDataProductsRecommendedCategories");
+const SearchProductsResponseDataProductsScheduledSale_3 = require("./product/V202502/SearchProductsResponseDataProductsScheduledSale");
 const SearchProductsResponseDataProductsSkus_3 = require("./product/V202502/SearchProductsResponseDataProductsSkus");
 const SearchProductsResponseDataProductsSkusExternalListPrices_2 = require("./product/V202502/SearchProductsResponseDataProductsSkusExternalListPrices");
 const SearchProductsResponseDataProductsSkusFees_3 = require("./product/V202502/SearchProductsResponseDataProductsSkusFees");
@@ -3792,6 +4005,7 @@ const EditProductRequestBodyReplicatedProducts_2 = require("./product/V202509/Ed
 const EditProductRequestBodyReplicatedProductsSkus_2 = require("./product/V202509/EditProductRequestBodyReplicatedProductsSkus");
 const EditProductRequestBodyReplicatedProductsSkusInventory_2 = require("./product/V202509/EditProductRequestBodyReplicatedProductsSkusInventory");
 const EditProductRequestBodyReplicatedProductsSkusPrice_2 = require("./product/V202509/EditProductRequestBodyReplicatedProductsSkusPrice");
+const EditProductRequestBodyScheduledSale_2 = require("./product/V202509/EditProductRequestBodyScheduledSale");
 const EditProductRequestBodySizeChart_2 = require("./product/V202509/EditProductRequestBodySizeChart");
 const EditProductRequestBodySizeChartImage_2 = require("./product/V202509/EditProductRequestBodySizeChartImage");
 const EditProductRequestBodySizeChartTemplate_2 = require("./product/V202509/EditProductRequestBodySizeChartTemplate");
@@ -3858,6 +4072,7 @@ const PartialEditProductRequestBodyReplicatedProducts_2 = require("./product/V20
 const PartialEditProductRequestBodyReplicatedProductsSkus_2 = require("./product/V202509/PartialEditProductRequestBodyReplicatedProductsSkus");
 const PartialEditProductRequestBodyReplicatedProductsSkusInventory_2 = require("./product/V202509/PartialEditProductRequestBodyReplicatedProductsSkusInventory");
 const PartialEditProductRequestBodyReplicatedProductsSkusPrice_2 = require("./product/V202509/PartialEditProductRequestBodyReplicatedProductsSkusPrice");
+const PartialEditProductRequestBodyScheduledSale_2 = require("./product/V202509/PartialEditProductRequestBodyScheduledSale");
 const PartialEditProductRequestBodySizeChart_2 = require("./product/V202509/PartialEditProductRequestBodySizeChart");
 const PartialEditProductRequestBodySizeChartImage_2 = require("./product/V202509/PartialEditProductRequestBodySizeChartImage");
 const PartialEditProductRequestBodySizeChartTemplate_2 = require("./product/V202509/PartialEditProductRequestBodySizeChartTemplate");
@@ -3888,10 +4103,21 @@ const ProductAuditingResearchResponseData_1 = require("./product/V202601/Product
 const ProductAuditingResearchResponseDataProducts_1 = require("./product/V202601/ProductAuditingResearchResponseDataProducts");
 const ProductAuditingResearchResponseDataProductsCategories_1 = require("./product/V202601/ProductAuditingResearchResponseDataProductsCategories");
 const ProductAuditingResearchResponseDataProductsVariants_1 = require("./product/V202601/ProductAuditingResearchResponseDataProductsVariants");
+const GetRecommendedProductPackageRequestBody_1 = require("./product/V202602/GetRecommendedProductPackageRequestBody");
+const GetRecommendedProductPackageResponse_1 = require("./product/V202602/GetRecommendedProductPackageResponse");
+const GetRecommendedProductPackageResponseData_1 = require("./product/V202602/GetRecommendedProductPackageResponseData");
+const GetRecommendedProductPackageResponseDataProducts_1 = require("./product/V202602/GetRecommendedProductPackageResponseDataProducts");
+const GetRecommendedProductPackageResponseDataProductsDimensionRecommendation_1 = require("./product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendation");
+const GetRecommendedProductPackageResponseDataProductsDimensionRecommendationHeight_1 = require("./product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendationHeight");
+const GetRecommendedProductPackageResponseDataProductsDimensionRecommendationLength_1 = require("./product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendationLength");
+const GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth_1 = require("./product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth");
+const GetRecommendedProductPackageResponseDataProductsWeightRecommendation_1 = require("./product/V202602/GetRecommendedProductPackageResponseDataProductsWeightRecommendation");
+const GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight_1 = require("./product/V202602/GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight");
 const CreateActivityRequestBody_1 = require("./promotion/V202309/CreateActivityRequestBody");
 const CreateActivityRequestBodyDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscount");
 const CreateActivityRequestBodyDiscountBmsmDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscount");
 const CreateActivityRequestBodyDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscountDetails");
+const CreateActivityRequestBodyDiscountBxgyDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountBxgyDiscount");
 const CreateActivityRequestBodyDiscountGiftDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscount");
 const CreateActivityRequestBodyDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscountGiftInfos");
 const CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails");
@@ -3905,9 +4131,11 @@ const DeactivateActivityResponse_1 = require("./promotion/V202309/DeactivateActi
 const DeactivateActivityResponseData_1 = require("./promotion/V202309/DeactivateActivityResponseData");
 const GetActivityResponse_1 = require("./promotion/V202309/GetActivityResponse");
 const GetActivityResponseData_1 = require("./promotion/V202309/GetActivityResponseData");
+const GetActivityResponseDataBenefitProducts_1 = require("./promotion/V202309/GetActivityResponseDataBenefitProducts");
 const GetActivityResponseDataDiscount_1 = require("./promotion/V202309/GetActivityResponseDataDiscount");
 const GetActivityResponseDataDiscountBmsmDiscount_1 = require("./promotion/V202309/GetActivityResponseDataDiscountBmsmDiscount");
 const GetActivityResponseDataDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/GetActivityResponseDataDiscountBmsmDiscountDetails");
+const GetActivityResponseDataDiscountBxgyDiscount_1 = require("./promotion/V202309/GetActivityResponseDataDiscountBxgyDiscount");
 const GetActivityResponseDataDiscountGiftDiscount_1 = require("./promotion/V202309/GetActivityResponseDataDiscountGiftDiscount");
 const GetActivityResponseDataDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/GetActivityResponseDataDiscountGiftDiscountGiftInfos");
 const GetActivityResponseDataDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/GetActivityResponseDataDiscountGiftDiscountGiftInfosGiftDetails");
@@ -3929,6 +4157,7 @@ const SearchActivitiesResponseDataActivities_1 = require("./promotion/V202309/Se
 const SearchActivitiesResponseDataActivitiesDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscount");
 const SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount");
 const SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails");
+const SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount");
 const SearchActivitiesResponseDataActivitiesDiscountGiftDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscount");
 const SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos");
 const SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails");
@@ -3944,6 +4173,7 @@ const UpdateActivityRequestBody_1 = require("./promotion/V202309/UpdateActivityR
 const UpdateActivityRequestBodyDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscount");
 const UpdateActivityRequestBodyDiscountBmsmDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountBmsmDiscount");
 const UpdateActivityRequestBodyDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountBmsmDiscountDetails");
+const UpdateActivityRequestBodyDiscountBxgyDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountBxgyDiscount");
 const UpdateActivityRequestBodyDiscountGiftDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscount");
 const UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos");
 const UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails");
@@ -4043,11 +4273,65 @@ const GetDecisionEligibilityResponse_1 = require("./returnRefund/V202601/GetDeci
 const GetDecisionEligibilityResponseData_1 = require("./returnRefund/V202601/GetDecisionEligibilityResponseData");
 const GetDecisionEligibilityResponseDataDecisions_1 = require("./returnRefund/V202601/GetDecisionEligibilityResponseDataDecisions");
 const GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons_1 = require("./returnRefund/V202601/GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons");
+const CalculateRefundRequestBody_2 = require("./returnRefund/V202602/CalculateRefundRequestBody");
+const CalculateRefundRequestBodyOrderLineList_1 = require("./returnRefund/V202602/CalculateRefundRequestBodyOrderLineList");
+const CalculateRefundRequestBodySkus_2 = require("./returnRefund/V202602/CalculateRefundRequestBodySkus");
+const CalculateRefundResponse_2 = require("./returnRefund/V202602/CalculateRefundResponse");
+const CalculateRefundResponseData_2 = require("./returnRefund/V202602/CalculateRefundResponseData");
+const CalculateRefundResponseDataOrderRefundAmount_2 = require("./returnRefund/V202602/CalculateRefundResponseDataOrderRefundAmount");
+const CancelOrderRequestBody_2 = require("./returnRefund/V202602/CancelOrderRequestBody");
+const CancelOrderRequestBodyOrderLineList_1 = require("./returnRefund/V202602/CancelOrderRequestBodyOrderLineList");
+const CancelOrderRequestBodySkus_2 = require("./returnRefund/V202602/CancelOrderRequestBodySkus");
+const CancelOrderResponse_2 = require("./returnRefund/V202602/CancelOrderResponse");
+const CancelOrderResponseData_2 = require("./returnRefund/V202602/CancelOrderResponseData");
+const CreateReturnRequestBody_2 = require("./returnRefund/V202602/CreateReturnRequestBody");
+const CreateReturnRequestBodyOrderLineList_1 = require("./returnRefund/V202602/CreateReturnRequestBodyOrderLineList");
+const CreateReturnRequestBodySkus_2 = require("./returnRefund/V202602/CreateReturnRequestBodySkus");
+const CreateReturnResponse_2 = require("./returnRefund/V202602/CreateReturnResponse");
+const CreateReturnResponseData_2 = require("./returnRefund/V202602/CreateReturnResponseData");
+const GetAftersaleEligibilityResponse_3 = require("./returnRefund/V202602/GetAftersaleEligibilityResponse");
+const GetAftersaleEligibilityResponseData_3 = require("./returnRefund/V202602/GetAftersaleEligibilityResponseData");
+const GetAftersaleEligibilityResponseDataSkuEligibility_3 = require("./returnRefund/V202602/GetAftersaleEligibilityResponseDataSkuEligibility");
+const GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility_3 = require("./returnRefund/V202602/GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility");
+const GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibilityOrderLineList_1 = require("./returnRefund/V202602/GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibilityOrderLineList");
+const SearchCancellationsRequestBody_2 = require("./returnRefund/V202602/SearchCancellationsRequestBody");
+const SearchCancellationsResponse_2 = require("./returnRefund/V202602/SearchCancellationsResponse");
+const SearchCancellationsResponseData_2 = require("./returnRefund/V202602/SearchCancellationsResponseData");
+const SearchCancellationsResponseDataCancellations_2 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellations");
+const SearchCancellationsResponseDataCancellationsCancelLineItems_2 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItems");
+const SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItems_1 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItems");
+const SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsProductImage_1 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsProductImage");
+const SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsRefundAmount_1 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsRefundAmount");
+const SearchCancellationsResponseDataCancellationsCancelLineItemsProductImage_2 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsProductImage");
+const SearchCancellationsResponseDataCancellationsCancelLineItemsRefundAmount_2 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsCancelLineItemsRefundAmount");
+const SearchCancellationsResponseDataCancellationsRefundAmount_2 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsRefundAmount");
+const SearchCancellationsResponseDataCancellationsSellerNextActionResponse_2 = require("./returnRefund/V202602/SearchCancellationsResponseDataCancellationsSellerNextActionResponse");
+const SearchReturnsRequestBody_2 = require("./returnRefund/V202602/SearchReturnsRequestBody");
+const SearchReturnsResponse_2 = require("./returnRefund/V202602/SearchReturnsResponse");
+const SearchReturnsResponseData_2 = require("./returnRefund/V202602/SearchReturnsResponseData");
+const SearchReturnsResponseDataReturnOrders_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrders");
+const SearchReturnsResponseDataReturnOrdersDiscountAmount_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersDiscountAmount");
+const SearchReturnsResponseDataReturnOrdersPartialRefund_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersPartialRefund");
+const SearchReturnsResponseDataReturnOrdersRefundAmount_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersRefundAmount");
+const SearchReturnsResponseDataReturnOrdersReturnLineItems_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItems");
+const SearchReturnsResponseDataReturnOrdersReturnLineItemsProductImage_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsProductImage");
+const SearchReturnsResponseDataReturnOrdersReturnLineItemsRefundAmount_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsRefundAmount");
+const SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItems_1 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItems");
+const SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsProductImage_1 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsProductImage");
+const SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsRefundAmount_1 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsRefundAmount");
+const SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress");
+const SearchReturnsResponseDataReturnOrdersSellerNextActionResponse_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersSellerNextActionResponse");
+const SearchReturnsResponseDataReturnOrdersShippingFeeAmount_2 = require("./returnRefund/V202602/SearchReturnsResponseDataReturnOrdersShippingFeeAmount");
 const GetActiveShopsResponse_1 = require("./seller/V202309/GetActiveShopsResponse");
 const GetActiveShopsResponseData_1 = require("./seller/V202309/GetActiveShopsResponseData");
 const GetActiveShopsResponseDataShops_1 = require("./seller/V202309/GetActiveShopsResponseDataShops");
 const GetSellerPermissionsResponse_1 = require("./seller/V202309/GetSellerPermissionsResponse");
 const GetSellerPermissionsResponseData_1 = require("./seller/V202309/GetSellerPermissionsResponseData");
+const GetShopGroupResponse_1 = require("./seller/V202601/GetShopGroupResponse");
+const GetShopGroupResponseData_1 = require("./seller/V202601/GetShopGroupResponseData");
+const GetShopGroupResponseDataShopGroupData_1 = require("./seller/V202601/GetShopGroupResponseDataShopGroupData");
+const GetShopGroupResponseDataShopGroupDataShopGroup_1 = require("./seller/V202601/GetShopGroupResponseDataShopGroupDataShopGroup");
+const GetShopGroupResponseDataShopGroupDataShops_1 = require("./seller/V202601/GetShopGroupResponseDataShopGroupDataShops");
 const ConfirmPackageShipmentRequestBody_1 = require("./supplyChain/V202309/ConfirmPackageShipmentRequestBody");
 const ConfirmPackageShipmentRequestBodyPackages_1 = require("./supplyChain/V202309/ConfirmPackageShipmentRequestBodyPackages");
 const ConfirmPackageShipmentRequestBodyPackagesDimension_1 = require("./supplyChain/V202309/ConfirmPackageShipmentRequestBodyPackagesDimension");
@@ -4177,12 +4461,19 @@ let typeMap = {
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase": SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase,
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee": SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee,
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission": SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission,
+    "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission": SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission,
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission": SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission,
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission": SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission,
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase": SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase,
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee": SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee,
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission": SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission,
+    "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission": SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission,
+    "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr": SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr,
+    "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva": SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva,
+    "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit": SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit,
     "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice": SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice,
+    "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner": SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner,
+    "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo": SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo_1.AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo,
     "AffiliateCreator202412GetCreatorApplicableSampleLabelResponse": GetCreatorApplicableSampleLabelResponse_1.AffiliateCreator202412GetCreatorApplicableSampleLabelResponse,
     "AffiliateCreator202412GetCreatorApplicableSampleLabelResponseData": GetCreatorApplicableSampleLabelResponseData_1.AffiliateCreator202412GetCreatorApplicableSampleLabelResponseData,
     "AffiliateCreator202412GetCreatorApplicableSampleLabelResponseDataLabel": GetCreatorApplicableSampleLabelResponseDataLabel_1.AffiliateCreator202412GetCreatorApplicableSampleLabelResponseDataLabel,
@@ -4316,6 +4607,29 @@ let typeMap = {
     "AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatusResponseData": GetAffiliateCampaignCreatorProductSampleStatusResponseData_2.AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatusResponseData,
     "AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus": GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus_2.AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus,
     "AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatusTrackingResults": GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatusTrackingResults_2.AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatusTrackingResults,
+    "AffiliatePartner202603SearchTapAffiliateOrdersRequestBody": SearchTapAffiliateOrdersRequestBody_2.AffiliatePartner202603SearchTapAffiliateOrdersRequestBody,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponse": SearchTapAffiliateOrdersResponse_2.AffiliatePartner202603SearchTapAffiliateOrdersResponse,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseData": SearchTapAffiliateOrdersResponseData_2.AffiliatePartner202603SearchTapAffiliateOrdersResponseData,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders": SearchTapAffiliateOrdersResponseDataSkuOrders_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase": SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr": SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva": SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission": SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission,
+    "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersPrice": SearchTapAffiliateOrdersResponseDataSkuOrdersPrice_1.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersPrice,
     "AffiliateSeller202405CreateOpenCollaborationRequestBody": CreateOpenCollaborationRequestBody_1.AffiliateSeller202405CreateOpenCollaborationRequestBody,
     "AffiliateSeller202405CreateOpenCollaborationResponse": CreateOpenCollaborationResponse_1.AffiliateSeller202405CreateOpenCollaborationResponse,
     "AffiliateSeller202405CreateOpenCollaborationResponseData": CreateOpenCollaborationResponseData_1.AffiliateSeller202405CreateOpenCollaborationResponseData,
@@ -4459,10 +4773,12 @@ let typeMap = {
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount": SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount,
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase": SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase,
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission": SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission,
+    "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission": SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission,
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission": SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission,
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount": SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount,
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase": SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase,
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission": SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission,
+    "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission": SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission,
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission": SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission,
     "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice": SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice_1.AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice,
     "AffiliateSeller202412CreateConversationwithcreatorRequestBody": CreateConversationwithcreatorRequestBody_1.AffiliateSeller202412CreateConversationwithcreatorRequestBody,
@@ -4666,6 +4982,16 @@ let typeMap = {
     "AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse": GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse_1.AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse,
     "AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData": GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData_1.AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseData,
     "AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters": GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters_1.AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponseDataAdvancedFilters,
+    "AffiliateSeller202603CreateCompassOfflineExportTaskRequestBody": CreateCompassOfflineExportTaskRequestBody_1.AffiliateSeller202603CreateCompassOfflineExportTaskRequestBody,
+    "AffiliateSeller202603CreateCompassOfflineExportTaskResponse": CreateCompassOfflineExportTaskResponse_1.AffiliateSeller202603CreateCompassOfflineExportTaskResponse,
+    "AffiliateSeller202603CreateCompassOfflineExportTaskResponseData": CreateCompassOfflineExportTaskResponseData_1.AffiliateSeller202603CreateCompassOfflineExportTaskResponseData,
+    "AffiliateSeller202603CreateCompassOfflineExportTaskResponseDataTask": CreateCompassOfflineExportTaskResponseDataTask_1.AffiliateSeller202603CreateCompassOfflineExportTaskResponseDataTask,
+    "AffiliateSeller202603DownloadCompassTaskFileResponse": DownloadCompassTaskFileResponse_1.AffiliateSeller202603DownloadCompassTaskFileResponse,
+    "AffiliateSeller202603DownloadCompassTaskFileResponseData": DownloadCompassTaskFileResponseData_1.AffiliateSeller202603DownloadCompassTaskFileResponseData,
+    "AffiliateSeller202603DownloadCompassTaskFileResponseDataFile": DownloadCompassTaskFileResponseDataFile_1.AffiliateSeller202603DownloadCompassTaskFileResponseDataFile,
+    "AffiliateSeller202603GetCompassTaskListResponse": GetCompassTaskListResponse_1.AffiliateSeller202603GetCompassTaskListResponse,
+    "AffiliateSeller202603GetCompassTaskListResponseData": GetCompassTaskListResponseData_1.AffiliateSeller202603GetCompassTaskListResponseData,
+    "AffiliateSeller202603GetCompassTaskListResponseDataTasks": GetCompassTaskListResponseDataTasks_1.AffiliateSeller202603GetCompassTaskListResponseDataTasks,
     "Analytics202405GetShopPerformanceResponse": GetShopPerformanceResponse_1.Analytics202405GetShopPerformanceResponse,
     "Analytics202405GetShopPerformanceResponseData": GetShopPerformanceResponseData_1.Analytics202405GetShopPerformanceResponseData,
     "Analytics202405GetShopPerformanceResponseDataPerformance": GetShopPerformanceResponseDataPerformance_1.Analytics202405GetShopPerformanceResponseDataPerformance,
@@ -4931,6 +5257,10 @@ let typeMap = {
     "CustomerService202601GetConversationResponseData": GetConversationResponseData_1.CustomerService202601GetConversationResponseData,
     "CustomerService202601GetConversationResponseDataConversation": GetConversationResponseDataConversation_1.CustomerService202601GetConversationResponseDataConversation,
     "CustomerService202601GetConversationResponseDataConversationParticipants": GetConversationResponseDataConversationParticipants_1.CustomerService202601GetConversationResponseDataConversationParticipants,
+    "CustomerService202602SearchSessionsRequestBody": SearchSessionsRequestBody_1.CustomerService202602SearchSessionsRequestBody,
+    "CustomerService202602SearchSessionsResponse": SearchSessionsResponse_1.CustomerService202602SearchSessionsResponse,
+    "CustomerService202602SearchSessionsResponseData": SearchSessionsResponseData_1.CustomerService202602SearchSessionsResponseData,
+    "CustomerService202602SearchSessionsResponseDataSessions": SearchSessionsResponseDataSessions_1.CustomerService202602SearchSessionsResponseDataSessions,
     "DataReconciliation202309OrderStatusDataExchangeRequestBody": OrderStatusDataExchangeRequestBody_1.DataReconciliation202309OrderStatusDataExchangeRequestBody,
     "DataReconciliation202309OrderStatusDataExchangeRequestBodyOrders": OrderStatusDataExchangeRequestBodyOrders_1.DataReconciliation202309OrderStatusDataExchangeRequestBodyOrders,
     "DataReconciliation202309OrderStatusDataExchangeRequestBodyOrdersPackages": OrderStatusDataExchangeRequestBodyOrdersPackages_1.DataReconciliation202309OrderStatusDataExchangeRequestBodyOrdersPackages,
@@ -5028,6 +5358,7 @@ let typeMap = {
     "Fulfillment202309CombinePackageResponseDataPackages": CombinePackageResponseDataPackages_1.Fulfillment202309CombinePackageResponseDataPackages,
     "Fulfillment202309CreatePackagesRequestBody": CreatePackagesRequestBody_1.Fulfillment202309CreatePackagesRequestBody,
     "Fulfillment202309CreatePackagesRequestBodyDimension": CreatePackagesRequestBodyDimension_1.Fulfillment202309CreatePackagesRequestBodyDimension,
+    "Fulfillment202309CreatePackagesRequestBodyOrderLineList": CreatePackagesRequestBodyOrderLineList_1.Fulfillment202309CreatePackagesRequestBodyOrderLineList,
     "Fulfillment202309CreatePackagesRequestBodyWeight": CreatePackagesRequestBodyWeight_1.Fulfillment202309CreatePackagesRequestBodyWeight,
     "Fulfillment202309CreatePackagesResponse": CreatePackagesResponse_1.Fulfillment202309CreatePackagesResponse,
     "Fulfillment202309CreatePackagesResponseData": CreatePackagesResponseData_1.Fulfillment202309CreatePackagesResponseData,
@@ -5040,6 +5371,7 @@ let typeMap = {
     "Fulfillment202309FulfillmentUploadDeliveryImageResponseData": FulfillmentUploadDeliveryImageResponseData_1.Fulfillment202309FulfillmentUploadDeliveryImageResponseData,
     "Fulfillment202309GetEligibleShippingServiceRequestBody": GetEligibleShippingServiceRequestBody_1.Fulfillment202309GetEligibleShippingServiceRequestBody,
     "Fulfillment202309GetEligibleShippingServiceRequestBodyDimension": GetEligibleShippingServiceRequestBodyDimension_1.Fulfillment202309GetEligibleShippingServiceRequestBodyDimension,
+    "Fulfillment202309GetEligibleShippingServiceRequestBodyOrderLineList": GetEligibleShippingServiceRequestBodyOrderLineList_1.Fulfillment202309GetEligibleShippingServiceRequestBodyOrderLineList,
     "Fulfillment202309GetEligibleShippingServiceRequestBodyWeight": GetEligibleShippingServiceRequestBodyWeight_1.Fulfillment202309GetEligibleShippingServiceRequestBodyWeight,
     "Fulfillment202309GetEligibleShippingServiceResponse": GetEligibleShippingServiceResponse_1.Fulfillment202309GetEligibleShippingServiceResponse,
     "Fulfillment202309GetEligibleShippingServiceResponseData": GetEligibleShippingServiceResponseData_1.Fulfillment202309GetEligibleShippingServiceResponseData,
@@ -5072,6 +5404,7 @@ let typeMap = {
     "Fulfillment202309GetTrackingResponseData": GetTrackingResponseData_1.Fulfillment202309GetTrackingResponseData,
     "Fulfillment202309GetTrackingResponseDataTracking": GetTrackingResponseDataTracking_1.Fulfillment202309GetTrackingResponseDataTracking,
     "Fulfillment202309MarkPackageAsShippedRequestBody": MarkPackageAsShippedRequestBody_1.Fulfillment202309MarkPackageAsShippedRequestBody,
+    "Fulfillment202309MarkPackageAsShippedRequestBodyOrderLineList": MarkPackageAsShippedRequestBodyOrderLineList_1.Fulfillment202309MarkPackageAsShippedRequestBodyOrderLineList,
     "Fulfillment202309MarkPackageAsShippedResponse": MarkPackageAsShippedResponse_1.Fulfillment202309MarkPackageAsShippedResponse,
     "Fulfillment202309MarkPackageAsShippedResponseData": MarkPackageAsShippedResponseData_1.Fulfillment202309MarkPackageAsShippedResponseData,
     "Fulfillment202309MarkPackageAsShippedResponseDataWarning": MarkPackageAsShippedResponseDataWarning_1.Fulfillment202309MarkPackageAsShippedResponseDataWarning,
@@ -5096,6 +5429,8 @@ let typeMap = {
     "Fulfillment202309ShipPackageResponse": ShipPackageResponse_1.Fulfillment202309ShipPackageResponse,
     "Fulfillment202309SplitOrdersRequestBody": SplitOrdersRequestBody_1.Fulfillment202309SplitOrdersRequestBody,
     "Fulfillment202309SplitOrdersRequestBodySplittableGroups": SplitOrdersRequestBodySplittableGroups_1.Fulfillment202309SplitOrdersRequestBodySplittableGroups,
+    "Fulfillment202309SplitOrdersRequestBodySplittableGroupsV2": SplitOrdersRequestBodySplittableGroupsV2_1.Fulfillment202309SplitOrdersRequestBodySplittableGroupsV2,
+    "Fulfillment202309SplitOrdersRequestBodySplittableGroupsV2OrderLineList": SplitOrdersRequestBodySplittableGroupsV2OrderLineList_1.Fulfillment202309SplitOrdersRequestBodySplittableGroupsV2OrderLineList,
     "Fulfillment202309SplitOrdersResponse": SplitOrdersResponse_1.Fulfillment202309SplitOrdersResponse,
     "Fulfillment202309SplitOrdersResponseData": SplitOrdersResponseData_1.Fulfillment202309SplitOrdersResponseData,
     "Fulfillment202309SplitOrdersResponseDataPackages": SplitOrdersResponseDataPackages_1.Fulfillment202309SplitOrdersResponseDataPackages,
@@ -5118,6 +5453,12 @@ let typeMap = {
     "Fulfillment202407CreateFirstMileBundleResponseData": CreateFirstMileBundleResponseData_1.Fulfillment202407CreateFirstMileBundleResponseData,
     "Fulfillment202407CreateFirstMileBundleResponseDataErrors": CreateFirstMileBundleResponseDataErrors_1.Fulfillment202407CreateFirstMileBundleResponseDataErrors,
     "Fulfillment202407CreateFirstMileBundleResponseDataErrorsDetail": CreateFirstMileBundleResponseDataErrorsDetail_1.Fulfillment202407CreateFirstMileBundleResponseDataErrorsDetail,
+    "Fulfillment202408CreateLastMileBundleRequestBody": CreateLastMileBundleRequestBody_1.Fulfillment202408CreateLastMileBundleRequestBody,
+    "Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundle": CreateLastMileBundleRequestBodyLastMileBundle_1.Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundle,
+    "Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundleDimensions": CreateLastMileBundleRequestBodyLastMileBundleDimensions_1.Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundleDimensions,
+    "Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundleWeight": CreateLastMileBundleRequestBodyLastMileBundleWeight_1.Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundleWeight,
+    "Fulfillment202408CreateLastMileBundleResponse": CreateLastMileBundleResponse_1.Fulfillment202408CreateLastMileBundleResponse,
+    "Fulfillment202408CreateLastMileBundleResponseData": CreateLastMileBundleResponseData_1.Fulfillment202408CreateLastMileBundleResponseData,
     "Fulfillment202502UploadInvoiceRequestBody": UploadInvoiceRequestBody_1.Fulfillment202502UploadInvoiceRequestBody,
     "Fulfillment202502UploadInvoiceRequestBodyInvoices": UploadInvoiceRequestBodyInvoices_1.Fulfillment202502UploadInvoiceRequestBodyInvoices,
     "Fulfillment202502UploadInvoiceResponse": UploadInvoiceResponse_1.Fulfillment202502UploadInvoiceResponse,
@@ -5182,6 +5523,8 @@ let typeMap = {
     "Order202309GetOrderDetailResponseDataOrdersLineItems": GetOrderDetailResponseDataOrdersLineItems_1.Order202309GetOrderDetailResponseDataOrdersLineItems,
     "Order202309GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus": GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus_1.Order202309GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus,
     "Order202309GetOrderDetailResponseDataOrdersLineItemsItemTax": GetOrderDetailResponseDataOrdersLineItemsItemTax_1.Order202309GetOrderDetailResponseDataOrdersLineItemsItemTax,
+    "Order202309GetOrderDetailResponseDataOrdersLineItemsSubItemInfo": GetOrderDetailResponseDataOrdersLineItemsSubItemInfo_1.Order202309GetOrderDetailResponseDataOrdersLineItemsSubItemInfo,
+    "Order202309GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax": GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax_1.Order202309GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax,
     "Order202309GetOrderDetailResponseDataOrdersPackages": GetOrderDetailResponseDataOrdersPackages_1.Order202309GetOrderDetailResponseDataOrdersPackages,
     "Order202309GetOrderDetailResponseDataOrdersPayment": GetOrderDetailResponseDataOrdersPayment_1.Order202309GetOrderDetailResponseDataOrdersPayment,
     "Order202309GetOrderDetailResponseDataOrdersRecipientAddress": GetOrderDetailResponseDataOrdersRecipientAddress_1.Order202309GetOrderDetailResponseDataOrdersRecipientAddress,
@@ -5195,6 +5538,8 @@ let typeMap = {
     "Order202309GetOrderListResponseDataOrdersLineItems": GetOrderListResponseDataOrdersLineItems_1.Order202309GetOrderListResponseDataOrdersLineItems,
     "Order202309GetOrderListResponseDataOrdersLineItemsCombinedListingSkus": GetOrderListResponseDataOrdersLineItemsCombinedListingSkus_1.Order202309GetOrderListResponseDataOrdersLineItemsCombinedListingSkus,
     "Order202309GetOrderListResponseDataOrdersLineItemsItemTax": GetOrderListResponseDataOrdersLineItemsItemTax_1.Order202309GetOrderListResponseDataOrdersLineItemsItemTax,
+    "Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo": GetOrderListResponseDataOrdersLineItemsSubItemInfo_1.Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo,
+    "Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfoItemTax": GetOrderListResponseDataOrdersLineItemsSubItemInfoItemTax_1.Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfoItemTax,
     "Order202309GetOrderListResponseDataOrdersPackages": GetOrderListResponseDataOrdersPackages_1.Order202309GetOrderListResponseDataOrdersPackages,
     "Order202309GetOrderListResponseDataOrdersPayment": GetOrderListResponseDataOrdersPayment_1.Order202309GetOrderListResponseDataOrdersPayment,
     "Order202309GetOrderListResponseDataOrdersRecipientAddress": GetOrderListResponseDataOrdersRecipientAddress_1.Order202309GetOrderListResponseDataOrdersRecipientAddress,
@@ -5210,6 +5555,8 @@ let typeMap = {
     "Order202507GetOrderDetailResponseDataOrdersLineItems": GetOrderDetailResponseDataOrdersLineItems_2.Order202507GetOrderDetailResponseDataOrdersLineItems,
     "Order202507GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus": GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus_2.Order202507GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus,
     "Order202507GetOrderDetailResponseDataOrdersLineItemsItemTax": GetOrderDetailResponseDataOrdersLineItemsItemTax_2.Order202507GetOrderDetailResponseDataOrdersLineItemsItemTax,
+    "Order202507GetOrderDetailResponseDataOrdersLineItemsSubItemInfo": GetOrderDetailResponseDataOrdersLineItemsSubItemInfo_2.Order202507GetOrderDetailResponseDataOrdersLineItemsSubItemInfo,
+    "Order202507GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax": GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax_2.Order202507GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax,
     "Order202507GetOrderDetailResponseDataOrdersPackages": GetOrderDetailResponseDataOrdersPackages_2.Order202507GetOrderDetailResponseDataOrdersPackages,
     "Order202507GetOrderDetailResponseDataOrdersPayment": GetOrderDetailResponseDataOrdersPayment_2.Order202507GetOrderDetailResponseDataOrdersPayment,
     "Order202507GetOrderDetailResponseDataOrdersRecipientAddress": GetOrderDetailResponseDataOrdersRecipientAddress_2.Order202507GetOrderDetailResponseDataOrdersRecipientAddress,
@@ -5239,6 +5586,7 @@ let typeMap = {
     "Product202309CheckProductListingRequestBodyPackageWeight": CheckProductListingRequestBodyPackageWeight_1.Product202309CheckProductListingRequestBodyPackageWeight,
     "Product202309CheckProductListingRequestBodyProductAttributes": CheckProductListingRequestBodyProductAttributes_1.Product202309CheckProductListingRequestBodyProductAttributes,
     "Product202309CheckProductListingRequestBodyProductAttributesValues": CheckProductListingRequestBodyProductAttributesValues_1.Product202309CheckProductListingRequestBodyProductAttributesValues,
+    "Product202309CheckProductListingRequestBodyScheduledSale": CheckProductListingRequestBodyScheduledSale_1.Product202309CheckProductListingRequestBodyScheduledSale,
     "Product202309CheckProductListingRequestBodySizeChart": CheckProductListingRequestBodySizeChart_1.Product202309CheckProductListingRequestBodySizeChart,
     "Product202309CheckProductListingRequestBodySizeChartImage": CheckProductListingRequestBodySizeChartImage_1.Product202309CheckProductListingRequestBodySizeChartImage,
     "Product202309CheckProductListingRequestBodySizeChartTemplate": CheckProductListingRequestBodySizeChartTemplate_1.Product202309CheckProductListingRequestBodySizeChartTemplate,
@@ -5305,6 +5653,7 @@ let typeMap = {
     "Product202309CreateProductRequestBodyPackageWeight": CreateProductRequestBodyPackageWeight_1.Product202309CreateProductRequestBodyPackageWeight,
     "Product202309CreateProductRequestBodyProductAttributes": CreateProductRequestBodyProductAttributes_1.Product202309CreateProductRequestBodyProductAttributes,
     "Product202309CreateProductRequestBodyProductAttributesValues": CreateProductRequestBodyProductAttributesValues_1.Product202309CreateProductRequestBodyProductAttributesValues,
+    "Product202309CreateProductRequestBodyScheduledSale": CreateProductRequestBodyScheduledSale_1.Product202309CreateProductRequestBodyScheduledSale,
     "Product202309CreateProductRequestBodySizeChart": CreateProductRequestBodySizeChart_1.Product202309CreateProductRequestBodySizeChart,
     "Product202309CreateProductRequestBodySizeChartImage": CreateProductRequestBodySizeChartImage_1.Product202309CreateProductRequestBodySizeChartImage,
     "Product202309CreateProductRequestBodySizeChartTemplate": CreateProductRequestBodySizeChartTemplate_1.Product202309CreateProductRequestBodySizeChartTemplate,
@@ -5383,6 +5732,7 @@ let typeMap = {
     "Product202309EditProductRequestBodyReplicatedProductsSkus": EditProductRequestBodyReplicatedProductsSkus_1.Product202309EditProductRequestBodyReplicatedProductsSkus,
     "Product202309EditProductRequestBodyReplicatedProductsSkusInventory": EditProductRequestBodyReplicatedProductsSkusInventory_1.Product202309EditProductRequestBodyReplicatedProductsSkusInventory,
     "Product202309EditProductRequestBodyReplicatedProductsSkusPrice": EditProductRequestBodyReplicatedProductsSkusPrice_1.Product202309EditProductRequestBodyReplicatedProductsSkusPrice,
+    "Product202309EditProductRequestBodyScheduledSale": EditProductRequestBodyScheduledSale_1.Product202309EditProductRequestBodyScheduledSale,
     "Product202309EditProductRequestBodySizeChart": EditProductRequestBodySizeChart_1.Product202309EditProductRequestBodySizeChart,
     "Product202309EditProductRequestBodySizeChartImage": EditProductRequestBodySizeChartImage_1.Product202309EditProductRequestBodySizeChartImage,
     "Product202309EditProductRequestBodySizeChartTemplate": EditProductRequestBodySizeChartTemplate_1.Product202309EditProductRequestBodySizeChartTemplate,
@@ -5496,6 +5846,7 @@ let typeMap = {
     "Product202309GetProductResponseDataProductFamilies": GetProductResponseDataProductFamilies_1.Product202309GetProductResponseDataProductFamilies,
     "Product202309GetProductResponseDataProductFamiliesProducts": GetProductResponseDataProductFamiliesProducts_1.Product202309GetProductResponseDataProductFamiliesProducts,
     "Product202309GetProductResponseDataRecommendedCategories": GetProductResponseDataRecommendedCategories_1.Product202309GetProductResponseDataRecommendedCategories,
+    "Product202309GetProductResponseDataScheduledSale": GetProductResponseDataScheduledSale_1.Product202309GetProductResponseDataScheduledSale,
     "Product202309GetProductResponseDataSizeChart": GetProductResponseDataSizeChart_1.Product202309GetProductResponseDataSizeChart,
     "Product202309GetProductResponseDataSizeChartImage": GetProductResponseDataSizeChartImage_1.Product202309GetProductResponseDataSizeChartImage,
     "Product202309GetProductResponseDataSizeChartTemplate": GetProductResponseDataSizeChartTemplate_1.Product202309GetProductResponseDataSizeChartTemplate,
@@ -5550,6 +5901,7 @@ let typeMap = {
     "Product202309PartialEditProductRequestBodyReplicatedProductsSkus": PartialEditProductRequestBodyReplicatedProductsSkus_1.Product202309PartialEditProductRequestBodyReplicatedProductsSkus,
     "Product202309PartialEditProductRequestBodyReplicatedProductsSkusInventory": PartialEditProductRequestBodyReplicatedProductsSkusInventory_1.Product202309PartialEditProductRequestBodyReplicatedProductsSkusInventory,
     "Product202309PartialEditProductRequestBodyReplicatedProductsSkusPrice": PartialEditProductRequestBodyReplicatedProductsSkusPrice_1.Product202309PartialEditProductRequestBodyReplicatedProductsSkusPrice,
+    "Product202309PartialEditProductRequestBodyScheduledSale": PartialEditProductRequestBodyScheduledSale_1.Product202309PartialEditProductRequestBodyScheduledSale,
     "Product202309PartialEditProductRequestBodySizeChart": PartialEditProductRequestBodySizeChart_1.Product202309PartialEditProductRequestBodySizeChart,
     "Product202309PartialEditProductRequestBodySizeChartImage": PartialEditProductRequestBodySizeChartImage_1.Product202309PartialEditProductRequestBodySizeChartImage,
     "Product202309PartialEditProductRequestBodySizeChartTemplate": PartialEditProductRequestBodySizeChartTemplate_1.Product202309PartialEditProductRequestBodySizeChartTemplate,
@@ -5614,6 +5966,7 @@ let typeMap = {
     "Product202309SearchProductsResponseData": SearchProductsResponseData_1.Product202309SearchProductsResponseData,
     "Product202309SearchProductsResponseDataProducts": SearchProductsResponseDataProducts_1.Product202309SearchProductsResponseDataProducts,
     "Product202309SearchProductsResponseDataProductsRecommendedCategories": SearchProductsResponseDataProductsRecommendedCategories_1.Product202309SearchProductsResponseDataProductsRecommendedCategories,
+    "Product202309SearchProductsResponseDataProductsScheduledSale": SearchProductsResponseDataProductsScheduledSale_1.Product202309SearchProductsResponseDataProductsScheduledSale,
     "Product202309SearchProductsResponseDataProductsSkus": SearchProductsResponseDataProductsSkus_1.Product202309SearchProductsResponseDataProductsSkus,
     "Product202309SearchProductsResponseDataProductsSkusFees": SearchProductsResponseDataProductsSkusFees_1.Product202309SearchProductsResponseDataProductsSkusFees,
     "Product202309SearchProductsResponseDataProductsSkusInventory": SearchProductsResponseDataProductsSkusInventory_1.Product202309SearchProductsResponseDataProductsSkusInventory,
@@ -5655,6 +6008,7 @@ let typeMap = {
     "Product202312SearchProductsResponseDataProductsAudit": SearchProductsResponseDataProductsAudit_1.Product202312SearchProductsResponseDataProductsAudit,
     "Product202312SearchProductsResponseDataProductsIntegratedPlatformStatuses": SearchProductsResponseDataProductsIntegratedPlatformStatuses_1.Product202312SearchProductsResponseDataProductsIntegratedPlatformStatuses,
     "Product202312SearchProductsResponseDataProductsRecommendedCategories": SearchProductsResponseDataProductsRecommendedCategories_2.Product202312SearchProductsResponseDataProductsRecommendedCategories,
+    "Product202312SearchProductsResponseDataProductsScheduledSale": SearchProductsResponseDataProductsScheduledSale_2.Product202312SearchProductsResponseDataProductsScheduledSale,
     "Product202312SearchProductsResponseDataProductsSkus": SearchProductsResponseDataProductsSkus_2.Product202312SearchProductsResponseDataProductsSkus,
     "Product202312SearchProductsResponseDataProductsSkusExternalListPrices": SearchProductsResponseDataProductsSkusExternalListPrices_1.Product202312SearchProductsResponseDataProductsSkusExternalListPrices,
     "Product202312SearchProductsResponseDataProductsSkusFees": SearchProductsResponseDataProductsSkusFees_2.Product202312SearchProductsResponseDataProductsSkusFees,
@@ -5778,6 +6132,7 @@ let typeMap = {
     "Product202502SearchProductsResponseDataProductsProductFamilies": SearchProductsResponseDataProductsProductFamilies_1.Product202502SearchProductsResponseDataProductsProductFamilies,
     "Product202502SearchProductsResponseDataProductsProductFamiliesProducts": SearchProductsResponseDataProductsProductFamiliesProducts_1.Product202502SearchProductsResponseDataProductsProductFamiliesProducts,
     "Product202502SearchProductsResponseDataProductsRecommendedCategories": SearchProductsResponseDataProductsRecommendedCategories_3.Product202502SearchProductsResponseDataProductsRecommendedCategories,
+    "Product202502SearchProductsResponseDataProductsScheduledSale": SearchProductsResponseDataProductsScheduledSale_3.Product202502SearchProductsResponseDataProductsScheduledSale,
     "Product202502SearchProductsResponseDataProductsSkus": SearchProductsResponseDataProductsSkus_3.Product202502SearchProductsResponseDataProductsSkus,
     "Product202502SearchProductsResponseDataProductsSkusExternalListPrices": SearchProductsResponseDataProductsSkusExternalListPrices_2.Product202502SearchProductsResponseDataProductsSkusExternalListPrices,
     "Product202502SearchProductsResponseDataProductsSkusFees": SearchProductsResponseDataProductsSkusFees_3.Product202502SearchProductsResponseDataProductsSkusFees,
@@ -5826,6 +6181,7 @@ let typeMap = {
     "Product202509EditProductRequestBodyReplicatedProductsSkus": EditProductRequestBodyReplicatedProductsSkus_2.Product202509EditProductRequestBodyReplicatedProductsSkus,
     "Product202509EditProductRequestBodyReplicatedProductsSkusInventory": EditProductRequestBodyReplicatedProductsSkusInventory_2.Product202509EditProductRequestBodyReplicatedProductsSkusInventory,
     "Product202509EditProductRequestBodyReplicatedProductsSkusPrice": EditProductRequestBodyReplicatedProductsSkusPrice_2.Product202509EditProductRequestBodyReplicatedProductsSkusPrice,
+    "Product202509EditProductRequestBodyScheduledSale": EditProductRequestBodyScheduledSale_2.Product202509EditProductRequestBodyScheduledSale,
     "Product202509EditProductRequestBodySizeChart": EditProductRequestBodySizeChart_2.Product202509EditProductRequestBodySizeChart,
     "Product202509EditProductRequestBodySizeChartImage": EditProductRequestBodySizeChartImage_2.Product202509EditProductRequestBodySizeChartImage,
     "Product202509EditProductRequestBodySizeChartTemplate": EditProductRequestBodySizeChartTemplate_2.Product202509EditProductRequestBodySizeChartTemplate,
@@ -5892,6 +6248,7 @@ let typeMap = {
     "Product202509PartialEditProductRequestBodyReplicatedProductsSkus": PartialEditProductRequestBodyReplicatedProductsSkus_2.Product202509PartialEditProductRequestBodyReplicatedProductsSkus,
     "Product202509PartialEditProductRequestBodyReplicatedProductsSkusInventory": PartialEditProductRequestBodyReplicatedProductsSkusInventory_2.Product202509PartialEditProductRequestBodyReplicatedProductsSkusInventory,
     "Product202509PartialEditProductRequestBodyReplicatedProductsSkusPrice": PartialEditProductRequestBodyReplicatedProductsSkusPrice_2.Product202509PartialEditProductRequestBodyReplicatedProductsSkusPrice,
+    "Product202509PartialEditProductRequestBodyScheduledSale": PartialEditProductRequestBodyScheduledSale_2.Product202509PartialEditProductRequestBodyScheduledSale,
     "Product202509PartialEditProductRequestBodySizeChart": PartialEditProductRequestBodySizeChart_2.Product202509PartialEditProductRequestBodySizeChart,
     "Product202509PartialEditProductRequestBodySizeChartImage": PartialEditProductRequestBodySizeChartImage_2.Product202509PartialEditProductRequestBodySizeChartImage,
     "Product202509PartialEditProductRequestBodySizeChartTemplate": PartialEditProductRequestBodySizeChartTemplate_2.Product202509PartialEditProductRequestBodySizeChartTemplate,
@@ -5922,10 +6279,21 @@ let typeMap = {
     "Product202601ProductAuditingResearchResponseDataProducts": ProductAuditingResearchResponseDataProducts_1.Product202601ProductAuditingResearchResponseDataProducts,
     "Product202601ProductAuditingResearchResponseDataProductsCategories": ProductAuditingResearchResponseDataProductsCategories_1.Product202601ProductAuditingResearchResponseDataProductsCategories,
     "Product202601ProductAuditingResearchResponseDataProductsVariants": ProductAuditingResearchResponseDataProductsVariants_1.Product202601ProductAuditingResearchResponseDataProductsVariants,
+    "Product202602GetRecommendedProductPackageRequestBody": GetRecommendedProductPackageRequestBody_1.Product202602GetRecommendedProductPackageRequestBody,
+    "Product202602GetRecommendedProductPackageResponse": GetRecommendedProductPackageResponse_1.Product202602GetRecommendedProductPackageResponse,
+    "Product202602GetRecommendedProductPackageResponseData": GetRecommendedProductPackageResponseData_1.Product202602GetRecommendedProductPackageResponseData,
+    "Product202602GetRecommendedProductPackageResponseDataProducts": GetRecommendedProductPackageResponseDataProducts_1.Product202602GetRecommendedProductPackageResponseDataProducts,
+    "Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendation": GetRecommendedProductPackageResponseDataProductsDimensionRecommendation_1.Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendation,
+    "Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationHeight": GetRecommendedProductPackageResponseDataProductsDimensionRecommendationHeight_1.Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationHeight,
+    "Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationLength": GetRecommendedProductPackageResponseDataProductsDimensionRecommendationLength_1.Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationLength,
+    "Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth": GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth_1.Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth,
+    "Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendation": GetRecommendedProductPackageResponseDataProductsWeightRecommendation_1.Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendation,
+    "Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight": GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight_1.Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight,
     "Promotion202309CreateActivityRequestBody": CreateActivityRequestBody_1.Promotion202309CreateActivityRequestBody,
     "Promotion202309CreateActivityRequestBodyDiscount": CreateActivityRequestBodyDiscount_1.Promotion202309CreateActivityRequestBodyDiscount,
     "Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount": CreateActivityRequestBodyDiscountBmsmDiscount_1.Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount,
     "Promotion202309CreateActivityRequestBodyDiscountBmsmDiscountDetails": CreateActivityRequestBodyDiscountBmsmDiscountDetails_1.Promotion202309CreateActivityRequestBodyDiscountBmsmDiscountDetails,
+    "Promotion202309CreateActivityRequestBodyDiscountBxgyDiscount": CreateActivityRequestBodyDiscountBxgyDiscount_1.Promotion202309CreateActivityRequestBodyDiscountBxgyDiscount,
     "Promotion202309CreateActivityRequestBodyDiscountGiftDiscount": CreateActivityRequestBodyDiscountGiftDiscount_1.Promotion202309CreateActivityRequestBodyDiscountGiftDiscount,
     "Promotion202309CreateActivityRequestBodyDiscountGiftDiscountGiftInfos": CreateActivityRequestBodyDiscountGiftDiscountGiftInfos_1.Promotion202309CreateActivityRequestBodyDiscountGiftDiscountGiftInfos,
     "Promotion202309CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails": CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails,
@@ -5939,9 +6307,11 @@ let typeMap = {
     "Promotion202309DeactivateActivityResponseData": DeactivateActivityResponseData_1.Promotion202309DeactivateActivityResponseData,
     "Promotion202309GetActivityResponse": GetActivityResponse_1.Promotion202309GetActivityResponse,
     "Promotion202309GetActivityResponseData": GetActivityResponseData_1.Promotion202309GetActivityResponseData,
+    "Promotion202309GetActivityResponseDataBenefitProducts": GetActivityResponseDataBenefitProducts_1.Promotion202309GetActivityResponseDataBenefitProducts,
     "Promotion202309GetActivityResponseDataDiscount": GetActivityResponseDataDiscount_1.Promotion202309GetActivityResponseDataDiscount,
     "Promotion202309GetActivityResponseDataDiscountBmsmDiscount": GetActivityResponseDataDiscountBmsmDiscount_1.Promotion202309GetActivityResponseDataDiscountBmsmDiscount,
     "Promotion202309GetActivityResponseDataDiscountBmsmDiscountDetails": GetActivityResponseDataDiscountBmsmDiscountDetails_1.Promotion202309GetActivityResponseDataDiscountBmsmDiscountDetails,
+    "Promotion202309GetActivityResponseDataDiscountBxgyDiscount": GetActivityResponseDataDiscountBxgyDiscount_1.Promotion202309GetActivityResponseDataDiscountBxgyDiscount,
     "Promotion202309GetActivityResponseDataDiscountGiftDiscount": GetActivityResponseDataDiscountGiftDiscount_1.Promotion202309GetActivityResponseDataDiscountGiftDiscount,
     "Promotion202309GetActivityResponseDataDiscountGiftDiscountGiftInfos": GetActivityResponseDataDiscountGiftDiscountGiftInfos_1.Promotion202309GetActivityResponseDataDiscountGiftDiscountGiftInfos,
     "Promotion202309GetActivityResponseDataDiscountGiftDiscountGiftInfosGiftDetails": GetActivityResponseDataDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309GetActivityResponseDataDiscountGiftDiscountGiftInfosGiftDetails,
@@ -5963,6 +6333,7 @@ let typeMap = {
     "Promotion202309SearchActivitiesResponseDataActivitiesDiscount": SearchActivitiesResponseDataActivitiesDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscount,
     "Promotion202309SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount": SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount,
     "Promotion202309SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails": SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails,
+    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount": SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount,
     "Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscount": SearchActivitiesResponseDataActivitiesDiscountGiftDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscount,
     "Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos": SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos,
     "Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails": SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails,
@@ -5978,6 +6349,7 @@ let typeMap = {
     "Promotion202309UpdateActivityRequestBodyDiscount": UpdateActivityRequestBodyDiscount_1.Promotion202309UpdateActivityRequestBodyDiscount,
     "Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscount": UpdateActivityRequestBodyDiscountBmsmDiscount_1.Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscount,
     "Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscountDetails": UpdateActivityRequestBodyDiscountBmsmDiscountDetails_1.Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscountDetails,
+    "Promotion202309UpdateActivityRequestBodyDiscountBxgyDiscount": UpdateActivityRequestBodyDiscountBxgyDiscount_1.Promotion202309UpdateActivityRequestBodyDiscountBxgyDiscount,
     "Promotion202309UpdateActivityRequestBodyDiscountGiftDiscount": UpdateActivityRequestBodyDiscountGiftDiscount_1.Promotion202309UpdateActivityRequestBodyDiscountGiftDiscount,
     "Promotion202309UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos": UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos_1.Promotion202309UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos,
     "Promotion202309UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails": UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails,
@@ -6077,11 +6449,65 @@ let typeMap = {
     "ReturnRefund202601GetDecisionEligibilityResponseData": GetDecisionEligibilityResponseData_1.ReturnRefund202601GetDecisionEligibilityResponseData,
     "ReturnRefund202601GetDecisionEligibilityResponseDataDecisions": GetDecisionEligibilityResponseDataDecisions_1.ReturnRefund202601GetDecisionEligibilityResponseDataDecisions,
     "ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons": GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons_1.ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons,
+    "ReturnRefund202602CalculateRefundRequestBody": CalculateRefundRequestBody_2.ReturnRefund202602CalculateRefundRequestBody,
+    "ReturnRefund202602CalculateRefundRequestBodyOrderLineList": CalculateRefundRequestBodyOrderLineList_1.ReturnRefund202602CalculateRefundRequestBodyOrderLineList,
+    "ReturnRefund202602CalculateRefundRequestBodySkus": CalculateRefundRequestBodySkus_2.ReturnRefund202602CalculateRefundRequestBodySkus,
+    "ReturnRefund202602CalculateRefundResponse": CalculateRefundResponse_2.ReturnRefund202602CalculateRefundResponse,
+    "ReturnRefund202602CalculateRefundResponseData": CalculateRefundResponseData_2.ReturnRefund202602CalculateRefundResponseData,
+    "ReturnRefund202602CalculateRefundResponseDataOrderRefundAmount": CalculateRefundResponseDataOrderRefundAmount_2.ReturnRefund202602CalculateRefundResponseDataOrderRefundAmount,
+    "ReturnRefund202602CancelOrderRequestBody": CancelOrderRequestBody_2.ReturnRefund202602CancelOrderRequestBody,
+    "ReturnRefund202602CancelOrderRequestBodyOrderLineList": CancelOrderRequestBodyOrderLineList_1.ReturnRefund202602CancelOrderRequestBodyOrderLineList,
+    "ReturnRefund202602CancelOrderRequestBodySkus": CancelOrderRequestBodySkus_2.ReturnRefund202602CancelOrderRequestBodySkus,
+    "ReturnRefund202602CancelOrderResponse": CancelOrderResponse_2.ReturnRefund202602CancelOrderResponse,
+    "ReturnRefund202602CancelOrderResponseData": CancelOrderResponseData_2.ReturnRefund202602CancelOrderResponseData,
+    "ReturnRefund202602CreateReturnRequestBody": CreateReturnRequestBody_2.ReturnRefund202602CreateReturnRequestBody,
+    "ReturnRefund202602CreateReturnRequestBodyOrderLineList": CreateReturnRequestBodyOrderLineList_1.ReturnRefund202602CreateReturnRequestBodyOrderLineList,
+    "ReturnRefund202602CreateReturnRequestBodySkus": CreateReturnRequestBodySkus_2.ReturnRefund202602CreateReturnRequestBodySkus,
+    "ReturnRefund202602CreateReturnResponse": CreateReturnResponse_2.ReturnRefund202602CreateReturnResponse,
+    "ReturnRefund202602CreateReturnResponseData": CreateReturnResponseData_2.ReturnRefund202602CreateReturnResponseData,
+    "ReturnRefund202602GetAftersaleEligibilityResponse": GetAftersaleEligibilityResponse_3.ReturnRefund202602GetAftersaleEligibilityResponse,
+    "ReturnRefund202602GetAftersaleEligibilityResponseData": GetAftersaleEligibilityResponseData_3.ReturnRefund202602GetAftersaleEligibilityResponseData,
+    "ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibility": GetAftersaleEligibilityResponseDataSkuEligibility_3.ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibility,
+    "ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility": GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility_3.ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility,
+    "ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibilityOrderLineList": GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibilityOrderLineList_1.ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibilityOrderLineList,
+    "ReturnRefund202602SearchCancellationsRequestBody": SearchCancellationsRequestBody_2.ReturnRefund202602SearchCancellationsRequestBody,
+    "ReturnRefund202602SearchCancellationsResponse": SearchCancellationsResponse_2.ReturnRefund202602SearchCancellationsResponse,
+    "ReturnRefund202602SearchCancellationsResponseData": SearchCancellationsResponseData_2.ReturnRefund202602SearchCancellationsResponseData,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellations": SearchCancellationsResponseDataCancellations_2.ReturnRefund202602SearchCancellationsResponseDataCancellations,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItems": SearchCancellationsResponseDataCancellationsCancelLineItems_2.ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItems,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItems": SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItems_1.ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItems,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsProductImage": SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsProductImage_1.ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsProductImage,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsRefundAmount": SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsRefundAmount_1.ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsCancelSubLineItemsRefundAmount,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsProductImage": SearchCancellationsResponseDataCancellationsCancelLineItemsProductImage_2.ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsProductImage,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsRefundAmount": SearchCancellationsResponseDataCancellationsCancelLineItemsRefundAmount_2.ReturnRefund202602SearchCancellationsResponseDataCancellationsCancelLineItemsRefundAmount,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellationsRefundAmount": SearchCancellationsResponseDataCancellationsRefundAmount_2.ReturnRefund202602SearchCancellationsResponseDataCancellationsRefundAmount,
+    "ReturnRefund202602SearchCancellationsResponseDataCancellationsSellerNextActionResponse": SearchCancellationsResponseDataCancellationsSellerNextActionResponse_2.ReturnRefund202602SearchCancellationsResponseDataCancellationsSellerNextActionResponse,
+    "ReturnRefund202602SearchReturnsRequestBody": SearchReturnsRequestBody_2.ReturnRefund202602SearchReturnsRequestBody,
+    "ReturnRefund202602SearchReturnsResponse": SearchReturnsResponse_2.ReturnRefund202602SearchReturnsResponse,
+    "ReturnRefund202602SearchReturnsResponseData": SearchReturnsResponseData_2.ReturnRefund202602SearchReturnsResponseData,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrders": SearchReturnsResponseDataReturnOrders_2.ReturnRefund202602SearchReturnsResponseDataReturnOrders,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersDiscountAmount": SearchReturnsResponseDataReturnOrdersDiscountAmount_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersDiscountAmount,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersPartialRefund": SearchReturnsResponseDataReturnOrdersPartialRefund_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersPartialRefund,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersRefundAmount": SearchReturnsResponseDataReturnOrdersRefundAmount_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersRefundAmount,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItems": SearchReturnsResponseDataReturnOrdersReturnLineItems_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItems,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsProductImage": SearchReturnsResponseDataReturnOrdersReturnLineItemsProductImage_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsProductImage,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsRefundAmount": SearchReturnsResponseDataReturnOrdersReturnLineItemsRefundAmount_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsRefundAmount,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItems": SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItems_1.ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItems,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsProductImage": SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsProductImage_1.ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsProductImage,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsRefundAmount": SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsRefundAmount_1.ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsRefundAmount,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress": SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersSellerNextActionResponse": SearchReturnsResponseDataReturnOrdersSellerNextActionResponse_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersSellerNextActionResponse,
+    "ReturnRefund202602SearchReturnsResponseDataReturnOrdersShippingFeeAmount": SearchReturnsResponseDataReturnOrdersShippingFeeAmount_2.ReturnRefund202602SearchReturnsResponseDataReturnOrdersShippingFeeAmount,
     "Seller202309GetActiveShopsResponse": GetActiveShopsResponse_1.Seller202309GetActiveShopsResponse,
     "Seller202309GetActiveShopsResponseData": GetActiveShopsResponseData_1.Seller202309GetActiveShopsResponseData,
     "Seller202309GetActiveShopsResponseDataShops": GetActiveShopsResponseDataShops_1.Seller202309GetActiveShopsResponseDataShops,
     "Seller202309GetSellerPermissionsResponse": GetSellerPermissionsResponse_1.Seller202309GetSellerPermissionsResponse,
     "Seller202309GetSellerPermissionsResponseData": GetSellerPermissionsResponseData_1.Seller202309GetSellerPermissionsResponseData,
+    "Seller202601GetShopGroupResponse": GetShopGroupResponse_1.Seller202601GetShopGroupResponse,
+    "Seller202601GetShopGroupResponseData": GetShopGroupResponseData_1.Seller202601GetShopGroupResponseData,
+    "Seller202601GetShopGroupResponseDataShopGroupData": GetShopGroupResponseDataShopGroupData_1.Seller202601GetShopGroupResponseDataShopGroupData,
+    "Seller202601GetShopGroupResponseDataShopGroupDataShopGroup": GetShopGroupResponseDataShopGroupDataShopGroup_1.Seller202601GetShopGroupResponseDataShopGroupDataShopGroup,
+    "Seller202601GetShopGroupResponseDataShopGroupDataShops": GetShopGroupResponseDataShopGroupDataShops_1.Seller202601GetShopGroupResponseDataShopGroupDataShops,
     "SupplyChain202309ConfirmPackageShipmentRequestBody": ConfirmPackageShipmentRequestBody_1.SupplyChain202309ConfirmPackageShipmentRequestBody,
     "SupplyChain202309ConfirmPackageShipmentRequestBodyPackages": ConfirmPackageShipmentRequestBodyPackages_1.SupplyChain202309ConfirmPackageShipmentRequestBodyPackages,
     "SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesDimension": ConfirmPackageShipmentRequestBodyPackagesDimension_1.SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesDimension,

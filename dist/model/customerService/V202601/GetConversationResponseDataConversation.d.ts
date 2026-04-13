@@ -16,6 +16,10 @@ export declare class CustomerService202601GetConversationResponseDataConversatio
     */
     'createTime'?: number;
     /**
+    * Current session id.
+    */
+    'curSessionId'?: string;
+    /**
     * Conversation ID
     */
     'id'?: string;

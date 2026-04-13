@@ -951,7 +951,7 @@ export class AffiliateSellerV202412Api {
     /**
      * This API is used by Sellers to get target collaboration information.
      * @summary QueryTargetCollaborationDetail
-     * @param targetCollaborationId Target collaboration id.  
+     * @param targetCollaborationId Target collaboration id. 
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 

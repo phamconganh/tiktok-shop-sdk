@@ -42,9 +42,11 @@ export declare class LogisticsV202309Api {
      * @param deliveryOptionId The specific delivery option identifier for getting the shipping provider list.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
+     * @param warehouseRegion Warehouse country, indicating the shipping country.
+     * @param buyerRegion Buyer\&#39;s country, indicating the destination country for delivery.
      * @param shopCipher
      */
-    DeliveryOptionsDeliveryOptionIdShippingProvidersGet(deliveryOptionId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options?: {
+    DeliveryOptionsDeliveryOptionIdShippingProvidersGet(deliveryOptionId: string, xTtsAccessToken: string, contentType: string, warehouseRegion?: string, buyerRegion?: string, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };

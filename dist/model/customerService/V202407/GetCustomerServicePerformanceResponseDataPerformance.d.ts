@@ -11,6 +11,18 @@
  */
 export declare class CustomerService202407GetCustomerServicePerformanceResponseDataPerformance {
     /**
+    * The percentage of successfully converted customers based on the total number of potential customers.
+    */
+    'conversionRate'?: string;
+    /**
+    * The revenue generated from orders placed by customers within 7 days of your response to their chat.
+    */
+    'csGuidedGmv'?: string;
+    /**
+    * Currency Type. Three-letter code, see [Currency Codes](https://www.iso.org/iso-4217-currency-codes.html).
+    */
+    'currency'?: string;
+    /**
     * The percentage of chat support sessions of which the first response happens within 24 hours. The sessions which started in the specified time slot are included in calculation. - Automated responses such as FAQ cards are regarded as responses within 24 hours. - Sessions initiated during vacation mode are excluded from this calculation.
     */
     'responsePercentage'?: string;

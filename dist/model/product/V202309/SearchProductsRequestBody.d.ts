@@ -23,7 +23,7 @@ export declare class Product202309SearchProductsRequestBody {
     */
     'sellerSkus'?: Array<string>;
     /**
-    * Filter products by their status. Default: ALL Possible values:  - ALL - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED
+    * Filter products by their status. Default: ALL Possible values:  - ALL - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED - SCHEDULED
     */
     'status'?: string;
     /**

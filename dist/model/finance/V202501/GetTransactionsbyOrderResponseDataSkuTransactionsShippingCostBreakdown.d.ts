@@ -64,6 +64,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'sellerSelfShippingServiceFeeAmount'?: string;
     /**
+    * Shipping App Service Fee for using shipping fee to generate shipping labels
+    */
+    'shippingAppServiceFeeAmount'?: string;
+    /**
     * The shipping fee subsidies and incentives provided by the platform. This includes all subsidies regardless of fulfillment channels or policies. For details, check `shipping_cost_breakdown.supplementary_component`.
     */
     'shippingFeeDiscountAmount'?: string;

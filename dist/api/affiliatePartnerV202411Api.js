@@ -70,10 +70,10 @@ class AffiliatePartnerV202411Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * TAP can use this API to retrieve a list of affiliate orders and track the affiliate conversions.
+     * TAP can use this API to retrieve a list of affiliate orders and track the affiliate conversions. Note: This API will be depreciated on 2026.06.30, no data will be return after that.
      * @summary SearchTapAffiliateOrders
      * @param pageSize The default is 20, it must be positive integer, the range is 1-100
-     * @param categoryAssetCipher The partner identifier used in API requests.  Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken The next page token

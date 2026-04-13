@@ -16,11 +16,11 @@ import { Product202601ProductAuditingResearchResponseDataProductsVariants } from
 
 export class Product202601ProductAuditingResearchResponseDataProducts {
     /**
-    * brand id
+    * The ID of the brand of this product.
     */
     'brandId'?: string;
     /**
-    * brand name
+    * The brand name.
     */
     'brandName'?: string;
     /**
@@ -28,7 +28,7 @@ export class Product202601ProductAuditingResearchResponseDataProducts {
     */
     'categories'?: Array<Product202601ProductAuditingResearchResponseDataProductsCategories>;
     /**
-    * sale region eg. DE, IT, FR, ES, IE
+    * The regions where the product is sold. Possible values: - BR: Brazil - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IE: Ireland - IT: Italy - JP: Japan - MX: Mexico - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam
     */
     'country'?: string;
     /**
@@ -40,7 +40,7 @@ export class Product202601ProductAuditingResearchResponseDataProducts {
     */
     'id'?: string;
     /**
-    * PDP URL
+    * The product detail page URL of the product. 
     */
     'listingUrl'?: string;
     /**
@@ -48,15 +48,15 @@ export class Product202601ProductAuditingResearchResponseDataProducts {
     */
     'mainImageUrls'?: Array<string>;
     /**
-    * shop id
+    * The Shop identity ID.
     */
     'sellerId'?: string;
     /**
-    * shop name
+    * The name of the shop which product belongs to.
     */
     'sellerName'?: string;
     /**
-    * The product title.
+    * The product title.  Title length: - DE, ES, FR, IE, IT, JP, UK, US: [1, 255]  - BR, MX: [1, 300]  - Other regions: [25, 255]
     */
     'title'?: string;
     /**

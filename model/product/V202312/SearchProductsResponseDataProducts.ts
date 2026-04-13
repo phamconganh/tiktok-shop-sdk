@@ -14,6 +14,7 @@ import { RequestFile } from '../../models';
 import { Product202312SearchProductsResponseDataProductsAudit } from './SearchProductsResponseDataProductsAudit';
 import { Product202312SearchProductsResponseDataProductsIntegratedPlatformStatuses } from './SearchProductsResponseDataProductsIntegratedPlatformStatuses';
 import { Product202312SearchProductsResponseDataProductsRecommendedCategories } from './SearchProductsResponseDataProductsRecommendedCategories';
+import { Product202312SearchProductsResponseDataProductsScheduledSale } from './SearchProductsResponseDataProductsScheduledSale';
 import { Product202312SearchProductsResponseDataProductsSkus } from './SearchProductsResponseDataProductsSkus';
 
 export class Product202312SearchProductsResponseDataProducts {
@@ -50,6 +51,7 @@ export class Product202312SearchProductsResponseDataProducts {
     * The regions where the product is sold. Possible values: - BR: Brazil - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IE: Ireland - IT: Italy - JP: Japan - MX: Mexico - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam
     */
     'salesRegions'?: Array<string>;
+    'scheduledSale'?: Product202312SearchProductsResponseDataProductsScheduledSale;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.
     */
@@ -114,6 +116,11 @@ export class Product202312SearchProductsResponseDataProducts {
             "name": "salesRegions",
             "baseName": "sales_regions",
             "type": "Array<string>"
+        },
+        {
+            "name": "scheduledSale",
+            "baseName": "scheduled_sale",
+            "type": "Product202312SearchProductsResponseDataProductsScheduledSale"
         },
         {
             "name": "skus",

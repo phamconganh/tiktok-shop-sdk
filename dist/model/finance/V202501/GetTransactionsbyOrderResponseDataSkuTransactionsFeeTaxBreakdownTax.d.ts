@@ -15,6 +15,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'antiDumpingDutyAmount'?: string;
     /**
+    * The Mexican Guanajuato cedular tax
+    */
+    'cedularTax'?: string;
+    /**
     * The fees charged by logistic suppliers for customs clearance services.  Applicable only for cross-border shop orders.
     */
     'customsClearanceAmount'?: string;
@@ -46,6 +50,14 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * The personal income tax (PIT) paid by the platform on the seller\'s behalf.
     */
     'pitAmount'?: string;
+    /**
+    * Some U.S. states consider referral fees taxable. To comply with state tax laws, TikTok Inc. collects and remits applicable sales tax when a taxable fee is charged.
+    */
+    'salesTaxReferralFeeAmount'?: string;
+    /**
+    * Sales tax for the Smart Promotion fee
+    */
+    'smartPromotionFeeTaxAmount'?: string;
     /**
     * The sales and service tax (SST) collected and remitted to the tax authority by the platform for low-value goods imported into Malaysia, effective January 1, 2024.
     */

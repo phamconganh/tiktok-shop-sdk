@@ -22,7 +22,7 @@ export class AffiliateSeller202508CreateTargetCollaborationRequestBodyProducts {
     */
     'shopAdsCommissionRate'?: number;
     /**
-    * The desired commission rate for the target collaboration. The desired commission rate is expressed in hundredths of a percent. For example, `3587` is a commission rate of `35.87%`. This value must a minimum of `1000`. 
+    * The desired commission rate for the target collaboration. The desired commission rate is expressed in hundredths of a percent. For example, `3587` is a commission rate of `35.87%`. This value must a minimum of `100`. 
     */
     'targetCommissionRate'?: number;
 

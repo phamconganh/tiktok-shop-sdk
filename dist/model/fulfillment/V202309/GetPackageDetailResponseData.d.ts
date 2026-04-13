@@ -18,6 +18,10 @@ import { Fulfillment202309GetPackageDetailResponseDataSenderAddress } from './Ge
 import { Fulfillment202309GetPackageDetailResponseDataWeight } from './GetPackageDetailResponseDataWeight';
 export declare class Fulfillment202309GetPackageDetailResponseData {
     /**
+    * Special tags for current package if any. - `NON_MCF`: whether this package was shipped as a MCF order while in fact it is not.
+    */
+    'bizExtensionTags'?: Array<string>;
+    /**
     * Package creation time. Unix timestamp.
     */
     'createTime'?: number;

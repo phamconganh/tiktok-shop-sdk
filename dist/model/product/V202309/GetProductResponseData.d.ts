@@ -24,6 +24,7 @@ import { Product202309GetProductResponseDataPrescriptionRequirement } from './Ge
 import { Product202309GetProductResponseDataProductAttributes } from './GetProductResponseDataProductAttributes';
 import { Product202309GetProductResponseDataProductFamilies } from './GetProductResponseDataProductFamilies';
 import { Product202309GetProductResponseDataRecommendedCategories } from './GetProductResponseDataRecommendedCategories';
+import { Product202309GetProductResponseDataScheduledSale } from './GetProductResponseDataScheduledSale';
 import { Product202309GetProductResponseDataSizeChart } from './GetProductResponseDataSizeChart';
 import { Product202309GetProductResponseDataSkus } from './GetProductResponseDataSkus';
 import { Product202309GetProductResponseDataSubscribeInfo } from './GetProductResponseDataSubscribeInfo';
@@ -135,6 +136,7 @@ export declare class Product202309GetProductResponseData {
     * The list of responsible person IDs.  Pass this value to the `responsible_person_id` field in the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1) to obtain more information about a responsible person.  **Note**: Applicable only for the EU market in certain categories
     */
     'responsiblePersonIds'?: Array<string>;
+    'scheduledSale'?: Product202309GetProductResponseDataScheduledSale;
     /**
     * The shipping insurance purchase requirement imposed on buyers for the product.  Possible values: - REQUIRED: Shipping insurance is mandatory and buyers can\'t opt out. - OPTIONAL: Buyers can choose to purchase shipping insurance through the platform. - NOT_SUPPORTED: Shipping insurance is not supported for the product. Default: OPTIONAL  Applicable only if the listing platforms include TOKOPEDIA.
     */
@@ -149,7 +151,7 @@ export declare class Product202309GetProductResponseData {
     */
     'skus'?: Array<Product202309GetProductResponseDataSkus>;
     /**
-    * The product status in TikTok Shop. This status incorporates both the product status and the audit status. Possible values:  - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED  **Note**: For Indonesia sellers, if you did not set the listing platform as `TIKTOK_SHOP` when creating or editing a product, this will be omitted.
+    * The product status in TikTok Shop. This status incorporates both the product status and the audit status. Possible values:  - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED - SCHEDULED  **Note**: For Indonesia sellers, if you did not set the listing platform as `TIKTOK_SHOP` when creating or editing a product, this will be omitted.
     */
     'status'?: string;
     'subscribeInfo'?: Product202309GetProductResponseDataSubscribeInfo;

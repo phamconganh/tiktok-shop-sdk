@@ -38,6 +38,10 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     */
     'creditCardHandlingFeeAmount'?: string;
     /**
+    * The dynamic commission fee is the amount that the platform charges to all sellers for every successfully delivered order. Applicable only for Indonesia.
+    */
+    'dynamicCommissionAmount'?: string;
+    /**
     * The service fee charged for participation in the [LIVE Specials Programme].
     */
     'liveSpecialsFeeAmount'?: string;
@@ -82,9 +86,17 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     */
     'sfpServiceFeeAmount'?: string;
     /**
+    * This fee includes funds from TikTok Shop to help provide promotions to customers
+    */
+    'smartPromotionFeeAmount'?: string;
+    /**
     * The transaction fee charged for processing successful orders.
     */
     'transactionFeeAmount'?: string;
+    /**
+    * Infrastructure fees are a fixed service fee that TikTok Shop charges for providing, maintaining, and developing infrastructure for delivery services. It applies to delivered orders on the main order level.
+    */
+    'vnFixInfrastructureFee'?: string;
 
     static discriminator: string | undefined = undefined;
 
@@ -117,6 +129,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
         {
             "name": "creditCardHandlingFeeAmount",
             "baseName": "credit_card_handling_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "dynamicCommissionAmount",
+            "baseName": "dynamic_commission_amount",
             "type": "string"
         },
         {
@@ -175,8 +192,18 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
             "type": "string"
         },
         {
+            "name": "smartPromotionFeeAmount",
+            "baseName": "smart_promotion_fee_amount",
+            "type": "string"
+        },
+        {
             "name": "transactionFeeAmount",
             "baseName": "transaction_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "vnFixInfrastructureFee",
+            "baseName": "vn_fix_infrastructure_fee",
             "type": "string"
         }    ];
 

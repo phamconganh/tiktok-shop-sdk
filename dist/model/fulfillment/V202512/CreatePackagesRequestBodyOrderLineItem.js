@@ -24,6 +24,11 @@ Fulfillment202512CreatePackagesRequestBodyOrderLineItem.attributeTypeMap = [
         "name": "orderLineId",
         "baseName": "order_line_id",
         "type": "string"
+    },
+    {
+        "name": "subItemId",
+        "baseName": "sub_item_id",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=CreatePackagesRequestBodyOrderLineItem.js.map

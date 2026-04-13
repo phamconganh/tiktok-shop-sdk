@@ -14,23 +14,23 @@ import { RequestFile } from '../../models';
 
 export class Product202601ProductAuditingResearchResponseDataProductsCategories {
     /**
-    * category id
+    * The ID of the category of this product.
     */
     'id'?: string;
     /**
-    * is leaf category
+    * A flag to indicate if the category is a leaf category.   Note: You can only create or edit products that belong to a leaf category.
     */
     'isLeaf'?: boolean;
     /**
-    * category level
+    * The level of the category in the country where the shop operates.
     */
     'level'?: number;
     /**
-    * category name
+    * The name of the category in the country where the shop operates.
     */
     'name'?: string;
     /**
-    * parent category id
+    * The parent category ID.  For the root category, the parent ID is 0
     */
     'parentId'?: string;
 

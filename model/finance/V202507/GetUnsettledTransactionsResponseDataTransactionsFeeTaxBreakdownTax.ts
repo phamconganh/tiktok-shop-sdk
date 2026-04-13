@@ -14,6 +14,10 @@ import { RequestFile } from '../../models';
 
 export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax {
     /**
+    * The Mexican Guanajuato cedular tax
+    */
+    'cedularTax'?: string;
+    /**
     * The fees charged by logistic suppliers for customs clearance services.  Applicable only for cross-border shop orders.
     */
     'customsClearanceAmount'?: string;
@@ -38,9 +42,17 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     */
     'salesTaxPaymentAmount'?: string;
     /**
+    * Some U.S. states consider referral fees taxable. To comply with state tax laws, TikTok Inc. collects and remits applicable sales tax when a taxable fee is charged.
+    */
+    'salesTaxReferralFeeAmount'?: string;
+    /**
     * The sales tax amount returned to the customer in the event of a refund.
     */
     'salesTaxRefundAmount'?: string;
+    /**
+    * smart_promotion_fee_tax_amount
+    */
+    'smartPromotionFeeTaxAmount'?: string;
     /**
     * The sales and service tax (SST) collected and remitted to the tax authority by the platform for low-value goods imported into Malaysia, effective January 1, 2024.
     */
@@ -53,6 +65,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "cedularTax",
+            "baseName": "cedular_tax",
+            "type": "string"
+        },
         {
             "name": "customsClearanceAmount",
             "baseName": "customs_clearance_amount",
@@ -84,8 +101,18 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
             "type": "string"
         },
         {
+            "name": "salesTaxReferralFeeAmount",
+            "baseName": "sales_tax_referral_fee_amount",
+            "type": "string"
+        },
+        {
             "name": "salesTaxRefundAmount",
             "baseName": "sales_tax_refund_amount",
+            "type": "string"
+        },
+        {
+            "name": "smartPromotionFeeTaxAmount",
+            "baseName": "smart_promotion_fee_tax_amount",
             "type": "string"
         },
         {

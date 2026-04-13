@@ -10,6 +10,7 @@
  * Do not edit the class manually.
  */
 import { Fulfillment202309GetEligibleShippingServiceRequestBodyDimension } from './GetEligibleShippingServiceRequestBodyDimension';
+import { Fulfillment202309GetEligibleShippingServiceRequestBodyOrderLineList } from './GetEligibleShippingServiceRequestBodyOrderLineList';
 import { Fulfillment202309GetEligibleShippingServiceRequestBodyWeight } from './GetEligibleShippingServiceRequestBodyWeight';
 export declare class Fulfillment202309GetEligibleShippingServiceRequestBody {
     'dimension'?: Fulfillment202309GetEligibleShippingServiceRequestBodyDimension;
@@ -17,6 +18,10 @@ export declare class Fulfillment202309GetEligibleShippingServiceRequestBody {
     * Order line item ID list
     */
     'orderLineItemIds'?: Array<string>;
+    /**
+    * This new parameter is completely backward compatible with the previous oder_line_items_ids field and in addition this supports bundle order splitting, use the sub items accordingly
+    */
+    'orderLineList'?: Array<Fulfillment202309GetEligibleShippingServiceRequestBodyOrderLineList>;
     'weight'?: Fulfillment202309GetEligibleShippingServiceRequestBodyWeight;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

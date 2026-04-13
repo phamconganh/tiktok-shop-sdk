@@ -10,6 +10,7 @@
  * Do not edit the class manually.
  */
 import { Fulfillment202309CreatePackagesRequestBodyDimension } from './CreatePackagesRequestBodyDimension';
+import { Fulfillment202309CreatePackagesRequestBodyOrderLineList } from './CreatePackagesRequestBodyOrderLineList';
 import { Fulfillment202309CreatePackagesRequestBodyWeight } from './CreatePackagesRequestBodyWeight';
 export declare class Fulfillment202309CreatePackagesRequestBody {
     'dimension'?: Fulfillment202309CreatePackagesRequestBodyDimension;
@@ -21,6 +22,10 @@ export declare class Fulfillment202309CreatePackagesRequestBody {
     * List of order line item IDs.
     */
     'orderLineItemIds'?: Array<string>;
+    /**
+    * This new parameter is completely backward compatible with the previous oder_line_items_ids field and in addition this supports bundle order splitting, use the sub items accordingly
+    */
+    'orderLineList'?: Array<Fulfillment202309CreatePackagesRequestBodyOrderLineList>;
     /**
     * Specify the shipping service used.  If not specified, use the default service obtained from [Get Eligible Shipping Service](https://partner.tiktokshop.com/docv2/page/650aa6b2bace3e02b75dda4e).
     */

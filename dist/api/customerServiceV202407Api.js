@@ -74,11 +74,11 @@ class CustomerServiceV202407Api {
      * @summary GetCustomerServicePerformance
      * @param supportDateGe The start date (YYYY-MM-DD) of the period for selecting chat support sessions to be included in the performance evaluation.
      * @param supportDateLt The end date (YYYY-MM-DD) of the period for selecting chat support sessions to be included in the performance evaluation.
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
+     * @param shopCipher
      */
-    async PerformanceGet(supportDateGe, supportDateLt, shopCipher, xTtsAccessToken, contentType, options = { headers: {} }) {
+    async PerformanceGet(supportDateGe, supportDateLt, xTtsAccessToken, contentType, shopCipher, options = { headers: {} }) {
         const localVarPath = this.basePath + '/customer_service/202407/performance';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -98,10 +98,6 @@ class CustomerServiceV202407Api {
         // verify required parameter 'supportDateLt' is not null or undefined
         if (supportDateLt === null || supportDateLt === undefined) {
             throw new Error('Required parameter supportDateLt was null or undefined when calling PerformanceGet.');
-        }
-        // verify required parameter 'shopCipher' is not null or undefined
-        if (shopCipher === null || shopCipher === undefined) {
-            throw new Error('Required parameter shopCipher was null or undefined when calling PerformanceGet.');
         }
         // verify required parameter 'xTtsAccessToken' is not null or undefined
         if (xTtsAccessToken === null || xTtsAccessToken === undefined) {

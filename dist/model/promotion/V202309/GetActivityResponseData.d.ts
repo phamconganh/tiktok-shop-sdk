@@ -9,6 +9,7 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
+import { Promotion202309GetActivityResponseDataBenefitProducts } from './GetActivityResponseDataBenefitProducts';
 import { Promotion202309GetActivityResponseDataDiscount } from './GetActivityResponseDataDiscount';
 import { Promotion202309GetActivityResponseDataParticipationLimit } from './GetActivityResponseDataParticipationLimit';
 import { Promotion202309GetActivityResponseDataProducts } from './GetActivityResponseDataProducts';
@@ -30,6 +31,10 @@ export declare class Promotion202309GetActivityResponseData {
     * Activity start time. UNIX timestamp. The value must be greater than the value of the current time.
     */
     'beginTime'?: number;
+    /**
+    * Benefit products in BXGY promotions
+    */
+    'benefitProducts'?: Array<Promotion202309GetActivityResponseDataBenefitProducts>;
     /**
     * Activity creation time. UNIX timestamp.
     */

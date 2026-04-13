@@ -12,6 +12,7 @@
 
 import { RequestFile } from '../../models';
 import { Product202309SearchProductsResponseDataProductsRecommendedCategories } from './SearchProductsResponseDataProductsRecommendedCategories';
+import { Product202309SearchProductsResponseDataProductsScheduledSale } from './SearchProductsResponseDataProductsScheduledSale';
 import { Product202309SearchProductsResponseDataProductsSkus } from './SearchProductsResponseDataProductsSkus';
 
 export class Product202309SearchProductsResponseDataProducts {
@@ -35,12 +36,13 @@ export class Product202309SearchProductsResponseDataProducts {
     * The regions where the product is sold. Possible values: - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IE: Ireland - IT: Italy - JP: Japan - MX: Mexico - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam
     */
     'salesRegions'?: Array<string>;
+    'scheduledSale'?: Product202309SearchProductsResponseDataProductsScheduledSale;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.
     */
     'skus'?: Array<Product202309SearchProductsResponseDataProductsSkus>;
     /**
-    * The status of the product. Possible values:  - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED
+    * The status of the product. Possible values:  - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED - SCHEDULED
     */
     'status'?: string;
     /**
@@ -79,6 +81,11 @@ export class Product202309SearchProductsResponseDataProducts {
             "name": "salesRegions",
             "baseName": "sales_regions",
             "type": "Array<string>"
+        },
+        {
+            "name": "scheduledSale",
+            "baseName": "scheduled_sale",
+            "type": "Product202309SearchProductsResponseDataProductsScheduledSale"
         },
         {
             "name": "skus",

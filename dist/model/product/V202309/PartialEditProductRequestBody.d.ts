@@ -15,6 +15,7 @@ import { Product202309PartialEditProductRequestBodyPackageDimensions } from './P
 import { Product202309PartialEditProductRequestBodyPackageWeight } from './PartialEditProductRequestBodyPackageWeight';
 import { Product202309PartialEditProductRequestBodyProductAttributes } from './PartialEditProductRequestBodyProductAttributes';
 import { Product202309PartialEditProductRequestBodyReplicatedProducts } from './PartialEditProductRequestBodyReplicatedProducts';
+import { Product202309PartialEditProductRequestBodyScheduledSale } from './PartialEditProductRequestBodyScheduledSale';
 import { Product202309PartialEditProductRequestBodySizeChart } from './PartialEditProductRequestBodySizeChart';
 import { Product202309PartialEditProductRequestBodySkus } from './PartialEditProductRequestBodySkus';
 import { Product202309PartialEditProductRequestBodySubscribeInfoEdit } from './PartialEditProductRequestBodySubscribeInfoEdit';
@@ -70,6 +71,7 @@ export declare class Product202309PartialEditProductRequestBody {
     * Indicates how the product should be saved. Possible values: - AS_DRAFT: Save the product as a draft for future editing. - LISTING: Immediately list the product in the shop. Default: LISTING  **Note**:  - Saving as draft is not supported in the following cases:   - The product status is `DELETED`.   - The product status is `PENDING` or `FREEZE` on any listing platform. - If you are saving a post-live draft with `save_mode=AS_DRAFT`, `inventory` and `delivery_option_ids` fields are **not supported** and will not be saved.
     */
     'saveMode'?: string;
+    'scheduledSale'?: Product202309PartialEditProductRequestBodyScheduledSale;
     'sizeChart'?: Product202309PartialEditProductRequestBodySizeChart;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.  **Note**: - Max SKUs for BR, EU, JP, MX, UK, US: 300 - Max SKUs for other regions: 100  **Recommendations**: Place the most important variant at the beginning of the array.

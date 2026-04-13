@@ -23,7 +23,7 @@ export class AffiliateSeller202410SearchSellerAffiliateOrdersResponseData {
     */
     'orders'?: Array<AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrders>;
     /**
-    * The total number of orders that matches the query conditions.
+    * The total number of sku orders that matches the query conditions.
     */
     'totalCount'?: number;
 

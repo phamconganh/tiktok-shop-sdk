@@ -18,6 +18,10 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     */
     'antiDumpingDutyAmount'?: string;
     /**
+    * The Mexican Guanajuato cedular tax
+    */
+    'cedularTax'?: string;
+    /**
     * The fees charged by logistic suppliers for customs clearance services.   Applicable only for cross-border shop orders.
     */
     'customsClearanceAmount'?: string;
@@ -50,6 +54,14 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     */
     'pitAmount'?: string;
     /**
+    * Some U.S. states consider referral fees taxable. To comply with state tax laws, TikTok Inc. collects and remits applicable sales tax when a taxable fee is charged.
+    */
+    'salesTaxReferralFeeAmount'?: string;
+    /**
+    * Sales tax for the Smart Promotion fee
+    */
+    'smartPromotionFeeTaxAmount'?: string;
+    /**
     * The sales and service tax (SST) collected and remitted to the tax authority by the platform for low-value goods imported into Malaysia, effective January 1, 2024.
     */
     'sstAmount'?: string;
@@ -64,6 +76,11 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "antiDumpingDutyAmount",
             "baseName": "anti_dumping_duty_amount",
+            "type": "string"
+        },
+        {
+            "name": "cedularTax",
+            "baseName": "cedular_tax",
             "type": "string"
         },
         {
@@ -104,6 +121,16 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "pitAmount",
             "baseName": "pit_amount",
+            "type": "string"
+        },
+        {
+            "name": "salesTaxReferralFeeAmount",
+            "baseName": "sales_tax_referral_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "smartPromotionFeeTaxAmount",
+            "baseName": "smart_promotion_fee_tax_amount",
             "type": "string"
         },
         {

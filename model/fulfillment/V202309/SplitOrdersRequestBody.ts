@@ -12,12 +12,17 @@
 
 import { RequestFile } from '../../models';
 import { Fulfillment202309SplitOrdersRequestBodySplittableGroups } from './SplitOrdersRequestBodySplittableGroups';
+import { Fulfillment202309SplitOrdersRequestBodySplittableGroupsV2 } from './SplitOrdersRequestBodySplittableGroupsV2';
 
 export class Fulfillment202309SplitOrdersRequestBody {
     /**
     * Input list of splittable groups.
     */
     'splittableGroups'?: Array<Fulfillment202309SplitOrdersRequestBodySplittableGroups>;
+    /**
+    * This new parameter is completely backward compatible with the previous splittable groups field and in addition this supports bundle order splitting, use the sub items accordingly
+    */
+    'splittableGroupsV2'?: Array<Fulfillment202309SplitOrdersRequestBodySplittableGroupsV2>;
 
     static discriminator: string | undefined = undefined;
 
@@ -26,6 +31,11 @@ export class Fulfillment202309SplitOrdersRequestBody {
             "name": "splittableGroups",
             "baseName": "splittable_groups",
             "type": "Array<Fulfillment202309SplitOrdersRequestBodySplittableGroups>"
+        },
+        {
+            "name": "splittableGroupsV2",
+            "baseName": "splittable_groups_v2",
+            "type": "Array<Fulfillment202309SplitOrdersRequestBodySplittableGroupsV2>"
         }    ];
 
     static getAttributeTypeMap() {

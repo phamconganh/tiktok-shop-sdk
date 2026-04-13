@@ -24,6 +24,10 @@ export class CustomerService202309GetConversationsResponseDataConversations {
     */
     'createTime'?: number;
     /**
+    * Current session id.
+    */
+    'curSessionId'?: string;
+    /**
     * Conversation ID
     */
     'id'?: string;
@@ -53,6 +57,11 @@ export class CustomerService202309GetConversationsResponseDataConversations {
             "name": "createTime",
             "baseName": "create_time",
             "type": "number"
+        },
+        {
+            "name": "curSessionId",
+            "baseName": "cur_session_id",
+            "type": "string"
         },
         {
             "name": "id",

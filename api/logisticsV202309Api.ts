@@ -97,9 +97,11 @@ export class LogisticsV202309Api {
      * @param deliveryOptionId The specific delivery option identifier for getting the shipping provider list.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
+     * @param warehouseRegion Warehouse country, indicating the shipping country.
+     * @param buyerRegion Buyer\&#39;s country, indicating the destination country for delivery.
      * @param shopCipher 
      */
-    public async DeliveryOptionsDeliveryOptionIdShippingProvidersGet (deliveryOptionId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Logistics202309GetShippingProvidersResponse;  }> {
+    public async DeliveryOptionsDeliveryOptionIdShippingProvidersGet (deliveryOptionId: string, xTtsAccessToken: string, contentType: string, warehouseRegion?: string, buyerRegion?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Logistics202309GetShippingProvidersResponse;  }> {
         const localVarPath = this.basePath + '/logistics/202309/delivery_options/{delivery_option_id}/shipping_providers'
             .replace('{' + 'delivery_option_id' + '}', encodeURIComponent(String(deliveryOptionId)));
         let localVarQueryParameters: any = {};
@@ -126,6 +128,14 @@ export class LogisticsV202309Api {
         // verify required parameter 'contentType' is not null or undefined
         if (contentType === null || contentType === undefined) {
             throw new Error('Required parameter contentType was null or undefined when calling DeliveryOptionsDeliveryOptionIdShippingProvidersGet.');
+        }
+
+        if (warehouseRegion !== undefined) {
+            localVarQueryParameters['warehouse_region'] = ObjectSerializer.serialize(warehouseRegion, "string");
+        }
+
+        if (buyerRegion !== undefined) {
+            localVarQueryParameters['buyer_region'] = ObjectSerializer.serialize(buyerRegion, "string");
         }
 
         if (shopCipher !== undefined) {

@@ -15,7 +15,7 @@ export declare class Fulfillment202601RedeemInfoCallbackResponseDataOrderStatuse
     */
     'orderLineId'?: string;
     /**
-    * callback status of this line order id.
+    * Callback status of this line order id. A none zero code represent a failure callback.
     */
     'statusCode'?: number;
     static discriminator: string | undefined;

@@ -11,15 +11,15 @@
  */
 export declare class AffiliateSeller202410SearchSellerAffiliateOrdersRequestBody {
     /**
-    * Filter orders to show only those that are created on or after the specified date and time. Unix timestamp.  Note: `create_time_ge` and `create_time_lt` together constitute the creation time filter condition. - If `create_time_ge` is filled but `create_time_lt` is empty, `create_time_lt` will default to the current time. - If `create_time_lt` is filled but `create_time_ge` is empty, `create_time_ge` will default to the earliest shop time.
+    * Filter orders to show only those that are created on or after the specified date and time. Unix timestamp.  Note: `create_time_ge` and `create_time_lt` together constitute the creation time filter condition. - If `create_time_ge` is filled but `create_time_lt` is empty, `create_time_lt` will default to the current time. - If `create_time_lt` is filled but `create_time_ge` is empty, `create_time_ge` will default to the earliest shop time. If both are not specified, data from the last three months will be queried by default.
     */
     'createTimeGe'?: number;
     /**
-    * Filter orders to show only those that are created before the specified date and time. Unix timestamp. Refer to notes in `create_time_ge` for more usage information.
+    * Filter orders to show only those that are created before the specified date and time. Unix timestamp.Refer to notes in `create_time_ge` for more usage information. Please note that we only support 3 montns\' data at maximum for each single request
     */
     'createTimeLt'?: number;
     /**
-    * Filter orders by the associated affiliate program. This can be a campaign ID, target collaboration ID, or open collaboration ID.
+    * Filter orders by the associated affiliate program which refer to your agency partner\'s campaign ID.
     */
     'programId'?: string;
     static discriminator: string | undefined;

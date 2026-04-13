@@ -15,6 +15,7 @@ import { Product202309CheckProductListingRequestBodyOption } from './CheckProduc
 import { Product202309CheckProductListingRequestBodyPackageDimensions } from './CheckProductListingRequestBodyPackageDimensions';
 import { Product202309CheckProductListingRequestBodyPackageWeight } from './CheckProductListingRequestBodyPackageWeight';
 import { Product202309CheckProductListingRequestBodyProductAttributes } from './CheckProductListingRequestBodyProductAttributes';
+import { Product202309CheckProductListingRequestBodyScheduledSale } from './CheckProductListingRequestBodyScheduledSale';
 import { Product202309CheckProductListingRequestBodySizeChart } from './CheckProductListingRequestBodySizeChart';
 import { Product202309CheckProductListingRequestBodySkus } from './CheckProductListingRequestBodySkus';
 import { Product202309CheckProductListingRequestBodyVideo } from './CheckProductListingRequestBodyVideo';
@@ -82,6 +83,7 @@ export declare class Product202309CheckProductListingRequestBody {
     * A comma-delimited list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1).  **Note**: Applicable only for the EU market in certain categories. Use the [Get Category Rules API](6509c0febace3e02b74594a9) to check the requirements.
     */
     'responsiblePersonIds'?: Array<string>;
+    'scheduledSale'?: Product202309CheckProductListingRequestBodyScheduledSale;
     /**
     * The shipping insurance purchase requirement imposed on buyers for the product.  Possible values: - REQUIRED: Shipping insurance is mandatory and buyers can\'t opt out. - OPTIONAL: Buyers can choose to purchase shipping insurance through the platform. - NOT_SUPPORTED: Shipping insurance is not supported for the product. Default: OPTIONAL  Applicable only if the listing platforms include TOKOPEDIA.
     */

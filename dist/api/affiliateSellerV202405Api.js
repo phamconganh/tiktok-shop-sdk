@@ -318,7 +318,7 @@ class AffiliateSellerV202405Api {
      * @param sortOrder The sort order for the sort_field parameter. Default: ASC Possible values: - ASC: Ascending order - DESC: Descending order
      * @param sortField The returned results will be sorted by the specified field. See the description of the field values in the request body for more information about each field. Default: commission_rate Possible values: - commission_rate - product_sales_price - commission - units_sold
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the next_page_token from a previous response. It is not needed for the first page.
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
+     * @param shopCipher
      * @param SellerSearchAffiliateOpenCollaborationProductRequestBody
      */
     async OpenCollaborationsProductsSearchPost(pageSize, xTtsAccessToken, contentType, sortOrder, sortField, pageToken, shopCipher, SellerSearchAffiliateOpenCollaborationProductRequestBody, options = { headers: {} }) {
@@ -505,7 +505,7 @@ class AffiliateSellerV202405Api {
      * @param productId The product identifier.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
+     * @param shopCipher
      */
     async ProductsProductIdPromotionLinkGeneratePost(productId, xTtsAccessToken, contentType, shopCipher, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202405/products/{product_id}/promotion_link/generate'

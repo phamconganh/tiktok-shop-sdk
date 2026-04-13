@@ -12,7 +12,7 @@
 import { Fulfillment202601RedeemInfoCallbackResponseDataOrderStatuses } from './RedeemInfoCallbackResponseDataOrderStatuses';
 export declare class Fulfillment202601RedeemInfoCallbackResponseData {
     /**
-    * Callback result.
+    * Callback result.For partial failure usage, if some of order line id in the request fail, it will be recorded with a none zero status_code.
     */
     'orderStatuses'?: Array<Fulfillment202601RedeemInfoCallbackResponseDataOrderStatuses>;
     static discriminator: string | undefined;

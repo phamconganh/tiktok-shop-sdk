@@ -36,6 +36,11 @@ AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus.attribute
         "type": "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission"
     },
     {
+        "name": "actualPaidPartnerCommission",
+        "baseName": "actual_paid_partner_commission",
+        "type": "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission"
+    },
+    {
         "name": "actualPaidShopAdsCommission",
         "baseName": "actual_paid_shop_ads_commission",
         "type": "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission"
@@ -91,13 +96,28 @@ AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus.attribute
         "type": "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission"
     },
     {
+        "name": "estimatedPaidPartnerCommission",
+        "baseName": "estimated_paid_partner_commission",
+        "type": "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission"
+    },
+    {
         "name": "estimatedPaidShopAdsCommission",
         "baseName": "estimated_paid_shop_ads_commission",
         "type": "AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission"
     },
     {
+        "name": "fullyReturn",
+        "baseName": "fully_return",
+        "type": "string"
+    },
+    {
         "name": "openCollaborationId",
         "baseName": "open_collaboration_id",
+        "type": "string"
+    },
+    {
+        "name": "partnerCommissionRate",
+        "baseName": "partner_commission_rate",
         "type": "string"
     },
     {
@@ -126,8 +146,18 @@ AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus.attribute
         "type": "number"
     },
     {
+        "name": "settlementStatus",
+        "baseName": "settlement_status",
+        "type": "string"
+    },
+    {
         "name": "shopAdsCommissionRate",
         "baseName": "shop_ads_commission_rate",
+        "type": "string"
+    },
+    {
+        "name": "skuId",
+        "baseName": "sku_id",
         "type": "string"
     },
     {

@@ -14,6 +14,10 @@ export declare class Fulfillment202512CreatePackagesRequestBodyOrderLineItem {
     * List of order line item IDs. If ship_type=2,This is a required field;If ship_type=1&3,we will not use this field
     */
     'orderLineId'?: string;
+    /**
+    * Only for virtual bundle items,list of sub item ids. If ship_type=2,This is a required field;If ship_type=1&3,we will not use this field
+    */
+    'subItemId'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

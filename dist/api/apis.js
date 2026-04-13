@@ -43,6 +43,8 @@ __exportStar(require("./affiliatePartnerV202505Api"), exports);
 const affiliatePartnerV202505Api_1 = require("./affiliatePartnerV202505Api");
 __exportStar(require("./affiliatePartnerV202508Api"), exports);
 const affiliatePartnerV202508Api_1 = require("./affiliatePartnerV202508Api");
+__exportStar(require("./affiliatePartnerV202603Api"), exports);
+const affiliatePartnerV202603Api_1 = require("./affiliatePartnerV202603Api");
 __exportStar(require("./affiliateSellerV202405Api"), exports);
 const affiliateSellerV202405Api_1 = require("./affiliateSellerV202405Api");
 __exportStar(require("./affiliateSellerV202406Api"), exports);
@@ -67,6 +69,8 @@ __exportStar(require("./affiliateSellerV202512Api"), exports);
 const affiliateSellerV202512Api_1 = require("./affiliateSellerV202512Api");
 __exportStar(require("./affiliateSellerV202601Api"), exports);
 const affiliateSellerV202601Api_1 = require("./affiliateSellerV202601Api");
+__exportStar(require("./affiliateSellerV202603Api"), exports);
+const affiliateSellerV202603Api_1 = require("./affiliateSellerV202603Api");
 __exportStar(require("./affiliateV202309Api"), exports);
 const affiliateV202309Api_1 = require("./affiliateV202309Api");
 __exportStar(require("./affiliateV202402Api"), exports);
@@ -103,6 +107,8 @@ __exportStar(require("./customerServiceV202407Api"), exports);
 const customerServiceV202407Api_1 = require("./customerServiceV202407Api");
 __exportStar(require("./customerServiceV202601Api"), exports);
 const customerServiceV202601Api_1 = require("./customerServiceV202601Api");
+__exportStar(require("./customerServiceV202602Api"), exports);
+const customerServiceV202602Api_1 = require("./customerServiceV202602Api");
 __exportStar(require("./dataReconciliationV202309Api"), exports);
 const dataReconciliationV202309Api_1 = require("./dataReconciliationV202309Api");
 __exportStar(require("./dataReconciliationV202310Api"), exports);
@@ -121,6 +127,8 @@ __exportStar(require("./fulfillmentV202309Api"), exports);
 const fulfillmentV202309Api_1 = require("./fulfillmentV202309Api");
 __exportStar(require("./fulfillmentV202407Api"), exports);
 const fulfillmentV202407Api_1 = require("./fulfillmentV202407Api");
+__exportStar(require("./fulfillmentV202408Api"), exports);
+const fulfillmentV202408Api_1 = require("./fulfillmentV202408Api");
 __exportStar(require("./fulfillmentV202502Api"), exports);
 const fulfillmentV202502Api_1 = require("./fulfillmentV202502Api");
 __exportStar(require("./fulfillmentV202508Api"), exports);
@@ -175,6 +183,8 @@ __exportStar(require("./productV202509Api"), exports);
 const productV202509Api_1 = require("./productV202509Api");
 __exportStar(require("./productV202601Api"), exports);
 const productV202601Api_1 = require("./productV202601Api");
+__exportStar(require("./productV202602Api"), exports);
+const productV202602Api_1 = require("./productV202602Api");
 __exportStar(require("./promotionV202309Api"), exports);
 const promotionV202309Api_1 = require("./promotionV202309Api");
 __exportStar(require("./promotionV202406Api"), exports);
@@ -185,8 +195,12 @@ __exportStar(require("./returnRefundV202512Api"), exports);
 const returnRefundV202512Api_1 = require("./returnRefundV202512Api");
 __exportStar(require("./returnRefundV202601Api"), exports);
 const returnRefundV202601Api_1 = require("./returnRefundV202601Api");
+__exportStar(require("./returnRefundV202602Api"), exports);
+const returnRefundV202602Api_1 = require("./returnRefundV202602Api");
 __exportStar(require("./sellerV202309Api"), exports);
 const sellerV202309Api_1 = require("./sellerV202309Api");
+__exportStar(require("./sellerV202601Api"), exports);
+const sellerV202601Api_1 = require("./sellerV202601Api");
 __exportStar(require("./supplyChainV202309Api"), exports);
 const supplyChainV202309Api_1 = require("./supplyChainV202309Api");
 class HttpError extends Error {
@@ -199,7 +213,7 @@ class HttpError extends Error {
     }
 }
 exports.HttpError = HttpError;
-exports.APIS = [affiliateCreatorV202405Api_1.AffiliateCreatorV202405Api, affiliateCreatorV202407Api_1.AffiliateCreatorV202407Api, affiliateCreatorV202409Api_1.AffiliateCreatorV202409Api, affiliateCreatorV202410Api_1.AffiliateCreatorV202410Api, affiliateCreatorV202412Api_1.AffiliateCreatorV202412Api, affiliateCreatorV202501Api_1.AffiliateCreatorV202501Api, affiliateCreatorV202508Api_1.AffiliateCreatorV202508Api, affiliateCreatorV202509Api_1.AffiliateCreatorV202509Api, affiliateCreatorV202512Api_1.AffiliateCreatorV202512Api, affiliatePartnerV202405Api_1.AffiliatePartnerV202405Api, affiliatePartnerV202411Api_1.AffiliatePartnerV202411Api, affiliatePartnerV202501Api_1.AffiliatePartnerV202501Api, affiliatePartnerV202505Api_1.AffiliatePartnerV202505Api, affiliatePartnerV202508Api_1.AffiliatePartnerV202508Api, affiliateSellerV202405Api_1.AffiliateSellerV202405Api, affiliateSellerV202406Api_1.AffiliateSellerV202406Api, affiliateSellerV202409Api_1.AffiliateSellerV202409Api, affiliateSellerV202410Api_1.AffiliateSellerV202410Api, affiliateSellerV202412Api_1.AffiliateSellerV202412Api, affiliateSellerV202505Api_1.AffiliateSellerV202505Api, affiliateSellerV202507Api_1.AffiliateSellerV202507Api, affiliateSellerV202508Api_1.AffiliateSellerV202508Api, affiliateSellerV202509Api_1.AffiliateSellerV202509Api, affiliateSellerV202511Api_1.AffiliateSellerV202511Api, affiliateSellerV202512Api_1.AffiliateSellerV202512Api, affiliateSellerV202601Api_1.AffiliateSellerV202601Api, affiliateV202309Api_1.AffiliateV202309Api, affiliateV202402Api_1.AffiliateV202402Api, affiliateV202403Api_1.AffiliateV202403Api, analyticsV202405Api_1.AnalyticsV202405Api, analyticsV202406Api_1.AnalyticsV202406Api, analyticsV202409Api_1.AnalyticsV202409Api, analyticsV202508Api_1.AnalyticsV202508Api, analyticsV202509Api_1.AnalyticsV202509Api, analyticsV202510Api_1.AnalyticsV202510Api, analyticsV202512Api_1.AnalyticsV202512Api, authorizationV202309Api_1.AuthorizationV202309Api, authorizationV202312Api_1.AuthorizationV202312Api, authorizationV202401Api_1.AuthorizationV202401Api, authorizationV202403Api_1.AuthorizationV202403Api, authorizationV202405Api_1.AuthorizationV202405Api, customerServiceV202309Api_1.CustomerServiceV202309Api, customerServiceV202407Api_1.CustomerServiceV202407Api, customerServiceV202601Api_1.CustomerServiceV202601Api, dataReconciliationV202309Api_1.DataReconciliationV202309Api, dataReconciliationV202310Api_1.DataReconciliationV202310Api, dataReconciliationV202401Api_1.DataReconciliationV202401Api, eventV202309Api_1.EventV202309Api, financeV202309Api_1.FinanceV202309Api, financeV202501Api_1.FinanceV202501Api, financeV202507Api_1.FinanceV202507Api, fulfillmentV202309Api_1.FulfillmentV202309Api, fulfillmentV202407Api_1.FulfillmentV202407Api, fulfillmentV202502Api_1.FulfillmentV202502Api, fulfillmentV202508Api_1.FulfillmentV202508Api, fulfillmentV202510Api_1.FulfillmentV202510Api, fulfillmentV202512Api_1.FulfillmentV202512Api, fulfillmentV202601Api_1.FulfillmentV202601Api, logisticsV202309Api_1.LogisticsV202309Api, logisticsV202510Api_1.LogisticsV202510Api, openV202512Api_1.OpenV202512Api, orderV202309Api_1.OrderV202309Api, orderV202407Api_1.OrderV202407Api, orderV202507Api_1.OrderV202507Api, orderV202511Api_1.OrderV202511Api, productV202309Api_1.ProductV202309Api, productV202312Api_1.ProductV202312Api, productV202401Api_1.ProductV202401Api, productV202404Api_1.ProductV202404Api, productV202405Api_1.ProductV202405Api, productV202407Api_1.ProductV202407Api, productV202409Api_1.ProductV202409Api, productV202411Api_1.ProductV202411Api, productV202501Api_1.ProductV202501Api, productV202502Api_1.ProductV202502Api, productV202505Api_1.ProductV202505Api, productV202506Api_1.ProductV202506Api, productV202507Api_1.ProductV202507Api, productV202509Api_1.ProductV202509Api, productV202601Api_1.ProductV202601Api, promotionV202309Api_1.PromotionV202309Api, promotionV202406Api_1.PromotionV202406Api, returnRefundV202309Api_1.ReturnRefundV202309Api, returnRefundV202512Api_1.ReturnRefundV202512Api, returnRefundV202601Api_1.ReturnRefundV202601Api, sellerV202309Api_1.SellerV202309Api, supplyChainV202309Api_1.SupplyChainV202309Api];
+exports.APIS = [affiliateCreatorV202405Api_1.AffiliateCreatorV202405Api, affiliateCreatorV202407Api_1.AffiliateCreatorV202407Api, affiliateCreatorV202409Api_1.AffiliateCreatorV202409Api, affiliateCreatorV202410Api_1.AffiliateCreatorV202410Api, affiliateCreatorV202412Api_1.AffiliateCreatorV202412Api, affiliateCreatorV202501Api_1.AffiliateCreatorV202501Api, affiliateCreatorV202508Api_1.AffiliateCreatorV202508Api, affiliateCreatorV202509Api_1.AffiliateCreatorV202509Api, affiliateCreatorV202512Api_1.AffiliateCreatorV202512Api, affiliatePartnerV202405Api_1.AffiliatePartnerV202405Api, affiliatePartnerV202411Api_1.AffiliatePartnerV202411Api, affiliatePartnerV202501Api_1.AffiliatePartnerV202501Api, affiliatePartnerV202505Api_1.AffiliatePartnerV202505Api, affiliatePartnerV202508Api_1.AffiliatePartnerV202508Api, affiliatePartnerV202603Api_1.AffiliatePartnerV202603Api, affiliateSellerV202405Api_1.AffiliateSellerV202405Api, affiliateSellerV202406Api_1.AffiliateSellerV202406Api, affiliateSellerV202409Api_1.AffiliateSellerV202409Api, affiliateSellerV202410Api_1.AffiliateSellerV202410Api, affiliateSellerV202412Api_1.AffiliateSellerV202412Api, affiliateSellerV202505Api_1.AffiliateSellerV202505Api, affiliateSellerV202507Api_1.AffiliateSellerV202507Api, affiliateSellerV202508Api_1.AffiliateSellerV202508Api, affiliateSellerV202509Api_1.AffiliateSellerV202509Api, affiliateSellerV202511Api_1.AffiliateSellerV202511Api, affiliateSellerV202512Api_1.AffiliateSellerV202512Api, affiliateSellerV202601Api_1.AffiliateSellerV202601Api, affiliateSellerV202603Api_1.AffiliateSellerV202603Api, affiliateV202309Api_1.AffiliateV202309Api, affiliateV202402Api_1.AffiliateV202402Api, affiliateV202403Api_1.AffiliateV202403Api, analyticsV202405Api_1.AnalyticsV202405Api, analyticsV202406Api_1.AnalyticsV202406Api, analyticsV202409Api_1.AnalyticsV202409Api, analyticsV202508Api_1.AnalyticsV202508Api, analyticsV202509Api_1.AnalyticsV202509Api, analyticsV202510Api_1.AnalyticsV202510Api, analyticsV202512Api_1.AnalyticsV202512Api, authorizationV202309Api_1.AuthorizationV202309Api, authorizationV202312Api_1.AuthorizationV202312Api, authorizationV202401Api_1.AuthorizationV202401Api, authorizationV202403Api_1.AuthorizationV202403Api, authorizationV202405Api_1.AuthorizationV202405Api, customerServiceV202309Api_1.CustomerServiceV202309Api, customerServiceV202407Api_1.CustomerServiceV202407Api, customerServiceV202601Api_1.CustomerServiceV202601Api, customerServiceV202602Api_1.CustomerServiceV202602Api, dataReconciliationV202309Api_1.DataReconciliationV202309Api, dataReconciliationV202310Api_1.DataReconciliationV202310Api, dataReconciliationV202401Api_1.DataReconciliationV202401Api, eventV202309Api_1.EventV202309Api, financeV202309Api_1.FinanceV202309Api, financeV202501Api_1.FinanceV202501Api, financeV202507Api_1.FinanceV202507Api, fulfillmentV202309Api_1.FulfillmentV202309Api, fulfillmentV202407Api_1.FulfillmentV202407Api, fulfillmentV202408Api_1.FulfillmentV202408Api, fulfillmentV202502Api_1.FulfillmentV202502Api, fulfillmentV202508Api_1.FulfillmentV202508Api, fulfillmentV202510Api_1.FulfillmentV202510Api, fulfillmentV202512Api_1.FulfillmentV202512Api, fulfillmentV202601Api_1.FulfillmentV202601Api, logisticsV202309Api_1.LogisticsV202309Api, logisticsV202510Api_1.LogisticsV202510Api, openV202512Api_1.OpenV202512Api, orderV202309Api_1.OrderV202309Api, orderV202407Api_1.OrderV202407Api, orderV202507Api_1.OrderV202507Api, orderV202511Api_1.OrderV202511Api, productV202309Api_1.ProductV202309Api, productV202312Api_1.ProductV202312Api, productV202401Api_1.ProductV202401Api, productV202404Api_1.ProductV202404Api, productV202405Api_1.ProductV202405Api, productV202407Api_1.ProductV202407Api, productV202409Api_1.ProductV202409Api, productV202411Api_1.ProductV202411Api, productV202501Api_1.ProductV202501Api, productV202502Api_1.ProductV202502Api, productV202505Api_1.ProductV202505Api, productV202506Api_1.ProductV202506Api, productV202507Api_1.ProductV202507Api, productV202509Api_1.ProductV202509Api, productV202601Api_1.ProductV202601Api, productV202602Api_1.ProductV202602Api, promotionV202309Api_1.PromotionV202309Api, promotionV202406Api_1.PromotionV202406Api, returnRefundV202309Api_1.ReturnRefundV202309Api, returnRefundV202512Api_1.ReturnRefundV202512Api, returnRefundV202601Api_1.ReturnRefundV202601Api, returnRefundV202602Api_1.ReturnRefundV202602Api, sellerV202309Api_1.SellerV202309Api, sellerV202601Api_1.SellerV202601Api, supplyChainV202309Api_1.SupplyChainV202309Api];
 var API_ENUM;
 (function (API_ENUM) {
     API_ENUM["AffiliateCreatorV202405Api"] = "AffiliateCreatorV202405Api";
@@ -216,6 +230,7 @@ var API_ENUM;
     API_ENUM["AffiliatePartnerV202501Api"] = "AffiliatePartnerV202501Api";
     API_ENUM["AffiliatePartnerV202505Api"] = "AffiliatePartnerV202505Api";
     API_ENUM["AffiliatePartnerV202508Api"] = "AffiliatePartnerV202508Api";
+    API_ENUM["AffiliatePartnerV202603Api"] = "AffiliatePartnerV202603Api";
     API_ENUM["AffiliateSellerV202405Api"] = "AffiliateSellerV202405Api";
     API_ENUM["AffiliateSellerV202406Api"] = "AffiliateSellerV202406Api";
     API_ENUM["AffiliateSellerV202409Api"] = "AffiliateSellerV202409Api";
@@ -228,6 +243,7 @@ var API_ENUM;
     API_ENUM["AffiliateSellerV202511Api"] = "AffiliateSellerV202511Api";
     API_ENUM["AffiliateSellerV202512Api"] = "AffiliateSellerV202512Api";
     API_ENUM["AffiliateSellerV202601Api"] = "AffiliateSellerV202601Api";
+    API_ENUM["AffiliateSellerV202603Api"] = "AffiliateSellerV202603Api";
     API_ENUM["AffiliateV202309Api"] = "AffiliateV202309Api";
     API_ENUM["AffiliateV202402Api"] = "AffiliateV202402Api";
     API_ENUM["AffiliateV202403Api"] = "AffiliateV202403Api";
@@ -246,6 +262,7 @@ var API_ENUM;
     API_ENUM["CustomerServiceV202309Api"] = "CustomerServiceV202309Api";
     API_ENUM["CustomerServiceV202407Api"] = "CustomerServiceV202407Api";
     API_ENUM["CustomerServiceV202601Api"] = "CustomerServiceV202601Api";
+    API_ENUM["CustomerServiceV202602Api"] = "CustomerServiceV202602Api";
     API_ENUM["DataReconciliationV202309Api"] = "DataReconciliationV202309Api";
     API_ENUM["DataReconciliationV202310Api"] = "DataReconciliationV202310Api";
     API_ENUM["DataReconciliationV202401Api"] = "DataReconciliationV202401Api";
@@ -255,6 +272,7 @@ var API_ENUM;
     API_ENUM["FinanceV202507Api"] = "FinanceV202507Api";
     API_ENUM["FulfillmentV202309Api"] = "FulfillmentV202309Api";
     API_ENUM["FulfillmentV202407Api"] = "FulfillmentV202407Api";
+    API_ENUM["FulfillmentV202408Api"] = "FulfillmentV202408Api";
     API_ENUM["FulfillmentV202502Api"] = "FulfillmentV202502Api";
     API_ENUM["FulfillmentV202508Api"] = "FulfillmentV202508Api";
     API_ENUM["FulfillmentV202510Api"] = "FulfillmentV202510Api";
@@ -282,12 +300,15 @@ var API_ENUM;
     API_ENUM["ProductV202507Api"] = "ProductV202507Api";
     API_ENUM["ProductV202509Api"] = "ProductV202509Api";
     API_ENUM["ProductV202601Api"] = "ProductV202601Api";
+    API_ENUM["ProductV202602Api"] = "ProductV202602Api";
     API_ENUM["PromotionV202309Api"] = "PromotionV202309Api";
     API_ENUM["PromotionV202406Api"] = "PromotionV202406Api";
     API_ENUM["ReturnRefundV202309Api"] = "ReturnRefundV202309Api";
     API_ENUM["ReturnRefundV202512Api"] = "ReturnRefundV202512Api";
     API_ENUM["ReturnRefundV202601Api"] = "ReturnRefundV202601Api";
+    API_ENUM["ReturnRefundV202602Api"] = "ReturnRefundV202602Api";
     API_ENUM["SellerV202309Api"] = "SellerV202309Api";
+    API_ENUM["SellerV202601Api"] = "SellerV202601Api";
     API_ENUM["SupplyChainV202309Api"] = "SupplyChainV202309Api";
 })(API_ENUM = exports.API_ENUM || (exports.API_ENUM = {}));
 exports.API_OBJECT = {
@@ -305,6 +326,7 @@ exports.API_OBJECT = {
     AffiliatePartnerV202501Api: affiliatePartnerV202501Api_1.AffiliatePartnerV202501Api,
     AffiliatePartnerV202505Api: affiliatePartnerV202505Api_1.AffiliatePartnerV202505Api,
     AffiliatePartnerV202508Api: affiliatePartnerV202508Api_1.AffiliatePartnerV202508Api,
+    AffiliatePartnerV202603Api: affiliatePartnerV202603Api_1.AffiliatePartnerV202603Api,
     AffiliateSellerV202405Api: affiliateSellerV202405Api_1.AffiliateSellerV202405Api,
     AffiliateSellerV202406Api: affiliateSellerV202406Api_1.AffiliateSellerV202406Api,
     AffiliateSellerV202409Api: affiliateSellerV202409Api_1.AffiliateSellerV202409Api,
@@ -317,6 +339,7 @@ exports.API_OBJECT = {
     AffiliateSellerV202511Api: affiliateSellerV202511Api_1.AffiliateSellerV202511Api,
     AffiliateSellerV202512Api: affiliateSellerV202512Api_1.AffiliateSellerV202512Api,
     AffiliateSellerV202601Api: affiliateSellerV202601Api_1.AffiliateSellerV202601Api,
+    AffiliateSellerV202603Api: affiliateSellerV202603Api_1.AffiliateSellerV202603Api,
     AffiliateV202309Api: affiliateV202309Api_1.AffiliateV202309Api,
     AffiliateV202402Api: affiliateV202402Api_1.AffiliateV202402Api,
     AffiliateV202403Api: affiliateV202403Api_1.AffiliateV202403Api,
@@ -335,6 +358,7 @@ exports.API_OBJECT = {
     CustomerServiceV202309Api: customerServiceV202309Api_1.CustomerServiceV202309Api,
     CustomerServiceV202407Api: customerServiceV202407Api_1.CustomerServiceV202407Api,
     CustomerServiceV202601Api: customerServiceV202601Api_1.CustomerServiceV202601Api,
+    CustomerServiceV202602Api: customerServiceV202602Api_1.CustomerServiceV202602Api,
     DataReconciliationV202309Api: dataReconciliationV202309Api_1.DataReconciliationV202309Api,
     DataReconciliationV202310Api: dataReconciliationV202310Api_1.DataReconciliationV202310Api,
     DataReconciliationV202401Api: dataReconciliationV202401Api_1.DataReconciliationV202401Api,
@@ -344,6 +368,7 @@ exports.API_OBJECT = {
     FinanceV202507Api: financeV202507Api_1.FinanceV202507Api,
     FulfillmentV202309Api: fulfillmentV202309Api_1.FulfillmentV202309Api,
     FulfillmentV202407Api: fulfillmentV202407Api_1.FulfillmentV202407Api,
+    FulfillmentV202408Api: fulfillmentV202408Api_1.FulfillmentV202408Api,
     FulfillmentV202502Api: fulfillmentV202502Api_1.FulfillmentV202502Api,
     FulfillmentV202508Api: fulfillmentV202508Api_1.FulfillmentV202508Api,
     FulfillmentV202510Api: fulfillmentV202510Api_1.FulfillmentV202510Api,
@@ -371,12 +396,15 @@ exports.API_OBJECT = {
     ProductV202507Api: productV202507Api_1.ProductV202507Api,
     ProductV202509Api: productV202509Api_1.ProductV202509Api,
     ProductV202601Api: productV202601Api_1.ProductV202601Api,
+    ProductV202602Api: productV202602Api_1.ProductV202602Api,
     PromotionV202309Api: promotionV202309Api_1.PromotionV202309Api,
     PromotionV202406Api: promotionV202406Api_1.PromotionV202406Api,
     ReturnRefundV202309Api: returnRefundV202309Api_1.ReturnRefundV202309Api,
     ReturnRefundV202512Api: returnRefundV202512Api_1.ReturnRefundV202512Api,
     ReturnRefundV202601Api: returnRefundV202601Api_1.ReturnRefundV202601Api,
+    ReturnRefundV202602Api: returnRefundV202602Api_1.ReturnRefundV202602Api,
     SellerV202309Api: sellerV202309Api_1.SellerV202309Api,
+    SellerV202601Api: sellerV202601Api_1.SellerV202601Api,
     SupplyChainV202309Api: supplyChainV202309Api_1.SupplyChainV202309Api
 };
 exports.API_OPERATION_NAME_MAP = {
@@ -394,6 +422,7 @@ exports.API_OPERATION_NAME_MAP = {
     AffiliatePartnerV202501Api: affiliatePartnerV202501Api_1.AffiliatePartnerV202501ApiOperationNames,
     AffiliatePartnerV202505Api: affiliatePartnerV202505Api_1.AffiliatePartnerV202505ApiOperationNames,
     AffiliatePartnerV202508Api: affiliatePartnerV202508Api_1.AffiliatePartnerV202508ApiOperationNames,
+    AffiliatePartnerV202603Api: affiliatePartnerV202603Api_1.AffiliatePartnerV202603ApiOperationNames,
     AffiliateSellerV202405Api: affiliateSellerV202405Api_1.AffiliateSellerV202405ApiOperationNames,
     AffiliateSellerV202406Api: affiliateSellerV202406Api_1.AffiliateSellerV202406ApiOperationNames,
     AffiliateSellerV202409Api: affiliateSellerV202409Api_1.AffiliateSellerV202409ApiOperationNames,
@@ -406,6 +435,7 @@ exports.API_OPERATION_NAME_MAP = {
     AffiliateSellerV202511Api: affiliateSellerV202511Api_1.AffiliateSellerV202511ApiOperationNames,
     AffiliateSellerV202512Api: affiliateSellerV202512Api_1.AffiliateSellerV202512ApiOperationNames,
     AffiliateSellerV202601Api: affiliateSellerV202601Api_1.AffiliateSellerV202601ApiOperationNames,
+    AffiliateSellerV202603Api: affiliateSellerV202603Api_1.AffiliateSellerV202603ApiOperationNames,
     AffiliateV202309Api: affiliateV202309Api_1.AffiliateV202309ApiOperationNames,
     AffiliateV202402Api: affiliateV202402Api_1.AffiliateV202402ApiOperationNames,
     AffiliateV202403Api: affiliateV202403Api_1.AffiliateV202403ApiOperationNames,
@@ -424,6 +454,7 @@ exports.API_OPERATION_NAME_MAP = {
     CustomerServiceV202309Api: customerServiceV202309Api_1.CustomerServiceV202309ApiOperationNames,
     CustomerServiceV202407Api: customerServiceV202407Api_1.CustomerServiceV202407ApiOperationNames,
     CustomerServiceV202601Api: customerServiceV202601Api_1.CustomerServiceV202601ApiOperationNames,
+    CustomerServiceV202602Api: customerServiceV202602Api_1.CustomerServiceV202602ApiOperationNames,
     DataReconciliationV202309Api: dataReconciliationV202309Api_1.DataReconciliationV202309ApiOperationNames,
     DataReconciliationV202310Api: dataReconciliationV202310Api_1.DataReconciliationV202310ApiOperationNames,
     DataReconciliationV202401Api: dataReconciliationV202401Api_1.DataReconciliationV202401ApiOperationNames,
@@ -433,6 +464,7 @@ exports.API_OPERATION_NAME_MAP = {
     FinanceV202507Api: financeV202507Api_1.FinanceV202507ApiOperationNames,
     FulfillmentV202309Api: fulfillmentV202309Api_1.FulfillmentV202309ApiOperationNames,
     FulfillmentV202407Api: fulfillmentV202407Api_1.FulfillmentV202407ApiOperationNames,
+    FulfillmentV202408Api: fulfillmentV202408Api_1.FulfillmentV202408ApiOperationNames,
     FulfillmentV202502Api: fulfillmentV202502Api_1.FulfillmentV202502ApiOperationNames,
     FulfillmentV202508Api: fulfillmentV202508Api_1.FulfillmentV202508ApiOperationNames,
     FulfillmentV202510Api: fulfillmentV202510Api_1.FulfillmentV202510ApiOperationNames,
@@ -460,12 +492,15 @@ exports.API_OPERATION_NAME_MAP = {
     ProductV202507Api: productV202507Api_1.ProductV202507ApiOperationNames,
     ProductV202509Api: productV202509Api_1.ProductV202509ApiOperationNames,
     ProductV202601Api: productV202601Api_1.ProductV202601ApiOperationNames,
+    ProductV202602Api: productV202602Api_1.ProductV202602ApiOperationNames,
     PromotionV202309Api: promotionV202309Api_1.PromotionV202309ApiOperationNames,
     PromotionV202406Api: promotionV202406Api_1.PromotionV202406ApiOperationNames,
     ReturnRefundV202309Api: returnRefundV202309Api_1.ReturnRefundV202309ApiOperationNames,
     ReturnRefundV202512Api: returnRefundV202512Api_1.ReturnRefundV202512ApiOperationNames,
     ReturnRefundV202601Api: returnRefundV202601Api_1.ReturnRefundV202601ApiOperationNames,
+    ReturnRefundV202602Api: returnRefundV202602Api_1.ReturnRefundV202602ApiOperationNames,
     SellerV202309Api: sellerV202309Api_1.SellerV202309ApiOperationNames,
+    SellerV202601Api: sellerV202601Api_1.SellerV202601ApiOperationNames,
     SupplyChainV202309Api: supplyChainV202309Api_1.SupplyChainV202309ApiOperationNames
 };
 //# sourceMappingURL=apis.js.map

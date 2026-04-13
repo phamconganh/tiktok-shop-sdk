@@ -16,12 +16,19 @@ import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSku
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission';
+import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission';
+import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission';
+import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr';
+import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva';
+import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice';
+import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner';
+import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo';
 
 export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus {
     'actualBonusCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualBonusCommission;
@@ -29,6 +36,7 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
     'actualCommissionBase'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase;
     'actualCreatorCommissionRewardFee'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee;
     'actualShopAdsCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission;
+    'actualStandardCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission;
     /**
     * The campaign identifier associated with the order.
     */
@@ -66,14 +74,22 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
     'estimatedCommissionBase'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase;
     'estimatedCreatorCommissionRewardFee'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee;
     'estimatedShopAdsCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission;
+    'estimatedStandardCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission;
     /**
     * The SKU identifier.
     */
     'id'?: string;
+    'isr'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr;
+    'iva'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva;
+    /**
+    * The time when the record was last updated.
+    */
+    'lastUpdateTime'?: number;
     /**
     * The open collaboration identifier associated with the order.
     */
     'openCollaborationId'?: string;
+    'pit'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit;
     'price'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice;
     /**
     * The product identifier.
@@ -95,6 +111,7 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
     * The total number of returned SKUs associated with the order.
     */
     'returnedQuantity'?: number;
+    'sharedWithPartner'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner;
     /**
     * The commission rate received by a creator for a sale associated with a specific piece of content. Expressed in units of hundredths of a percent formatted as a string. The percent sign % is not included in the string. For example, 3000 represents a 30% commission.
     */
@@ -104,13 +121,18 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
     */
     'shopName'?: string;
     /**
-    * A field for storing user-defined metadata for tracking purposes. 
+    * The standard affiliate commission rate associated with the collaboration. Expressed in units of hundredths of a percent formatted as a string. The percent sign % is not included in the string. For example, 3000 represents a 30% commission.
+    */
+    'standardCommissionRate'?: number;
+    /**
+    * A field for storing user-defined metadata for tracking purposes.
     */
     'tag'?: string;
     /**
     * The target collaboration identifier associated with the order.
     */
     'targetCollaborationId'?: string;
+    'traceInfo'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo;
 
     static discriminator: string | undefined = undefined;
 
@@ -139,6 +161,11 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
             "name": "actualShopAdsCommission",
             "baseName": "actual_shop_ads_commission",
             "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission"
+        },
+        {
+            "name": "actualStandardCommission",
+            "baseName": "actual_standard_commission",
+            "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission"
         },
         {
             "name": "campaignId",
@@ -206,14 +233,39 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
             "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission"
         },
         {
+            "name": "estimatedStandardCommission",
+            "baseName": "estimated_standard_commission",
+            "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission"
+        },
+        {
             "name": "id",
             "baseName": "id",
             "type": "string"
         },
         {
+            "name": "isr",
+            "baseName": "isr",
+            "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr"
+        },
+        {
+            "name": "iva",
+            "baseName": "iva",
+            "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva"
+        },
+        {
+            "name": "lastUpdateTime",
+            "baseName": "last_update_time",
+            "type": "number"
+        },
+        {
             "name": "openCollaborationId",
             "baseName": "open_collaboration_id",
             "type": "string"
+        },
+        {
+            "name": "pit",
+            "baseName": "pit",
+            "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit"
         },
         {
             "name": "price",
@@ -246,6 +298,11 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
             "type": "number"
         },
         {
+            "name": "sharedWithPartner",
+            "baseName": "shared_with_partner",
+            "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner"
+        },
+        {
             "name": "shopAdsCommissionRate",
             "baseName": "shop_ads_commission_rate",
             "type": "number"
@@ -256,6 +313,11 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
             "type": "string"
         },
         {
+            "name": "standardCommissionRate",
+            "baseName": "standard_commission_rate",
+            "type": "number"
+        },
+        {
             "name": "tag",
             "baseName": "tag",
             "type": "string"
@@ -264,6 +326,11 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrder
             "name": "targetCollaborationId",
             "baseName": "target_collaboration_id",
             "type": "string"
+        },
+        {
+            "name": "traceInfo",
+            "baseName": "trace_info",
+            "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo"
         }    ];
 
     static getAttributeTypeMap() {

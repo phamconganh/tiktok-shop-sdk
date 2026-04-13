@@ -11,12 +11,17 @@
  */
 
 import { RequestFile } from '../../models';
+import { Fulfillment202309MarkPackageAsShippedRequestBodyOrderLineList } from './MarkPackageAsShippedRequestBodyOrderLineList';
 
 export class Fulfillment202309MarkPackageAsShippedRequestBody {
     /**
     * List of order line item IDs.
     */
     'orderLineItemIds'?: Array<string>;
+    /**
+    * This new parameter is completely backward compatible with the previous oder_line_items_ids field and in addition this supports bundle order splitting, use the sub items accordingly
+    */
+    'orderLineList'?: Array<Fulfillment202309MarkPackageAsShippedRequestBodyOrderLineList>;
     /**
     * Use [Get Shipping Provider API](https://partner.tiktokshop.com/docv2/page/650aa48d4a0bb702c06d85cd?external_id=650aa48d4a0bb702c06d85cd) to retrieve the `shipping_provider_id` for shipping providers.
     */
@@ -33,6 +38,11 @@ export class Fulfillment202309MarkPackageAsShippedRequestBody {
             "name": "orderLineItemIds",
             "baseName": "order_line_item_ids",
             "type": "Array<string>"
+        },
+        {
+            "name": "orderLineList",
+            "baseName": "order_line_list",
+            "type": "Array<Fulfillment202309MarkPackageAsShippedRequestBodyOrderLineList>"
         },
         {
             "name": "shippingProviderId",

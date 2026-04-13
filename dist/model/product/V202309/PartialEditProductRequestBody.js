@@ -91,6 +91,11 @@ Product202309PartialEditProductRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "scheduledSale",
+        "baseName": "scheduled_sale",
+        "type": "Product202309PartialEditProductRequestBodyScheduledSale"
+    },
+    {
         "name": "sizeChart",
         "baseName": "size_chart",
         "type": "Product202309PartialEditProductRequestBodySizeChart"

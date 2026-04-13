@@ -12,6 +12,7 @@
 import { Product202312SearchProductsResponseDataProductsAudit } from './SearchProductsResponseDataProductsAudit';
 import { Product202312SearchProductsResponseDataProductsIntegratedPlatformStatuses } from './SearchProductsResponseDataProductsIntegratedPlatformStatuses';
 import { Product202312SearchProductsResponseDataProductsRecommendedCategories } from './SearchProductsResponseDataProductsRecommendedCategories';
+import { Product202312SearchProductsResponseDataProductsScheduledSale } from './SearchProductsResponseDataProductsScheduledSale';
 import { Product202312SearchProductsResponseDataProductsSkus } from './SearchProductsResponseDataProductsSkus';
 export declare class Product202312SearchProductsResponseDataProducts {
     'audit'?: Product202312SearchProductsResponseDataProductsAudit;
@@ -47,6 +48,7 @@ export declare class Product202312SearchProductsResponseDataProducts {
     * The regions where the product is sold. Possible values: - BR: Brazil - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IE: Ireland - IT: Italy - JP: Japan - MX: Mexico - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam
     */
     'salesRegions'?: Array<string>;
+    'scheduledSale'?: Product202312SearchProductsResponseDataProductsScheduledSale;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.
     */

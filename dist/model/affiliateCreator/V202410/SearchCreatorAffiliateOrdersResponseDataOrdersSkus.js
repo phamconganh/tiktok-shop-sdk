@@ -46,6 +46,11 @@ AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus.attribu
         "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission"
     },
     {
+        "name": "actualStandardCommission",
+        "baseName": "actual_standard_commission",
+        "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission"
+    },
+    {
         "name": "campaignId",
         "baseName": "campaign_id",
         "type": "string"
@@ -111,14 +116,39 @@ AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus.attribu
         "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission"
     },
     {
+        "name": "estimatedStandardCommission",
+        "baseName": "estimated_standard_commission",
+        "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "string"
     },
     {
+        "name": "isr",
+        "baseName": "isr",
+        "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr"
+    },
+    {
+        "name": "iva",
+        "baseName": "iva",
+        "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva"
+    },
+    {
+        "name": "lastUpdateTime",
+        "baseName": "last_update_time",
+        "type": "number"
+    },
+    {
         "name": "openCollaborationId",
         "baseName": "open_collaboration_id",
         "type": "string"
+    },
+    {
+        "name": "pit",
+        "baseName": "pit",
+        "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit"
     },
     {
         "name": "price",
@@ -151,6 +181,11 @@ AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus.attribu
         "type": "number"
     },
     {
+        "name": "sharedWithPartner",
+        "baseName": "shared_with_partner",
+        "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner"
+    },
+    {
         "name": "shopAdsCommissionRate",
         "baseName": "shop_ads_commission_rate",
         "type": "number"
@@ -161,6 +196,11 @@ AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus.attribu
         "type": "string"
     },
     {
+        "name": "standardCommissionRate",
+        "baseName": "standard_commission_rate",
+        "type": "number"
+    },
+    {
         "name": "tag",
         "baseName": "tag",
         "type": "string"
@@ -169,6 +209,11 @@ AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus.attribu
         "name": "targetCollaborationId",
         "baseName": "target_collaboration_id",
         "type": "string"
+    },
+    {
+        "name": "traceInfo",
+        "baseName": "trace_info",
+        "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo"
     }
 ];
 //# sourceMappingURL=SearchCreatorAffiliateOrdersResponseDataOrdersSkus.js.map

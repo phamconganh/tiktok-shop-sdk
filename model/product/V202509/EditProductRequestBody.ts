@@ -17,6 +17,7 @@ import { Product202509EditProductRequestBodyPackageDimensions } from './EditProd
 import { Product202509EditProductRequestBodyPackageWeight } from './EditProductRequestBodyPackageWeight';
 import { Product202509EditProductRequestBodyProductAttributes } from './EditProductRequestBodyProductAttributes';
 import { Product202509EditProductRequestBodyReplicatedProducts } from './EditProductRequestBodyReplicatedProducts';
+import { Product202509EditProductRequestBodyScheduledSale } from './EditProductRequestBodyScheduledSale';
 import { Product202509EditProductRequestBodySizeChart } from './EditProductRequestBodySizeChart';
 import { Product202509EditProductRequestBodySkus } from './EditProductRequestBodySkus';
 import { Product202509EditProductRequestBodySubscribeInfoEdit } from './EditProductRequestBodySubscribeInfoEdit';
@@ -93,6 +94,7 @@ export class Product202509EditProductRequestBody {
     * Indicates how the product should be saved. Possible values: - AS_DRAFT: Save the product as a draft for future editing. - LISTING: Immediately list the product in the shop. Default: LISTING  **Note**:  - Saving as draft is not supported in the following cases:   - The product status is `DELETED`.   - The product status is `PENDING` or `FREEZE` on any listing platform. - If you are saving a post-live draft with `save_mode=AS_DRAFT`, `inventory` and `delivery_option_ids` fields are not supported and will not be saved.
     */
     'saveMode'?: string;
+    'scheduledSale'?: Product202509EditProductRequestBodyScheduledSale;
     /**
     * The shipping insurance purchase requirement imposed on buyers for the product.  Possible values: - REQUIRED: Shipping insurance is mandatory and buyers can\'t opt out. - OPTIONAL: Buyers can choose to purchase shipping insurance through the platform. - NOT_SUPPORTED: Shipping insurance is not supported for the product. Default: OPTIONAL  Applicable only if the listing platforms include TOKOPEDIA.
     */
@@ -210,6 +212,11 @@ export class Product202509EditProductRequestBody {
             "name": "saveMode",
             "baseName": "save_mode",
             "type": "string"
+        },
+        {
+            "name": "scheduledSale",
+            "baseName": "scheduled_sale",
+            "type": "Product202509EditProductRequestBodyScheduledSale"
         },
         {
             "name": "shippingInsuranceRequirement",

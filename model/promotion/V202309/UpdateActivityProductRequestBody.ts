@@ -19,6 +19,14 @@ export class Promotion202309UpdateActivityProductRequestBody {
     */
     'activityId'?: string;
     /**
+    * TikTokShop product ID list.
+    */
+    'benefitProductIds'?: Array<string>;
+    /**
+    * IDs of the BXGY exclude products to remove. Max count: 100.
+    */
+    'excludeProductIds'?: Array<string>;
+    /**
     * The items to add to the list or the existing items in the list of promotion activity to edit. The length must not exceed `300`.
     */
     'products'?: Array<Promotion202309UpdateActivityProductRequestBodyProducts>;
@@ -30,6 +38,16 @@ export class Promotion202309UpdateActivityProductRequestBody {
             "name": "activityId",
             "baseName": "activity_id",
             "type": "string"
+        },
+        {
+            "name": "benefitProductIds",
+            "baseName": "benefit_product_ids",
+            "type": "Array<string>"
+        },
+        {
+            "name": "excludeProductIds",
+            "baseName": "exclude_product_ids",
+            "type": "Array<string>"
         },
         {
             "name": "products",

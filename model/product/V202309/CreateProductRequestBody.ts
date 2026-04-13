@@ -16,6 +16,7 @@ import { Product202309CreateProductRequestBodyMainImages } from './CreateProduct
 import { Product202309CreateProductRequestBodyPackageDimensions } from './CreateProductRequestBodyPackageDimensions';
 import { Product202309CreateProductRequestBodyPackageWeight } from './CreateProductRequestBodyPackageWeight';
 import { Product202309CreateProductRequestBodyProductAttributes } from './CreateProductRequestBodyProductAttributes';
+import { Product202309CreateProductRequestBodyScheduledSale } from './CreateProductRequestBodyScheduledSale';
 import { Product202309CreateProductRequestBodySizeChart } from './CreateProductRequestBodySizeChart';
 import { Product202309CreateProductRequestBodySkus } from './CreateProductRequestBodySkus';
 import { Product202309CreateProductRequestBodyVideo } from './CreateProductRequestBodyVideo';
@@ -99,6 +100,7 @@ export class Product202309CreateProductRequestBody {
     * Indicates how the product should be saved. Possible values: - AS_DRAFT: Save the product as a draft for future editing. - LISTING: Immediately list the product in the shop. Default: LISTING
     */
     'saveMode'?: string;
+    'scheduledSale'?: Product202309CreateProductRequestBodyScheduledSale;
     /**
     * The shipping insurance purchase requirement imposed on buyers for the product.  Possible values: - REQUIRED: Shipping insurance is mandatory and buyers can\'t opt out. - OPTIONAL: Buyers can choose to purchase shipping insurance through the platform. - NOT_SUPPORTED: Shipping insurance is not supported for the product. Default: OPTIONAL  Applicable only if the listing platforms include TOKOPEDIA.
     */
@@ -225,6 +227,11 @@ export class Product202309CreateProductRequestBody {
             "name": "saveMode",
             "baseName": "save_mode",
             "type": "string"
+        },
+        {
+            "name": "scheduledSale",
+            "baseName": "scheduled_sale",
+            "type": "Product202309CreateProductRequestBodyScheduledSale"
         },
         {
             "name": "shippingInsuranceRequirement",

@@ -15,7 +15,7 @@ export declare class Fulfillment202309GetEligibleShippingServiceResponseDataShip
     */
     'currency'?: string;
     /**
-    * The minimum estimated duration required for parcel delivery.
+    * The minimum estimated duration required for parcel delivery.US only.
     */
     'earliestDeliveryDays'?: number;
     /**
@@ -27,7 +27,7 @@ export declare class Fulfillment202309GetEligibleShippingServiceResponseDataShip
     */
     'isDefault'?: boolean;
     /**
-    * The maximum estimated duration required for parcel delivery.
+    * The maximum estimated duration required for parcel delivery.US only.
     */
     'latestDeliveryDays'?: number;
     /**
@@ -35,17 +35,29 @@ export declare class Fulfillment202309GetEligibleShippingServiceResponseDataShip
     */
     'name'?: string;
     /**
-    * Estimated price for this service.
+    * Estimated total price for this Shipping services
     */
     'price'?: string;
     /**
-    * The ID of shipping provider
+    * Shipping surcharge paid to the ERPs
+    */
+    'shippingAppServiceFee'?: string;
+    /**
+    * Shipping fee
+    */
+    'shippingFee'?: string;
+    /**
+    * The ID of shipping provider.US only.
     */
     'shippingProviderId'?: string;
     /**
-    * The name of shipping provider
+    * The name of shipping provider.US only.
     */
     'shippingProviderName'?: string;
+    /**
+    * Signature service fee
+    */
+    'signatureFee'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;
