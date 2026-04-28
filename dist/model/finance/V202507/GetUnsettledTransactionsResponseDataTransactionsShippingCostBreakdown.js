@@ -41,6 +41,21 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdo
         "type": "string"
     },
     {
+        "name": "fbtKeyMerchantSubsidy",
+        "baseName": "fbt_key_merchant_subsidy",
+        "type": "string"
+    },
+    {
+        "name": "fbtOverallMerchantSubsidy",
+        "baseName": "fbt_overall_merchant_subsidy",
+        "type": "string"
+    },
+    {
+        "name": "logisticsServiceFee",
+        "baseName": "logistics_service_fee",
+        "type": "string"
+    },
+    {
         "name": "replacementShippingFeeAmount",
         "baseName": "replacement_shipping_fee_amount",
         "type": "string"

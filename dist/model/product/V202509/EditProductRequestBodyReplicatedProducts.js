@@ -21,6 +21,11 @@ exports.Product202509EditProductRequestBodyReplicatedProducts = Product202509Edi
 Product202509EditProductRequestBodyReplicatedProducts.discriminator = undefined;
 Product202509EditProductRequestBodyReplicatedProducts.attributeTypeMap = [
     {
+        "name": "inventoryMode",
+        "baseName": "inventory_mode",
+        "type": "string"
+    },
+    {
         "name": "region",
         "baseName": "region",
         "type": "string"

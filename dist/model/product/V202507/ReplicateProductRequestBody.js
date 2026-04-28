@@ -21,6 +21,11 @@ exports.Product202507ReplicateProductRequestBody = Product202507ReplicateProduct
 Product202507ReplicateProductRequestBody.discriminator = undefined;
 Product202507ReplicateProductRequestBody.attributeTypeMap = [
     {
+        "name": "inventoryMode",
+        "baseName": "inventory_mode",
+        "type": "string"
+    },
+    {
         "name": "replicateTarget",
         "baseName": "replicate_target",
         "type": "Array<Product202507ReplicateProductRequestBodyReplicateTarget>"

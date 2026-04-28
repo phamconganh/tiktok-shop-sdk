@@ -56,8 +56,23 @@ Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsShippingCostBreakd
         "type": "string"
     },
     {
+        "name": "fbtKeyMerchantSubsidy",
+        "baseName": "fbt_key_merchant_subsidy",
+        "type": "string"
+    },
+    {
+        "name": "fbtOverallMerchantSubsidy",
+        "baseName": "fbt_overall_merchant_subsidy",
+        "type": "string"
+    },
+    {
         "name": "freeReturnSubsidyAmount",
         "baseName": "free_return_subsidy_amount",
+        "type": "string"
+    },
+    {
+        "name": "logisticsServiceFee",
+        "baseName": "logistics_service_fee",
         "type": "string"
     },
     {

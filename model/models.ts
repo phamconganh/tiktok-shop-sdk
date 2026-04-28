@@ -850,6 +850,19 @@ export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerforma
 export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv';
 export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceOverall';
 export * from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceOverallGmv';
+export * from './analytics/V202511/GetBestsellingCreatorsResponse';
+export * from './analytics/V202511/GetBestsellingCreatorsResponseData';
+export * from './analytics/V202511/GetBestsellingCreatorsResponseDataCreators';
+export * from './analytics/V202511/GetBestsellingLIVEsResponse';
+export * from './analytics/V202511/GetBestsellingLIVEsResponseData';
+export * from './analytics/V202511/GetBestsellingLIVEsResponseDataLives';
+export * from './analytics/V202511/GetBestsellingProductsResponse';
+export * from './analytics/V202511/GetBestsellingProductsResponseData';
+export * from './analytics/V202511/GetBestsellingProductsResponseDataProducts';
+export * from './analytics/V202511/GetBestsellingVideosResponse';
+export * from './analytics/V202511/GetBestsellingVideosResponseData';
+export * from './analytics/V202511/GetBestsellingVideosResponseDataVideos';
+export * from './analytics/V202511/GetBestsellingVideosResponseDataVideosProductInfos';
 export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponse';
 export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseData';
 export * from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProducts';
@@ -1935,6 +1948,27 @@ export * from './product/V202602/GetRecommendedProductPackageResponseDataProduct
 export * from './product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth';
 export * from './product/V202602/GetRecommendedProductPackageResponseDataProductsWeightRecommendation';
 export * from './product/V202602/GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight';
+export * from './product/V202604/CreateGPAUpgradeTaskResponse';
+export * from './product/V202604/GetOpportunityDetailResponse';
+export * from './product/V202604/GetOpportunityDetailResponseData';
+export * from './product/V202604/GetOpportunityDetailResponseDataOpportunity';
+export * from './product/V202604/GetOpportunityDetailResponseDataOpportunityBasicInfo';
+export * from './product/V202604/GetOpportunityDetailResponseDataOpportunityContentData';
+export * from './product/V202604/GetOpportunityDetailResponseDataOpportunityListingCriteria';
+export * from './product/V202604/GetOpportunityDetailResponseDataOpportunityMarketData';
+export * from './product/V202604/GetSubmissionRecordsResponse';
+export * from './product/V202604/GetSubmissionRecordsResponseData';
+export * from './product/V202604/GetSubmissionRecordsResponseDataData';
+export * from './product/V202604/GetSubmissionRecordsResponseDataDataSubmissions';
+export * from './product/V202604/ListOpportunityRequestBody';
+export * from './product/V202604/ListOpportunityResponse';
+export * from './product/V202604/ListOpportunityResponseData';
+export * from './product/V202604/ListOpportunityResponseDataData';
+export * from './product/V202604/ListOpportunityResponseDataDataOpportunities';
+export * from './product/V202604/SubmitProductviaOpportunityRequestBody';
+export * from './product/V202604/SubmitProductviaOpportunityResponse';
+export * from './product/V202604/SubmitProductviaOpportunityResponseData';
+export * from './product/V202604/SubmitProductviaOpportunityResponseDataSubmission';
 export * from './promotion/V202309/CreateActivityRequestBody';
 export * from './promotion/V202309/CreateActivityRequestBodyDiscount';
 export * from './promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscount';
@@ -3027,6 +3061,19 @@ import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceInterval
 import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv } from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv';
 import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall } from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceOverall';
 import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallGmv } from './analytics/V202510/GetShopPerformancePerHourResponseDataPerformanceOverallGmv';
+import { Analytics202511GetBestsellingCreatorsResponse } from './analytics/V202511/GetBestsellingCreatorsResponse';
+import { Analytics202511GetBestsellingCreatorsResponseData } from './analytics/V202511/GetBestsellingCreatorsResponseData';
+import { Analytics202511GetBestsellingCreatorsResponseDataCreators } from './analytics/V202511/GetBestsellingCreatorsResponseDataCreators';
+import { Analytics202511GetBestsellingLIVEsResponse } from './analytics/V202511/GetBestsellingLIVEsResponse';
+import { Analytics202511GetBestsellingLIVEsResponseData } from './analytics/V202511/GetBestsellingLIVEsResponseData';
+import { Analytics202511GetBestsellingLIVEsResponseDataLives } from './analytics/V202511/GetBestsellingLIVEsResponseDataLives';
+import { Analytics202511GetBestsellingProductsResponse } from './analytics/V202511/GetBestsellingProductsResponse';
+import { Analytics202511GetBestsellingProductsResponseData } from './analytics/V202511/GetBestsellingProductsResponseData';
+import { Analytics202511GetBestsellingProductsResponseDataProducts } from './analytics/V202511/GetBestsellingProductsResponseDataProducts';
+import { Analytics202511GetBestsellingVideosResponse } from './analytics/V202511/GetBestsellingVideosResponse';
+import { Analytics202511GetBestsellingVideosResponseData } from './analytics/V202511/GetBestsellingVideosResponseData';
+import { Analytics202511GetBestsellingVideosResponseDataVideos } from './analytics/V202511/GetBestsellingVideosResponseDataVideos';
+import { Analytics202511GetBestsellingVideosResponseDataVideosProductInfos } from './analytics/V202511/GetBestsellingVideosResponseDataVideosProductInfos';
 import { Analytics202512GetShopLIVEProductsPerformanceListResponse } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponse';
 import { Analytics202512GetShopLIVEProductsPerformanceListResponseData } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseData';
 import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProducts } from './analytics/V202512/GetShopLIVEProductsPerformanceListResponseDataProducts';
@@ -4112,6 +4159,27 @@ import { Product202602GetRecommendedProductPackageResponseDataProductsDimensionR
 import { Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth } from './product/V202602/GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth';
 import { Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendation } from './product/V202602/GetRecommendedProductPackageResponseDataProductsWeightRecommendation';
 import { Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight } from './product/V202602/GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight';
+import { Product202604CreateGPAUpgradeTaskResponse } from './product/V202604/CreateGPAUpgradeTaskResponse';
+import { Product202604GetOpportunityDetailResponse } from './product/V202604/GetOpportunityDetailResponse';
+import { Product202604GetOpportunityDetailResponseData } from './product/V202604/GetOpportunityDetailResponseData';
+import { Product202604GetOpportunityDetailResponseDataOpportunity } from './product/V202604/GetOpportunityDetailResponseDataOpportunity';
+import { Product202604GetOpportunityDetailResponseDataOpportunityBasicInfo } from './product/V202604/GetOpportunityDetailResponseDataOpportunityBasicInfo';
+import { Product202604GetOpportunityDetailResponseDataOpportunityContentData } from './product/V202604/GetOpportunityDetailResponseDataOpportunityContentData';
+import { Product202604GetOpportunityDetailResponseDataOpportunityListingCriteria } from './product/V202604/GetOpportunityDetailResponseDataOpportunityListingCriteria';
+import { Product202604GetOpportunityDetailResponseDataOpportunityMarketData } from './product/V202604/GetOpportunityDetailResponseDataOpportunityMarketData';
+import { Product202604GetSubmissionRecordsResponse } from './product/V202604/GetSubmissionRecordsResponse';
+import { Product202604GetSubmissionRecordsResponseData } from './product/V202604/GetSubmissionRecordsResponseData';
+import { Product202604GetSubmissionRecordsResponseDataData } from './product/V202604/GetSubmissionRecordsResponseDataData';
+import { Product202604GetSubmissionRecordsResponseDataDataSubmissions } from './product/V202604/GetSubmissionRecordsResponseDataDataSubmissions';
+import { Product202604ListOpportunityRequestBody } from './product/V202604/ListOpportunityRequestBody';
+import { Product202604ListOpportunityResponse } from './product/V202604/ListOpportunityResponse';
+import { Product202604ListOpportunityResponseData } from './product/V202604/ListOpportunityResponseData';
+import { Product202604ListOpportunityResponseDataData } from './product/V202604/ListOpportunityResponseDataData';
+import { Product202604ListOpportunityResponseDataDataOpportunities } from './product/V202604/ListOpportunityResponseDataDataOpportunities';
+import { Product202604SubmitProductviaOpportunityRequestBody } from './product/V202604/SubmitProductviaOpportunityRequestBody';
+import { Product202604SubmitProductviaOpportunityResponse } from './product/V202604/SubmitProductviaOpportunityResponse';
+import { Product202604SubmitProductviaOpportunityResponseData } from './product/V202604/SubmitProductviaOpportunityResponseData';
+import { Product202604SubmitProductviaOpportunityResponseDataSubmission } from './product/V202604/SubmitProductviaOpportunityResponseDataSubmission';
 import { Promotion202309CreateActivityRequestBody } from './promotion/V202309/CreateActivityRequestBody';
 import { Promotion202309CreateActivityRequestBodyDiscount } from './promotion/V202309/CreateActivityRequestBodyDiscount';
 import { Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount } from './promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscount';
@@ -5207,6 +5275,19 @@ let typeMap: {[index: string]: any} = {
     "Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv": Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv,
     "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall": Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall,
     "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallGmv": Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallGmv,
+    "Analytics202511GetBestsellingCreatorsResponse": Analytics202511GetBestsellingCreatorsResponse,
+    "Analytics202511GetBestsellingCreatorsResponseData": Analytics202511GetBestsellingCreatorsResponseData,
+    "Analytics202511GetBestsellingCreatorsResponseDataCreators": Analytics202511GetBestsellingCreatorsResponseDataCreators,
+    "Analytics202511GetBestsellingLIVEsResponse": Analytics202511GetBestsellingLIVEsResponse,
+    "Analytics202511GetBestsellingLIVEsResponseData": Analytics202511GetBestsellingLIVEsResponseData,
+    "Analytics202511GetBestsellingLIVEsResponseDataLives": Analytics202511GetBestsellingLIVEsResponseDataLives,
+    "Analytics202511GetBestsellingProductsResponse": Analytics202511GetBestsellingProductsResponse,
+    "Analytics202511GetBestsellingProductsResponseData": Analytics202511GetBestsellingProductsResponseData,
+    "Analytics202511GetBestsellingProductsResponseDataProducts": Analytics202511GetBestsellingProductsResponseDataProducts,
+    "Analytics202511GetBestsellingVideosResponse": Analytics202511GetBestsellingVideosResponse,
+    "Analytics202511GetBestsellingVideosResponseData": Analytics202511GetBestsellingVideosResponseData,
+    "Analytics202511GetBestsellingVideosResponseDataVideos": Analytics202511GetBestsellingVideosResponseDataVideos,
+    "Analytics202511GetBestsellingVideosResponseDataVideosProductInfos": Analytics202511GetBestsellingVideosResponseDataVideosProductInfos,
     "Analytics202512GetShopLIVEProductsPerformanceListResponse": Analytics202512GetShopLIVEProductsPerformanceListResponse,
     "Analytics202512GetShopLIVEProductsPerformanceListResponseData": Analytics202512GetShopLIVEProductsPerformanceListResponseData,
     "Analytics202512GetShopLIVEProductsPerformanceListResponseDataProducts": Analytics202512GetShopLIVEProductsPerformanceListResponseDataProducts,
@@ -6292,6 +6373,27 @@ let typeMap: {[index: string]: any} = {
     "Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth": Product202602GetRecommendedProductPackageResponseDataProductsDimensionRecommendationWidth,
     "Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendation": Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendation,
     "Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight": Product202602GetRecommendedProductPackageResponseDataProductsWeightRecommendationWeight,
+    "Product202604CreateGPAUpgradeTaskResponse": Product202604CreateGPAUpgradeTaskResponse,
+    "Product202604GetOpportunityDetailResponse": Product202604GetOpportunityDetailResponse,
+    "Product202604GetOpportunityDetailResponseData": Product202604GetOpportunityDetailResponseData,
+    "Product202604GetOpportunityDetailResponseDataOpportunity": Product202604GetOpportunityDetailResponseDataOpportunity,
+    "Product202604GetOpportunityDetailResponseDataOpportunityBasicInfo": Product202604GetOpportunityDetailResponseDataOpportunityBasicInfo,
+    "Product202604GetOpportunityDetailResponseDataOpportunityContentData": Product202604GetOpportunityDetailResponseDataOpportunityContentData,
+    "Product202604GetOpportunityDetailResponseDataOpportunityListingCriteria": Product202604GetOpportunityDetailResponseDataOpportunityListingCriteria,
+    "Product202604GetOpportunityDetailResponseDataOpportunityMarketData": Product202604GetOpportunityDetailResponseDataOpportunityMarketData,
+    "Product202604GetSubmissionRecordsResponse": Product202604GetSubmissionRecordsResponse,
+    "Product202604GetSubmissionRecordsResponseData": Product202604GetSubmissionRecordsResponseData,
+    "Product202604GetSubmissionRecordsResponseDataData": Product202604GetSubmissionRecordsResponseDataData,
+    "Product202604GetSubmissionRecordsResponseDataDataSubmissions": Product202604GetSubmissionRecordsResponseDataDataSubmissions,
+    "Product202604ListOpportunityRequestBody": Product202604ListOpportunityRequestBody,
+    "Product202604ListOpportunityResponse": Product202604ListOpportunityResponse,
+    "Product202604ListOpportunityResponseData": Product202604ListOpportunityResponseData,
+    "Product202604ListOpportunityResponseDataData": Product202604ListOpportunityResponseDataData,
+    "Product202604ListOpportunityResponseDataDataOpportunities": Product202604ListOpportunityResponseDataDataOpportunities,
+    "Product202604SubmitProductviaOpportunityRequestBody": Product202604SubmitProductviaOpportunityRequestBody,
+    "Product202604SubmitProductviaOpportunityResponse": Product202604SubmitProductviaOpportunityResponse,
+    "Product202604SubmitProductviaOpportunityResponseData": Product202604SubmitProductviaOpportunityResponseData,
+    "Product202604SubmitProductviaOpportunityResponseDataSubmission": Product202604SubmitProductviaOpportunityResponseDataSubmission,
     "Promotion202309CreateActivityRequestBody": Promotion202309CreateActivityRequestBody,
     "Promotion202309CreateActivityRequestBodyDiscount": Promotion202309CreateActivityRequestBodyDiscount,
     "Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount": Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount,

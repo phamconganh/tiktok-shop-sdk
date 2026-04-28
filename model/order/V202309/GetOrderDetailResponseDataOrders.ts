@@ -168,6 +168,10 @@ export class Order202309GetOrderDetailResponseDataOrders {
     */
     'isSampleOrder'?: boolean;
     /**
+    * Subscription orders are recurring orders set up by customers. If TRUE, this order is generated from a subscription order
+    */
+    'isSubscriptionOrder'?: boolean;
+    /**
     * Line item info list.
     */
     'lineItems'?: Array<Order202309GetOrderDetailResponseDataOrdersLineItems>;
@@ -477,6 +481,11 @@ export class Order202309GetOrderDetailResponseDataOrders {
         {
             "name": "isSampleOrder",
             "baseName": "is_sample_order",
+            "type": "boolean"
+        },
+        {
+            "name": "isSubscriptionOrder",
+            "baseName": "is_subscription_order",
             "type": "boolean"
         },
         {

@@ -26,7 +26,7 @@ export class Product202309CreateProductRequestBodySkusInventory {
     */
     'quantity'?: number;
     /**
-    * The ID of the warehouse where the SKU is stored.  Retrieve the list of warehouses available for your shop from the [Get Warehouse List API](https://partner.tiktokshop.com/docv2/page/650aa418defece02be6e66b6).
+    * The ID of the warehouse where the SKU is stored.  Retrieve the list of warehouses available for your shop from the [Get Warehouse List API](https://partner.tiktokshop.com/docv2/page/650aa418defece02be6e66b6).  If it is a virtual category product, please pass the warehouse_id of the default warehouse. If you pass the warehouse_id of a non-default warehouse, the platform will use the default warehouse_id to associate with the virtual category product.
     */
     'warehouseId'?: string;
 

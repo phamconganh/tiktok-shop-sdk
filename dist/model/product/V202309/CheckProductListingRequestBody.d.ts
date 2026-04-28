@@ -53,6 +53,10 @@ export declare class Product202309CheckProductListingRequestBody {
     */
     'isPreOwned'?: boolean;
     /**
+    * Key Product Features. They will be displayed in the Product highlight module on the product detail page and will be used by search engines to increase your search weight for more traffic. The total number of items should not exceed 5, and the total character count should not exceed 1500.
+    */
+    'keyProductFeatures'?: Array<string>;
+    /**
     * The platforms for listing the product. Possible values: - TOKOPEDIA - TIKTOK_SHOP Default: TIKTOK_SHOP  Applicable only for sellers that migrated from Tokopedia.
     */
     'listingPlatforms'?: Array<string>;
@@ -84,6 +88,10 @@ export declare class Product202309CheckProductListingRequestBody {
     */
     'responsiblePersonIds'?: Array<string>;
     'scheduledSale'?: Product202309CheckProductListingRequestBodyScheduledSale;
+    /**
+    * Search terms (ST words). ST words will not be displayed to consumers; they are only used in search engines to increase your search weight and gain more traffic. Please ensure that ST words are consistent with the product description, with a maximum of 15 terms and a total of no more than 250 characters.
+    */
+    'searchTerms'?: Array<string>;
     /**
     * The shipping insurance purchase requirement imposed on buyers for the product.  Possible values: - REQUIRED: Shipping insurance is mandatory and buyers can\'t opt out. - OPTIONAL: Buyers can choose to purchase shipping insurance through the platform. - NOT_SUPPORTED: Shipping insurance is not supported for the product. Default: OPTIONAL  Applicable only if the listing platforms include TOKOPEDIA.
     */

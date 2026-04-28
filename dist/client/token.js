@@ -10,6 +10,7 @@ const auth_host = "https://auth.tiktok-shops.com";
 const refresh_token_path = "/api/v2/token/refresh";
 const get_access_token_path = "/api/v2/token/get";
 const grant_type = "authorized_code";
+const grant_type_refresh = "refresh_token";
 var UserType;
 (function (UserType) {
     UserType[UserType["Seller"] = 0] = "Seller";
@@ -39,7 +40,7 @@ class AccessToken {
             throw new Error("refresh_token is required");
         }
         const qs = {
-            grant_type,
+            grant_type: grant_type_refresh,
             refresh_token,
             app_key,
             app_secret,
@@ -144,7 +145,7 @@ class AccessTokenTool {
         const path = auth_host + refresh_token_path;
         // 请求逻辑
         const qs = {
-            grant_type,
+            grant_type: grant_type_refresh,
             refresh_token,
             app_key: _app_key,
             app_secret: _app_secret,

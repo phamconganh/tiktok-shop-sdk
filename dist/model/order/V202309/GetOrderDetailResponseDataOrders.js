@@ -211,6 +211,11 @@ Order202309GetOrderDetailResponseDataOrders.attributeTypeMap = [
         "type": "boolean"
     },
     {
+        "name": "isSubscriptionOrder",
+        "baseName": "is_subscription_order",
+        "type": "boolean"
+    },
+    {
         "name": "lineItems",
         "baseName": "line_items",
         "type": "Array<Order202309GetOrderDetailResponseDataOrdersLineItems>"

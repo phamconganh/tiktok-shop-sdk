@@ -15,6 +15,10 @@ import { Product202509PartialEditProductRequestBodyReplicatedProductsSkus } from
 
 export class Product202509PartialEditProductRequestBodyReplicatedProducts {
     /**
+    * Defines the inventory mode for the duplicated target product. This parameter supports two modes: SHARED and EXCLUSIVE.   - SHARED: In this mode, the inventory of all interconnected (shared) products must be strictly consistent; otherwise, an error will be returned. - EXCLUSIVE: In this mode, the inventory for each product can be set independently without affecting others.   Applicability: This feature is applicable ONLY for the EU market.   Default Value: If left empty, the system defaults to the EXCLUSIVE mode.
+    */
+    'inventoryMode'?: string;
+    /**
     * The market where you want to sync the changes to. The market must already contain a replica. Use the Get Global Replicated Products to check the markets that contain a replica. Possible values: - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IE: Ireland - IT: Italy - JP: Japan - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam
     */
     'region'?: string;
@@ -26,6 +30,11 @@ export class Product202509PartialEditProductRequestBodyReplicatedProducts {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "inventoryMode",
+            "baseName": "inventory_mode",
+            "type": "string"
+        },
         {
             "name": "region",
             "baseName": "region",

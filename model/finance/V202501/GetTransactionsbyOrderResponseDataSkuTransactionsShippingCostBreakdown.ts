@@ -43,9 +43,21 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsShipp
     */
     'fbtFulfillmentFeeReimbursementAmount'?: string;
     /**
+    * Subsidy applied to your orders based on eligibility for the key merchant program. The amount is calculated based on your qualifying FBT (Fulfilled by TikTok) order volume during the statement period.
+    */
+    'fbtKeyMerchantSubsidy'?: string;
+    /**
+    * Subsidy applied to your orders and offered to all FBT (Fulfilled by TikTok) merchants for the statement period. The amount is calculated based on your qualifying FBT order volume during this period.
+    */
+    'fbtOverallMerchantSubsidy'?: string;
+    /**
     * Reimbursement for the platform-funded portion of return shipping fees, as part of the free returns offered to customers.
     */
     'freeReturnSubsidyAmount'?: string;
+    /**
+    * A fee charged to sellers throughout the order lifecycle for logistics-related services, including processing, coordination, handling of delivery-related matters, and basic shipping incentives. It is an amount per order, which is based on the parcel\'s weight tier and shipping route. It allows the platform to continuously enhance a high-quality, sustainable logistics network that serves both sellers and customers better over the long term, amidst changing global conditions.
+    */
+    'logisticsServiceFee'?: string;
     /**
     * The shipping fee paid by the seller for the delivery of goods replacement. Applicable only for Indonesia.
     */
@@ -123,8 +135,23 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsShipp
             "type": "string"
         },
         {
+            "name": "fbtKeyMerchantSubsidy",
+            "baseName": "fbt_key_merchant_subsidy",
+            "type": "string"
+        },
+        {
+            "name": "fbtOverallMerchantSubsidy",
+            "baseName": "fbt_overall_merchant_subsidy",
+            "type": "string"
+        },
+        {
             "name": "freeReturnSubsidyAmount",
             "baseName": "free_return_subsidy_amount",
+            "type": "string"
+        },
+        {
+            "name": "logisticsServiceFee",
+            "baseName": "logistics_service_fee",
             "type": "string"
         },
         {

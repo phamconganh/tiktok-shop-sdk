@@ -14,7 +14,7 @@ import { Promotion202309CreateActivityRequestBodyParticipationLimit } from './Cr
 import { Promotion202309CreateActivityRequestBodyTargetUserInfo } from './CreateActivityRequestBodyTargetUserInfo';
 export declare class Promotion202309CreateActivityRequestBody {
     /**
-    * The type of activities. Possible enumerations: - `FIXED_PRICE`: product discount activity with fixed price. - `DIRECT_DISCOUNT`: product discount activities with percentage off. - `FLASHSALE`: flash sale activity. - `SHIPPING_DISCOUNT`: shipping fee discount. - `BUY_MORE_SAVE_MORE`: Buy more save more discount.
+    * The type of activities. Possible enumerations: - `FIXED_PRICE`: product discount activity with fixed price. - `DIRECT_DISCOUNT`: product discount activities with percentage off. - `FLASHSALE`: flash sale activity. - `SHIPPING_DISCOUNT`: shipping fee discount. - `BUY_MORE_SAVE_MORE`: Buy more save more discount. - `BUY_X_GET_Y`: Buy X get Y.
     */
     'activityType'?: string;
     /**

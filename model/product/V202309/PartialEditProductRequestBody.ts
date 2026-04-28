@@ -25,6 +25,10 @@ import { Product202309PartialEditProductRequestBodyVideo } from './PartialEditPr
 
 export class Product202309PartialEditProductRequestBody {
     /**
+    * The field works only if products need to list with more than one languages in determined country, otherwise it does not need to fill in.
+    */
+    'autoTranslateEnabled'?: boolean;
+    /**
     * The ID of the brand of this product.  Use the [Get Brands API](https://partner.tiktokshop.com/docv2/page/6503075656e2bb0289dd5d01) to get the list of available brands for a shop.  **Note**: Unauthorized brands won\'t be displayed on TikTok Shop.
     */
     'brandId'?: string;
@@ -41,13 +45,25 @@ export class Product202309PartialEditProductRequestBody {
     */
     'externalProductId'?: string;
     /**
+    * Defines the inventory mode for the duplicated source product. This parameter supports two modes: SHARED and EXCLUSIVE.   - SHARED: In this mode, the inventory of all interconnected (shared) products must be strictly consistent; otherwise, an error will be returned. - EXCLUSIVE: In this mode, the inventory for each product can be set independently without affecting others.   Applicability: This feature is applicable ONLY for the EU market.   Default Value: If left empty, the system defaults to the EXCLUSIVE mode.
+    */
+    'inventoryMode'?: string;
+    /**
     * A flag indicating whether to show the Cash On Delivery (COD) payment option during checkout. Use the [Get Category Rules API](https://partner.tiktokshop.com/docv2/page/6509c0febace3e02b74594a9) to check if COD is supported for your product category.  Applicable only for the following markets: - Global sellers: MY, PH, SA, TH, VN - Local sellers: ID, MY, PH, SA, TH, VN  **Note**: If COD is not supported, the listing will fail if you set this to `true`.
     */
     'isCodAllowed'?: boolean;
     /**
+    * Key Product Features. They will be displayed in the Product highlight module on the product detail page and will be used by search engines to increase your search weight for more traffic. The total number of items should not exceed 5, and the total character count should not exceed 1500.
+    */
+    'keyProductFeatures'?: Array<string>;
+    /**
     * The platforms for listing the product. Possible values: - TOKOPEDIA - TIKTOK_SHOP Applicable only for sellers that migrated from Tokopedia.  **IMPORTANT**: This field controls the product\'s visibility on the listing platforms. - If the product is live on both platforms but the request contains only 1 platform, the product will be deactivated and hidden from the omitted platform. - If the product is live on 1 platform but the request contains a different platform, the product will be deactivated and hidden from the omitted platform. - If you want to deactivate the product on both platforms, use the Deactivate Product API.
     */
     'listingPlatforms'?: Array<string>;
+    /**
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values:  - `de-DE` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `pt-BR` - `th-TH` - `vi-VN` - `zh-CN`
+    */
+    'locale'?: string;
     /**
     * A list of images to display in the product image gallery. -  Max count: 9 - Arrange your image URIs in the sequence that they should appear on TikTok Shop. - Image dimensions: [300x300 px, 4000x4000 px]    **Recommendations**: - Use a minimum of 5 images. - The first image should have a white background. Use the [Optimize Images API](https://partner.tiktokshop.com/docv2/page/665692b35d39dc02deb49a97) to change the background to white.
     */
@@ -75,6 +91,10 @@ export class Product202309PartialEditProductRequestBody {
     */
     'saveMode'?: string;
     'scheduledSale'?: Product202309PartialEditProductRequestBodyScheduledSale;
+    /**
+    * Search terms (ST words). ST words will not be displayed to consumers; they are only used in search engines to increase your search weight and gain more traffic. Please ensure that ST words are consistent with the product description, with a maximum of 15 terms and a total of no more than 250 characters.
+    */
+    'searchTerms'?: Array<string>;
     'sizeChart'?: Product202309PartialEditProductRequestBodySizeChart;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.  **Note**: - Max SKUs for BR, EU, JP, MX, UK, US: 300 - Max SKUs for other regions: 100  **Recommendations**: Place the most important variant at the beginning of the array.
@@ -90,6 +110,11 @@ export class Product202309PartialEditProductRequestBody {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "autoTranslateEnabled",
+            "baseName": "auto_translate_enabled",
+            "type": "boolean"
+        },
         {
             "name": "brandId",
             "baseName": "brand_id",
@@ -111,14 +136,29 @@ export class Product202309PartialEditProductRequestBody {
             "type": "string"
         },
         {
+            "name": "inventoryMode",
+            "baseName": "inventory_mode",
+            "type": "string"
+        },
+        {
             "name": "isCodAllowed",
             "baseName": "is_cod_allowed",
             "type": "boolean"
         },
         {
+            "name": "keyProductFeatures",
+            "baseName": "key_product_features",
+            "type": "Array<string>"
+        },
+        {
             "name": "listingPlatforms",
             "baseName": "listing_platforms",
             "type": "Array<string>"
+        },
+        {
+            "name": "locale",
+            "baseName": "locale",
+            "type": "string"
         },
         {
             "name": "mainImages",
@@ -164,6 +204,11 @@ export class Product202309PartialEditProductRequestBody {
             "name": "scheduledSale",
             "baseName": "scheduled_sale",
             "type": "Product202309PartialEditProductRequestBodyScheduledSale"
+        },
+        {
+            "name": "searchTerms",
+            "baseName": "search_terms",
+            "type": "Array<string>"
         },
         {
             "name": "sizeChart",

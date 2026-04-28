@@ -23,6 +23,10 @@ import { Product202309CreateProductRequestBodyVideo } from './CreateProductReque
 
 export class Product202309CreateProductRequestBody {
     /**
+    * The field works only if products need to list with more than one languages in determined country, otherwise it does not need to fill in.
+    */
+    'autoTranslateEnabled'?: boolean;
+    /**
     * The ID of the brand of this product.  Use the [Get Brands API](https://partner.tiktokshop.com/docv2/page/6503075656e2bb0289dd5d01) to get the list of available brands for a shop.  **Note**: Unauthorized brands won\'t be displayed on TikTok Shop.
     */
     'brandId'?: string;
@@ -67,9 +71,17 @@ export class Product202309CreateProductRequestBody {
     */
     'isPreOwned'?: boolean;
     /**
+    * Key Product Features. They will be displayed in the Product highlight module on the product detail page and will be used by search engines to increase your search weight for more traffic. The total number of items should not exceed 5, and the total character count should not exceed 1500.
+    */
+    'keyProductFeatures'?: Array<string>;
+    /**
     * The platforms for listing the product. Possible values: - TOKOPEDIA - TIKTOK_SHOP Default: TIKTOK_SHOP  Applicable only for sellers that migrated from Tokopedia.
     */
     'listingPlatforms'?: Array<string>;
+    /**
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values:  - `de-DE` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `pt-BR` - `th-TH` - `vi-VN` - `zh-CN`
+    */
+    'locale'?: string;
     /**
     * A list of images to display in the product image gallery. - Max count: 9 - Arrange your image URIs in the sequence that they should appear on TikTok Shop. - Image dimensions: [300x300 px, 4000x4000 px]    **Recommendations**: - Use a minimum of 5 images. - The first image should have a white background. Use the [Optimize Images API](665692b35d39dc02deb49a97) to change the background to white.
     */
@@ -102,6 +114,10 @@ export class Product202309CreateProductRequestBody {
     'saveMode'?: string;
     'scheduledSale'?: Product202309CreateProductRequestBodyScheduledSale;
     /**
+    * Search terms (ST words). ST words will not be displayed to consumers; they are only used in search engines to increase your search weight and gain more traffic. Please ensure that ST words are consistent with the product description, with a maximum of 15 terms and a total of no more than 250 characters.
+    */
+    'searchTerms'?: Array<string>;
+    /**
     * The shipping insurance purchase requirement imposed on buyers for the product.  Possible values: - REQUIRED: Shipping insurance is mandatory and buyers can\'t opt out. - OPTIONAL: Buyers can choose to purchase shipping insurance through the platform. - NOT_SUPPORTED: Shipping insurance is not supported for the product. Default: OPTIONAL  Applicable only if the listing platforms include TOKOPEDIA.
     */
     'shippingInsuranceRequirement'?: string;
@@ -123,6 +139,11 @@ export class Product202309CreateProductRequestBody {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "autoTranslateEnabled",
+            "baseName": "auto_translate_enabled",
+            "type": "boolean"
+        },
         {
             "name": "brandId",
             "baseName": "brand_id",
@@ -179,9 +200,19 @@ export class Product202309CreateProductRequestBody {
             "type": "boolean"
         },
         {
+            "name": "keyProductFeatures",
+            "baseName": "key_product_features",
+            "type": "Array<string>"
+        },
+        {
             "name": "listingPlatforms",
             "baseName": "listing_platforms",
             "type": "Array<string>"
+        },
+        {
+            "name": "locale",
+            "baseName": "locale",
+            "type": "string"
         },
         {
             "name": "mainImages",
@@ -232,6 +263,11 @@ export class Product202309CreateProductRequestBody {
             "name": "scheduledSale",
             "baseName": "scheduled_sale",
             "type": "Product202309CreateProductRequestBodyScheduledSale"
+        },
+        {
+            "name": "searchTerms",
+            "baseName": "search_terms",
+            "type": "Array<string>"
         },
         {
             "name": "shippingInsuranceRequirement",

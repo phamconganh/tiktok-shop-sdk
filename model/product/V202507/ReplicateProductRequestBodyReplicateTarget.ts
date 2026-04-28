@@ -15,6 +15,10 @@ import { Product202507ReplicateProductRequestBodyReplicateTargetSkus } from './R
 
 export class Product202507ReplicateProductRequestBodyReplicateTarget {
     /**
+    * Defines the inventory mode for the duplicated source product. This parameter supports two modes: SHARED and EXCLUSIVE.   - SHARED: In this mode, the inventory of all interconnected (shared) products must be strictly consistent; otherwise, an error will be returned. - EXCLUSIVE: In this mode, the inventory for each product can be set independently without affecting others.   Applicability: This feature is applicable ONLY for the EU market.   Default Value: If left empty, the system defaults to the EXCLUSIVE mode.
+    */
+    'inventoryMode'?: string;
+    /**
     * The new market where you want to replicate the product.
     */
     'region'?: string;
@@ -26,6 +30,11 @@ export class Product202507ReplicateProductRequestBodyReplicateTarget {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "inventoryMode",
+            "baseName": "inventory_mode",
+            "type": "string"
+        },
         {
             "name": "region",
             "baseName": "region",

@@ -274,7 +274,7 @@ export class AffiliateSellerV202603Api {
      * @param shopCipher 
      */
     public async CompassOfflineTasksTaskIdFileGet (taskId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202603DownloadCompassTaskFileResponse;  }> {
-        const localVarPath = this.basePath + '/affiliate_seller/202603//compass/offline_tasks/{task_id}/file'
+        const localVarPath = this.basePath + '/affiliate_seller/202603/compass/offline_tasks/{task_id}/file'
             .replace('{' + 'task_id' + '}', encodeURIComponent(String(taskId)));
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);

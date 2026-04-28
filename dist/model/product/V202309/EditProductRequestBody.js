@@ -21,6 +21,11 @@ exports.Product202309EditProductRequestBody = Product202309EditProductRequestBod
 Product202309EditProductRequestBody.discriminator = undefined;
 Product202309EditProductRequestBody.attributeTypeMap = [
     {
+        "name": "autoTranslateEnabled",
+        "baseName": "auto_translate_enabled",
+        "type": "boolean"
+    },
+    {
         "name": "brandId",
         "baseName": "brand_id",
         "type": "string"
@@ -56,6 +61,11 @@ Product202309EditProductRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "inventoryMode",
+        "baseName": "inventory_mode",
+        "type": "string"
+    },
+    {
         "name": "isCodAllowed",
         "baseName": "is_cod_allowed",
         "type": "boolean"
@@ -66,9 +76,19 @@ Product202309EditProductRequestBody.attributeTypeMap = [
         "type": "boolean"
     },
     {
+        "name": "keyProductFeatures",
+        "baseName": "key_product_features",
+        "type": "Array<string>"
+    },
+    {
         "name": "listingPlatforms",
         "baseName": "listing_platforms",
         "type": "Array<string>"
+    },
+    {
+        "name": "locale",
+        "baseName": "locale",
+        "type": "string"
     },
     {
         "name": "mainImages",
@@ -119,6 +139,11 @@ Product202309EditProductRequestBody.attributeTypeMap = [
         "name": "scheduledSale",
         "baseName": "scheduled_sale",
         "type": "Product202309EditProductRequestBodyScheduledSale"
+    },
+    {
+        "name": "searchTerms",
+        "baseName": "search_terms",
+        "type": "Array<string>"
     },
     {
         "name": "shippingInsuranceRequirement",

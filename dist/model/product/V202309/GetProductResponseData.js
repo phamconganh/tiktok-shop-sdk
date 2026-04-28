@@ -106,6 +106,11 @@ Product202309GetProductResponseData.attributeTypeMap = [
         "type": "boolean"
     },
     {
+        "name": "keyProductFeatures",
+        "baseName": "key_product_features",
+        "type": "Array<string>"
+    },
+    {
         "name": "listingQualityTier",
         "baseName": "listing_quality_tier",
         "type": "string"
@@ -179,6 +184,11 @@ Product202309GetProductResponseData.attributeTypeMap = [
         "name": "scheduledSale",
         "baseName": "scheduled_sale",
         "type": "Product202309GetProductResponseDataScheduledSale"
+    },
+    {
+        "name": "searchTerms",
+        "baseName": "search_terms",
+        "type": "Array<string>"
     },
     {
         "name": "shippingInsuranceRequirement",

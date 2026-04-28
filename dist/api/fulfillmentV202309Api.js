@@ -1324,9 +1324,10 @@ class FulfillmentV202309Api {
      * @param contentType Allowed type: application/json
      * @param documentSize Use this field to specify the size of the document to obtain. This parameter is only applicable to shipping labels, picking slips, and packing slips that are in the PDF format. It is not applicable for hazmat labels as these are fixed to A4.  If you specify &#x60;SHIPPING_LABEL_PICTURE&#x60; for the &#x60;document_type&#x60;, any value specified in the &#x60;document_size&#x60; will be ignored.   Possible values:  - &#x60;A6&#x60; (Default) - &#x60;A5&#x60;
      * @param documentFormat The format of the shipping document. Possible values:  - PDF (Default) - ZPL (Only for BR and MX market)  **Note**: Not applicable for &#x60;SHIPPING_LABEL_PICTURE&#x60; document type.
+     * @param shippingPeriod Obtain shipping labels from designated last-mile delivery providers for cross-border scenarios. Possible values:  - DEFAULT (Default) - LAST_MILE (Only cross-border services under the 4PL model with the business solution of 3PL for main transport &amp; customs clearance + 4PL for last-mile delivery will return the last-mile shipping label; calls from all other scenarios will be invalid. )
      * @param shopCipher
      */
-    async PackagesPackageIdShippingDocumentsGet(packageId, documentType, xTtsAccessToken, contentType, documentSize, documentFormat, shopCipher, options = { headers: {} }) {
+    async PackagesPackageIdShippingDocumentsGet(packageId, documentType, xTtsAccessToken, contentType, documentSize, documentFormat, shippingPeriod, shopCipher, options = { headers: {} }) {
         const localVarPath = this.basePath + '/fulfillment/202309/packages/{package_id}/shipping_documents'
             .replace('{' + 'package_id' + '}', encodeURIComponent(String(packageId)));
         let localVarQueryParameters = {};
@@ -1364,6 +1365,9 @@ class FulfillmentV202309Api {
         }
         if (documentFormat !== undefined) {
             localVarQueryParameters['document_format'] = models_1.ObjectSerializer.serialize(documentFormat, "string");
+        }
+        if (shippingPeriod !== undefined) {
+            localVarQueryParameters['shipping_period'] = models_1.ObjectSerializer.serialize(shippingPeriod, "string");
         }
         if (shopCipher !== undefined) {
             localVarQueryParameters['shop_cipher'] = models_1.ObjectSerializer.serialize(shopCipher, "string");

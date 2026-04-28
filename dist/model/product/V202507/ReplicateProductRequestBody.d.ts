@@ -12,6 +12,10 @@
 import { Product202507ReplicateProductRequestBodyReplicateTarget } from './ReplicateProductRequestBodyReplicateTarget';
 export declare class Product202507ReplicateProductRequestBody {
     /**
+    * Defines the inventory mode for the duplicated source product. This parameter supports two modes: SHARED and EXCLUSIVE.   - SHARED: In this mode, the inventory of all interconnected (shared) products must be strictly consistent; otherwise, an error will be returned. - EXCLUSIVE: In this mode, the inventory for each product can be set independently without affecting others.   Applicability: This feature is applicable ONLY for the EU market.   Default Value: If left empty, the system defaults to the EXCLUSIVE mode.
+    */
+    'inventoryMode'?: string;
+    /**
     * Target markets for replicating the local product.
     */
     'replicateTarget'?: Array<Product202507ReplicateProductRequestBodyReplicateTarget>;

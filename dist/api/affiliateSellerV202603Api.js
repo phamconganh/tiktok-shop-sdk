@@ -240,7 +240,7 @@ class AffiliateSellerV202603Api {
      * @param shopCipher
      */
     async CompassOfflineTasksTaskIdFileGet(taskId, xTtsAccessToken, contentType, shopCipher, options = { headers: {} }) {
-        const localVarPath = this.basePath + '/affiliate_seller/202603//compass/offline_tasks/{task_id}/file'
+        const localVarPath = this.basePath + '/affiliate_seller/202603/compass/offline_tasks/{task_id}/file'
             .replace('{' + 'task_id' + '}', encodeURIComponent(String(taskId)));
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
