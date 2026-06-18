@@ -66,6 +66,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdo
         "type": "string"
     },
     {
+        "name": "sfrReimbursement",
+        "baseName": "sfr_reimbursement",
+        "type": "string"
+    },
+    {
         "name": "shippingAppServiceFeeAmount",
         "baseName": "shipping_app_service_fee_amount",
         "type": "string"

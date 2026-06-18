@@ -19,11 +19,11 @@ export declare class ReturnRefund202602SearchCancellationsRequestBody {
     */
     'cancelIds'?: Array<string>;
     /**
-    * List of order cancellation statuses. Possible values: - CANCELLATION_REQUEST_PENDING - CANCELLATION_REQUEST_SUCCESS - CANCELLATION_REQUEST_CANCEL - CANCELLATION_REQUEST_COMPLETE  Please see \"API Overview\" for more information about these statuses.
+    * List of order cancellation statuses. Possible values: - `CANCELLATION_REQUEST_PENDING` - `CANCELLATION_REQUEST_SUCCESS` - `CANCELLATION_REQUEST_CANCEL` - `CANCELLATION_REQUEST_COMPLETE`  Please see \"API Overview\" for more information about these statuses.
     */
     'cancelStatus'?: Array<string>;
     /**
-    * List of order cancellation types. Possible values: - CANCEL: Cancel by seller or system. - BUYER_CANCEL: Cancel by buyer. Need to be approved by seller or system.
+    * List of order cancellation types. Possible values: - `CANCEL`: Cancel by seller or system. - `BUYER_CANCEL`: Cancel by buyer. Need to be approved by seller or system.
     */
     'cancelTypes'?: Array<string>;
     /**

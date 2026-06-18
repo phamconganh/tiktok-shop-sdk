@@ -30,11 +30,11 @@ export declare class ReturnRefund202602SearchCancellationsResponseDataCancellati
     */
     'cancelReasonText'?: string;
     /**
-    * Order cancellation status. Possible values: - CANCELLATION_REQUEST_PENDING - CANCELLATION_REQUEST_SUCCESS - CANCELLATION_REQUEST_CANCELLED - CANCELLATION_REQUEST_COMPLETE
+    * Order cancellation status. Possible values: - `CANCELLATION_REQUEST_PENDING` - `CANCELLATION_REQUEST_SUCCESS` - `CANCELLATION_REQUEST_CANCELLED` - `CANCELLATION_REQUEST_COMPLETE`
     */
     'cancelStatus'?: string;
     /**
-    * Order cancellation type. Possible values: - CANCEL: Cancel by seller or system. - BUYER_CANCEL: Cancel by buyer. Need to be approved by seller or system.
+    * Order cancellation type. Possible values: - `CANCEL`: Cancel by seller or system. - `BUYER_CANCEL`: Cancel by buyer. Need to be approved by seller or system.
     */
     'cancelType'?: string;
     /**
@@ -47,7 +47,7 @@ export declare class ReturnRefund202602SearchCancellationsResponseDataCancellati
     'orderId'?: string;
     'refundAmount'?: ReturnRefund202602SearchCancellationsResponseDataCancellationsRefundAmount;
     /**
-    * Order cancellation initiator. Possible values: - BUYER - SELLER - SYSTEM
+    * Order cancellation initiator. Possible values: - `BUYER` - `SELLER` - `SYSTEM`
     */
     'role'?: string;
     /**

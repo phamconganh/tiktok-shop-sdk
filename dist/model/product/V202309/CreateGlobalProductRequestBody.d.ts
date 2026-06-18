@@ -28,7 +28,7 @@ export declare class Product202309CreateGlobalProductRequestBody {
     */
     'categoryId'?: string;
     /**
-    * The category tree version to assign this product to. Possible values based on region: - US and SEA regions: `v2`, represents the 7-level category tree.   **Important**: If the seller account contains an active US or SEA shop, you must pass `v2` when using this API. - Other regions: `v1`, represents the 3-level category tree. Default: `v1`
+    * Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
     */
     'categoryVersion'?: string;
     /**
@@ -68,7 +68,7 @@ export declare class Product202309CreateGlobalProductRequestBody {
     */
     'skus'?: Array<Product202309CreateGlobalProductRequestBodySkus>;
     /**
-    * The BCP-47 locale code representing the source language used for specifying the product information. Default: en-US Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT  **Note**:  - Applicable only for intra-EU sellers. Other sellers can ignore this field and provide the product information in English. - The information provided will be automatically translated into all EU languages supported by TikTok Shop. Ensure the locale matches the language used in field values to avoid inaccurate translations.
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - `cs-CZ` - `de-AT` - `de-BE` - `de-DE` - `el-GR` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `fr-BE` - `hu-HU` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `nl-NL` - `nl-BE` - `pl-PL` - `pt-BR` - `pt-PT` - `th-TH` - `vi-VN` - `zh-CN`
     */
     'sourceLocale'?: string;
     /**

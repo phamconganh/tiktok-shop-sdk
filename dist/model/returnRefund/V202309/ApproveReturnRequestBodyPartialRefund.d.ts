@@ -11,11 +11,11 @@
  */
 export declare class ReturnRefund202309ApproveReturnRequestBodyPartialRefund {
     /**
-    * If seller would like to offer partial refund to buyer, should enter the refund amount. Note: Seller\'s decision for the return request should be OFFER_PARTIAL_REFUND
+    * The partial refund amount seller would like to offer to the buyer
     */
     'amount'?: string;
     /**
-    * Refund currency
+    * Refund currency must match the currency of the current return request.
     */
     'currency'?: string;
     static discriminator: string | undefined;

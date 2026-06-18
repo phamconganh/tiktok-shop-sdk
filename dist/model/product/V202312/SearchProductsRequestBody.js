@@ -51,6 +51,11 @@ Product202312SearchProductsRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "locale",
+        "baseName": "locale",
+        "type": "string"
+    },
+    {
         "name": "sellerSkus",
         "baseName": "seller_skus",
         "type": "Array<string>"

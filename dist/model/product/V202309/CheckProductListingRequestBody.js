@@ -71,6 +71,11 @@ Product202309CheckProductListingRequestBody.attributeTypeMap = [
         "type": "Array<string>"
     },
     {
+        "name": "locale",
+        "baseName": "locale",
+        "type": "string"
+    },
+    {
         "name": "mainImages",
         "baseName": "main_images",
         "type": "Array<Product202309CheckProductListingRequestBodyMainImages>"
@@ -109,6 +114,11 @@ Product202309CheckProductListingRequestBody.attributeTypeMap = [
         "name": "productAttributes",
         "baseName": "product_attributes",
         "type": "Array<Product202309CheckProductListingRequestBodyProductAttributes>"
+    },
+    {
+        "name": "productTagOperations",
+        "baseName": "product_tag_operations",
+        "type": "Array<Product202309CheckProductListingRequestBodyProductTagOperations>"
     },
     {
         "name": "responsiblePersonIds",

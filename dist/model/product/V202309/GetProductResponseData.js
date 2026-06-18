@@ -166,6 +166,11 @@ Product202309GetProductResponseData.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "productTags",
+        "baseName": "product_tags",
+        "type": "Array<string>"
+    },
+    {
         "name": "productTypes",
         "baseName": "product_types",
         "type": "Array<string>"

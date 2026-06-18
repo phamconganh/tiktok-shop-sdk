@@ -46,6 +46,11 @@ Product202309RecommendCategoryRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "locale",
+        "baseName": "locale",
+        "type": "string"
+    },
+    {
         "name": "productTitle",
         "baseName": "product_title",
         "type": "string"

@@ -35,6 +35,10 @@ export declare class Product202502SearchProductsRequestBody {
     */
     'listingQualityTiers'?: Array<string>;
     /**
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
+    */
+    'locale'?: string;
+    /**
     * Filter products to show only those that have a draft. - true: Returns products in their draft version only. Excludes those without a draft. - false: Returns all products regardless of whether they have a draft. Default: false  **Note**: Applicable only if the product status filter is `ALL`, `DRAFT`, `ACTIVATE`, `SELLER_DEACTIVATED`, or `PLATFORM_DEACTIVATED`.
     */
     'returnDraftVersion'?: boolean;

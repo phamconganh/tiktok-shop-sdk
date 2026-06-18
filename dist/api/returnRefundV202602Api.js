@@ -152,9 +152,9 @@ class ReturnRefundV202602Api {
      * @summary SearchCancellations
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param sortField The returned results will be sorted by the specified field.  Default: create_time Possible values: - create_time - update_time  Specify the order for sorting the returned results by using the sort_order parameter.
-     * @param sortOrder The sort order for the sort_field parameter.  Default: ASC Possible values: - ASC: Ascending order - DESC: Descending order
-     * @param pageSize The number of results to be returned per page.  Default: 10.  Valid range: [1-50].
+     * @param sortField The returned results will be sorted by the specified field.  **Default:** &#x60;create_time&#x60; Possible values: - &#x60;create_time&#x60; - &#x60;update_time&#x60;  Specify the order for sorting the returned results by using the sort_order parameter.
+     * @param sortOrder The sort order for the sort_field parameter.  **Default:** &#x60;ASC&#x60; Possible values: - &#x60;ASC&#x60;: Ascending order - &#x60;DESC&#x60;: Descending order
+     * @param pageSize The number of results to be returned per page.  **Default:** 10.  Valid range: [1-50].
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the next_page_token from a previous response. It is not needed for the first page.
      * @param shopCipher
      * @param SearchCancellationsRequestBody
@@ -248,7 +248,7 @@ class ReturnRefundV202602Api {
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param initiateAftersaleUser The type of user you would like to check aftersale options for. Default: SELLER Possible values: - SELLER - BUYER
-     * @param requestTypes Which request types you want to query. -CANCEL -REFUND -RETURN_AND_REFUND
+     * @param requestTypes **Optional.** Specifies which request types to query. If omitted, the API returns all request types currently available for the specified initiator. Possible values: -&#x60;CANCEL&#x60; -&#x60;REFUND&#x60; -&#x60;RETURN_AND_REFUND&#x60;
      * @param shopCipher
      */
     async OrdersOrderIdAftersaleEligibilityGet(orderId, xTtsAccessToken, contentType, initiateAftersaleUser, requestTypes, shopCipher, options = { headers: {} }) {
@@ -332,7 +332,7 @@ class ReturnRefundV202602Api {
         });
     }
     /**
-     * Use this API to check order refundable amounts.
+     * Use this API to estimate the refundable amount for a cancellation, refund, or return-and-refund request. The estimate depends on the selected request_type, reason_name, and targeted items. For return-and-refund scenarios, the estimate can also depend on the selected return shipping method.
      * @summary CalculateRefund
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -410,7 +410,7 @@ class ReturnRefundV202602Api {
         });
     }
     /**
-     * Use this API to initiate a return request on behalf of the buyer Sellers can reject the request, or accept and issue: -Return and Refund (buyer must send package back) -Returnless Refund (buyer can keep the item) -Partial Refund (Seller issues a partial refund, buyer can keep the item)
+     * Use this API to create a seller-initiated aftersales request for an order on behalf of the buyer. Supported request types are `REFUND` and `RETURN_AND_REFUND`. Before submitting the request, confirm that the order is eligible for the selected aftersales type and return method. After the request is created, use the relevant search, status, or review API to continue the aftersales workflow.
      * @summary CreateReturn
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -492,13 +492,13 @@ class ReturnRefundV202602Api {
         });
     }
     /**
-     * Use this API to retrieve one or more returns. This API supports filtering returns using query parameters. You can filter returns by create time, update time, return status, or return types.
+     * Use this API to search returns by return ID, order ID, buyer, return type, return status, arbitration status, or create/update time window. The response is paginated. To retrieve the next page, pass the previous `next_page_token` as `page_token` and keep all other filters and sorting unchanged.
      * @summary SearchReturns
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param sortField The returned results will be sorted by the specified field.  Default: &#x60;create_time&#x60; Possible values: - &#x60;create_time&#x60; - &#x60;update_time&#x60;  Specify the order for sorting the returned results by using the &#x60;sort_order&#x60; parameter.
-     * @param sortOrder The sort order for the &#x60;sort_field&#x60; parameter. Default: ASC Possible values: - &#x60;ASC&#x60;: Ascending order - &#x60;DESC&#x60;: Descending order
-     * @param pageSize The number of results to be returned per page. Default: 10. Valid range: [10-50].
+     * @param sortField The returned results will be sorted by the specified field.  **Default**: &#x60;create_time&#x60; Possible values: - &#x60;create_time&#x60; - &#x60;update_time&#x60;  Specify the order for sorting the returned results by using the &#x60;sort_order&#x60; parameter.
+     * @param sortOrder The sort order for the &#x60;sort_field&#x60; parameter. **Default**: &#x60;ASC&#x60; Possible values: - &#x60;ASC&#x60;: Ascending order - &#x60;DESC&#x60;: Descending order
+     * @param pageSize The number of results to be returned per page. **Default**: 10. Valid range: [10-50].
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param shopCipher
      * @param SearchReturnsRequestBody

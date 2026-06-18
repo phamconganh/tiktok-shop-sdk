@@ -131,6 +131,11 @@ Product202309CreateProductRequestBody.attributeTypeMap = [
         "type": "Array<Product202309CreateProductRequestBodyProductAttributes>"
     },
     {
+        "name": "productTagOperations",
+        "baseName": "product_tag_operations",
+        "type": "Array<Product202309CreateProductRequestBodyProductTagOperations>"
+    },
+    {
         "name": "responsiblePersonIds",
         "baseName": "responsible_person_ids",
         "type": "Array<string>"

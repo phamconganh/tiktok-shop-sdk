@@ -14,6 +14,10 @@ import { RequestFile } from '../../models';
 
 export class Fulfillment202309GetTrackingResponseDataTracking {
     /**
+    * Tracking action code.
+    */
+    'actionCode'?: number;
+    /**
     * Tracking status description.
     */
     'description'?: string;
@@ -25,6 +29,11 @@ export class Fulfillment202309GetTrackingResponseDataTracking {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "actionCode",
+            "baseName": "action_code",
+            "type": "number"
+        },
         {
             "name": "description",
             "baseName": "description",

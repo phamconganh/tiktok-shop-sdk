@@ -19,6 +19,8 @@ import { Product202309GetProductResponseDataSkusListPrice } from './GetProductRe
 import { Product202309GetProductResponseDataSkusPreSale } from './GetProductResponseDataSkusPreSale';
 import { Product202309GetProductResponseDataSkusPrice } from './GetProductResponseDataSkusPrice';
 import { Product202309GetProductResponseDataSkusSalesAttributes } from './GetProductResponseDataSkusSalesAttributes';
+import { Product202309GetProductResponseDataSkusSkuDimensions } from './GetProductResponseDataSkusSkuDimensions';
+import { Product202309GetProductResponseDataSkusSkuWeight } from './GetProductResponseDataSkusSkuWeight';
 import { Product202309GetProductResponseDataSkusStatusInfo } from './GetProductResponseDataSkusStatusInfo';
 export declare class Product202309GetProductResponseDataSkus {
     /**
@@ -66,10 +68,12 @@ export declare class Product202309GetProductResponseDataSkus {
     * An internal code/name for managing SKUs, not visible to buyers.
     */
     'sellerSku'?: string;
+    'skuDimensions'?: Product202309GetProductResponseDataSkusSkuDimensions;
     /**
     * The total quantity/volume of the product represented by the SKU. For example, if the SKU represents 500ml of water, this value would be 500 if the unit type is defined as ml. Applicable only for the EU market.  **Note**:  - This is mainly used to calculate the unit price of the SKU, and is required only if you wish to display the unit price to facilitate easier price comparisons across different products and packaging sizes. - Unit price = Selling price/(SKU unit count/base unit count). Therefore if you want to obtain the unit price, you would also need to define the \"base unit count\" and the \"unit type\" product attributes. Retrieve the relevant information for these product attributes by using the [Get Attributes API](https://partner.tiktokshop.com/docv2/page/6509c5784a0bb702c0561cc8).
     */
     'skuUnitCount'?: string;
+    'skuWeight'?: Product202309GetProductResponseDataSkusSkuWeight;
     'statusInfo'?: Product202309GetProductResponseDataSkusStatusInfo;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

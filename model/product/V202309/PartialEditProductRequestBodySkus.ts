@@ -19,6 +19,8 @@ import { Product202309PartialEditProductRequestBodySkusListPrice } from './Parti
 import { Product202309PartialEditProductRequestBodySkusPreSale } from './PartialEditProductRequestBodySkusPreSale';
 import { Product202309PartialEditProductRequestBodySkusPrice } from './PartialEditProductRequestBodySkusPrice';
 import { Product202309PartialEditProductRequestBodySkusSalesAttributes } from './PartialEditProductRequestBodySkusSalesAttributes';
+import { Product202309PartialEditProductRequestBodySkusSkuDimensions } from './PartialEditProductRequestBodySkusSkuDimensions';
+import { Product202309PartialEditProductRequestBodySkusSkuWeight } from './PartialEditProductRequestBodySkusSkuWeight';
 
 export class Product202309PartialEditProductRequestBodySkus {
     /**
@@ -61,10 +63,12 @@ export class Product202309PartialEditProductRequestBodySkus {
     * An internal code/name for managing SKUs, not visible to buyers.   - Valid length: 1-50 characters - Format: Text without spaces
     */
     'sellerSku'?: string;
+    'skuDimensions'?: Product202309PartialEditProductRequestBodySkusSkuDimensions;
     /**
     * The total quantity/volume of the product represented by the SKU. For example, if the SKU represents 500ml of water, this value would be 500 if the unit type is defined as ml. Valid range: [0.01, 99,999.9999]  Applicable only for the EU market.  **Note**:  - This is mainly used to calculate the unit price of the SKU, and is required only if you wish to display the unit price to facilitate easier price comparisons across different products and packaging sizes. - Unit price = Selling price/(SKU unit count/base unit count). Therefore if you want to obtain the unit price, you would also need to define the \"base unit count\" and the \"unit type\" product attributes. Retrieve the relevant information for these product attributes by using the [Get Attributes API](https://partner.tiktokshop.com/docv2/page/6509c5784a0bb702c0561cc8). The unit price would then be returned in the [Get Product API](https://partner.tiktokshop.com/docv2/page/6509d85b4a0bb702c057fdda).
     */
     'skuUnitCount'?: string;
+    'skuWeight'?: Product202309PartialEditProductRequestBodySkusSkuWeight;
 
     static discriminator: string | undefined = undefined;
 
@@ -135,9 +139,19 @@ export class Product202309PartialEditProductRequestBodySkus {
             "type": "string"
         },
         {
+            "name": "skuDimensions",
+            "baseName": "sku_dimensions",
+            "type": "Product202309PartialEditProductRequestBodySkusSkuDimensions"
+        },
+        {
             "name": "skuUnitCount",
             "baseName": "sku_unit_count",
             "type": "string"
+        },
+        {
+            "name": "skuWeight",
+            "baseName": "sku_weight",
+            "type": "Product202309PartialEditProductRequestBodySkusSkuWeight"
         }    ];
 
     static getAttributeTypeMap() {

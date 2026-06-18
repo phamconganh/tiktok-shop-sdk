@@ -121,6 +121,11 @@ Product202509EditProductRequestBody.attributeTypeMap = [
         "type": "Array<Product202509EditProductRequestBodyProductAttributes>"
     },
     {
+        "name": "productTagOperations",
+        "baseName": "product_tag_operations",
+        "type": "Array<Product202509EditProductRequestBodyProductTagOperations>"
+    },
+    {
         "name": "replicatedProducts",
         "baseName": "replicated_products",
         "type": "Array<Product202509EditProductRequestBodyReplicatedProducts>"

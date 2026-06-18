@@ -11,6 +11,7 @@
  */
 
 import { RequestFile } from '../../models';
+import { CustomerService202309GetConversationsResponseDataConversationsCurSession } from './GetConversationsResponseDataConversationsCurSession';
 import { CustomerService202309GetConversationsResponseDataConversationsLatestMessage } from './GetConversationsResponseDataConversationsLatestMessage';
 import { CustomerService202309GetConversationsResponseDataConversationsParticipants } from './GetConversationsResponseDataConversationsParticipants';
 
@@ -23,6 +24,7 @@ export class CustomerService202309GetConversationsResponseDataConversations {
     * Unix timestamp when the conversation was created. In seconds.
     */
     'createTime'?: number;
+    'curSession'?: CustomerService202309GetConversationsResponseDataConversationsCurSession;
     /**
     * Current session id.
     */
@@ -57,6 +59,11 @@ export class CustomerService202309GetConversationsResponseDataConversations {
             "name": "createTime",
             "baseName": "create_time",
             "type": "number"
+        },
+        {
+            "name": "curSession",
+            "baseName": "cur_session",
+            "type": "CustomerService202309GetConversationsResponseDataConversationsCurSession"
         },
         {
             "name": "curSessionId",

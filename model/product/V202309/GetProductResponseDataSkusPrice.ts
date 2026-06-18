@@ -14,13 +14,17 @@ import { RequestFile } from '../../models';
 
 export class Product202309GetProductResponseDataSkusPrice {
     /**
-    * The currency. Possible values based on the region: - BRL:  Brazil - EUR: France, Germany, Ireland, Italy, Spain - GBP: United Kingdom - IDR: Indonesia - JPY: Japan - MXN: Mexico - MYR: Malaysia - PHP: Philippines - SGD: Singapore - THB: Thailand - USD: United States - VND: Vietnam
+    * The currency. Possible values based on the region: - BRL: Brazil - CZK: Czech Republic - EUR: France, Germany, Ireland, Italy, Spain, Netherlands, Belgium, Austria, Greece, Portugal - GBP: United Kingdom - HUF: Hungary - IDR: Indonesia - JPY: Japan - MXN: Mexico - MYR: Malaysia - PHP: Philippines - PLN: Poland - SGD: Singapore - THB: Thailand - USD: United States - VND: Vietnam
     */
     'currency'?: string;
     /**
     * **All sellers** The SKU\'s **local display price** shown on the product page before any discounts.
     */
     'salePrice'?: string;
+    /**
+    * starting bid price for auction product
+    */
+    'startingBidPrice'?: string;
     /**
     * **Global sellers** The SKU\'s **local pre-tax price**. This excludes any applicable charges such as cross-border shipping costs, taxes, and other fees, and therefore does not appear on the product page.  **Note**: Tax-exclusive pricing does not apply to JP and US shops using China warehouses, therefore this value is the same as `sale_price`.
     */
@@ -41,6 +45,11 @@ export class Product202309GetProductResponseDataSkusPrice {
         {
             "name": "salePrice",
             "baseName": "sale_price",
+            "type": "string"
+        },
+        {
+            "name": "startingBidPrice",
+            "baseName": "starting_bid_price",
             "type": "string"
         },
         {

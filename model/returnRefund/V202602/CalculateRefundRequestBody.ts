@@ -16,7 +16,7 @@ import { ReturnRefund202602CalculateRefundRequestBodySkus } from './CalculateRef
 
 export class ReturnRefund202602CalculateRefundRequestBody {
     /**
-    * Which handover method buyer chooses to use when returning goods to seller by platform - DROP_OFF: buyer drops off the parcel in logistics service collect point. - PICKUP: logistics service picks up the buyer package.
+    * Which handover method buyer chooses to use when returning goods to seller by platform - `DROP_OFF`: buyer drops off the parcel in logistics service collect point. - `PICKUP`: logistics service picks up the buyer package.
     */
     'handoverMethod'?: string;
     /**
@@ -32,7 +32,7 @@ export class ReturnRefund202602CalculateRefundRequestBody {
     */
     'orderLineList'?: Array<ReturnRefund202602CalculateRefundRequestBodyOrderLineList>;
     /**
-    * Seller\'s reason to create a return，all available reasons, please reference to API overview.
+    * Seller\'s reason to create a return. Use the [Get Aftersale Eligibility](https://partner.tiktokshop.com/docv2/page/69c3070c66dee40493fdfe2e) endpoint to retrieve the currently available reasons, and submit the returned reason name in this field.
     */
     'reasonName'?: string;
     /**
@@ -40,7 +40,7 @@ export class ReturnRefund202602CalculateRefundRequestBody {
     */
     'requestType'?: string;
     /**
-    * How buyer ships items to seller when in a return request, could be: - PLATFORM - BUYER_ARRANGE
+    * How buyer ships items to seller when in a return request, could be: - `PLATFORM` - `BUYER_ARRANGE`
     */
     'shipmentType'?: string;
     /**

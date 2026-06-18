@@ -22,6 +22,10 @@ export class Product202502SearchProductsResponseDataProductsSkusPrice {
     */
     'salePrice'?: string;
     /**
+    * starting bid price for auction product
+    */
+    'startingBidPrice'?: string;
+    /**
     * **Local sellers/Intra-EU sellers** The SKU\'s **local display price** shown on the product page before any discounts.  **Global sellers** The SKU\'s **local pre-tax price**. This excludes any applicable charges such as cross-border shipping costs, taxes, and other fees, and therefore does not appear on the product page.  **Note**: Tax-exclusive pricing does not apply to the JP market, therefore this value is the same as `sale_price`.
     */
     'taxExclusivePrice'?: string;
@@ -37,6 +41,11 @@ export class Product202502SearchProductsResponseDataProductsSkusPrice {
         {
             "name": "salePrice",
             "baseName": "sale_price",
+            "type": "string"
+        },
+        {
+            "name": "startingBidPrice",
+            "baseName": "starting_bid_price",
             "type": "string"
         },
         {

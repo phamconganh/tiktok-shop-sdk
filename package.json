@@ -1,6 +1,6 @@
 {
   "name": "tiktok-shop-sdk",
-  "version": "7.15.0+3",
+  "version": "7.15.0+4",
   "scripts": {
     "build": "tsc"
   },

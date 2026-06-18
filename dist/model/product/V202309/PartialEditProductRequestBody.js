@@ -31,6 +31,11 @@ Product202309PartialEditProductRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "categoryVersion",
+        "baseName": "category_version",
+        "type": "string"
+    },
+    {
         "name": "certifications",
         "baseName": "certifications",
         "type": "Array<Product202309PartialEditProductRequestBodyCertifications>"

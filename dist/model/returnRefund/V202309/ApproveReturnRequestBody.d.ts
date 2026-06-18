@@ -12,11 +12,11 @@
 import { ReturnRefund202309ApproveReturnRequestBodyPartialRefund } from './ApproveReturnRequestBodyPartialRefund';
 export declare class ReturnRefund202309ApproveReturnRequestBody {
     /**
-    * If true, the seller will issue a returnless refund. In other words, the seller will refund without requiring the buyer to send the product back to the seller.  Note: Seller\'s decision for the return request should be APPROVE_RETURN
+    * **Optional**. Use this field only when decision is set to `APPROVE_RETURN`. If set to `true`, the seller issues a returnless refund, which means the buyer receives a full refund and keeps the item.
     */
     'buyerKeepItem'?: boolean;
     /**
-    * Seller\'s decision for the return request, available values: - APPROVE_REFUND: seller approve  refund request - APPROVE_RETURN: seller approve return request - APPROVE_RECEIVED_PACKAGE: seller approve received package - APPROVE_REPLACEMENT: seller approve replacement request - ISSUE_REPLACEMENT_REFUND: seller decline the replacement request and directly refund to buyer. - OFFER_PARTIAL_REFUND: seller offer partial refund. Partial refund no need buyer to return the product. If buyer accept partial refund, seller only refund the partial amount and buyer keep the item(s). - DIRECT_REFUND:seller will issue a returnless refund. In other words, the seller will refund without requiring the buyer to send the product back to the seller.
+    * Seller\'s decision for the return request, available values: - `APPROVE_REFUND`: seller approve a refund-only request - `APPROVE_RETURN`: seller approve the initial return-and-refund request - `APPROVE_RECEIVED_PACKAGE`: seller approve return-and-refund request after the buyer has already shipped or handed over the item. - `APPROVE_REPLACEMENT`: seller approve replacement request - `ISSUE_REPLACEMENT_REFUND`: seller decline the replacement request and directly refund the buyer instead. - `OFFER_PARTIAL_REFUND`: seller offers a partial refund amount to the buyer without requiring the item(s) to be returned. - `DIRECT_REFUND`: seller issues a returnless refund, meaning the buyer receives a full refund and keeps the item
     */
     'decision'?: string;
     'partialRefund'?: ReturnRefund202309ApproveReturnRequestBodyPartialRefund;

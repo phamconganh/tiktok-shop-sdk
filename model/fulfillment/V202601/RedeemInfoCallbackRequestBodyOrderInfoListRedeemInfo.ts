@@ -18,6 +18,10 @@ export class Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemIn
     */
     'redeemData'?: string;
     /**
+    * Additional redemption instruction in JSON format. Use instruction_url to specify a third-party website where the buyer completes redemption. This URL is included as a clickable link in the fulfillment email. Example: {\"instruction_url\": \"https://example.com/redeem\"}
+    */
+    'redeemInstructionInfo'?: string;
+    /**
     * What redeem type that you callback. \'CODE\' - type code \'URL\' - type url \'CODE_PIN\' - type pin and code
     */
     'redeemType'?: string;
@@ -28,6 +32,11 @@ export class Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemIn
         {
             "name": "redeemData",
             "baseName": "redeem_data",
+            "type": "string"
+        },
+        {
+            "name": "redeemInstructionInfo",
+            "baseName": "redeem_instruction_info",
             "type": "string"
         },
         {

@@ -13,7 +13,7 @@ import { ReturnRefund202309GetReturnRecordsResponseDataRecordsImages } from './G
 import { ReturnRefund202309GetReturnRecordsResponseDataRecordsVideos } from './GetReturnRecordsResponseDataRecordsVideos';
 export declare class ReturnRefund202309GetReturnRecordsResponseDataRecords {
     /**
-    * The creation time for the return. Unix timestamp.
+    * The Unix timestamp for when this record entry was created.
     */
     'createTime'?: number;
     /**
@@ -21,7 +21,7 @@ export declare class ReturnRefund202309GetReturnRecordsResponseDataRecords {
     */
     'description'?: string;
     /**
-    * The type of order event. In this case, it will always be ORDER_RETURN.
+    * The event type that represents which lifecycle event this record describes. It can vary depending on the current status and the return flow of the request, including the initial request, seller actions, shipment events, and timeout or system events.
     */
     'event'?: string;
     /**
@@ -37,7 +37,7 @@ export declare class ReturnRefund202309GetReturnRecordsResponseDataRecords {
     */
     'reasonText'?: string;
     /**
-    * The role that initiated the order return request. Possible values: - BUYER - SELLER - OPERATOR: If the order is canceled by the customer service agent manually, then the cancel initiator will be \'OPERATOR\'. - SYSTEM: If the order is automatically canceled due to a policy reason, then the cancel initiator will be \'SYSTEM\'.
+    * The actor that initiated this lifecycle event. Possible values: - `BUYER` - `SELLER` - `OPERATOR`: The action was triggered manually by a customer service agent. - `SYSTEM`: The action was triggered automatically due to a policy reason.
     */
     'role'?: string;
     /**

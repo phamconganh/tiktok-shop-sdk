@@ -582,9 +582,10 @@ export class CustomerServiceV202309Api {
      * @param pageToken Paging cursor, this means where this query should start. For the next page, use \&quot;next_page_token\&quot; in response.
      * @param locale System message\&#39;s display language. The messages sent by System will be returned in the setting language; The messages sent by the buyer, the shop, the CS agent will not be affected. The default value is en (English).  Possible enumerations: - de-DE (German, Germany) - en (English) - en-GB (English, United Kingdom) - es-ES (Spanish, Spain) - es-MX (Spanish, Latin America) - fr-FR (French, France) - id-ID (Indonesian, Indonesia) - it-IT (Italian, Italy) - ja-JP (Japanese) - ms-MY (Malay, Malaysia) - th-TH (Thai, Thailand) - vi-VN (Vietnamese, Vietnam) - pt-BR (Portuguese, Brazil) - zh-CN (Simplified Chinese, China)
      * @param needSessionId Set to true when session id is required.
+     * @param needSessionInfo Set to true when session info is required.
      * @param shopCipher 
      */
-    public async ConversationsGet (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, locale?: string, needSessionId?: boolean, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202309GetConversationsResponse;  }> {
+    public async ConversationsGet (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, locale?: string, needSessionId?: boolean, needSessionInfo?: boolean, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202309GetConversationsResponse;  }> {
         const localVarPath = this.basePath + '/customer_service/202309/conversations';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -626,6 +627,10 @@ export class CustomerServiceV202309Api {
 
         if (needSessionId !== undefined) {
             localVarQueryParameters['need_session_id'] = ObjectSerializer.serialize(needSessionId, "boolean");
+        }
+
+        if (needSessionInfo !== undefined) {
+            localVarQueryParameters['need_session_info'] = ObjectSerializer.serialize(needSessionInfo, "boolean");
         }
 
         if (shopCipher !== undefined) {

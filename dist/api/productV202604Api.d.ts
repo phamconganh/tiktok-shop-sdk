@@ -16,8 +16,12 @@ import { Product202604GetOpportunityDetailResponse } from '../model/product/V202
 import { Product202604GetSubmissionRecordsResponse } from '../model/product/V202604/GetSubmissionRecordsResponse';
 import { Product202604ListOpportunityRequestBody } from '../model/product/V202604/ListOpportunityRequestBody';
 import { Product202604ListOpportunityResponse } from '../model/product/V202604/ListOpportunityResponse';
+import { Product202604SubmitAppealTaskRequestBody } from '../model/product/V202604/SubmitAppealTaskRequestBody';
+import { Product202604SubmitAppealTaskResponse } from '../model/product/V202604/SubmitAppealTaskResponse';
 import { Product202604SubmitProductviaOpportunityRequestBody } from '../model/product/V202604/SubmitProductviaOpportunityRequestBody';
 import { Product202604SubmitProductviaOpportunityResponse } from '../model/product/V202604/SubmitProductviaOpportunityResponse';
+import { Product202604UpdateStockOperationSettingsRequestBody } from '../model/product/V202604/UpdateStockOperationSettingsRequestBody';
+import { Product202604UpdateStockOperationSettingsResponse } from '../model/product/V202604/UpdateStockOperationSettingsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum ProductV202604ApiApiKeys {
 }
@@ -39,6 +43,38 @@ export declare class ProductV202604Api {
     setDefaultAuthentication(auth: Authentication): void;
     setApiKey(key: ProductV202604ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
+    /**
+     * #### Appeal Size Chart Verification Initiates an appeal process for a product that was blocked during the listing phase due to a size chart verification failure. This API is used when a seller believes their product was incorrectly blocked by our automated size chart validation system. The validation checks for three potential issues: 1. Whether the size chart contains all mandatory dimensions. 2. Whether the size chart covers all Stock-Keeping Units (SKUs) for sale. 3. Whether the numerical values within the size chart are valid. If the validation system detects an issue, the product listing will be blocked. By using this API, sellers can submit an appeal. If the appeal is approved, the block will be lifted, and the seller can re-list the product. Use the `[Appeal Status Webhook]` to monitor the appeal\'s progress, or pass the `appeal_id` to the `[Get Appeal Status API]` to retrieve the current status. Note: - Please wait at least 5 minutes after submitting an appeal before checking its status via the API to ensure the data is synchronized. - You can submit up to 50 appeals per day. Any requests exceeding this limit will be rejected.
+     * @summary SubmitAppealTask
+     * @param xTtsAccessToken
+     * @param contentType Allowed type: application/json
+     * @param shopCipher
+     * @param SubmitAppealTaskRequestBody
+     */
+    AppealsSubmitPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, SubmitAppealTaskRequestBody?: Product202604SubmitAppealTaskRequestBody, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: Product202604SubmitAppealTaskResponse;
+    }>;
+    /**
+     * This API allows sellers to configure auto-replenishment settings for one or more SKUs in bulk. It is designed to be extensible for future inventory operation rules
+     * @summary UpdateStockOperationSettings
+     * @param xTtsAccessToken
+     * @param contentType Allowed type: application/json
+     * @param shopCipher
+     * @param UpdateStockOperationSettingsRequestBody
+     */
+    InventoryOperationSettingsPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, UpdateStockOperationSettingsRequestBody?: Product202604UpdateStockOperationSettingsRequestBody, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: Product202604UpdateStockOperationSettingsResponse;
+    }>;
     /**
      * Retrieve the full details of a single opportunity lead by its ID, including market trend data, competition level, and recommended actions.
      * @summary GetOpportunityDetail
@@ -130,6 +166,8 @@ export declare class ProductV202604Api {
     }>;
 }
 export declare const ProductV202604ApiOperationNames: {
+    readonly AppealsSubmitPost: "AppealsSubmitPost";
+    readonly InventoryOperationSettingsPost: "InventoryOperationSettingsPost";
     readonly OpportunitiesOpportunityIdGet: "OpportunitiesOpportunityIdGet";
     readonly OpportunitiesOpportunityIdSubmitPost: "OpportunitiesOpportunityIdSubmitPost";
     readonly OpportunitiesQueryPost: "OpportunitiesQueryPost";
@@ -137,6 +175,8 @@ export declare const ProductV202604ApiOperationNames: {
     readonly ProductsGpaUpgradeTaskPost: "ProductsGpaUpgradeTaskPost";
 };
 export type ProductV202604ApiOperationTypes = {
+    AppealsSubmitPost: ProductV202604Api['AppealsSubmitPost'];
+    InventoryOperationSettingsPost: ProductV202604Api['InventoryOperationSettingsPost'];
     OpportunitiesOpportunityIdGet: ProductV202604Api['OpportunitiesOpportunityIdGet'];
     OpportunitiesOpportunityIdSubmitPost: ProductV202604Api['OpportunitiesOpportunityIdSubmitPost'];
     OpportunitiesQueryPost: ProductV202604Api['OpportunitiesQueryPost'];

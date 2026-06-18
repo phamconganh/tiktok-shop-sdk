@@ -28,7 +28,7 @@ export declare class Product202309EditGlobalProductRequestBody {
     */
     'categoryId'?: string;
     /**
-    * The category tree version to assign this product to. Possible values based on region: - US and SEA regions: `v2`, represents the 7-level category tree.   **Important**: If the seller account contains an active US or SEA shop, you must pass `v2` when using this API. - Other regions: `v1`, represents the 3-level category tree. Default: `v1`
+    * Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
     */
     'categoryVersion'?: string;
     /**

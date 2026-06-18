@@ -97,7 +97,7 @@ export declare class ProductV202309Api {
      * @param isAuthorized Filter results by the brand authorization status. Possible values: - 1: Returns only authorized brands - 0: Returns all brands
      * @param brandName Filter results to include brand names that begin with the specified value.
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
-     * @param categoryVersion The category tree version that corresponds to the specified &#x60;category_id&#x60;. Possible values based on region: - US: &#x60;v2&#x60;, represents the 7-level category tree.   **Important**: For US shops, you must pass &#x60;v2&#x60; when using this API. - Other regions: &#x60;v1&#x60;, represents the 3-level category tree. Default: &#x60;v1&#x60;
+     * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
      * @param shopCipher
      */
     BrandsGet(pageSize: number, xTtsAccessToken: string, contentType: string, categoryId?: string, isAuthorized?: boolean, brandName?: string, pageToken?: string, categoryVersion?: string, shopCipher?: string, options?: {
@@ -129,8 +129,8 @@ export declare class ProductV202309Api {
      * @param categoryId The ID of the category of this product. It must be a leaf category.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param locale The BCP-47 locale codes for displaying the attribute information.  Default: The default locale of your shop. Possible values: - &#x60;de-DE&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;pt-BR&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
-     * @param categoryVersion The category tree version that corresponds to the specified &#x60;category_id&#x60;. Possible values based on region: - US: &#x60;v2&#x60;, represents the 7-level category tree.   **Important**: For US shops, you must pass &#x60;v2&#x60; when using this API. - Other regions: &#x60;v1&#x60;, represents the 3-level category tree. Default: &#x60;v1&#x60;
+     * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - &#x60;cs-CZ&#x60; - &#x60;de-AT&#x60; - &#x60;de-BE&#x60; - &#x60;de-DE&#x60; - &#x60;el-GR&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;fr-BE&#x60; - &#x60;hu-HU&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;nl-NL&#x60; - &#x60;nl-BE&#x60; - &#x60;pl-PL&#x60; - &#x60;pt-BR&#x60; - &#x60;pt-PT&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
+     * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
      * @param shopCipher
      */
     CategoriesCategoryIdAttributesGet(categoryId: string, xTtsAccessToken: string, contentType: string, locale?: string, categoryVersion?: string, shopCipher?: string, options?: {
@@ -147,8 +147,8 @@ export declare class ProductV202309Api {
      * @param categoryId The ID of the category. It must be a leaf category.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param locale The BCP-47 locale codes for displaying the attribute information.  Default: en-US Possible values: - &#x60;de-DE&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
-     * @param categoryVersion The category tree version that corresponds to the specified &#x60;category_id&#x60;. Possible values based on region: - US: &#x60;v2&#x60;, represents the 7-level category tree.   **Important**: If the seller account contains an active US shop, you must pass &#x60;v2&#x60; when using this API. - Other regions: &#x60;v1&#x60;, represents the 3-level category tree. Default: &#x60;v1&#x60;
+     * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - &#x60;cs-CZ&#x60; - &#x60;de-AT&#x60; - &#x60;de-BE&#x60; - &#x60;de-DE&#x60; - &#x60;el-GR&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;fr-BE&#x60; - &#x60;hu-HU&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;nl-NL&#x60; - &#x60;nl-BE&#x60; - &#x60;pl-PL&#x60; - &#x60;pt-BR&#x60; - &#x60;pt-PT&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
+     * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
      */
     CategoriesCategoryIdGlobalAttributesGet(categoryId: string, xTtsAccessToken: string, contentType: string, locale?: string, categoryVersion?: string, options?: {
         headers: {
@@ -164,8 +164,8 @@ export declare class ProductV202309Api {
      * @param categoryId The ID of the category. It must be a leaf category.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param categoryVersion The category tree version that corresponds to the specified &#x60;category_id&#x60;. Possible values based on region: - US: &#x60;v2&#x60;, represents the 7-level category tree.   **Important**: If the seller account contains an active US shop, you must pass &#x60;v2&#x60; when using this API. - Other regions: &#x60;v1&#x60;, represents the 3-level category tree. Default: &#x60;v1&#x60;
-     * @param locale The BCP-47 locale codes for displaying category information. Default: en-US Possible values: - &#x60;de-DE&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
+     * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
+     * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - &#x60;cs-CZ&#x60; - &#x60;de-AT&#x60; - &#x60;de-BE&#x60; - &#x60;de-DE&#x60; - &#x60;el-GR&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;fr-BE&#x60; - &#x60;hu-HU&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;nl-NL&#x60; - &#x60;nl-BE&#x60; - &#x60;pl-PL&#x60; - &#x60;pt-BR&#x60; - &#x60;pt-PT&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
      */
     CategoriesCategoryIdGlobalRulesGet(categoryId: string, xTtsAccessToken: string, contentType: string, categoryVersion?: string, locale?: string, options?: {
         headers: {
@@ -181,8 +181,8 @@ export declare class ProductV202309Api {
      * @param categoryId The ID of the category. It must be a leaf category.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param categoryVersion The category tree version that corresponds to the specified &#x60;category_id&#x60;. Possible values based on region: - US: &#x60;v2&#x60;, represents the 7-level category tree.   **Important**: For US shops, you must pass &#x60;v2&#x60; when using this API. - Other regions: &#x60;v1&#x60;, represents the 3-level category tree. Default: &#x60;v1&#x60;
-     * @param locale The BCP-47 locale codes for displaying category information.  Default: en-US Possible values: - de-DE - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - id-ID - it-IT - ja-JP - ms-MY - pt-BR - th-TH - vi-VN - zh-CN
+     * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
+     * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - &#x60;cs-CZ&#x60; - &#x60;de-AT&#x60; - &#x60;de-BE&#x60; - &#x60;de-DE&#x60; - &#x60;el-GR&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;fr-BE&#x60; - &#x60;hu-HU&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;nl-NL&#x60; - &#x60;nl-BE&#x60; - &#x60;pl-PL&#x60; - &#x60;pt-BR&#x60; - &#x60;pt-PT&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
      * @param shopCipher
      */
     CategoriesCategoryIdRulesGet(categoryId: string, xTtsAccessToken: string, contentType: string, categoryVersion?: string, locale?: string, shopCipher?: string, options?: {
@@ -198,9 +198,9 @@ export declare class ProductV202309Api {
      * @summary GetCategories
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - &#x60;de-DE&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;pt-BR&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
+     * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - &#x60;cs-CZ&#x60; - &#x60;de-AT&#x60; - &#x60;de-BE&#x60; - &#x60;de-DE&#x60; - &#x60;el-GR&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;fr-BE&#x60; - &#x60;hu-HU&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;nl-NL&#x60; - &#x60;nl-BE&#x60; - &#x60;pl-PL&#x60; - &#x60;pt-BR&#x60; - &#x60;pt-PT&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
      * @param keyword Filter categories by this keyword in &#x60;local_name&#x60;.
-     * @param categoryVersion Filter categories by the category tree version. Possible values based on region: - US: &#x60;v2&#x60;, represents the 7-level category tree.   **Important**: For US shops, you must pass &#x60;v2&#x60; when using this API. - Other regions: &#x60;v1&#x60;, represents the 3-level category tree. Default: &#x60;v1&#x60;
+     * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
      * @param listingPlatform Filter categories by the specified platform. Possible values: - TIKTOK_SHOP - TOKOPEDIA Default: TIKTOK_SHOP  Applicable only for sellers that migrated from Tokopedia.
      * @param includeProhibitedCategories A flag to indicate whether to include categories that are prohibited on TikTok Shop. Set this to &#x60;true&#x60; to identify which are the product categories that you can\&#39;t list on TikTok Shop in any circumstances. Applicable only for BR, MX, EU and SEA markets.
      * @param shopCipher
@@ -250,9 +250,9 @@ export declare class ProductV202309Api {
      * @summary GetGlobalCategories
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param locale The BCP-47 locale codes for displaying category information.  Default: en-US Possible values: - &#x60;de-DE&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
+     * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - &#x60;cs-CZ&#x60; - &#x60;de-AT&#x60; - &#x60;de-BE&#x60; - &#x60;de-DE&#x60; - &#x60;el-GR&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;fr-BE&#x60; - &#x60;hu-HU&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;nl-NL&#x60; - &#x60;nl-BE&#x60; - &#x60;pl-PL&#x60; - &#x60;pt-BR&#x60; - &#x60;pt-PT&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
      * @param keyword Filter categories by this keyword in &#x60;local_name&#x60;.
-     * @param categoryVersion Filter categories by the category tree version. Possible values based on region: - US: &#x60;v2&#x60;, represents the 7-level category tree.   **Important**: If the seller account contains an active US shop, you must pass &#x60;v2&#x60; when using this API. - Other regions: &#x60;v1&#x60;, represents the 3-level category tree. Default: &#x60;v1&#x60;
+     * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
      */
     GlobalCategoriesGet(xTtsAccessToken: string, contentType: string, locale?: string, keyword?: string, categoryVersion?: string, options?: {
         headers: {
@@ -523,7 +523,7 @@ export declare class ProductV202309Api {
      * @param contentType Allowed type: application/json
      * @param returnUnderReviewVersion A flag to indicate what product information to retrieve if a live product (&#x60;ACTIVATE&#x60; status) is edited and resent for TikTok Shop review. - True: Retrieves the latest version of the product information that is currently under review. - False: Retrieves a snapshot of the product information that is live and online (before the edit). Default: False
      * @param returnDraftVersion A flag to indicate what product information to retrieve if a product has a draft in TikTok Shop. - True: Retrieves the draft version of the product information. - False: Retrieves the latest product information. Default: False  **Note**:  - Applicable only if the product is in the &#x60;DRAFT&#x60;, &#x60;ACTIVATE&#x60;, &#x60;SELLER_DEACTIVATED&#x60;, or &#x60;PLATFORM_DEACTIVATED&#x60; status. - This field and &#x60;return_under_review_version&#x60; are mutually exclusive. Specify only one to receive results.
-     * @param locale The locale or language.
+     * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
      * @param shopCipher
      */
     ProductsProductIdGet(productId: string, xTtsAccessToken: string, contentType: string, returnUnderReviewVersion?: boolean, returnDraftVersion?: boolean, locale?: string, shopCipher?: string, options?: {

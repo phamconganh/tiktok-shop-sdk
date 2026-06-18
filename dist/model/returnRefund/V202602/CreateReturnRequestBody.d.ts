@@ -17,7 +17,7 @@ export declare class ReturnRefund202602CreateReturnRequestBody {
     */
     'currency'?: string;
     /**
-    * Which handover method buyer chooses to use when returning goods to seller by platform - DROP_OFF - PICKUP
+    * **Optional**. Only applicable when shipment_type is `PLATFORM`. Specifies the handover method the buyer uses to return the item through platform-supported shipping. Supported values: - `DROP_OFF` - `PICKUP`
     */
     'handoverMethod'?: string;
     /**
@@ -25,11 +25,11 @@ export declare class ReturnRefund202602CreateReturnRequestBody {
     */
     'orderId'?: string;
     /**
-    * Order line ids seller wants to create return request, should use order line ids to create return request if had split parcel to multiple packages, default value is all order line ids in the order if not input order_line_ids and skus
+    * Specifies the order line IDs to include in the return request. If the order has been split into multiple packages, use order line IDs to create the return request. If neither order_line_item_ids nor skus is provided, the default is all order lines in the order. **Note:** This is a legacy field for new integrations use `order_line_list` instead.
     */
     'orderLineItemIds'?: Array<string>;
     /**
-    * This new parameter is completely backward compatible with the previous order_line_items_ids field and in addition this supports bundle order splitting, use the sub items accordingly
+    * Specifies the line items to include in the return request and supports bundle order splitting. In one request, use either `order_line_item_id` for normal order lines or `sub_order_line_item_id` for bundle sub-items. **Note:** This field is completely backward compatible with the previous `order_line_items_ids` field.
     */
     'orderLineList'?: Array<ReturnRefund202602CreateReturnRequestBodyOrderLineList>;
     /**
@@ -45,7 +45,7 @@ export declare class ReturnRefund202602CreateReturnRequestBody {
     */
     'returnType'?: string;
     /**
-    * How buyer ships items to seller when in a return request, could be: - PLATFORM - BUYER_ARRANGE
+    * Specifies the return shipping method the buyer uses to send items back to the seller in a return request. Supported values: - `PLATFORM` - `BUYER_ARRANGE`
     */
     'shipmentType'?: string;
     /**

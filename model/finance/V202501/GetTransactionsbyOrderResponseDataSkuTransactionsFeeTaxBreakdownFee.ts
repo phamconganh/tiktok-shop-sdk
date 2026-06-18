@@ -42,9 +42,53 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     */
     'bonusCashbackServiceFeeAmount'?: string;
     /**
+    * Commission fee charged for participating in the Brand Amplification Program.
+    */
+    'brandAmplificationProgramCommission'?: string;
+    /**
+    * Sales tax charged for the fee. 
+    */
+    'brandAmplificationProgramFeeTax'?: string;
+    /**
+    * Fee charged for participating in the Brand campaign.
+    */
+    'brandCampaignFee'?: string;
+    /**
+    * Sales tax charged for the fee.
+    */
+    'brandCampaignFeeTax'?: string;
+    /**
+    * Shipping fee for buyer-fault returns. In some cases, the fee may be shared between seller and platform.
+    */
+    'buyerFaultReturnShippingFee'?: string;
+    /**
+    * Fee charged during Co-funded Promotion campaigns.
+    */
+    'campaignPeriodFeeCfpAmount'?: string;
+    /**
+    * Sales tax applied to the campaign period fee under Co-funded Promotion.
+    */
+    'campaignPeriodFeeCfpTaxAmount'?: string;
+    /**
+    * Fee charged during Smart Promotion campaigns.
+    */
+    'campaignPeriodFeeSpAmount'?: string;
+    /**
+    * Sales tax applied to the campaign period fee under Smart Promotion.
+    */
+    'campaignPeriodFeeSpTaxAmount'?: string;
+    /**
     * Amount of campaign resource fee from program seller joining in
     */
     'campaignResourceFee'?: string;
+    /**
+    * Fee charged for participating in the Category-led campaign. 
+    */
+    'categoryLedCampaignFeeAmount'?: string;
+    /**
+    * Sales tax charged for the fee.
+    */
+    'categoryLedCampaignFeeTaxAmount'?: string;
     /**
     * The portion of the creator bonus that you co-fund as part of the commission boost campaign.
     */
@@ -74,6 +118,10 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     */
     'externalAffiliateMarketingFeeAmount'?: string;
     /**
+    * Shipping fee for order that failed to be delivered to the customer.  In some cases, the fee may be shared between seller and platform.
+    */
+    'failedDeliveryShippingFee'?: string;
+    /**
     * The fee charged to sellers by the platform for each item sold. Applicable only for the Brazil market.
     */
     'feePerItemSoldAmount'?: string;
@@ -89,6 +137,10 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     * The fee TikTok Shop charges you for using platform installation service
     */
     'installationServiceFee'?: string;
+    /**
+    * Premium charged per order for insurance coverage
+    */
+    'insuranceFee'?: string;
     /**
     * The service fee charged for participation in the [LIVE Specials Programme].
     */
@@ -125,6 +177,10 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     * The 20% refund administration fee deducted from the total refunded referral fee amount.
     */
     'refundAdministrationFeeAmount'?: string;
+    /**
+    * A fee charged on each successful order to provide Bonus Cashback and other growth benefits.
+    */
+    'sellerGrowthFeeAmount'?: string;
     /**
     * The handling fee charged to the seller for participation in the PayLater program.
     */
@@ -201,8 +257,63 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
             "type": "string"
         },
         {
+            "name": "brandAmplificationProgramCommission",
+            "baseName": "brand_amplification_program_commission",
+            "type": "string"
+        },
+        {
+            "name": "brandAmplificationProgramFeeTax",
+            "baseName": "brand_amplification_program_fee_tax",
+            "type": "string"
+        },
+        {
+            "name": "brandCampaignFee",
+            "baseName": "brand_campaign_fee",
+            "type": "string"
+        },
+        {
+            "name": "brandCampaignFeeTax",
+            "baseName": "brand_campaign_fee_tax",
+            "type": "string"
+        },
+        {
+            "name": "buyerFaultReturnShippingFee",
+            "baseName": "buyer_fault_return_shipping_fee",
+            "type": "string"
+        },
+        {
+            "name": "campaignPeriodFeeCfpAmount",
+            "baseName": "campaign_period_fee_cfp_amount",
+            "type": "string"
+        },
+        {
+            "name": "campaignPeriodFeeCfpTaxAmount",
+            "baseName": "campaign_period_fee_cfp_tax_amount",
+            "type": "string"
+        },
+        {
+            "name": "campaignPeriodFeeSpAmount",
+            "baseName": "campaign_period_fee_sp_amount",
+            "type": "string"
+        },
+        {
+            "name": "campaignPeriodFeeSpTaxAmount",
+            "baseName": "campaign_period_fee_sp_tax_amount",
+            "type": "string"
+        },
+        {
             "name": "campaignResourceFee",
             "baseName": "campaign_resource_fee",
+            "type": "string"
+        },
+        {
+            "name": "categoryLedCampaignFeeAmount",
+            "baseName": "category_led_campaign_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "categoryLedCampaignFeeTaxAmount",
+            "baseName": "category_led_campaign_fee_tax_amount",
             "type": "string"
         },
         {
@@ -241,6 +352,11 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
             "type": "string"
         },
         {
+            "name": "failedDeliveryShippingFee",
+            "baseName": "failed_delivery_shipping_fee",
+            "type": "string"
+        },
+        {
             "name": "feePerItemSoldAmount",
             "baseName": "fee_per_item_sold_amount",
             "type": "string"
@@ -258,6 +374,11 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
         {
             "name": "installationServiceFee",
             "baseName": "installation_service_fee",
+            "type": "string"
+        },
+        {
+            "name": "insuranceFee",
+            "baseName": "insurance_fee",
             "type": "string"
         },
         {
@@ -303,6 +424,11 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
         {
             "name": "refundAdministrationFeeAmount",
             "baseName": "refund_administration_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "sellerGrowthFeeAmount",
+            "baseName": "seller_growth_fee_amount",
             "type": "string"
         },
         {

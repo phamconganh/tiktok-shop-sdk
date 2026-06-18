@@ -14,6 +14,7 @@ import { Product202309CreateProductRequestBodyMainImages } from './CreateProduct
 import { Product202309CreateProductRequestBodyPackageDimensions } from './CreateProductRequestBodyPackageDimensions';
 import { Product202309CreateProductRequestBodyPackageWeight } from './CreateProductRequestBodyPackageWeight';
 import { Product202309CreateProductRequestBodyProductAttributes } from './CreateProductRequestBodyProductAttributes';
+import { Product202309CreateProductRequestBodyProductTagOperations } from './CreateProductRequestBodyProductTagOperations';
 import { Product202309CreateProductRequestBodyScheduledSale } from './CreateProductRequestBodyScheduledSale';
 import { Product202309CreateProductRequestBodySizeChart } from './CreateProductRequestBodySizeChart';
 import { Product202309CreateProductRequestBodySkus } from './CreateProductRequestBodySkus';
@@ -101,6 +102,10 @@ export declare class Product202309CreateProductRequestBody {
     * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant.  **Important**: The attributes available for use are determined by the system based on the product\'s assigned category, with some being mandatory. You must provide the product attributes marked as `is_required` in the response of the [Get Attributes API](6509c5784a0bb702c0561cc8) to avoid listing failure.
     */
     'productAttributes'?: Array<Product202309CreateProductRequestBodyProductAttributes>;
+    /**
+    * product tag to identity special type product.Possible values: AUCTION
+    */
+    'productTagOperations'?: Array<Product202309CreateProductRequestBodyProductTagOperations>;
     /**
     * A comma-delimited list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1).  **Note**: Applicable only for the EU market in certain categories. Use the [Get Category Rules API](6509c0febace3e02b74594a9) to check the requirements.
     */

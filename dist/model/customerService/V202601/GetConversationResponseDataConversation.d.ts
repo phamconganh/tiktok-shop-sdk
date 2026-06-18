@@ -9,12 +9,14 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
+import { CustomerService202601GetConversationResponseDataConversationCurSession } from './GetConversationResponseDataConversationCurSession';
 import { CustomerService202601GetConversationResponseDataConversationParticipants } from './GetConversationResponseDataConversationParticipants';
 export declare class CustomerService202601GetConversationResponseDataConversation {
     /**
     * Unix timestamp when the conversation was created. In seconds.
     */
     'createTime'?: number;
+    'curSession'?: CustomerService202601GetConversationResponseDataConversationCurSession;
     /**
     * Current session id.
     */

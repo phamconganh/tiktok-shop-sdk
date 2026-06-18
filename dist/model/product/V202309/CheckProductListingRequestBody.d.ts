@@ -15,6 +15,7 @@ import { Product202309CheckProductListingRequestBodyOption } from './CheckProduc
 import { Product202309CheckProductListingRequestBodyPackageDimensions } from './CheckProductListingRequestBodyPackageDimensions';
 import { Product202309CheckProductListingRequestBodyPackageWeight } from './CheckProductListingRequestBodyPackageWeight';
 import { Product202309CheckProductListingRequestBodyProductAttributes } from './CheckProductListingRequestBodyProductAttributes';
+import { Product202309CheckProductListingRequestBodyProductTagOperations } from './CheckProductListingRequestBodyProductTagOperations';
 import { Product202309CheckProductListingRequestBodyScheduledSale } from './CheckProductListingRequestBodyScheduledSale';
 import { Product202309CheckProductListingRequestBodySizeChart } from './CheckProductListingRequestBodySizeChart';
 import { Product202309CheckProductListingRequestBodySkus } from './CheckProductListingRequestBodySkus';
@@ -61,6 +62,10 @@ export declare class Product202309CheckProductListingRequestBody {
     */
     'listingPlatforms'?: Array<string>;
     /**
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
+    */
+    'locale'?: string;
+    /**
     * A list of images to display in the product image gallery. - Max count: 9 - Arrange your image URIs in the sequence that they should appear on TikTok Shop. - Image dimensions: [300x300 px, 4000x4000 px]  **Recommendations**: - Use a minimum of 5 images. - The first image should have a white background. Use the [Optimize Images API](https://partner.tiktokshop.com/docv2/page/665692b35d39dc02deb49a97) to change the background to white.
     */
     'mainImages'?: Array<Product202309CheckProductListingRequestBodyMainImages>;
@@ -83,6 +88,10 @@ export declare class Product202309CheckProductListingRequestBody {
     * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant.   **Important**: The attributes available for use are determined by the system based on the product\'s assigned category, with some being mandatory. You must provide the product attributes marked as `is_required` in the response of the [Get Attributes API](6509c5784a0bb702c0561cc8) to avoid listing failure.
     */
     'productAttributes'?: Array<Product202309CheckProductListingRequestBodyProductAttributes>;
+    /**
+    * product tag to identity special type product eg. \"AUCTION\"
+    */
+    'productTagOperations'?: Array<Product202309CheckProductListingRequestBodyProductTagOperations>;
     /**
     * A comma-delimited list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1).  **Note**: Applicable only for the EU market in certain categories. Use the [Get Category Rules API](6509c0febace3e02b74594a9) to check the requirements.
     */

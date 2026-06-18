@@ -15,11 +15,11 @@ import { ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableR
 
 export class ReturnRefund202601GetDecisionEligibilityResponseDataDecisions {
     /**
-    * The reject reason name seller can used to reject buyer\'s return or cancellation request.
+    * The reject reason name seller can use to reject buyer\'s return or cancellation request.
     */
     'availableRejectReasons'?: Array<ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons>;
     /**
-    * Which return or cancellation decision you want to query. - APPROVE_REQUEST_CANCEL - APPROVE_REFUND - APPROVE_RETURN - APPROVE_RECEIVED_PACKAGE - APPROVE_REPLACEMENT - ISSUE_REPLACEMENT_REFUND - DIRECT_REFUND - REJECT_REQUEST_CANCEL - REJECT_REFUND - REJECT_RETURN - REJECT_RECEIVED_PACKAGE - REJECT_REPLACEMENT
+    * One eligibility result for one evaluated seller decision. Possible Values:  - `APPROVE_REQUEST_CANCEL` - `APPROVE_REFUND` - `APPROVE_RETURN` - `APPROVE_RECEIVED_PACKAGE` - `APPROVE_REPLACEMENT` - `ISSUE_REPLACEMENT_REFUND` - `DIRECT_REFUND` - `REJECT_REQUEST_CANCEL` - `REJECT_REFUND` - `REJECT_RETURN` - `REJECT_RECEIVED_PACKAGE` - `REJECT_REPLACEMENT`
     */
     'decision'?: string;
     /**

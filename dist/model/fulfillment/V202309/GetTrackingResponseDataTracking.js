@@ -21,6 +21,11 @@ exports.Fulfillment202309GetTrackingResponseDataTracking = Fulfillment202309GetT
 Fulfillment202309GetTrackingResponseDataTracking.discriminator = undefined;
 Fulfillment202309GetTrackingResponseDataTracking.attributeTypeMap = [
     {
+        "name": "actionCode",
+        "baseName": "action_code",
+        "type": "number"
+    },
+    {
         "name": "description",
         "baseName": "description",
         "type": "string"

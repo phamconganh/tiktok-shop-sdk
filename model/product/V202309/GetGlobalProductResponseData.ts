@@ -80,7 +80,7 @@ export class Product202309GetGlobalProductResponseData {
     */
     'skus'?: Array<Product202309GetGlobalProductResponseDataSkus>;
     /**
-    * The BCP-47 locale code representing the source language used for specifying the product information. Default: en-US Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT  **Note**: Applicable only for intra-EU sellers.
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
     */
     'sourceLocale'?: string;
     /**

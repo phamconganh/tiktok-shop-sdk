@@ -11,6 +11,10 @@
  */
 export declare class Fulfillment202309GetTrackingResponseDataTracking {
     /**
+    * Tracking action code.
+    */
+    'actionCode'?: number;
+    /**
     * Tracking status description.
     */
     'description'?: string;

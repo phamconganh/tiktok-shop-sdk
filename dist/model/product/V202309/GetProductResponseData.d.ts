@@ -129,6 +129,10 @@ export declare class Product202309GetProductResponseData {
     */
     'productStatus'?: string;
     /**
+    * Product tag to identity special type product Possible values: AUCTION
+    */
+    'productTags'?: Array<string>;
+    /**
     * The product type. Possible values: - COMBINED_PRODUCT: Indicates this is a virtual bundle product. - IN_COMBINED_PRODUCT: Indicates this product is part of a virtual bundle. - GPR_TARGET_PRODUCT: Indicates this product is synchronized to global listings. Applicable only for the EU market.
     */
     'productTypes'?: Array<string>;

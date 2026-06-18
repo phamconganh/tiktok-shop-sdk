@@ -46,6 +46,31 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee.
         "type": "string"
     },
     {
+        "name": "buyerFaultReturnShippingFee",
+        "baseName": "buyer_fault_return_shipping_fee",
+        "type": "string"
+    },
+    {
+        "name": "campaignPeriodFeeCfpAmount",
+        "baseName": "campaign_period_fee_cfp_amount",
+        "type": "string"
+    },
+    {
+        "name": "campaignPeriodFeeCfpTaxAmount",
+        "baseName": "campaign_period_fee_cfp_tax_amount",
+        "type": "string"
+    },
+    {
+        "name": "campaignPeriodFeeSpAmount",
+        "baseName": "campaign_period_fee_sp_amount",
+        "type": "string"
+    },
+    {
+        "name": "campaignPeriodFeeSpTaxAmount",
+        "baseName": "campaign_period_fee_sp_tax_amount",
+        "type": "string"
+    },
+    {
         "name": "creditCardHandlingFeeAmount",
         "baseName": "credit_card_handling_fee_amount",
         "type": "string"
@@ -53,6 +78,16 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee.
     {
         "name": "dynamicCommissionAmount",
         "baseName": "dynamic_commission_amount",
+        "type": "string"
+    },
+    {
+        "name": "failedDeliveryShippingFee",
+        "baseName": "failed_delivery_shipping_fee",
+        "type": "string"
+    },
+    {
+        "name": "insuranceFee",
+        "baseName": "insurance_fee",
         "type": "string"
     },
     {
@@ -103,6 +138,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee.
     {
         "name": "retailDeliveryFeeRefundAmount",
         "baseName": "retail_delivery_fee_refund_amount",
+        "type": "string"
+    },
+    {
+        "name": "sellerGrowthFeeAmount",
+        "baseName": "seller_growth_fee_amount",
         "type": "string"
     },
     {

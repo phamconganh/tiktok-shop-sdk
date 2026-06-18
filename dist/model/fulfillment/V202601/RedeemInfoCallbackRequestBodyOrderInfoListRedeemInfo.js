@@ -26,6 +26,11 @@ Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo.attributeT
         "type": "string"
     },
     {
+        "name": "redeemInstructionInfo",
+        "baseName": "redeem_instruction_info",
+        "type": "string"
+    },
+    {
         "name": "redeemType",
         "baseName": "redeem_type",
         "type": "string"

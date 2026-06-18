@@ -14,6 +14,7 @@ import { RequestFile } from '../../models';
 import { Order202309GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus } from './GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus';
 import { Order202309GetOrderDetailResponseDataOrdersLineItemsItemTax } from './GetOrderDetailResponseDataOrdersLineItemsItemTax';
 import { Order202309GetOrderDetailResponseDataOrdersLineItemsSubItemInfo } from './GetOrderDetailResponseDataOrdersLineItemsSubItemInfo';
+import { Order202309GetOrderDetailResponseDataOrdersLineItemsUnboxingCaseList } from './GetOrderDetailResponseDataOrdersLineItemsUnboxingCaseList';
 
 export class Order202309GetOrderDetailResponseDataOrdersLineItems {
     /**
@@ -137,6 +138,14 @@ export class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'shippingProviderName'?: string;
     /**
+    * Shipping vat amount Available in EU market
+    */
+    'shippingVatAmount'?: string;
+    /**
+    * Shipping vat rate Available in EU market
+    */
+    'shippingVatRate'?: string;
+    /**
     * SKU ID.
     */
     'skuId'?: string;
@@ -164,6 +173,10 @@ export class Order202309GetOrderDetailResponseDataOrdersLineItems {
     * Tracking number. Available after package has been shipped.
     */
     'trackingNumber'?: string;
+    /**
+    * A seller\'s third party sku code for the case unboxed item, which warehouse fulfillment operations can reference to identify the accurate product they are shipping.  Note: This is currently only available in the US market. 
+    */
+    'unboxingCaseList'?: Array<Order202309GetOrderDetailResponseDataOrdersLineItemsUnboxingCaseList>;
     /**
     * A seller\'s third party sku code for the actual unboxed item, which warehouse fulfillment operations can reference to identify the accurate product they are shipping.  Note: This is currently only available in the US market.  
     */
@@ -323,6 +336,16 @@ export class Order202309GetOrderDetailResponseDataOrdersLineItems {
             "type": "string"
         },
         {
+            "name": "shippingVatAmount",
+            "baseName": "shipping_vat_amount",
+            "type": "string"
+        },
+        {
+            "name": "shippingVatRate",
+            "baseName": "shipping_vat_rate",
+            "type": "string"
+        },
+        {
             "name": "skuId",
             "baseName": "sku_id",
             "type": "string"
@@ -356,6 +379,11 @@ export class Order202309GetOrderDetailResponseDataOrdersLineItems {
             "name": "trackingNumber",
             "baseName": "tracking_number",
             "type": "string"
+        },
+        {
+            "name": "unboxingCaseList",
+            "baseName": "unboxing_case_list",
+            "type": "Array<Order202309GetOrderDetailResponseDataOrdersLineItemsUnboxingCaseList>"
         },
         {
             "name": "unboxingSkuCode",

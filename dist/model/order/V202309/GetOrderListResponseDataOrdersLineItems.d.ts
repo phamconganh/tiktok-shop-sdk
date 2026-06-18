@@ -12,6 +12,7 @@
 import { Order202309GetOrderListResponseDataOrdersLineItemsCombinedListingSkus } from './GetOrderListResponseDataOrdersLineItemsCombinedListingSkus';
 import { Order202309GetOrderListResponseDataOrdersLineItemsItemTax } from './GetOrderListResponseDataOrdersLineItemsItemTax';
 import { Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo } from './GetOrderListResponseDataOrdersLineItemsSubItemInfo';
+import { Order202309GetOrderListResponseDataOrdersLineItemsUnboxingCaseList } from './GetOrderListResponseDataOrdersLineItemsUnboxingCaseList';
 export declare class Order202309GetOrderListResponseDataOrdersLineItems {
     /**
     * A service fee is charged on every transaction made. The charge is applied from the fifth order onwards and collected directly from customers during checkout.   **Note**: Only available in the Indonesia market.
@@ -134,6 +135,14 @@ export declare class Order202309GetOrderListResponseDataOrdersLineItems {
     */
     'shippingProviderName'?: string;
     /**
+    * Shipping vat amount Available in EU market
+    */
+    'shippingVatAmount'?: string;
+    /**
+    * Shipping vat rate Available in EU market
+    */
+    'shippingVatRate'?: string;
+    /**
     * SKU ID.
     */
     'skuId'?: string;
@@ -161,6 +170,10 @@ export declare class Order202309GetOrderListResponseDataOrdersLineItems {
     * Tracking number. Available after package has been shipped.
     */
     'trackingNumber'?: string;
+    /**
+    * A seller\'s third party sku code for the case unboxed item, which warehouse fulfillment operations can reference to identify the accurate product they are shipping.  Note: This is currently only available in the US market.
+    */
+    'unboxingCaseList'?: Array<Order202309GetOrderListResponseDataOrdersLineItemsUnboxingCaseList>;
     /**
     * A seller\'s third party sku code for the actual unboxed item, which warehouse fulfillment operations can reference to identify the accurate product they are shipping.  Note: This is currently only available in the US market.
     */

@@ -66,6 +66,11 @@ Product202502SearchProductsResponseDataProducts.attributeTypeMap = [
         "type": "Array<string>"
     },
     {
+        "name": "productTags",
+        "baseName": "product_tags",
+        "type": "Array<string>"
+    },
+    {
         "name": "recommendedCategories",
         "baseName": "recommended_categories",
         "type": "Array<Product202502SearchProductsResponseDataProductsRecommendedCategories>"

@@ -22,6 +22,10 @@ export class Product202309SearchProductsRequestBody {
     */
     'createTimeLe'?: number;
     /**
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - `de-DE` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `pt-BR` - `th-TH` - `vi-VN` - `zh-CN`
+    */
+    'locale'?: string;
+    /**
     * Filter products by these seller SKU codes.
     */
     'sellerSkus'?: Array<string>;
@@ -50,6 +54,11 @@ export class Product202309SearchProductsRequestBody {
             "name": "createTimeLe",
             "baseName": "create_time_le",
             "type": "number"
+        },
+        {
+            "name": "locale",
+            "baseName": "locale",
+            "type": "string"
         },
         {
             "name": "sellerSkus",

@@ -12,7 +12,7 @@
 import { Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoList } from './RedeemInfoCallbackRequestBodyOrderInfoList';
 export declare class Fulfillment202601RedeemInfoCallbackRequestBody {
     /**
-    * TikTok Shop order id.
+    * TikTok Shop order ID.
     */
     'orderId'?: string;
     /**

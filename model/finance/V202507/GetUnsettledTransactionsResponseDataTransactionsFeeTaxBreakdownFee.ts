@@ -34,6 +34,26 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     */
     'bonusCashbackServiceFeeAmount'?: string;
     /**
+    * Shipping fee for buyer-fault returns. In some cases, the fee may be shared between seller and platform.
+    */
+    'buyerFaultReturnShippingFee'?: string;
+    /**
+    * Fee charged during Co-funded Promotion campaigns.
+    */
+    'campaignPeriodFeeCfpAmount'?: string;
+    /**
+    * Sales tax applied to the campaign period fee under Co-funded Promotion.
+    */
+    'campaignPeriodFeeCfpTaxAmount'?: string;
+    /**
+    * Fee charged during Smart Promotion campaigns.
+    */
+    'campaignPeriodFeeSpAmount'?: string;
+    /**
+    * Sales tax applied to the campaign period fee under Smart Promotion.
+    */
+    'campaignPeriodFeeSpTaxAmount'?: string;
+    /**
     * The handling fee charged when the buyer pays with a credit card.
     */
     'creditCardHandlingFeeAmount'?: string;
@@ -41,6 +61,14 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     * The dynamic commission fee is the amount that the platform charges to all sellers for every successfully delivered order. Applicable only for Indonesia.
     */
     'dynamicCommissionAmount'?: string;
+    /**
+    * Shipping fee for order that failed to be delivered to the customer.  In some cases, the fee may be shared between seller and platform.
+    */
+    'failedDeliveryShippingFee'?: string;
+    /**
+    * Premium charged per order for insurance coverage
+    */
+    'insuranceFee'?: string;
     /**
     * The service fee charged for participation in the [LIVE Specials Programme].
     */
@@ -81,6 +109,10 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     * The retail delivery fee subsidy by the platform for losses due to returns, refunds, or other issues in Colorado, US.
     */
     'retailDeliveryFeeRefundAmount'?: string;
+    /**
+    * A fee charged on each successful order to provide Bonus Cashback and other growth benefits.
+    */
+    'sellerGrowthFeeAmount'?: string;
     /**
     * The service fee charged for participation in the [Seller Free Shipping Programme].
     */
@@ -127,6 +159,31 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
             "type": "string"
         },
         {
+            "name": "buyerFaultReturnShippingFee",
+            "baseName": "buyer_fault_return_shipping_fee",
+            "type": "string"
+        },
+        {
+            "name": "campaignPeriodFeeCfpAmount",
+            "baseName": "campaign_period_fee_cfp_amount",
+            "type": "string"
+        },
+        {
+            "name": "campaignPeriodFeeCfpTaxAmount",
+            "baseName": "campaign_period_fee_cfp_tax_amount",
+            "type": "string"
+        },
+        {
+            "name": "campaignPeriodFeeSpAmount",
+            "baseName": "campaign_period_fee_sp_amount",
+            "type": "string"
+        },
+        {
+            "name": "campaignPeriodFeeSpTaxAmount",
+            "baseName": "campaign_period_fee_sp_tax_amount",
+            "type": "string"
+        },
+        {
             "name": "creditCardHandlingFeeAmount",
             "baseName": "credit_card_handling_fee_amount",
             "type": "string"
@@ -134,6 +191,16 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
         {
             "name": "dynamicCommissionAmount",
             "baseName": "dynamic_commission_amount",
+            "type": "string"
+        },
+        {
+            "name": "failedDeliveryShippingFee",
+            "baseName": "failed_delivery_shipping_fee",
+            "type": "string"
+        },
+        {
+            "name": "insuranceFee",
+            "baseName": "insurance_fee",
             "type": "string"
         },
         {
@@ -184,6 +251,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
         {
             "name": "retailDeliveryFeeRefundAmount",
             "baseName": "retail_delivery_fee_refund_amount",
+            "type": "string"
+        },
+        {
+            "name": "sellerGrowthFeeAmount",
+            "baseName": "seller_growth_fee_amount",
             "type": "string"
         },
         {

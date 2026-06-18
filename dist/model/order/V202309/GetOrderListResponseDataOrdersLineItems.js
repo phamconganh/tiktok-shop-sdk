@@ -171,6 +171,16 @@ Order202309GetOrderListResponseDataOrdersLineItems.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "shippingVatAmount",
+        "baseName": "shipping_vat_amount",
+        "type": "string"
+    },
+    {
+        "name": "shippingVatRate",
+        "baseName": "shipping_vat_rate",
+        "type": "string"
+    },
+    {
         "name": "skuId",
         "baseName": "sku_id",
         "type": "string"
@@ -204,6 +214,11 @@ Order202309GetOrderListResponseDataOrdersLineItems.attributeTypeMap = [
         "name": "trackingNumber",
         "baseName": "tracking_number",
         "type": "string"
+    },
+    {
+        "name": "unboxingCaseList",
+        "baseName": "unboxing_case_list",
+        "type": "Array<Order202309GetOrderListResponseDataOrdersLineItemsUnboxingCaseList>"
     },
     {
         "name": "unboxingSkuCode",

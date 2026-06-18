@@ -33,6 +33,10 @@ export class Product202509PartialEditProductRequestBody {
     */
     'brandId'?: string;
     /**
+    * Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
+    */
+    'categoryVersion'?: string;
+    /**
     * The list of certifications for your product. Max count: 10  As per TikTok Shop guidelines, certifications are required for certain restricted product categories. Retrieve the certification requirements for your product from the  [Get Category Rules API](https://partner.tiktokshop.com/docv2/page/6509c0febace3e02b74594a9). Refer to [TikTok Shop Restricted Products Policy](https://seller-us.tiktok.com/university/essay?identity=1&role=1&knowledge_id=3238037484275457&from=policy) for information on product category restrictions.
     */
     'certifications'?: Array<Product202509PartialEditProductRequestBodyCertifications>;
@@ -61,7 +65,7 @@ export class Product202509PartialEditProductRequestBody {
     */
     'listingPlatforms'?: Array<string>;
     /**
-    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values:  - `de-DE` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `pt-BR` - `th-TH` - `vi-VN` - `zh-CN`
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
     */
     'locale'?: string;
     /**
@@ -118,6 +122,11 @@ export class Product202509PartialEditProductRequestBody {
         {
             "name": "brandId",
             "baseName": "brand_id",
+            "type": "string"
+        },
+        {
+            "name": "categoryVersion",
+            "baseName": "category_version",
             "type": "string"
         },
         {

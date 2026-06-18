@@ -20,7 +20,7 @@ export declare class ReturnRefund202309RejectCancellationRequestBody {
     */
     'images'?: Array<ReturnRefund202309RejectCancellationRequestBodyImages>;
     /**
-    * Seller\'s reason to reject buyer\'s order cancellation request.   Please visit our [cancel reason appendix ](650b28280fcef602bf435096) to see a list of possible rejection reasons.
+    * Seller\'s reason for rejecting the buyer\'s order cancellation request. Use the [Get Decision Eligibility](https://partner.tiktokshop.com/docv2/page/69844a11eeba77049695c7f6) endpoint to retrieve the currently available rejection reasons for the same cancellation request, and submit the returned rejection reason name in this field.
     */
     'rejectReason'?: string;
     static discriminator: string | undefined;

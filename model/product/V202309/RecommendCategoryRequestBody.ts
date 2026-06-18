@@ -15,7 +15,7 @@ import { Product202309RecommendCategoryRequestBodyImages } from './RecommendCate
 
 export class Product202309RecommendCategoryRequestBody {
     /**
-    * The category tree version to use for this product. Possible values based on region: - US: `v2`, represents the 7-level category tree.   **Important**: For US shops, you must pass `v2` when using this API. - Other regions: `v1`, represents the 3-level category tree. Default: `v1`
+    * Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
     */
     'categoryVersion'?: string;
     /**
@@ -34,6 +34,10 @@ export class Product202309RecommendCategoryRequestBody {
     * Recommend categories that belong to the specified platform. Possible values: - TIKTOK_SHOP - TOKOPEDIA Default: TIKTOK_SHOP  Applicable only for sellers that migrated from Tokopedia.
     */
     'listingPlatform'?: string;
+    /**
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - `cs-CZ` - `de-AT` - `de-BE` - `de-DE` - `el-GR` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `fr-BE` - `hu-HU` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `nl-NL` - `nl-BE` - `pl-PL` - `pt-BR` - `pt-PT` - `th-TH` - `vi-VN` - `zh-CN`
+    */
+    'locale'?: string;
     /**
     * The product title.  Title length: - DE, ES, FR, IE, IT, JP, UK, US: [1, 255]  - BR, MX: [1, 300] - Other regions: [25, 255]
     */
@@ -65,6 +69,11 @@ export class Product202309RecommendCategoryRequestBody {
         {
             "name": "listingPlatform",
             "baseName": "listing_platform",
+            "type": "string"
+        },
+        {
+            "name": "locale",
+            "baseName": "locale",
             "type": "string"
         },
         {

@@ -11,11 +11,11 @@
  */
 export declare class ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons {
     /**
-    * The reject reason name seller can used to reject buyer\'s return or cancellation request.
+    * The reject reason name seller can use to reject buyer\'s return or cancellation request.
     */
     'name'?: string;
     /**
-    * The reject reason text seller can used to reject buyer\'s return or cancellation request.
+    * The display text for the reject reason.
     */
     'text'?: string;
     static discriminator: string | undefined;

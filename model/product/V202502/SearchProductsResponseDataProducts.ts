@@ -53,6 +53,10 @@ export class Product202502SearchProductsResponseDataProducts {
     */
     'productSyncFailReasons'?: Array<string>;
     /**
+    * Product tag to identity special type product Possible values: AUCTION
+    */
+    'productTags'?: Array<string>;
+    /**
     * Recommended categories for the product based on the product title, description, and images.
     */
     'recommendedCategories'?: Array<Product202502SearchProductsResponseDataProductsRecommendedCategories>;
@@ -124,6 +128,11 @@ export class Product202502SearchProductsResponseDataProducts {
         {
             "name": "productSyncFailReasons",
             "baseName": "product_sync_fail_reasons",
+            "type": "Array<string>"
+        },
+        {
+            "name": "productTags",
+            "baseName": "product_tags",
             "type": "Array<string>"
         },
         {

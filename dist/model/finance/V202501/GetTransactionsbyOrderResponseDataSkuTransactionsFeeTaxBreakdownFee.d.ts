@@ -39,9 +39,53 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'bonusCashbackServiceFeeAmount'?: string;
     /**
+    * Commission fee charged for participating in the Brand Amplification Program.
+    */
+    'brandAmplificationProgramCommission'?: string;
+    /**
+    * Sales tax charged for the fee.
+    */
+    'brandAmplificationProgramFeeTax'?: string;
+    /**
+    * Fee charged for participating in the Brand campaign.
+    */
+    'brandCampaignFee'?: string;
+    /**
+    * Sales tax charged for the fee.
+    */
+    'brandCampaignFeeTax'?: string;
+    /**
+    * Shipping fee for buyer-fault returns. In some cases, the fee may be shared between seller and platform.
+    */
+    'buyerFaultReturnShippingFee'?: string;
+    /**
+    * Fee charged during Co-funded Promotion campaigns.
+    */
+    'campaignPeriodFeeCfpAmount'?: string;
+    /**
+    * Sales tax applied to the campaign period fee under Co-funded Promotion.
+    */
+    'campaignPeriodFeeCfpTaxAmount'?: string;
+    /**
+    * Fee charged during Smart Promotion campaigns.
+    */
+    'campaignPeriodFeeSpAmount'?: string;
+    /**
+    * Sales tax applied to the campaign period fee under Smart Promotion.
+    */
+    'campaignPeriodFeeSpTaxAmount'?: string;
+    /**
     * Amount of campaign resource fee from program seller joining in
     */
     'campaignResourceFee'?: string;
+    /**
+    * Fee charged for participating in the Category-led campaign.
+    */
+    'categoryLedCampaignFeeAmount'?: string;
+    /**
+    * Sales tax charged for the fee.
+    */
+    'categoryLedCampaignFeeTaxAmount'?: string;
     /**
     * The portion of the creator bonus that you co-fund as part of the commission boost campaign.
     */
@@ -71,6 +115,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'externalAffiliateMarketingFeeAmount'?: string;
     /**
+    * Shipping fee for order that failed to be delivered to the customer.  In some cases, the fee may be shared between seller and platform.
+    */
+    'failedDeliveryShippingFee'?: string;
+    /**
     * The fee charged to sellers by the platform for each item sold. Applicable only for the Brazil market.
     */
     'feePerItemSoldAmount'?: string;
@@ -86,6 +134,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * The fee TikTok Shop charges you for using platform installation service
     */
     'installationServiceFee'?: string;
+    /**
+    * Premium charged per order for insurance coverage
+    */
+    'insuranceFee'?: string;
     /**
     * The service fee charged for participation in the [LIVE Specials Programme].
     */
@@ -122,6 +174,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * The 20% refund administration fee deducted from the total refunded referral fee amount.
     */
     'refundAdministrationFeeAmount'?: string;
+    /**
+    * A fee charged on each successful order to provide Bonus Cashback and other growth benefits.
+    */
+    'sellerGrowthFeeAmount'?: string;
     /**
     * The handling fee charged to the seller for participation in the PayLater program.
     */

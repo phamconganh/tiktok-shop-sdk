@@ -51,6 +51,10 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsShippi
     */
     'returnShippingFeeAmount'?: string;
     /**
+    * Reimbursement from the Shipping Fee Reimbursement Program for failed deliveries or returns.
+    */
+    'sfrReimbursement'?: string;
+    /**
     * Shipping App Service Fee for using shipping fee to generate shipping labels
     */
     'shippingAppServiceFeeAmount'?: string;
@@ -114,6 +118,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsShippi
         {
             "name": "returnShippingFeeAmount",
             "baseName": "return_shipping_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "sfrReimbursement",
+            "baseName": "sfr_reimbursement",
             "type": "string"
         },
         {

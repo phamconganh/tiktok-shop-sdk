@@ -15,7 +15,7 @@ export declare class ReturnRefund202602CancelOrderResponseData {
     */
     'cancelId'?: string;
     /**
-    * The status of an order cancellation request.  Available values: - CANCELLATION_REQUEST_PENDING - CANCELLATION_REQUEST_SUCCESS - CANCELLATION_REQUEST_CANCEL - CANCELLATION_REQUEST_COMPLETE
+    * The status of an order cancellation request.  Available values: - `CANCELLATION_REQUEST_PENDING` - `CANCELLATION_REQUEST_SUCCESS` - `CANCELLATION_REQUEST_CANCEL` - `CANCELLATION_REQUEST_COMPLETE`
     */
     'cancelStatus'?: string;
     static discriminator: string | undefined;

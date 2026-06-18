@@ -91,9 +91,19 @@ Product202509EditProductRequestBodySkus.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "skuDimensions",
+        "baseName": "sku_dimensions",
+        "type": "Product202509EditProductRequestBodySkusSkuDimensions"
+    },
+    {
         "name": "skuUnitCount",
         "baseName": "sku_unit_count",
         "type": "string"
+    },
+    {
+        "name": "skuWeight",
+        "baseName": "sku_weight",
+        "type": "Product202509EditProductRequestBodySkusSkuWeight"
     }
 ];
 //# sourceMappingURL=EditProductRequestBodySkus.js.map

@@ -36,6 +36,11 @@ Analytics202511GetBestsellingProductsResponseDataProducts.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "productImage",
+        "baseName": "product_image",
+        "type": "Analytics202511GetBestsellingProductsResponseDataProductsProductImage"
+    },
+    {
         "name": "rank",
         "baseName": "rank",
         "type": "number"

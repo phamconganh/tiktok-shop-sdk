@@ -51,6 +51,11 @@ Product202502SearchProductsRequestBody.attributeTypeMap = [
         "type": "Array<string>"
     },
     {
+        "name": "locale",
+        "baseName": "locale",
+        "type": "string"
+    },
+    {
         "name": "returnDraftVersion",
         "baseName": "return_draft_version",
         "type": "boolean"

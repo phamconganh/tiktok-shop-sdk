@@ -21,11 +21,11 @@ export declare class ReturnRefund202602CancelOrderRequestBody {
     */
     'orderId'?: string;
     /**
-    * List of order line item ids to cancel. In the US and UK markets, when an item is out of stock, partial cancellation on the single item level is supported. To initiate a partial cancellation, specify the item\'s order line id.
+    * List of order line item ids to cancel. In the US and UK markets, when an item is out of stock, partial cancellation on the single item level is supported. To initiate a partial cancellation, specify the item\'s order line id. **Note:** This is a legacy field for any new integrations please use `order_line_items` field instead.
     */
     'orderLineItemIds'?: Array<string>;
     /**
-    * This new parameter is completely backward compatible with the previous order_line_items_ids field and in addition this supports bundle order splitting, use the sub items accordingly
+    * List of order-lines/sub order-lines to cancel. In the US and UK markets, when an item is out of stock, partial cancellation on the single item level is supported. **Note:** This field is completely backward compatible with the previous `order_line_items_ids` field.
     */
     'orderLineList'?: Array<ReturnRefund202602CancelOrderRequestBodyOrderLineList>;
     /**

@@ -34,6 +34,11 @@ Product202509EditProductRequestBodySkusPrice.attributeTypeMap = [
         "name": "salePrice",
         "baseName": "sale_price",
         "type": "string"
+    },
+    {
+        "name": "startingBidPrice",
+        "baseName": "starting_bid_price",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=EditProductRequestBodySkusPrice.js.map

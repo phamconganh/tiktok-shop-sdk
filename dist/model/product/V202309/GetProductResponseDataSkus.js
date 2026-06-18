@@ -96,9 +96,19 @@ Product202309GetProductResponseDataSkus.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "skuDimensions",
+        "baseName": "sku_dimensions",
+        "type": "Product202309GetProductResponseDataSkusSkuDimensions"
+    },
+    {
         "name": "skuUnitCount",
         "baseName": "sku_unit_count",
         "type": "string"
+    },
+    {
+        "name": "skuWeight",
+        "baseName": "sku_weight",
+        "type": "Product202309GetProductResponseDataSkusSkuWeight"
     },
     {
         "name": "statusInfo",

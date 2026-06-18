@@ -12,7 +12,7 @@
 import { Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo } from './RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo';
 export declare class Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoList {
     /**
-    * Line order id.
+    * The unique identifier of the order line item.
     */
     'orderLineId'?: string;
     'redeemInfo'?: Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo;

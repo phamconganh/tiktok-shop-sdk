@@ -31,6 +31,26 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'bonusCashbackServiceFeeAmount'?: string;
     /**
+    * Shipping fee for buyer-fault returns. In some cases, the fee may be shared between seller and platform.
+    */
+    'buyerFaultReturnShippingFee'?: string;
+    /**
+    * Fee charged during Co-funded Promotion campaigns.
+    */
+    'campaignPeriodFeeCfpAmount'?: string;
+    /**
+    * Sales tax applied to the campaign period fee under Co-funded Promotion.
+    */
+    'campaignPeriodFeeCfpTaxAmount'?: string;
+    /**
+    * Fee charged during Smart Promotion campaigns.
+    */
+    'campaignPeriodFeeSpAmount'?: string;
+    /**
+    * Sales tax applied to the campaign period fee under Smart Promotion.
+    */
+    'campaignPeriodFeeSpTaxAmount'?: string;
+    /**
     * The handling fee charged when the buyer pays with a credit card.
     */
     'creditCardHandlingFeeAmount'?: string;
@@ -38,6 +58,14 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     * The dynamic commission fee is the amount that the platform charges to all sellers for every successfully delivered order. Applicable only for Indonesia.
     */
     'dynamicCommissionAmount'?: string;
+    /**
+    * Shipping fee for order that failed to be delivered to the customer.  In some cases, the fee may be shared between seller and platform.
+    */
+    'failedDeliveryShippingFee'?: string;
+    /**
+    * Premium charged per order for insurance coverage
+    */
+    'insuranceFee'?: string;
     /**
     * The service fee charged for participation in the [LIVE Specials Programme].
     */
@@ -78,6 +106,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     * The retail delivery fee subsidy by the platform for losses due to returns, refunds, or other issues in Colorado, US.
     */
     'retailDeliveryFeeRefundAmount'?: string;
+    /**
+    * A fee charged on each successful order to provide Bonus Cashback and other growth benefits.
+    */
+    'sellerGrowthFeeAmount'?: string;
     /**
     * The service fee charged for participation in the [Seller Free Shipping Programme].
     */

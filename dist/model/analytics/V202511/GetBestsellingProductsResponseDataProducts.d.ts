@@ -9,6 +9,7 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
+import { Analytics202511GetBestsellingProductsResponseDataProductsProductImage } from './GetBestsellingProductsResponseDataProductsProductImage';
 export declare class Analytics202511GetBestsellingProductsResponseDataProducts {
     /**
     * Gmv Range
@@ -22,6 +23,7 @@ export declare class Analytics202511GetBestsellingProductsResponseDataProducts {
     * Product name
     */
     'name'?: string;
+    'productImage'?: Analytics202511GetBestsellingProductsResponseDataProductsProductImage;
     /**
     * GMV rank of the product.
     */

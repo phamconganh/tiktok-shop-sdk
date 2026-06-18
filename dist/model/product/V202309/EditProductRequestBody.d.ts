@@ -14,6 +14,7 @@ import { Product202309EditProductRequestBodyMainImages } from './EditProductRequ
 import { Product202309EditProductRequestBodyPackageDimensions } from './EditProductRequestBodyPackageDimensions';
 import { Product202309EditProductRequestBodyPackageWeight } from './EditProductRequestBodyPackageWeight';
 import { Product202309EditProductRequestBodyProductAttributes } from './EditProductRequestBodyProductAttributes';
+import { Product202309EditProductRequestBodyProductTagOperations } from './EditProductRequestBodyProductTagOperations';
 import { Product202309EditProductRequestBodyReplicatedProducts } from './EditProductRequestBodyReplicatedProducts';
 import { Product202309EditProductRequestBodyScheduledSale } from './EditProductRequestBodyScheduledSale';
 import { Product202309EditProductRequestBodySizeChart } from './EditProductRequestBodySizeChart';
@@ -34,7 +35,7 @@ export declare class Product202309EditProductRequestBody {
     */
     'categoryId'?: string;
     /**
-    * The category tree version to assign this product to. Possible values based on region: - US and SEA regions: `v2`, represents the 7-level category tree.   **Important**: For US and SEA shops, you must pass `v2` when using this API. - Other regions: `v1`, represents the 3-level category tree. Default: `v1`
+    * Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
     */
     'categoryVersion'?: string;
     /**
@@ -74,7 +75,7 @@ export declare class Product202309EditProductRequestBody {
     */
     'listingPlatforms'?: Array<string>;
     /**
-    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values:  - `de-DE` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `pt-BR` - `th-TH` - `vi-VN` - `zh-CN`
+    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
     */
     'locale'?: string;
     /**
@@ -95,6 +96,10 @@ export declare class Product202309EditProductRequestBody {
     * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant.   **Important**: The attributes available for use are determined by the system based on the product\'s assigned category, with some being mandatory. You must provide the product attributes marked as `is_required` in the response of the [Get Attributes API](6509c5784a0bb702c0561cc8) to avoid listing failure.
     */
     'productAttributes'?: Array<Product202309EditProductRequestBodyProductAttributes>;
+    /**
+    * product tag to identity special type product Possible values: AUCTION
+    */
+    'productTagOperations'?: Array<Product202309EditProductRequestBodyProductTagOperations>;
     /**
     * The list of local market replicas to which updates should be synced. As this is a full edit endpoint, all fields will be synced. Note that **category changes** and **sales attribute changes** (in sales attribute id/name) must be synced to other markets. Therefore, you must provide the `seller_sku` above and complete the details in this object. The API call will fail if you don\'t provide these details.
     */

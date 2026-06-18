@@ -50,6 +50,10 @@ export declare class Product202502SearchProductsResponseDataProducts {
     */
     'productSyncFailReasons'?: Array<string>;
     /**
+    * Product tag to identity special type product Possible values: AUCTION
+    */
+    'productTags'?: Array<string>;
+    /**
     * Recommended categories for the product based on the product title, description, and images.
     */
     'recommendedCategories'?: Array<Product202502SearchProductsResponseDataProductsRecommendedCategories>;

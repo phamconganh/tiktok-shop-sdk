@@ -48,6 +48,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'returnShippingFeeAmount'?: string;
     /**
+    * Reimbursement from the Shipping Fee Reimbursement Program for failed deliveries or returns.
+    */
+    'sfrReimbursement'?: string;
+    /**
     * Shipping App Service Fee for using shipping fee to generate shipping labels
     */
     'shippingAppServiceFeeAmount'?: string;

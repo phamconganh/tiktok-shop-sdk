@@ -20,8 +20,12 @@ import { Product202604GetOpportunityDetailResponse } from '../model/product/V202
 import { Product202604GetSubmissionRecordsResponse } from '../model/product/V202604/GetSubmissionRecordsResponse';
 import { Product202604ListOpportunityRequestBody } from '../model/product/V202604/ListOpportunityRequestBody';
 import { Product202604ListOpportunityResponse } from '../model/product/V202604/ListOpportunityResponse';
+import { Product202604SubmitAppealTaskRequestBody } from '../model/product/V202604/SubmitAppealTaskRequestBody';
+import { Product202604SubmitAppealTaskResponse } from '../model/product/V202604/SubmitAppealTaskResponse';
 import { Product202604SubmitProductviaOpportunityRequestBody } from '../model/product/V202604/SubmitProductviaOpportunityRequestBody';
 import { Product202604SubmitProductviaOpportunityResponse } from '../model/product/V202604/SubmitProductviaOpportunityResponse';
+import { Product202604UpdateStockOperationSettingsRequestBody } from '../model/product/V202604/UpdateStockOperationSettingsRequestBody';
+import { Product202604UpdateStockOperationSettingsResponse } from '../model/product/V202604/UpdateStockOperationSettingsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -94,6 +98,172 @@ export class ProductV202604Api {
         this.interceptors.push(interceptor);
     }
 
+    /**
+     * #### Appeal Size Chart Verification Initiates an appeal process for a product that was blocked during the listing phase due to a size chart verification failure. This API is used when a seller believes their product was incorrectly blocked by our automated size chart validation system. The validation checks for three potential issues: 1. Whether the size chart contains all mandatory dimensions. 2. Whether the size chart covers all Stock-Keeping Units (SKUs) for sale. 3. Whether the numerical values within the size chart are valid. If the validation system detects an issue, the product listing will be blocked. By using this API, sellers can submit an appeal. If the appeal is approved, the block will be lifted, and the seller can re-list the product. Use the `[Appeal Status Webhook]` to monitor the appeal\'s progress, or pass the `appeal_id` to the `[Get Appeal Status API]` to retrieve the current status. Note: - Please wait at least 5 minutes after submitting an appeal before checking its status via the API to ensure the data is synchronized. - You can submit up to 50 appeals per day. Any requests exceeding this limit will be rejected.
+     * @summary SubmitAppealTask
+     * @param xTtsAccessToken 
+     * @param contentType Allowed type: application/json
+     * @param shopCipher 
+     * @param SubmitAppealTaskRequestBody 
+     */
+    public async AppealsSubmitPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, SubmitAppealTaskRequestBody?: Product202604SubmitAppealTaskRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202604SubmitAppealTaskResponse;  }> {
+        const localVarPath = this.basePath + '/product/202604/appeals/submit';
+        let localVarQueryParameters: any = {};
+        let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
+        const produces = ['application/json'];
+        // give precedence to 'application/json'
+        if (produces.indexOf('application/json') >= 0) {
+            localVarHeaderParams.Accept = 'application/json';
+        } else {
+            localVarHeaderParams.Accept = produces.join(',');
+        }
+        let localVarFormParams: any = {};
+
+        // verify required parameter 'xTtsAccessToken' is not null or undefined
+        if (xTtsAccessToken === null || xTtsAccessToken === undefined) {
+            throw new Error('Required parameter xTtsAccessToken was null or undefined when calling AppealsSubmitPost.');
+        }
+
+        // verify required parameter 'contentType' is not null or undefined
+        if (contentType === null || contentType === undefined) {
+            throw new Error('Required parameter contentType was null or undefined when calling AppealsSubmitPost.');
+        }
+
+        if (shopCipher !== undefined) {
+            localVarQueryParameters['shop_cipher'] = ObjectSerializer.serialize(shopCipher, "string");
+        }
+
+        localVarHeaderParams['x-tts-access-token'] = ObjectSerializer.serialize(xTtsAccessToken, "string");
+        localVarHeaderParams['Content-Type'] = ObjectSerializer.serialize(contentType, "string");
+        (<any>Object).assign(localVarHeaderParams, options.headers);
+
+        let localVarUseFormData = false;
+
+        let localVarRequestOptions: localVarRequest.Options = {
+            method: 'POST',
+            qs: localVarQueryParameters,
+            headers: localVarHeaderParams,
+            uri: localVarPath,
+            useQuerystring: this._useQuerystring,
+            json: true,
+            body: ObjectSerializer.serialize(SubmitAppealTaskRequestBody, "Product202604SubmitAppealTaskRequestBody")
+        };
+
+        let authenticationPromise = Promise.resolve();
+        authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
+
+        let interceptorPromise = authenticationPromise;
+        for (const interceptor of this.interceptors) {
+            interceptorPromise = interceptorPromise.then(() => interceptor(localVarRequestOptions));
+        }
+
+        return interceptorPromise.then(() => {
+            if (Object.keys(localVarFormParams).length) {
+                if (localVarUseFormData) {
+                    (<any>localVarRequestOptions).formData = localVarFormParams;
+                } else {
+                    localVarRequestOptions.form = localVarFormParams;
+                }
+            }
+            return new Promise<{ response: http.IncomingMessage; body: Product202604SubmitAppealTaskResponse;  }>((resolve, reject) => {
+                localVarRequest(localVarRequestOptions, (error, response, body) => {
+                    if (error) {
+                        reject(error);
+                    } else {
+                        if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
+                            body = ObjectSerializer.deserialize(body, "Product202604SubmitAppealTaskResponse");
+                            resolve({ response: response, body: body });
+                        } else {
+                            reject(new HttpError(response, body, response.statusCode));
+                        }
+                    }
+                });
+            });
+        });
+    }
+    /**
+     * This API allows sellers to configure auto-replenishment settings for one or more SKUs in bulk. It is designed to be extensible for future inventory operation rules
+     * @summary UpdateStockOperationSettings
+     * @param xTtsAccessToken 
+     * @param contentType Allowed type: application/json
+     * @param shopCipher 
+     * @param UpdateStockOperationSettingsRequestBody 
+     */
+    public async InventoryOperationSettingsPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, UpdateStockOperationSettingsRequestBody?: Product202604UpdateStockOperationSettingsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202604UpdateStockOperationSettingsResponse;  }> {
+        const localVarPath = this.basePath + '/product/202604/inventory/operation/settings';
+        let localVarQueryParameters: any = {};
+        let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
+        const produces = ['application/json'];
+        // give precedence to 'application/json'
+        if (produces.indexOf('application/json') >= 0) {
+            localVarHeaderParams.Accept = 'application/json';
+        } else {
+            localVarHeaderParams.Accept = produces.join(',');
+        }
+        let localVarFormParams: any = {};
+
+        // verify required parameter 'xTtsAccessToken' is not null or undefined
+        if (xTtsAccessToken === null || xTtsAccessToken === undefined) {
+            throw new Error('Required parameter xTtsAccessToken was null or undefined when calling InventoryOperationSettingsPost.');
+        }
+
+        // verify required parameter 'contentType' is not null or undefined
+        if (contentType === null || contentType === undefined) {
+            throw new Error('Required parameter contentType was null or undefined when calling InventoryOperationSettingsPost.');
+        }
+
+        if (shopCipher !== undefined) {
+            localVarQueryParameters['shop_cipher'] = ObjectSerializer.serialize(shopCipher, "string");
+        }
+
+        localVarHeaderParams['x-tts-access-token'] = ObjectSerializer.serialize(xTtsAccessToken, "string");
+        localVarHeaderParams['Content-Type'] = ObjectSerializer.serialize(contentType, "string");
+        (<any>Object).assign(localVarHeaderParams, options.headers);
+
+        let localVarUseFormData = false;
+
+        let localVarRequestOptions: localVarRequest.Options = {
+            method: 'POST',
+            qs: localVarQueryParameters,
+            headers: localVarHeaderParams,
+            uri: localVarPath,
+            useQuerystring: this._useQuerystring,
+            json: true,
+            body: ObjectSerializer.serialize(UpdateStockOperationSettingsRequestBody, "Product202604UpdateStockOperationSettingsRequestBody")
+        };
+
+        let authenticationPromise = Promise.resolve();
+        authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
+
+        let interceptorPromise = authenticationPromise;
+        for (const interceptor of this.interceptors) {
+            interceptorPromise = interceptorPromise.then(() => interceptor(localVarRequestOptions));
+        }
+
+        return interceptorPromise.then(() => {
+            if (Object.keys(localVarFormParams).length) {
+                if (localVarUseFormData) {
+                    (<any>localVarRequestOptions).formData = localVarFormParams;
+                } else {
+                    localVarRequestOptions.form = localVarFormParams;
+                }
+            }
+            return new Promise<{ response: http.IncomingMessage; body: Product202604UpdateStockOperationSettingsResponse;  }>((resolve, reject) => {
+                localVarRequest(localVarRequestOptions, (error, response, body) => {
+                    if (error) {
+                        reject(error);
+                    } else {
+                        if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
+                            body = ObjectSerializer.deserialize(body, "Product202604UpdateStockOperationSettingsResponse");
+                            resolve({ response: response, body: body });
+                        } else {
+                            reject(new HttpError(response, body, response.statusCode));
+                        }
+                    }
+                });
+            });
+        });
+    }
     /**
      * Retrieve the full details of a single opportunity lead by its ID, including market trend data, competition level, and recommended actions.
      * @summary GetOpportunityDetail
@@ -580,11 +750,11 @@ export class ProductV202604Api {
 }
 
 export const ProductV202604ApiOperationNames = {
-    OpportunitiesOpportunityIdGet: 'OpportunitiesOpportunityIdGet',OpportunitiesOpportunityIdSubmitPost: 'OpportunitiesOpportunityIdSubmitPost',OpportunitiesQueryPost: 'OpportunitiesQueryPost',OpportunitiesSubmissionsGet: 'OpportunitiesSubmissionsGet',ProductsGpaUpgradeTaskPost: 'ProductsGpaUpgradeTaskPost',
+    AppealsSubmitPost: 'AppealsSubmitPost',InventoryOperationSettingsPost: 'InventoryOperationSettingsPost',OpportunitiesOpportunityIdGet: 'OpportunitiesOpportunityIdGet',OpportunitiesOpportunityIdSubmitPost: 'OpportunitiesOpportunityIdSubmitPost',OpportunitiesQueryPost: 'OpportunitiesQueryPost',OpportunitiesSubmissionsGet: 'OpportunitiesSubmissionsGet',ProductsGpaUpgradeTaskPost: 'ProductsGpaUpgradeTaskPost',
 } as const
 
 
 export type ProductV202604ApiOperationTypes = {
-    OpportunitiesOpportunityIdGet: ProductV202604Api['OpportunitiesOpportunityIdGet'];OpportunitiesOpportunityIdSubmitPost: ProductV202604Api['OpportunitiesOpportunityIdSubmitPost'];OpportunitiesQueryPost: ProductV202604Api['OpportunitiesQueryPost'];OpportunitiesSubmissionsGet: ProductV202604Api['OpportunitiesSubmissionsGet'];ProductsGpaUpgradeTaskPost: ProductV202604Api['ProductsGpaUpgradeTaskPost'];
+    AppealsSubmitPost: ProductV202604Api['AppealsSubmitPost'];InventoryOperationSettingsPost: ProductV202604Api['InventoryOperationSettingsPost'];OpportunitiesOpportunityIdGet: ProductV202604Api['OpportunitiesOpportunityIdGet'];OpportunitiesOpportunityIdSubmitPost: ProductV202604Api['OpportunitiesOpportunityIdSubmitPost'];OpportunitiesQueryPost: ProductV202604Api['OpportunitiesQueryPost'];OpportunitiesSubmissionsGet: ProductV202604Api['OpportunitiesSubmissionsGet'];ProductsGpaUpgradeTaskPost: ProductV202604Api['ProductsGpaUpgradeTaskPost'];
 };
 

@@ -26,6 +26,11 @@ CustomerService202601GetConversationResponseDataConversation.attributeTypeMap = 
         "type": "number"
     },
     {
+        "name": "curSession",
+        "baseName": "cur_session",
+        "type": "CustomerService202601GetConversationResponseDataConversationCurSession"
+    },
+    {
         "name": "curSessionId",
         "baseName": "cur_session_id",
         "type": "string"

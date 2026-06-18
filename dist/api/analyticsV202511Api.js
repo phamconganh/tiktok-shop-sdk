@@ -72,7 +72,7 @@ class AnalyticsV202511Api {
     /**
      * Get the top 100 performing creators of the target date range
      * @summary GetBestsellingCreators
-     * @param date Start date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The date is inclusive (greater than or equal to the specified date).  The maximum query range depends on the time_slot parameter.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
      * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 30 days This field determines the maximum range that can be queried using the date field.
      * @param authorType The creator\&#39;s user type. This is an enumerated type with values: OFFICIAL, CHANNEL, AFFILIATE If not provided, it will default to all.
      * @param xTtsAccessToken
@@ -178,7 +178,7 @@ class AnalyticsV202511Api {
      * @summary GetBestsellingLIVEs
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param date Start date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The date is inclusive (greater than or equal to the specified date).  The maximum query range depends on the time_slot parameter.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
      * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 14 days This field determines the maximum range that can be queried using the date field.
      * @param currency USD or LOCAL
      * @param shopCipher
@@ -264,7 +264,7 @@ class AnalyticsV202511Api {
     /**
      * Get the top 100 performing products of the target date range
      * @summary GetBestsellingProducts
-     * @param date Start date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The date is inclusive (greater than or equal to the specified date).  The maximum query range depends on the time_slot parameter.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
      * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 30 days This field determines the maximum range that can be queried using the date field.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -364,7 +364,7 @@ class AnalyticsV202511Api {
     /**
      * Get the top 100 performing videos of the target date range
      * @summary GetBestsellingVideos
-     * @param date Start date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The date is inclusive (greater than or equal to the specified date).  The maximum query range depends on the time_slot parameter.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
      * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 14 days This field determines the maximum range that can be queried using the date field.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

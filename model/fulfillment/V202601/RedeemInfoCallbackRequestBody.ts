@@ -15,7 +15,7 @@ import { Fulfillment202601RedeemInfoCallbackRequestBodyOrderInfoList } from './R
 
 export class Fulfillment202601RedeemInfoCallbackRequestBody {
     /**
-    * TikTok Shop order id.
+    * TikTok Shop order ID.
     */
     'orderId'?: string;
     /**

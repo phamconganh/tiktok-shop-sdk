@@ -31,6 +31,11 @@ Product202309GetProductResponseDataSkusPrice.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "startingBidPrice",
+        "baseName": "starting_bid_price",
+        "type": "string"
+    },
+    {
         "name": "taxExclusivePrice",
         "baseName": "tax_exclusive_price",
         "type": "string"

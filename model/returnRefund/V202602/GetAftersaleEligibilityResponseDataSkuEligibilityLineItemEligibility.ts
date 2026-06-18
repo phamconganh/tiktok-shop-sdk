@@ -15,11 +15,11 @@ import { ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLine
 
 export class ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility {
     /**
-    * The reason used to initiate a reqeust.
+    * A list of reason names that can be used when creating a follow-up aftersale request.
     */
     'availableReasonNames'?: Array<string>;
     /**
-    * Use this field to recognize whether an item is eligible for an aftersale request: - TRUE - FALSE
+    * Use this field to recognize whether an item is eligible for an aftersale request: - `TRUE` - `FALSE`
     */
     'eligible'?: boolean;
     /**
@@ -31,15 +31,15 @@ export class ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibility
     */
     'ineligibleReason'?: string;
     /**
-    * IDs of order line items.
+    * Specifies the order line IDs. **Note:** This is a legacy field for new integrations use `order_line_list` instead.
     */
     'orderLineItemsIds'?: Array<string>;
     /**
-    * This new parameter is completely backward compatible with the previous order_line_items_ids field and in addition this supports bundle order splitting
+    * Specifies the order line items. **Note:** This field is completely backward compatible with the previous `order_line_items_ids` field.
     */
     'orderLineList'?: Array<ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibilityOrderLineList>;
     /**
-    * Aftersale request type. Possible values: - CANCEL - RETURN - RETURN_AND_REFUND
+    * Aftersale request type. Possible values: - `CANCEL` - `RETURN` - `RETURN_AND_REFUND`
     */
     'requestType'?: string;
 

@@ -95,9 +95,10 @@ export class CustomerServiceV202601Api {
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param needSessionId Set to true when session id is required.
+     * @param needSessionInfo Set to true when session info is required.
      * @param shopCipher 
      */
-    public async ConversationsConversationIdGet (conversationId: string, xTtsAccessToken: string, contentType: string, needSessionId?: boolean, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202601GetConversationResponse;  }> {
+    public async ConversationsConversationIdGet (conversationId: string, xTtsAccessToken: string, contentType: string, needSessionId?: boolean, needSessionInfo?: boolean, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202601GetConversationResponse;  }> {
         const localVarPath = this.basePath + '/customer_service/202601/conversations/{conversation_id}'
             .replace('{' + 'conversation_id' + '}', encodeURIComponent(String(conversationId)));
         let localVarQueryParameters: any = {};
@@ -128,6 +129,10 @@ export class CustomerServiceV202601Api {
 
         if (needSessionId !== undefined) {
             localVarQueryParameters['need_session_id'] = ObjectSerializer.serialize(needSessionId, "boolean");
+        }
+
+        if (needSessionInfo !== undefined) {
+            localVarQueryParameters['need_session_info'] = ObjectSerializer.serialize(needSessionInfo, "boolean");
         }
 
         if (shopCipher !== undefined) {

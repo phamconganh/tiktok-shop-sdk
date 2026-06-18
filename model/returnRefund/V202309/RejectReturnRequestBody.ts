@@ -19,7 +19,7 @@ export class ReturnRefund202309RejectReturnRequestBody {
     */
     'comment'?: string;
     /**
-    * Return decision, available values: - `REJECT_REFUND`: Seller rejects the refund request - `REJECT_RETURN`: Seller rejects the return request - `REJECT_RECEIVED_PACKAGE`: Seller rejects the received package - `REJECT_REPLACEMENT`: Seller rejects the replacement request
+    * Seller\'s decision for the request, available values: - `REJECT_REFUND`: seller reject a refund-only request - `REJECT_RETURN`: seller reject the initial return-and-refund request - `REJECT_RECEIVED_PACKAGE`: seller reject return-and-refund request after the buyer has already shipped or handed over the item. - `REJECT_REPLACEMENT`: seller reject replacement request
     */
     'decision'?: string;
     /**
@@ -27,7 +27,7 @@ export class ReturnRefund202309RejectReturnRequestBody {
     */
     'images'?: Array<ReturnRefund202309RejectReturnRequestBodyImages>;
     /**
-    * Seller\'s reason to reject buyer\'s return request. Please use the [Get Reject Reasons](https://partner.tiktokshop.com/docv2/page/650ab658defece02be706f98) endpoint to obtain a list of rejection reasons.
+    * Seller\'s reason for rejecting the aftersales request. Use the [Get Decision Eligibility](https://partner.tiktokshop.com/docv2/page/69844a11eeba77049695c7f6) endpoint to retrieve the currently available rejection options for the same request, and submit the returned rejection reason name in this field. **Note**: The available decisions and rejection reasons can change depending on the current request status, so fetch eligibility again before calling this API.
     */
     'rejectReason'?: string;
 

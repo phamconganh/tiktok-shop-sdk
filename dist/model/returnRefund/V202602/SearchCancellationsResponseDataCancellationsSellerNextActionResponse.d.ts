@@ -11,7 +11,7 @@
  */
 export declare class ReturnRefund202602SearchCancellationsResponseDataCancellationsSellerNextActionResponse {
     /**
-    * Seller\'s next action. Possible values: - SELLER_RESPOND_CANCEL
+    * **Optional.** For buyer-initiated cancellation requests that still require seller handling, the action value is `SELLER_RESPOND_CANCEL`
     */
     'action'?: string;
     /**

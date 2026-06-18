@@ -17,6 +17,8 @@ import { Product202309PartialEditProductRequestBodySkusListPrice } from './Parti
 import { Product202309PartialEditProductRequestBodySkusPreSale } from './PartialEditProductRequestBodySkusPreSale';
 import { Product202309PartialEditProductRequestBodySkusPrice } from './PartialEditProductRequestBodySkusPrice';
 import { Product202309PartialEditProductRequestBodySkusSalesAttributes } from './PartialEditProductRequestBodySkusSalesAttributes';
+import { Product202309PartialEditProductRequestBodySkusSkuDimensions } from './PartialEditProductRequestBodySkusSkuDimensions';
+import { Product202309PartialEditProductRequestBodySkusSkuWeight } from './PartialEditProductRequestBodySkusSkuWeight';
 export declare class Product202309PartialEditProductRequestBodySkus {
     /**
     * The SKU list price (e.g. MSRP, RRP) or original price information on external ecommerce platforms. Applicable only for selected sellers in the US market.  **Note**: This value may appear as the strikethrough price on the product page. However, whether the strikethrough price is shown and the amount shown are subject to the audit team\'s review and decision based on various pricing information.
@@ -58,10 +60,12 @@ export declare class Product202309PartialEditProductRequestBodySkus {
     * An internal code/name for managing SKUs, not visible to buyers.   - Valid length: 1-50 characters - Format: Text without spaces
     */
     'sellerSku'?: string;
+    'skuDimensions'?: Product202309PartialEditProductRequestBodySkusSkuDimensions;
     /**
     * The total quantity/volume of the product represented by the SKU. For example, if the SKU represents 500ml of water, this value would be 500 if the unit type is defined as ml. Valid range: [0.01, 99,999.9999]  Applicable only for the EU market.  **Note**:  - This is mainly used to calculate the unit price of the SKU, and is required only if you wish to display the unit price to facilitate easier price comparisons across different products and packaging sizes. - Unit price = Selling price/(SKU unit count/base unit count). Therefore if you want to obtain the unit price, you would also need to define the \"base unit count\" and the \"unit type\" product attributes. Retrieve the relevant information for these product attributes by using the [Get Attributes API](https://partner.tiktokshop.com/docv2/page/6509c5784a0bb702c0561cc8). The unit price would then be returned in the [Get Product API](https://partner.tiktokshop.com/docv2/page/6509d85b4a0bb702c057fdda).
     */
     'skuUnitCount'?: string;
+    'skuWeight'?: Product202309PartialEditProductRequestBodySkusSkuWeight;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

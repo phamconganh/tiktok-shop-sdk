@@ -15,7 +15,7 @@ export declare class Product202505CreateImageTranslationTasksRequestBodyImages {
     */
     'imageUri'?: string;
     /**
-    * The target languages to translate the image into. You can specify multiple target languages for each image. Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT  **Recommendation**: Specify up to 4 languages to avoid exceeding the task limit per call.
+    * The target languages to translate the image into. You can specify multiple target languages for each image. Possible values: - `cs-CZ` - `da-DK` - `de-AT` - `de-BE` - `de-DE` - `el-GR` - `en-GB` - `en-IE` - `es-ES` - `fi-FI` - `fr-FR` - `fr-BE` - `hu-HU` - `it-IT` - `nl-NL` - `nl-BE` - `pl-PL` - `pt-PT` - `sv-SE` Recommendation: Specify up to 20 languages to avoid exceeding the task limit per call.
     */
     'targetLanguages'?: Array<string>;
     static discriminator: string | undefined;

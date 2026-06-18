@@ -70,12 +70,12 @@ class ReturnRefundV202601Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Use this API to check eligible decision for an return or cancellation, including whether the seller can approve, reject, direct_refund a specific return or cancellation request, this api also can response available reject reason when seller can execute reject decisio
+     * Use this API to evaluate which seller decisions are currently allowed for the specified aftersales request. The API returns one result per requested decision, including whether the decision is currently eligible and any rejection reasons that are applicable for an eligible reject decision.
      * @summary GetDecisionEligibility
-     * @param returnOrCancelId The unique identifier for an order return or cancellation.
+     * @param returnOrCancelId The TikTok Shop return or cancellation request ID to evaluate. Pass the request identifier for the target cancellation, refund, return, or other supported aftersales flow. Do not pass an order ID or order line ID in this field.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param checkDecisions Which return or cancellation decision you want to query. - APPROVE_REQUEST_CANCEL - APPROVE_REFUND - APPROVE_RETURN - APPROVE_RECEIVED_PACKAGE - APPROVE_REPLACEMENT - ISSUE_REPLACEMENT_REFUND - DIRECT_REFUND - REJECT_REQUEST_CANCEL - REJECT_REFUND - REJECT_RETURN - REJECT_RECEIVED_PACKAGE - REJECT_REPLACEMENT
+     * @param checkDecisions The seller decisions to evaluate for the specified aftersales request. Possible Values: - &#x60;APPROVE_REQUEST_CANCEL&#x60; - &#x60;APPROVE_REFUND&#x60; - &#x60;APPROVE_RETURN&#x60; - &#x60;APPROVE_RECEIVED_PACKAGE&#x60; - &#x60;APPROVE_REPLACEMENT&#x60; - &#x60;ISSUE_REPLACEMENT_REFUND&#x60; - &#x60;DIRECT_REFUND&#x60; - &#x60;REJECT_REQUEST_CANCEL&#x60; - &#x60;REJECT_REFUND&#x60; - &#x60;REJECT_RETURN&#x60; - &#x60;REJECT_RECEIVED_PACKAGE&#x60; - &#x60;REJECT_REPLACEMENT&#x60; **Note:** When omitted, the API evaluates all supported seller decisions for the request and returns one result per decision.
      * @param locale The BCP-47 locale codes for displaying the return reason, delimited by commas. Default: en-US Refer to [Locale codes](678e3a47bae28f030a8c7523) for the list of supported locale codes.
      * @param shopCipher
      */

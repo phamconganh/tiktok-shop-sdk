@@ -16,6 +16,7 @@ import { Product202509EditProductRequestBodyMainImages } from './EditProductRequ
 import { Product202509EditProductRequestBodyPackageDimensions } from './EditProductRequestBodyPackageDimensions';
 import { Product202509EditProductRequestBodyPackageWeight } from './EditProductRequestBodyPackageWeight';
 import { Product202509EditProductRequestBodyProductAttributes } from './EditProductRequestBodyProductAttributes';
+import { Product202509EditProductRequestBodyProductTagOperations } from './EditProductRequestBodyProductTagOperations';
 import { Product202509EditProductRequestBodyReplicatedProducts } from './EditProductRequestBodyReplicatedProducts';
 import { Product202509EditProductRequestBodyScheduledSale } from './EditProductRequestBodyScheduledSale';
 import { Product202509EditProductRequestBodySizeChart } from './EditProductRequestBodySizeChart';
@@ -98,6 +99,10 @@ export class Product202509EditProductRequestBody {
     * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant.   **Important**: The attributes available for use are determined by the system based on the product\'s assigned category, with some being mandatory. You must provide the product attributes marked as `is_required` in the response of the [Get Attributes API](6509c5784a0bb702c0561cc8) to avoid listing failure.
     */
     'productAttributes'?: Array<Product202509EditProductRequestBodyProductAttributes>;
+    /**
+    * product tag to identity special type product eg. \"AUCTION\"
+    */
+    'productTagOperations'?: Array<Product202509EditProductRequestBodyProductTagOperations>;
     /**
     * The list of local market replicas to which updates should be synced. As this is a full edit endpoint, all fields will be synced. Note that **category changes** and **sales attribute changes** (in sales attribute id/name) must be synced to other markets. Therefore, you must provide the `seller_sku` above and complete the details in this object. The API call will fail if you don\'t provide these details.
     */
@@ -237,6 +242,11 @@ export class Product202509EditProductRequestBody {
             "name": "productAttributes",
             "baseName": "product_attributes",
             "type": "Array<Product202509EditProductRequestBodyProductAttributes>"
+        },
+        {
+            "name": "productTagOperations",
+            "baseName": "product_tag_operations",
+            "type": "Array<Product202509EditProductRequestBodyProductTagOperations>"
         },
         {
             "name": "replicatedProducts",

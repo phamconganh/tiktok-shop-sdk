@@ -11,7 +11,7 @@
  */
 export declare class ReturnRefund202309GetRejectReasonsResponseDataReasons {
     /**
-    * The reason name of a seller rejection.
+    * The reject reason key. Pass this exact value to the corresponding seller reject API as the reject reason. Note: The available reject reasons may change depending on the current aftersales request context. To avoid using stale or inapplicable reason keys, call this API close to the reject action and use the latest returned name values instead of hardcoding them.
     */
     'name'?: string;
     /**

@@ -22,6 +22,10 @@ export declare class Product202309CreateProductRequestBodySkusPrice {
     * **Global sellers** The SKU\'s **local display price** shown on the product page before any discounts.  Refer to [Product Pricing](https://partner.tiktokshop.com/docv2/page/67e1288d76cfee049d9af858) for the allowed price ranges in each market.  **Note**:  - Applicable only for global sellers. -  Required for JP and US shops using China warehouses, optional for others. - This is the definitive final price shown on the product page, all other prices will be ignored.
     */
     'salePrice'?: string;
+    /**
+    * starting bit price for auction product
+    */
+    'startingBidPrice'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

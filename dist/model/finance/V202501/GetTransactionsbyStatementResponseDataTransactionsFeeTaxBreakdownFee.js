@@ -56,8 +56,63 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
         "type": "string"
     },
     {
+        "name": "brandAmplificationProgramCommission",
+        "baseName": "brand_amplification_program_commission",
+        "type": "string"
+    },
+    {
+        "name": "brandAmplificationProgramFeeTax",
+        "baseName": "brand_amplification_program_fee_tax",
+        "type": "string"
+    },
+    {
+        "name": "brandCampaignFee",
+        "baseName": "brand_campaign_fee",
+        "type": "string"
+    },
+    {
+        "name": "brandCampaignFeeTax",
+        "baseName": "brand_campaign_fee_tax",
+        "type": "string"
+    },
+    {
+        "name": "buyerFaultReturnShippingFee",
+        "baseName": "buyer_fault_return_shipping_fee",
+        "type": "string"
+    },
+    {
+        "name": "campaignPeriodFeeCfpAmount",
+        "baseName": "campaign_period_fee_cfp_amount",
+        "type": "string"
+    },
+    {
+        "name": "campaignPeriodFeeCfpTaxAmount",
+        "baseName": "campaign_period_fee_cfp_tax_amount",
+        "type": "string"
+    },
+    {
+        "name": "campaignPeriodFeeSpAmount",
+        "baseName": "campaign_period_fee_sp_amount",
+        "type": "string"
+    },
+    {
+        "name": "campaignPeriodFeeSpTaxAmount",
+        "baseName": "campaign_period_fee_sp_tax_amount",
+        "type": "string"
+    },
+    {
         "name": "campaignResourceFee",
         "baseName": "campaign_resource_fee",
+        "type": "string"
+    },
+    {
+        "name": "categoryLedCampaignFeeAmount",
+        "baseName": "category_led_campaign_fee_amount",
+        "type": "string"
+    },
+    {
+        "name": "categoryLedCampaignFeeTaxAmount",
+        "baseName": "category_led_campaign_fee_tax_amount",
         "type": "string"
     },
     {
@@ -96,6 +151,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
         "type": "string"
     },
     {
+        "name": "failedDeliveryShippingFee",
+        "baseName": "failed_delivery_shipping_fee",
+        "type": "string"
+    },
+    {
         "name": "feePerItemSoldAmount",
         "baseName": "fee_per_item_sold_amount",
         "type": "string"
@@ -113,6 +173,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
     {
         "name": "installationServiceFee",
         "baseName": "installation_service_fee",
+        "type": "string"
+    },
+    {
+        "name": "insuranceFee",
+        "baseName": "insurance_fee",
         "type": "string"
     },
     {
@@ -158,6 +223,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
     {
         "name": "refundAdministrationFeeAmount",
         "baseName": "refund_administration_fee_amount",
+        "type": "string"
+    },
+    {
+        "name": "sellerGrowthFeeAmount",
+        "baseName": "seller_growth_fee_amount",
         "type": "string"
     },
     {

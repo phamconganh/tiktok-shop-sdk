@@ -11,6 +11,7 @@
  */
 
 import { RequestFile } from '../../models';
+import { Analytics202511GetBestsellingProductsResponseDataProductsProductImage } from './GetBestsellingProductsResponseDataProductsProductImage';
 
 export class Analytics202511GetBestsellingProductsResponseDataProducts {
     /**
@@ -25,6 +26,7 @@ export class Analytics202511GetBestsellingProductsResponseDataProducts {
     * Product name
     */
     'name'?: string;
+    'productImage'?: Analytics202511GetBestsellingProductsResponseDataProductsProductImage;
     /**
     * GMV rank of the product.
     */
@@ -59,6 +61,11 @@ export class Analytics202511GetBestsellingProductsResponseDataProducts {
             "name": "name",
             "baseName": "name",
             "type": "string"
+        },
+        {
+            "name": "productImage",
+            "baseName": "product_image",
+            "type": "Analytics202511GetBestsellingProductsResponseDataProductsProductImage"
         },
         {
             "name": "rank",
