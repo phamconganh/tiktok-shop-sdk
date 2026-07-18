@@ -24,7 +24,7 @@ export declare class Analytics202509GetShopVideoProductPerformanceListResponseDa
     */
     'products'?: Array<Analytics202509GetShopVideoProductPerformanceListResponseDataProducts>;
     /**
-    * Total number of videos.
+    * Total number of products.
     */
     'totalCount'?: number;
     static discriminator: string | undefined;

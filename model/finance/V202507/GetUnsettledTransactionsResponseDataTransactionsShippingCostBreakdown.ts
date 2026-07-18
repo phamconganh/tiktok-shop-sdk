@@ -71,6 +71,10 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsShippi
     */
     'signatureConfirmationFeeAmount'?: string;
     'supplementaryComponent'?: Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdownSupplementaryComponent;
+    /**
+    * The shipping fee incentive provided by TikTok Shop. 
+    */
+    'tiktokShopShippingIncentiveAmount'?: string;
 
     static discriminator: string | undefined = undefined;
 
@@ -149,6 +153,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsShippi
             "name": "supplementaryComponent",
             "baseName": "supplementary_component",
             "type": "Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdownSupplementaryComponent"
+        },
+        {
+            "name": "tiktokShopShippingIncentiveAmount",
+            "baseName": "tiktok_shop_shipping_incentive_amount",
+            "type": "string"
         }    ];
 
     static getAttributeTypeMap() {

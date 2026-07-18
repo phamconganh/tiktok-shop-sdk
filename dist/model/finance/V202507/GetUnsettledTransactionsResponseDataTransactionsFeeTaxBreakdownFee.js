@@ -71,6 +71,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee.
         "type": "string"
     },
     {
+        "name": "cpsShopAdsCommissionTaxAmount",
+        "baseName": "cps_shop_ads_commission_tax_amount",
+        "type": "string"
+    },
+    {
         "name": "creditCardHandlingFeeAmount",
         "baseName": "credit_card_handling_fee_amount",
         "type": "string"
@@ -148,6 +153,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee.
     {
         "name": "sfpServiceFeeAmount",
         "baseName": "sfp_service_fee_amount",
+        "type": "string"
+    },
+    {
+        "name": "shippingInsuranceFeeTaxAmount",
+        "baseName": "shipping_insurance_fee_tax_amount",
         "type": "string"
     },
     {

@@ -12,7 +12,7 @@
 import { Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance } from './GetShopProductPerformanceListResponseDataProductsOverallPerformance';
 export declare class Analytics202509GetShopProductPerformanceListResponseDataProducts {
     /**
-    * Product ID
+    * The ID of the product in the returned product performance record.
     */
     'id'?: string;
     'overallPerformance'?: Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance;

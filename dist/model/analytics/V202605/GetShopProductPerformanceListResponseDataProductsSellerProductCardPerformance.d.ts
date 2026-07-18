@@ -67,7 +67,7 @@ export declare class Analytics202605GetShopProductPerformanceListResponseDataPro
     */
     'uniqueClickOrderRate'?: string;
     /**
-    * Unique clicks.
+    * Number of unique product clicks from seller product card exposure.
     */
     'uniqueClicks'?: number;
     /**
@@ -75,7 +75,7 @@ export declare class Analytics202605GetShopProductPerformanceListResponseDataPro
     */
     'uniqueCtr'?: string;
     /**
-    * Unique product impressions.
+    * Number of unique product impressions from seller product card exposure.
     */
     'uniqueProductImpressions'?: number;
     static discriminator: string | undefined;

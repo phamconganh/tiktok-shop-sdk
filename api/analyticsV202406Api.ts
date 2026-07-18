@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
+import { Analytics202406GetShopSKUPerformanceDetailResponse } from '../model/analytics/V202406/GetShopSKUPerformanceDetailResponse';
 import { Analytics202406GetShopSKUPerformanceListResponse } from '../model/analytics/V202406/GetShopSKUPerformanceListResponse';
-import { Analytics202406GetShopSKUPerformanceResponse } from '../model/analytics/V202406/GetShopSKUPerformanceResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -221,9 +221,9 @@ export class AnalyticsV202406Api {
         });
     }
     /**
-     * Return SKU performance metrics.
-     * @summary GetShopSKUPerformance
-     * @param skuId SKU ID
+     * Returns performance metrics for the specified shop SKU over the requested date range.
+     * @summary GetShopSKUPerformanceDetail
+     * @param skuId The unique identifier of the SKU whose performance metrics are being queried.
      * @param startDateGe Start time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.
      * @param endDateLt End time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
      * @param xTtsAccessToken 
@@ -233,7 +233,7 @@ export class AnalyticsV202406Api {
      * @param currency Currency: - USD: US dollars - LOCAL (default): Local currency where the shop is located
      * @param shopCipher 
      */
-    public async ShopSkusSkuIdPerformanceGet (skuId: string, startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, withComparison?: boolean, granularity?: string, currency?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202406GetShopSKUPerformanceResponse;  }> {
+    public async ShopSkusSkuIdPerformanceGet (skuId: string, startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, withComparison?: boolean, granularity?: string, currency?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202406GetShopSKUPerformanceDetailResponse;  }> {
         const localVarPath = this.basePath + '/analytics/202406/shop_skus/{sku_id}/performance'
             .replace('{' + 'sku_id' + '}', encodeURIComponent(String(skuId)));
         let localVarQueryParameters: any = {};
@@ -327,13 +327,13 @@ export class AnalyticsV202406Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Analytics202406GetShopSKUPerformanceResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Analytics202406GetShopSKUPerformanceDetailResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Analytics202406GetShopSKUPerformanceResponse");
+                            body = ObjectSerializer.deserialize(body, "Analytics202406GetShopSKUPerformanceDetailResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

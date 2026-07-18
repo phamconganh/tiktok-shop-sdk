@@ -15,7 +15,7 @@ import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProducts }
 
 export class Analytics202512GetShopLIVEProductsPerformanceListResponseData {
     /**
-    * Overall performance data for the video.
+    * List of products and their sales and traffic performance for the LIVE session.
     */
     'products'?: Array<Analytics202512GetShopLIVEProductsPerformanceListResponseDataProducts>;
 

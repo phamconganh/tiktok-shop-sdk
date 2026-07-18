@@ -19,7 +19,7 @@ export class Analytics202509GetShopProductPerformanceDetailResponseDataPerforman
     */
     'contents'?: Array<Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContents>;
     /**
-    * Possible values： - LIVE - VIDEO
+    * Top content type. Possible values: - LIVE: Live stream content. - VIDEO: Video content.
     */
     'type'?: string;
 

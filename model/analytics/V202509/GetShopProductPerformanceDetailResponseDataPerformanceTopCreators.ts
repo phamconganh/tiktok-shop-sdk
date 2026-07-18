@@ -15,7 +15,7 @@ import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTo
 
 export class Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreators {
     /**
-    * Crator name shown on the profile page
+    * Creator name shown on the profile page.
     */
     'creatorName'?: string;
     /**

@@ -11,7 +11,7 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Analytics202510GetShopLIVEPerformancePerMinutesResponse } from '../model/analytics/V202510/GetShopLIVEPerformancePerMinutesResponse';
+import { Analytics202510GetShopLIVEMinutePerformanceResponse } from '../model/analytics/V202510/GetShopLIVEMinutePerformanceResponse';
 import { Analytics202510GetShopPerformancePerHourResponse } from '../model/analytics/V202510/GetShopPerformancePerHourResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AnalyticsV202510ApiApiKeys {
@@ -35,13 +35,13 @@ export declare class AnalyticsV202510Api {
     setApiKey(key: AnalyticsV202510ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get the Live session performance break down to every minutes, after the live session is finished. This API only returns data of live streams hosted by shop official account or marketing account.
-     * @summary GetShopLIVEPerformancePerMinutes
+     * Returns minute-level performance for a LIVE session after the session is finished. This API only returns data for live streams hosted by the shop official account or marketing account.
+     * @summary GetShopLIVEMinutePerformance
      * @param liveId TTS LIVE session ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken Page token, indicating the current position. The page_token is empty by default, indicating first position.
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher
      */
     ShopLivesLiveIdPerformancePerMinutesGet(liveId: string, xTtsAccessToken: string, contentType: string, pageToken?: string, currency?: string, shopCipher?: string, options?: {
@@ -50,10 +50,10 @@ export declare class AnalyticsV202510Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Analytics202510GetShopLIVEPerformancePerMinutesResponse;
+        body: Analytics202510GetShopLIVEMinutePerformanceResponse;
     }>;
     /**
-     * Daily performance per hour detail, within 30 days.  Including today.
+     * Returns hourly shop performance details for the requested date. The date can be within the last 30 days, including today.
      * @summary GetShopPerformancePerHour
      * @param date (ISO 8601 YYYY-MM-DD format) in shop registered timezone.
      * @param xTtsAccessToken

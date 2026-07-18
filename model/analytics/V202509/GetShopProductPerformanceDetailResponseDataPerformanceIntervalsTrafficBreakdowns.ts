@@ -15,7 +15,7 @@ import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIn
 
 export class Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdowns {
     /**
-    * Breakdown type. Possible values: - VIDEO - LIVE - PRODUCT_CARD
+    * Traffic breakdown content type. Possible values: - VIDEO: Video content. - LIVE: Live stream content. - PRODUCT_CARD: Product card.
     */
     'contentType'?: string;
     'traffic'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdownsTraffic;

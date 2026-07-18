@@ -12,7 +12,7 @@
 import { Analytics202511GetBestsellingCreatorsResponseDataCreators } from './GetBestsellingCreatorsResponseDataCreators';
 export declare class Analytics202511GetBestsellingCreatorsResponseData {
     /**
-    * creators
+    * List of bestselling creator records for the target date range.
     */
     'creators'?: Array<Analytics202511GetBestsellingCreatorsResponseDataCreators>;
     static discriminator: string | undefined;

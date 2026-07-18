@@ -72,12 +72,12 @@ class AnalyticsV202511Api {
     /**
      * Get the top 100 performing creators of the target date range
      * @summary GetBestsellingCreators
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
      * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 30 days This field determines the maximum range that can be queried using the date field.
      * @param authorType The creator\&#39;s user type. This is an enumerated type with values: OFFICIAL, CHANNEL, AFFILIATE If not provided, it will default to all.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher
      */
     async CreatorsBestsellingGet(date, timeSlot, authorType, xTtsAccessToken, contentType, currency, shopCipher, options = { headers: {} }) {
@@ -175,12 +175,12 @@ class AnalyticsV202511Api {
     }
     /**
      * Get the top 100 performing lives of the target date range
-     * @summary GetBestsellingLIVEs
+     * @summary GetBestsellingLIVESessions
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
-     * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 14 days This field determines the maximum range that can be queried using the date field.
-     * @param currency USD or LOCAL
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param timeSlot Specifies the query time range. Supported values are:  - 1D: query data for 1 day  - 7D: query data for 7 days  - 30D: query data for 30 days  This field determines the maximum range that can be queried using the date field.
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher
      */
     async LivesBestsellingGet(xTtsAccessToken, contentType, date, timeSlot, currency, shopCipher, options = { headers: {} }) {
@@ -250,7 +250,7 @@ class AnalyticsV202511Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202511GetBestsellingLIVEsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202511GetBestsellingLIVESessionsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -264,12 +264,12 @@ class AnalyticsV202511Api {
     /**
      * Get the top 100 performing products of the target date range
      * @summary GetBestsellingProducts
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
      * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 30 days This field determines the maximum range that can be queried using the date field.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param categoryId Only accept L1 categories
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher
      */
     async ProductsBestsellingGet(date, timeSlot, xTtsAccessToken, contentType, categoryId, currency, shopCipher, options = { headers: {} }) {
@@ -364,11 +364,11 @@ class AnalyticsV202511Api {
     /**
      * Get the top 100 performing videos of the target date range
      * @summary GetBestsellingVideos
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
-     * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 14 days This field determines the maximum range that can be queried using the date field.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param timeSlot Specifies the query time range. Supported values are:  - 1D: query data for 1 day  - 7D: query data for 7 days  - 30D: query data for 30 days  This field determines the maximum range that can be queried using the date field.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher
      */
     async VideosBestsellingGet(date, timeSlot, xTtsAccessToken, contentType, currency, shopCipher, options = { headers: {} }) {

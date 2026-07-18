@@ -70,7 +70,7 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsSel
     */
     'uniqueClickOrderRate'?: string;
     /**
-    * Unique clicks.
+    * Number of unique product clicks from seller product card exposure.
     */
     'uniqueClicks'?: number;
     /**
@@ -78,7 +78,7 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsSel
     */
     'uniqueCtr'?: string;
     /**
-    * Unique product impressions.
+    * Number of unique product impressions from seller product card exposure.
     */
     'uniqueProductImpressions'?: number;
 

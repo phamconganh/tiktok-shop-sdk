@@ -39,7 +39,7 @@ export class Analytics202511GetBestsellingVideosResponseDataVideos {
     */
     'nickName'?: string;
     /**
-    * Product ID lists in product anchors. Exclude deactivated and soldout products.
+    * List of product anchors associated with the video, including product IDs and product names. Excludes deactivated and sold-out products.
     */
     'productInfos'?: Array<Analytics202511GetBestsellingVideosResponseDataVideosProductInfos>;
     /**

@@ -18,6 +18,7 @@ import { Product202309GetProductResponseDataSkusInventory } from './GetProductRe
 import { Product202309GetProductResponseDataSkusListPrice } from './GetProductResponseDataSkusListPrice';
 import { Product202309GetProductResponseDataSkusPreSale } from './GetProductResponseDataSkusPreSale';
 import { Product202309GetProductResponseDataSkusPrice } from './GetProductResponseDataSkusPrice';
+import { Product202309GetProductResponseDataSkusPurchaseOrderQuantityLimit } from './GetProductResponseDataSkusPurchaseOrderQuantityLimit';
 import { Product202309GetProductResponseDataSkusSalesAttributes } from './GetProductResponseDataSkusSalesAttributes';
 import { Product202309GetProductResponseDataSkusSkuDimensions } from './GetProductResponseDataSkusSkuDimensions';
 import { Product202309GetProductResponseDataSkusSkuWeight } from './GetProductResponseDataSkusSkuWeight';
@@ -60,6 +61,7 @@ export declare class Product202309GetProductResponseDataSkus {
     'listPrice'?: Product202309GetProductResponseDataSkusListPrice;
     'preSale'?: Product202309GetProductResponseDataSkusPreSale;
     'price'?: Product202309GetProductResponseDataSkusPrice;
+    'purchaseOrderQuantityLimit'?: Product202309GetProductResponseDataSkusPurchaseOrderQuantityLimit;
     /**
     * A list of attributes  (e.g. size, color, length) that define each variant of a product.
     */

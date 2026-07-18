@@ -34,7 +34,7 @@ export declare class Analytics202605GetShopVideoPerformanceListResponseDataVideo
     */
     'hashTags'?: Array<string>;
     /**
-    * Video ID
+    * The unique identifier of the video in the performance list.
     */
     'id'?: string;
     /**
@@ -50,11 +50,11 @@ export declare class Analytics202605GetShopVideoPerformanceListResponseDataVideo
     */
     'skuOrders'?: number;
     /**
-    * Video Title
+    * The title of the video.
     */
     'title'?: string;
     /**
-    * User name.
+    * The username associated with the video.
     */
     'username'?: string;
     /**

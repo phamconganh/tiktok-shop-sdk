@@ -74,7 +74,7 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsSel
     */
     'uniqueClickOrderRate'?: string;
     /**
-    * Unique clicks.
+    * Number of unique product clicks from seller video content.
     */
     'uniqueClicks'?: number;
     /**
@@ -82,7 +82,7 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsSel
     */
     'uniqueCtr'?: string;
     /**
-    * Unique product impressions.
+    * Number of unique product impressions from seller video content.
     */
     'uniqueProductImpressions'?: number;
 

@@ -29,7 +29,7 @@ export class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanc
     */
     'genderDistribution'?: Array<Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileGenderDistribution>;
     /**
-    * Possible values: - NEW_FOLLOWER - VIEWERS
+    * Viewer profile type. Possible values:  - NEW_FOLLOWER: viewers who newly followed after watching the video  - VIEWERS: viewers of the video
     */
     'type'?: string;
 

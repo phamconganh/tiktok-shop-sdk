@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Analytics202511GetBestsellingVideosResponseDataVideosProductInfos {
     /**
-    * Product ID lists in product anchors. Exclude deactivated and soldout products.
+    * Product ID in the product anchor. Excludes deactivated and sold-out products.
     */
     'productId'?: string;
     /**

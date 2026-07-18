@@ -95,6 +95,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'cofundedPromotionServiceFeeAmount'?: string;
     /**
+    * Sales tax applied to GMV Max ad fee
+    */
+    'cpsShopAdsCommissionTaxAmount'?: string;
+    /**
     * The handling fee charged when the buyer pays with a credit card.
     */
     'creditCardHandlingFeeAmount'?: string;
@@ -130,6 +134,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * A percentage deducted from your net sales per order for GMV Max (net sales performance goal) advertising.
     */
     'gmvMaxAdFeeAmount'?: string;
+    /**
+    * The cost of GMV Max coupons.
+    */
+    'gmvMaxCouponFee'?: string;
     /**
     * The fee TikTok Shop charges you for using platform installation service
     */
@@ -190,6 +198,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * A flat service fee charged for each order under the Shipping Fee Guarantee Program
     */
     'shippingFeeGuaranteeServiceFee'?: string;
+    /**
+    * finance_statement_item_shipping_insurance_fee_tax_tooltip
+    */
+    'shippingInsuranceFeeTaxAmount'?: string;
     /**
     * This fee includes funds from TikTok Shop to help provide promotions to customers
     */

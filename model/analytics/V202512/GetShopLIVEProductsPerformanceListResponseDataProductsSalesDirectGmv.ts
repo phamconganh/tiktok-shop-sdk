@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv {
     /**
-    * GMV currency code (ISO 4217 standard). If LOCAL currency is requested, the value will be the local currency code of where the shop is registered (e.g. GBP).
+    * Direct GMV amount in the corresponding currency.
     */
     'amount'?: string;
     /**
-    * GMV amount in the corresponding currency.
+    * Direct GMV currency code.
     */
     'currency'?: string;
 

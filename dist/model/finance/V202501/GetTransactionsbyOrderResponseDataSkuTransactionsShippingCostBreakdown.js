@@ -124,6 +124,11 @@ Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsShippingCostBreakd
         "name": "supplementaryComponent",
         "baseName": "supplementary_component",
         "type": "Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsShippingCostBreakdownSupplementaryComponent"
+    },
+    {
+        "name": "tiktokShopShippingIncentiveAmount",
+        "baseName": "tiktok_shop_shipping_incentive_amount",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=GetTransactionsbyOrderResponseDataSkuTransactionsShippingCostBreakdown.js.map

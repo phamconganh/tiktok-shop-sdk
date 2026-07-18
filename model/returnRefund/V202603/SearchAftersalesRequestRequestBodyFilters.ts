@@ -31,7 +31,7 @@ export class ReturnRefund202603SearchAftersalesRequestRequestBodyFilters {
     */
     'mainOrderIds'?: Array<string>;
     /**
-    * Restricts results to aftersales request data which includes at least one sku return request with a given type. Possible values: - `REFUND` - `RETURN_AND_REFUND` - `REPLACEMENT`
+    * Restricts results to aftersales request data which includes at least one sku return request with a given type. Possible values: - `REFUND` - `RETURN_AND_REFUND` - `REPLACEMENT` - `EXCHANGE`
     */
     'returnTypes'?: Array<string>;
     'time'?: ReturnRefund202603SearchAftersalesRequestRequestBodyFiltersTime;

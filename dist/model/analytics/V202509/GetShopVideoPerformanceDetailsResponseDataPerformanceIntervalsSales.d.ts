@@ -13,7 +13,7 @@ import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceInt
 import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall } from './GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall';
 export declare class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSales {
     /**
-    * bradkdown data
+    * Breakdown data for product-level sales performance in each interval.
     */
     'breakdowns'?: Array<Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdowns>;
     'overall'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall;

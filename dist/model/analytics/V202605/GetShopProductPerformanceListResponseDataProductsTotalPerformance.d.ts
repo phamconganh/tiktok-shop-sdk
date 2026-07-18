@@ -85,7 +85,7 @@ export declare class Analytics202605GetShopProductPerformanceListResponseDataPro
     */
     'uniqueClickOrderRate'?: string;
     /**
-    * Unique clicks.
+    * Total number of unique product clicks across the product performance channels.
     */
     'uniqueClicks'?: number;
     /**

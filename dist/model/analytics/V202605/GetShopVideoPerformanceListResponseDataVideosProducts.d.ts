@@ -11,11 +11,11 @@
  */
 export declare class Analytics202605GetShopVideoPerformanceListResponseDataVideosProducts {
     /**
-    * Product ID.
+    * The unique identifier of a product promoted in the video.
     */
     'id'?: string;
     /**
-    * Product Name.
+    * The name of a product promoted in the video.
     */
     'name'?: string;
     static discriminator: string | undefined;

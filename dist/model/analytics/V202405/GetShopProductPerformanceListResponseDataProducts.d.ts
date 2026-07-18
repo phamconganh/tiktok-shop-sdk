@@ -17,7 +17,7 @@ export declare class Analytics202405GetShopProductPerformanceListResponseDataPro
     'clickThroughRate'?: string;
     'gmv'?: Analytics202405GetShopProductPerformanceListResponseDataProductsGmv;
     /**
-    * Product ID
+    * The unique identifier of the product in the returned product performance list.
     */
     'id'?: number;
     /**

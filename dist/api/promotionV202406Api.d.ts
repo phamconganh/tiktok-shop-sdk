@@ -12,8 +12,8 @@
 /// <reference types="node" />
 import http from 'http';
 import { Promotion202406GetCouponResponse } from '../model/promotion/V202406/GetCouponResponse';
-import { Promotion202406SearchCouponsRequestBody } from '../model/promotion/V202406/SearchCouponsRequestBody';
-import { Promotion202406SearchCouponsResponse } from '../model/promotion/V202406/SearchCouponsResponse';
+import { Promotion202406SearchCouponListRequestBody } from '../model/promotion/V202406/SearchCouponListRequestBody';
+import { Promotion202406SearchCouponListResponse } from '../model/promotion/V202406/SearchCouponListResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum PromotionV202406ApiApiKeys {
 }
@@ -38,7 +38,7 @@ export declare class PromotionV202406Api {
     /**
      * Use this API to get the full details of a coupon matching the {coupon_id}.
      * @summary GetCoupon
-     * @param couponId Coupon id.
+     * @param couponId The unique identifier of the coupon.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
@@ -53,21 +53,21 @@ export declare class PromotionV202406Api {
     }>;
     /**
      * Use this API to get a list of coupons, narrowed down further based on search parameters.  The coupons are created in Seller Center or Seller App. For further details of the specific coupon, use `GET Coupon`.
-     * @summary SearchCoupons
+     * @summary SearchCouponList
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken Page cursor. Omitting this parameter will return the first page of results.
      * @param pageSize The number of coupons returned in one page of results. The range is &#x60;[1, 100]&#x60;, with a default value of &#x60;50&#x60;.
      * @param shopCipher
-     * @param SearchCouponsRequestBody
+     * @param SearchCouponListRequestBody
      */
-    CouponsSearchPost(xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SearchCouponsRequestBody?: Promotion202406SearchCouponsRequestBody, options?: {
+    CouponsSearchPost(xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SearchCouponListRequestBody?: Promotion202406SearchCouponListRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Promotion202406SearchCouponsResponse;
+        body: Promotion202406SearchCouponListResponse;
     }>;
 }
 export declare const PromotionV202406ApiOperationNames: {

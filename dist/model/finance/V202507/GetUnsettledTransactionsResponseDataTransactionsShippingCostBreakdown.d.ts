@@ -68,6 +68,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'signatureConfirmationFeeAmount'?: string;
     'supplementaryComponent'?: Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdownSupplementaryComponent;
+    /**
+    * The shipping fee incentive provided by TikTok Shop.
+    */
+    'tiktokShopShippingIncentiveAmount'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

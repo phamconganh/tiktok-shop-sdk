@@ -70,13 +70,13 @@ class AnalyticsV202510Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Get the Live session performance break down to every minutes, after the live session is finished. This API only returns data of live streams hosted by shop official account or marketing account.
-     * @summary GetShopLIVEPerformancePerMinutes
+     * Returns minute-level performance for a LIVE session after the session is finished. This API only returns data for live streams hosted by the shop official account or marketing account.
+     * @summary GetShopLIVEMinutePerformance
      * @param liveId TTS LIVE session ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken Page token, indicating the current position. The page_token is empty by default, indicating first position.
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher
      */
     async ShopLivesLiveIdPerformancePerMinutesGet(liveId, xTtsAccessToken, contentType, pageToken, currency, shopCipher, options = { headers: {} }) {
@@ -148,7 +148,7 @@ class AnalyticsV202510Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202510GetShopLIVEPerformancePerMinutesResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202510GetShopLIVEMinutePerformanceResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -160,7 +160,7 @@ class AnalyticsV202510Api {
         });
     }
     /**
-     * Daily performance per hour detail, within 30 days.  Including today.
+     * Returns hourly shop performance details for the requested date. The date can be within the last 30 days, including today.
      * @summary GetShopPerformancePerHour
      * @param date (ISO 8601 YYYY-MM-DD format) in shop registered timezone.
      * @param xTtsAccessToken

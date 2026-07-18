@@ -31,7 +31,7 @@ export class Analytics202405GetShopPerformanceResponseDataPerformanceIntervals {
     */
     'avgProductPageVisitors'?: number;
     /**
-    * Buyer breakdowns.
+    * Unique buyer breakdowns for the shop by the corresponding type.
     */
     'buyerBreakdowns'?: Array<Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsBuyerBreakdowns>;
     /**
@@ -56,7 +56,7 @@ export class Analytics202405GetShopPerformanceResponseDataPerformanceIntervals {
     */
     'orders'?: number;
     /**
-    * Product impression breakdowns.
+    * Product impression breakdowns for the shop by the corresponding type.
     */
     'productImpressionBreakdowns'?: Array<Analytics202405GetShopPerformanceResponseDataPerformanceIntervalsProductImpressionBreakdowns>;
     /**

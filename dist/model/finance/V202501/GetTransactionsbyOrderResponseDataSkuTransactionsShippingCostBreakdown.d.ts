@@ -92,6 +92,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'signatureConfirmationFeeAmount'?: string;
     'supplementaryComponent'?: Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsShippingCostBreakdownSupplementaryComponent;
+    /**
+    * The shipping fee incentive provided by TikTok Shop.
+    */
+    'tiktokShopShippingIncentiveAmount'?: string;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

@@ -33,7 +33,7 @@ export class Analytics202405GetShopProductPerformanceDetailResponseDataPerforman
     */
     'clickThroughRate'?: string;
     /**
-    * Click through rate breakdowns.
+    * Click-through-rate breakdowns for the product by the corresponding type.
     */
     'clickThroughRateBreakdowns'?: Array<Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsClickThroughRateBreakdowns>;
     /**
@@ -46,7 +46,7 @@ export class Analytics202405GetShopProductPerformanceDetailResponseDataPerforman
     */
     'gmvBreakdowns'?: Array<Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdowns>;
     /**
-    * Impression breakdowns.
+    * Product impression breakdowns by the corresponding type.
     */
     'impressionBreakdowns'?: Array<Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsImpressionBreakdowns>;
     /**
@@ -58,7 +58,7 @@ export class Analytics202405GetShopProductPerformanceDetailResponseDataPerforman
     */
     'orders'?: number;
     /**
-    * Page view breakdowns.
+    * Product page view breakdowns by the corresponding type.
     */
     'pageViewBreakdowns'?: Array<Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsPageViewBreakdowns>;
     /**
@@ -70,7 +70,7 @@ export class Analytics202405GetShopProductPerformanceDetailResponseDataPerforman
     */
     'startDate'?: string;
     /**
-    * Unit sold breakdowns.
+    * Units-sold breakdowns for the product by the corresponding type.
     */
     'unitSoldBreakdowns'?: Array<Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitSoldBreakdowns>;
     /**

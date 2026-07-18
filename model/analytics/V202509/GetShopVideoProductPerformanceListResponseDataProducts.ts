@@ -20,11 +20,11 @@ export class Analytics202509GetShopVideoProductPerformanceListResponseDataProduc
     'dailyAvgBuyers'?: string;
     'gmv'?: Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv;
     /**
-    * Product ID
+    * The ID of the product promoted in the video.
     */
     'id'?: string;
     /**
-    * Product Name
+    * The name of the product promoted in the video.
     */
     'name'?: string;
     /**

@@ -15,7 +15,7 @@ import { Analytics202511GetBestsellingCreatorsResponseDataCreators } from './Get
 
 export class Analytics202511GetBestsellingCreatorsResponseData {
     /**
-    * creators
+    * List of bestselling creator records for the target date range.
     */
     'creators'?: Array<Analytics202511GetBestsellingCreatorsResponseDataCreators>;
 

@@ -220,6 +220,11 @@ __exportStar(require("./affiliateCreator/V202509/GetOpenCollaborationProductList
 __exportStar(require("./affiliateCreator/V202509/GetOpenCollaborationProductListByProductIdsResponseDataProductsShopAdsCommission"), exports);
 __exportStar(require("./affiliateCreator/V202512/CreatorGetSampleRequestDeeplinkResponse"), exports);
 __exportStar(require("./affiliateCreator/V202512/CreatorGetSampleRequestDeeplinkResponseData"), exports);
+__exportStar(require("./affiliateCreator/V202607/TokoProductMapperV2RequestBody"), exports);
+__exportStar(require("./affiliateCreator/V202607/TokoProductMapperV2Response"), exports);
+__exportStar(require("./affiliateCreator/V202607/TokoProductMapperV2ResponseData"), exports);
+__exportStar(require("./affiliateCreator/V202607/TokoProductMapperV2ResponseDataError"), exports);
+__exportStar(require("./affiliateCreator/V202607/TokoProductMapperV2ResponseDataProduct"), exports);
 __exportStar(require("./affiliatePartner/V202405/CreateAffiliatePartnerCampaignRequestBody"), exports);
 __exportStar(require("./affiliatePartner/V202405/CreateAffiliatePartnerCampaignRequestBodyContactInfo"), exports);
 __exportStar(require("./affiliatePartner/V202405/CreateAffiliatePartnerCampaignResponse"), exports);
@@ -692,6 +697,43 @@ __exportStar(require("./affiliateSeller/V202605/CheckTargetCollaborationConflict
 __exportStar(require("./affiliateSeller/V202605/CheckTargetCollaborationConflictsResponse"), exports);
 __exportStar(require("./affiliateSeller/V202605/CheckTargetCollaborationConflictsResponseData"), exports);
 __exportStar(require("./affiliateSeller/V202605/CheckTargetCollaborationConflictsResponseDataConflictItems"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomCoreStatsResponse"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomCoreStatsResponseData"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomCoreStatsResponseDataStats"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomCoreStatsResponseDataStatsLocalGmv"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomGMVTrendResponse"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomGMVTrendResponseData"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomGMVTrendResponseDataGmvTrendPerformances"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomInteractiveTrendsResponse"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomInteractiveTrendsResponseData"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomProductStatsResponse"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomProductStatsResponseData"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomProductStatsResponseDataProductStats"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomProductStatsResponseDataProductStatsLocalGmv"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponse"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponseData"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponse"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponseData"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataAllFanIndicators"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataPaidFanIndicators"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataRegionIndicators"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomViewTrendsResponse"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomViewTrendsResponseData"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomViewTrendsResponseDataViewTrendPerformances"), exports);
+__exportStar(require("./analytics/V202309/GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints"), exports);
 __exportStar(require("./analytics/V202405/GetShopPerformanceResponse"), exports);
 __exportStar(require("./analytics/V202405/GetShopPerformanceResponseData"), exports);
 __exportStar(require("./analytics/V202405/GetShopPerformanceResponseDataPerformance"), exports);
@@ -736,21 +778,21 @@ __exportStar(require("./analytics/V202405/GetShopProductPerformanceListResponse"
 __exportStar(require("./analytics/V202405/GetShopProductPerformanceListResponseData"), exports);
 __exportStar(require("./analytics/V202405/GetShopProductPerformanceListResponseDataProducts"), exports);
 __exportStar(require("./analytics/V202405/GetShopProductPerformanceListResponseDataProductsGmv"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponse"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseData"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformance"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervals"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdown"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceIntervals"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown"), exports);
+__exportStar(require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsUnitsSoldBreakdown"), exports);
 __exportStar(require("./analytics/V202406/GetShopSKUPerformanceListResponse"), exports);
 __exportStar(require("./analytics/V202406/GetShopSKUPerformanceListResponseData"), exports);
 __exportStar(require("./analytics/V202406/GetShopSKUPerformanceListResponseDataSkus"), exports);
 __exportStar(require("./analytics/V202406/GetShopSKUPerformanceListResponseDataSkusGmv"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponse"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseData"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformance"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceComparisonIntervals"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmv"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdown"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceIntervals"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown"), exports);
-__exportStar(require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceIntervalsUnitsSoldBreakdown"), exports);
 __exportStar(require("./analytics/V202409/GetShopVideoPerformanceDetailsResponse"), exports);
 __exportStar(require("./analytics/V202409/GetShopVideoPerformanceDetailsResponseData"), exports);
 __exportStar(require("./analytics/V202409/GetShopVideoPerformanceDetailsResponseDataEngagementData"), exports);
@@ -775,6 +817,43 @@ __exportStar(require("./analytics/V202409/GetShopVideoProductPerformanceListResp
 __exportStar(require("./analytics/V202409/GetShopVideoProductPerformanceListResponseData"), exports);
 __exportStar(require("./analytics/V202409/GetShopVideoProductPerformanceListResponseDataProducts"), exports);
 __exportStar(require("./analytics/V202409/GetShopVideoProductPerformanceListResponseDataProductsGmv"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomCoreStatsResponse"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomCoreStatsResponseData"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomCoreStatsResponseDataStats"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomCoreStatsResponseDataStatsLocalGmv"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomGMVTrendResponse"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomGMVTrendResponseData"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomGMVTrendResponseDataGmvTrendPerformances"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomInteractiveTrendsResponse"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomInteractiveTrendsResponseData"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomProductStatsResponse"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomProductStatsResponseData"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomProductStatsResponseDataProductStats"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomProductStatsResponseDataProductStatsLocalGmv"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponse"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponseData"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponse"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponseData"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataAllFanIndicators"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataPaidFanIndicators"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataRegionIndicators"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomViewTrendsResponse"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomViewTrendsResponseData"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomViewTrendsResponseDataViewTrendPerformances"), exports);
+__exportStar(require("./analytics/V202502/GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints"), exports);
 __exportStar(require("./analytics/V202508/GetShopLIVEPerformanceListResponse"), exports);
 __exportStar(require("./analytics/V202508/GetShopLIVEPerformanceListResponseData"), exports);
 __exportStar(require("./analytics/V202508/GetShopLIVEPerformanceListResponseDataLiveStreamSessions"), exports);
@@ -841,17 +920,17 @@ __exportStar(require("./analytics/V202509/GetShopProductPerformanceListResponseD
 __exportStar(require("./analytics/V202509/GetShopProductPerformanceListResponseDataProducts"), exports);
 __exportStar(require("./analytics/V202509/GetShopProductPerformanceListResponseDataProductsOverallPerformance"), exports);
 __exportStar(require("./analytics/V202509/GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv"), exports);
+__exportStar(require("./analytics/V202509/GetShopSKUPerformanceDetailResponse"), exports);
+__exportStar(require("./analytics/V202509/GetShopSKUPerformanceDetailResponseData"), exports);
+__exportStar(require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformance"), exports);
+__exportStar(require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformanceIntervals"), exports);
+__exportStar(require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv"), exports);
+__exportStar(require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown"), exports);
+__exportStar(require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsItemsSoldBreakdown"), exports);
 __exportStar(require("./analytics/V202509/GetShopSKUPerformanceListResponse"), exports);
 __exportStar(require("./analytics/V202509/GetShopSKUPerformanceListResponseData"), exports);
 __exportStar(require("./analytics/V202509/GetShopSKUPerformanceListResponseDataSkus"), exports);
 __exportStar(require("./analytics/V202509/GetShopSKUPerformanceListResponseDataSkusGmv"), exports);
-__exportStar(require("./analytics/V202509/GetShopSKUPerformanceResponse"), exports);
-__exportStar(require("./analytics/V202509/GetShopSKUPerformanceResponseData"), exports);
-__exportStar(require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformance"), exports);
-__exportStar(require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervals"), exports);
-__exportStar(require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv"), exports);
-__exportStar(require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown"), exports);
-__exportStar(require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown"), exports);
 __exportStar(require("./analytics/V202509/GetShopVideoPerformanceDetailsResponse"), exports);
 __exportStar(require("./analytics/V202509/GetShopVideoPerformanceDetailsResponseData"), exports);
 __exportStar(require("./analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformance"), exports);
@@ -883,20 +962,20 @@ __exportStar(require("./analytics/V202509/GetShopVideoProductPerformanceListResp
 __exportStar(require("./analytics/V202509/GetShopVideoProductPerformanceListResponseData"), exports);
 __exportStar(require("./analytics/V202509/GetShopVideoProductPerformanceListResponseDataProducts"), exports);
 __exportStar(require("./analytics/V202509/GetShopVideoProductPerformanceListResponseDataProductsGmv"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponse"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseData"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformance"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall"), exports);
-__exportStar(require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponse"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseData"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformance"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervals"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversion"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionAvgPrice"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionClickToOrderRate"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsInteractions"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSalesGmv"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceOverall"), exports);
+__exportStar(require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceOverallGmv"), exports);
 __exportStar(require("./analytics/V202510/GetShopPerformancePerHourResponse"), exports);
 __exportStar(require("./analytics/V202510/GetShopPerformancePerHourResponseData"), exports);
 __exportStar(require("./analytics/V202510/GetShopPerformancePerHourResponseDataPerformance"), exports);
@@ -907,9 +986,9 @@ __exportStar(require("./analytics/V202510/GetShopPerformancePerHourResponseDataP
 __exportStar(require("./analytics/V202511/GetBestsellingCreatorsResponse"), exports);
 __exportStar(require("./analytics/V202511/GetBestsellingCreatorsResponseData"), exports);
 __exportStar(require("./analytics/V202511/GetBestsellingCreatorsResponseDataCreators"), exports);
-__exportStar(require("./analytics/V202511/GetBestsellingLIVEsResponse"), exports);
-__exportStar(require("./analytics/V202511/GetBestsellingLIVEsResponseData"), exports);
-__exportStar(require("./analytics/V202511/GetBestsellingLIVEsResponseDataLives"), exports);
+__exportStar(require("./analytics/V202511/GetBestsellingLIVESessionsResponse"), exports);
+__exportStar(require("./analytics/V202511/GetBestsellingLIVESessionsResponseData"), exports);
+__exportStar(require("./analytics/V202511/GetBestsellingLIVESessionsResponseDataLives"), exports);
 __exportStar(require("./analytics/V202511/GetBestsellingProductsResponse"), exports);
 __exportStar(require("./analytics/V202511/GetBestsellingProductsResponseData"), exports);
 __exportStar(require("./analytics/V202511/GetBestsellingProductsResponseDataProducts"), exports);
@@ -1249,6 +1328,11 @@ __exportStar(require("./fulfillment/V202601/RedeemInfoCallbackRequestBodyOrderIn
 __exportStar(require("./fulfillment/V202601/RedeemInfoCallbackResponse"), exports);
 __exportStar(require("./fulfillment/V202601/RedeemInfoCallbackResponseData"), exports);
 __exportStar(require("./fulfillment/V202601/RedeemInfoCallbackResponseDataOrderStatuses"), exports);
+__exportStar(require("./fulfillment/V202606/GetPodDetailRequestBody"), exports);
+__exportStar(require("./fulfillment/V202606/GetPodDetailRequestBodyQueryOrderLines"), exports);
+__exportStar(require("./fulfillment/V202606/GetPodDetailResponse"), exports);
+__exportStar(require("./fulfillment/V202606/GetPodDetailResponseData"), exports);
+__exportStar(require("./fulfillment/V202606/GetPodDetailResponseDataPodDetails"), exports);
 __exportStar(require("./logistics/V202309/GetGlobalSellerWarehouseResponse"), exports);
 __exportStar(require("./logistics/V202309/GetGlobalSellerWarehouseResponseData"), exports);
 __exportStar(require("./logistics/V202309/GetGlobalSellerWarehouseResponseDataGlobalWarehouses"), exports);
@@ -1339,6 +1423,11 @@ __exportStar(require("./order/V202605/UpdateTheBlindBoxOpeningResultsRequestBody
 __exportStar(require("./order/V202605/UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResultsBlindBoxOrderLineList"), exports);
 __exportStar(require("./order/V202605/UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults"), exports);
 __exportStar(require("./order/V202605/UpdateTheBlindBoxOpeningResultsResponse"), exports);
+__exportStar(require("./order/V202606/PodDetailsRequestBody"), exports);
+__exportStar(require("./order/V202606/PodDetailsRequestBodyQueryOrderLines"), exports);
+__exportStar(require("./order/V202606/PodDetailsResponse"), exports);
+__exportStar(require("./order/V202606/PodDetailsResponseData"), exports);
+__exportStar(require("./order/V202606/PodDetailsResponseDataPodDetails"), exports);
 __exportStar(require("./product/V202309/ActivateProductRequestBody"), exports);
 __exportStar(require("./product/V202309/ActivateProductResponse"), exports);
 __exportStar(require("./product/V202309/ActivateProductResponseData"), exports);
@@ -1431,6 +1520,7 @@ __exportStar(require("./product/V202309/CreateProductRequestBodyPackageWeight"),
 __exportStar(require("./product/V202309/CreateProductRequestBodyProductAttributes"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodyProductAttributesValues"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodyProductTagOperations"), exports);
+__exportStar(require("./product/V202309/CreateProductRequestBodyPurchaseOrderQuantityLimit"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodyScheduledSale"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodySizeChart"), exports);
 __exportStar(require("./product/V202309/CreateProductRequestBodySizeChartImage"), exports);
@@ -1653,6 +1743,7 @@ __exportStar(require("./product/V202309/GetProductResponseDataSkusListPrice"), e
 __exportStar(require("./product/V202309/GetProductResponseDataSkusPreSale"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataSkusPreSaleFulfillmentType"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataSkusPrice"), exports);
+__exportStar(require("./product/V202309/GetProductResponseDataSkusPurchaseOrderQuantityLimit"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataSkusSalesAttributes"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataSkusSalesAttributesSkuImg"), exports);
 __exportStar(require("./product/V202309/GetProductResponseDataSkusSalesAttributesSupplementarySkuImages"), exports);
@@ -1965,6 +2056,7 @@ __exportStar(require("./product/V202509/EditProductRequestBodyPackageWeight"), e
 __exportStar(require("./product/V202509/EditProductRequestBodyProductAttributes"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodyProductAttributesValues"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodyProductTagOperations"), exports);
+__exportStar(require("./product/V202509/EditProductRequestBodyPurchaseOrderQuantityLimit"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodyReplicatedProducts"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodyReplicatedProductsSkus"), exports);
 __exportStar(require("./product/V202509/EditProductRequestBodyReplicatedProductsSkusInventory"), exports);
@@ -2139,20 +2231,20 @@ __exportStar(require("./product/V202606/ListProductsSKPPStatusResponse"), export
 __exportStar(require("./product/V202606/ListProductsSKPPStatusResponseData"), exports);
 __exportStar(require("./product/V202606/ListProductsSKPPStatusResponseDataProducts"), exports);
 __exportStar(require("./product/V202606/ListProductsSKPPStatusResponseDataProductsRewards"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBody"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscount"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscount"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscountDetails"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountBxgyDiscount"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscount"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscountGiftInfos"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountShippingDiscount"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyDiscountShippingDiscountAreaScope"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyParticipationLimit"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityRequestBodyTargetUserInfo"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityResponse"), exports);
-__exportStar(require("./promotion/V202309/CreateActivityResponseData"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBody"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscount"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountBmsmDiscount"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountBxgyDiscount"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountGiftDiscount"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountShippingDiscount"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyParticipationLimit"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityRequestBodyTargetUserInfo"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityResponse"), exports);
+__exportStar(require("./promotion/V202309/CreatePromotionActivityResponseData"), exports);
 __exportStar(require("./promotion/V202309/DeactivateActivityResponse"), exports);
 __exportStar(require("./promotion/V202309/DeactivateActivityResponseData"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponse"), exports);
@@ -2173,42 +2265,42 @@ __exportStar(require("./promotion/V202309/GetActivityResponseDataProductsActivit
 __exportStar(require("./promotion/V202309/GetActivityResponseDataProductsSkus"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseDataProductsSkusActivityPrice"), exports);
 __exportStar(require("./promotion/V202309/GetActivityResponseDataTargetUserInfo"), exports);
-__exportStar(require("./promotion/V202309/RemoveActivityProductRequestBody"), exports);
-__exportStar(require("./promotion/V202309/RemoveActivityProductResponse"), exports);
-__exportStar(require("./promotion/V202309/RemoveActivityProductResponseData"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesRequestBody"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponse"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseData"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivities"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscount"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscount"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountShippingDiscount"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope"), exports);
-__exportStar(require("./promotion/V202309/SearchActivitiesResponseDataActivitiesParticipationLimit"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityProductRequestBody"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityProductRequestBodyProducts"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityProductRequestBodyProductsSkus"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityProductResponse"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityProductResponseData"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBody"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscount"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountBmsmDiscount"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountBmsmDiscountDetails"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountBxgyDiscount"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscount"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountShippingDiscount"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyDiscountShippingDiscountAreaScope"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyParticipationLimit"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityRequestBodyTargetUserInfo"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityResponse"), exports);
-__exportStar(require("./promotion/V202309/UpdateActivityResponseData"), exports);
+__exportStar(require("./promotion/V202309/RemovePromotionActivityProductsRequestBody"), exports);
+__exportStar(require("./promotion/V202309/RemovePromotionActivityProductsResponse"), exports);
+__exportStar(require("./promotion/V202309/RemovePromotionActivityProductsResponseData"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesRequestBody"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponse"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseData"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivities"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscount"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscount"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountBxgyDiscount"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope"), exports);
+__exportStar(require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesParticipationLimit"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityProductsRequestBody"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityProductsRequestBodyProducts"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityProductsRequestBodyProductsSkus"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityProductsResponse"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityProductsResponseData"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBody"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscount"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountBmsmDiscount"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountBxgyDiscount"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountGiftDiscount"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountShippingDiscount"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyParticipationLimit"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityRequestBodyTargetUserInfo"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityResponse"), exports);
+__exportStar(require("./promotion/V202309/UpdatePromotionActivityResponseData"), exports);
 __exportStar(require("./promotion/V202406/GetCouponResponse"), exports);
 __exportStar(require("./promotion/V202406/GetCouponResponseData"), exports);
 __exportStar(require("./promotion/V202406/GetCouponResponseDataCoupon"), exports);
@@ -2222,18 +2314,18 @@ __exportStar(require("./promotion/V202406/GetCouponResponseDataCouponThreshold")
 __exportStar(require("./promotion/V202406/GetCouponResponseDataCouponThresholdMinSpend"), exports);
 __exportStar(require("./promotion/V202406/GetCouponResponseDataCouponUsageLimits"), exports);
 __exportStar(require("./promotion/V202406/GetCouponResponseDataCouponUsageStats"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsRequestBody"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponse"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseData"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCoupons"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCouponsClaimDuration"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCouponsDiscount"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCouponsDiscountMaxDiscount"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCouponsDiscountReductionAmount"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCouponsRedemptionDuration"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCouponsThreshold"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCouponsThresholdMinSpend"), exports);
-__exportStar(require("./promotion/V202406/SearchCouponsResponseDataCouponsUsageLimits"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListRequestBody"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponse"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseData"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCoupons"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCouponsClaimDuration"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCouponsDiscount"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCouponsDiscountMaxDiscount"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCouponsDiscountReductionAmount"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCouponsRedemptionDuration"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCouponsThreshold"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCouponsThresholdMinSpend"), exports);
+__exportStar(require("./promotion/V202406/SearchCouponListResponseDataCouponsUsageLimits"), exports);
 __exportStar(require("./returnRefund/V202309/ApproveCancellationResponse"), exports);
 __exportStar(require("./returnRefund/V202309/ApproveReturnRequestBody"), exports);
 __exportStar(require("./returnRefund/V202309/ApproveReturnRequestBodyPartialRefund"), exports);
@@ -2455,11 +2547,11 @@ __exportStar(require("./seller/V202309/GetActiveShopsResponseData"), exports);
 __exportStar(require("./seller/V202309/GetActiveShopsResponseDataShops"), exports);
 __exportStar(require("./seller/V202309/GetSellerPermissionsResponse"), exports);
 __exportStar(require("./seller/V202309/GetSellerPermissionsResponseData"), exports);
-__exportStar(require("./seller/V202601/GetShopGroupResponse"), exports);
-__exportStar(require("./seller/V202601/GetShopGroupResponseData"), exports);
-__exportStar(require("./seller/V202601/GetShopGroupResponseDataShopGroupData"), exports);
-__exportStar(require("./seller/V202601/GetShopGroupResponseDataShopGroupDataShopGroup"), exports);
-__exportStar(require("./seller/V202601/GetShopGroupResponseDataShopGroupDataShops"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupsResponse"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupsResponseData"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupsResponseDataShopGroupData"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupsResponseDataShopGroupDataShopGroup"), exports);
+__exportStar(require("./seller/V202601/GetShopGroupsResponseDataShopGroupDataShops"), exports);
 __exportStar(require("./supplyChain/V202309/ConfirmPackageShipmentRequestBody"), exports);
 __exportStar(require("./supplyChain/V202309/ConfirmPackageShipmentRequestBodyPackages"), exports);
 __exportStar(require("./supplyChain/V202309/ConfirmPackageShipmentRequestBodyPackagesDimension"), exports);
@@ -2674,6 +2766,11 @@ const GetOpenCollaborationProductListByProductIdsResponseDataProductsShop_1 = re
 const GetOpenCollaborationProductListByProductIdsResponseDataProductsShopAdsCommission_1 = require("./affiliateCreator/V202509/GetOpenCollaborationProductListByProductIdsResponseDataProductsShopAdsCommission");
 const CreatorGetSampleRequestDeeplinkResponse_1 = require("./affiliateCreator/V202512/CreatorGetSampleRequestDeeplinkResponse");
 const CreatorGetSampleRequestDeeplinkResponseData_1 = require("./affiliateCreator/V202512/CreatorGetSampleRequestDeeplinkResponseData");
+const TokoProductMapperV2RequestBody_1 = require("./affiliateCreator/V202607/TokoProductMapperV2RequestBody");
+const TokoProductMapperV2Response_1 = require("./affiliateCreator/V202607/TokoProductMapperV2Response");
+const TokoProductMapperV2ResponseData_1 = require("./affiliateCreator/V202607/TokoProductMapperV2ResponseData");
+const TokoProductMapperV2ResponseDataError_1 = require("./affiliateCreator/V202607/TokoProductMapperV2ResponseDataError");
+const TokoProductMapperV2ResponseDataProduct_1 = require("./affiliateCreator/V202607/TokoProductMapperV2ResponseDataProduct");
 const CreateAffiliatePartnerCampaignRequestBody_1 = require("./affiliatePartner/V202405/CreateAffiliatePartnerCampaignRequestBody");
 const CreateAffiliatePartnerCampaignRequestBodyContactInfo_1 = require("./affiliatePartner/V202405/CreateAffiliatePartnerCampaignRequestBodyContactInfo");
 const CreateAffiliatePartnerCampaignResponse_1 = require("./affiliatePartner/V202405/CreateAffiliatePartnerCampaignResponse");
@@ -3146,6 +3243,43 @@ const CheckTargetCollaborationConflictsRequestBody_1 = require("./affiliateSelle
 const CheckTargetCollaborationConflictsResponse_1 = require("./affiliateSeller/V202605/CheckTargetCollaborationConflictsResponse");
 const CheckTargetCollaborationConflictsResponseData_1 = require("./affiliateSeller/V202605/CheckTargetCollaborationConflictsResponseData");
 const CheckTargetCollaborationConflictsResponseDataConflictItems_1 = require("./affiliateSeller/V202605/CheckTargetCollaborationConflictsResponseDataConflictItems");
+const GetLiveRoomCoreStatsResponse_1 = require("./analytics/V202309/GetLiveRoomCoreStatsResponse");
+const GetLiveRoomCoreStatsResponseData_1 = require("./analytics/V202309/GetLiveRoomCoreStatsResponseData");
+const GetLiveRoomCoreStatsResponseDataStats_1 = require("./analytics/V202309/GetLiveRoomCoreStatsResponseDataStats");
+const GetLiveRoomCoreStatsResponseDataStatsLocalGmv_1 = require("./analytics/V202309/GetLiveRoomCoreStatsResponseDataStatsLocalGmv");
+const GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice_1 = require("./analytics/V202309/GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice");
+const GetLiveRoomGMVTrendResponse_1 = require("./analytics/V202309/GetLiveRoomGMVTrendResponse");
+const GetLiveRoomGMVTrendResponseData_1 = require("./analytics/V202309/GetLiveRoomGMVTrendResponseData");
+const GetLiveRoomGMVTrendResponseDataGmvTrendPerformances_1 = require("./analytics/V202309/GetLiveRoomGMVTrendResponseDataGmvTrendPerformances");
+const GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints_1 = require("./analytics/V202309/GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints");
+const GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv_1 = require("./analytics/V202309/GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv");
+const GetLiveRoomInteractiveTrendsResponse_1 = require("./analytics/V202309/GetLiveRoomInteractiveTrendsResponse");
+const GetLiveRoomInteractiveTrendsResponseData_1 = require("./analytics/V202309/GetLiveRoomInteractiveTrendsResponseData");
+const GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances_1 = require("./analytics/V202309/GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances");
+const GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints_1 = require("./analytics/V202309/GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints");
+const GetLiveRoomProductStatsResponse_1 = require("./analytics/V202309/GetLiveRoomProductStatsResponse");
+const GetLiveRoomProductStatsResponseData_1 = require("./analytics/V202309/GetLiveRoomProductStatsResponseData");
+const GetLiveRoomProductStatsResponseDataProductStats_1 = require("./analytics/V202309/GetLiveRoomProductStatsResponseDataProductStats");
+const GetLiveRoomProductStatsResponseDataProductStatsLocalGmv_1 = require("./analytics/V202309/GetLiveRoomProductStatsResponseDataProductStatsLocalGmv");
+const GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice_1 = require("./analytics/V202309/GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice");
+const GetLiveRoomTrafficPerformanceResponse_1 = require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponse");
+const GetLiveRoomTrafficPerformanceResponseData_1 = require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponseData");
+const GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances_1 = require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances");
+const GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource_1 = require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource");
+const GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources_1 = require("./analytics/V202309/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources");
+const GetLiveRoomUserPortraitsResponse_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponse");
+const GetLiveRoomUserPortraitsResponseData_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponseData");
+const GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators");
+const GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators");
+const GetLiveRoomUserPortraitsResponseDataAllFanIndicators_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataAllFanIndicators");
+const GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators");
+const GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators");
+const GetLiveRoomUserPortraitsResponseDataPaidFanIndicators_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataPaidFanIndicators");
+const GetLiveRoomUserPortraitsResponseDataRegionIndicators_1 = require("./analytics/V202309/GetLiveRoomUserPortraitsResponseDataRegionIndicators");
+const GetLiveRoomViewTrendsResponse_1 = require("./analytics/V202309/GetLiveRoomViewTrendsResponse");
+const GetLiveRoomViewTrendsResponseData_1 = require("./analytics/V202309/GetLiveRoomViewTrendsResponseData");
+const GetLiveRoomViewTrendsResponseDataViewTrendPerformances_1 = require("./analytics/V202309/GetLiveRoomViewTrendsResponseDataViewTrendPerformances");
+const GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints_1 = require("./analytics/V202309/GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints");
 const GetShopPerformanceResponse_1 = require("./analytics/V202405/GetShopPerformanceResponse");
 const GetShopPerformanceResponseData_1 = require("./analytics/V202405/GetShopPerformanceResponseData");
 const GetShopPerformanceResponseDataPerformance_1 = require("./analytics/V202405/GetShopPerformanceResponseDataPerformance");
@@ -3190,21 +3324,21 @@ const GetShopProductPerformanceListResponse_1 = require("./analytics/V202405/Get
 const GetShopProductPerformanceListResponseData_1 = require("./analytics/V202405/GetShopProductPerformanceListResponseData");
 const GetShopProductPerformanceListResponseDataProducts_1 = require("./analytics/V202405/GetShopProductPerformanceListResponseDataProducts");
 const GetShopProductPerformanceListResponseDataProductsGmv_1 = require("./analytics/V202405/GetShopProductPerformanceListResponseDataProductsGmv");
+const GetShopSKUPerformanceDetailResponse_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponse");
+const GetShopSKUPerformanceDetailResponseData_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseData");
+const GetShopSKUPerformanceDetailResponseDataPerformance_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformance");
+const GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervals_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervals");
+const GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv");
+const GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdown_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdown");
+const GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown");
+const GetShopSKUPerformanceDetailResponseDataPerformanceIntervals_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceIntervals");
+const GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv");
+const GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown");
+const GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsUnitsSoldBreakdown_1 = require("./analytics/V202406/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsUnitsSoldBreakdown");
 const GetShopSKUPerformanceListResponse_1 = require("./analytics/V202406/GetShopSKUPerformanceListResponse");
 const GetShopSKUPerformanceListResponseData_1 = require("./analytics/V202406/GetShopSKUPerformanceListResponseData");
 const GetShopSKUPerformanceListResponseDataSkus_1 = require("./analytics/V202406/GetShopSKUPerformanceListResponseDataSkus");
 const GetShopSKUPerformanceListResponseDataSkusGmv_1 = require("./analytics/V202406/GetShopSKUPerformanceListResponseDataSkusGmv");
-const GetShopSKUPerformanceResponse_1 = require("./analytics/V202406/GetShopSKUPerformanceResponse");
-const GetShopSKUPerformanceResponseData_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseData");
-const GetShopSKUPerformanceResponseDataPerformance_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformance");
-const GetShopSKUPerformanceResponseDataPerformanceComparisonIntervals_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceComparisonIntervals");
-const GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmv_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmv");
-const GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdown_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdown");
-const GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown");
-const GetShopSKUPerformanceResponseDataPerformanceIntervals_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceIntervals");
-const GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv");
-const GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown");
-const GetShopSKUPerformanceResponseDataPerformanceIntervalsUnitsSoldBreakdown_1 = require("./analytics/V202406/GetShopSKUPerformanceResponseDataPerformanceIntervalsUnitsSoldBreakdown");
 const GetShopVideoPerformanceDetailsResponse_1 = require("./analytics/V202409/GetShopVideoPerformanceDetailsResponse");
 const GetShopVideoPerformanceDetailsResponseData_1 = require("./analytics/V202409/GetShopVideoPerformanceDetailsResponseData");
 const GetShopVideoPerformanceDetailsResponseDataEngagementData_1 = require("./analytics/V202409/GetShopVideoPerformanceDetailsResponseDataEngagementData");
@@ -3229,6 +3363,43 @@ const GetShopVideoProductPerformanceListResponse_1 = require("./analytics/V20240
 const GetShopVideoProductPerformanceListResponseData_1 = require("./analytics/V202409/GetShopVideoProductPerformanceListResponseData");
 const GetShopVideoProductPerformanceListResponseDataProducts_1 = require("./analytics/V202409/GetShopVideoProductPerformanceListResponseDataProducts");
 const GetShopVideoProductPerformanceListResponseDataProductsGmv_1 = require("./analytics/V202409/GetShopVideoProductPerformanceListResponseDataProductsGmv");
+const GetLiveRoomCoreStatsResponse_2 = require("./analytics/V202502/GetLiveRoomCoreStatsResponse");
+const GetLiveRoomCoreStatsResponseData_2 = require("./analytics/V202502/GetLiveRoomCoreStatsResponseData");
+const GetLiveRoomCoreStatsResponseDataStats_2 = require("./analytics/V202502/GetLiveRoomCoreStatsResponseDataStats");
+const GetLiveRoomCoreStatsResponseDataStatsLocalGmv_2 = require("./analytics/V202502/GetLiveRoomCoreStatsResponseDataStatsLocalGmv");
+const GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice_2 = require("./analytics/V202502/GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice");
+const GetLiveRoomGMVTrendResponse_2 = require("./analytics/V202502/GetLiveRoomGMVTrendResponse");
+const GetLiveRoomGMVTrendResponseData_2 = require("./analytics/V202502/GetLiveRoomGMVTrendResponseData");
+const GetLiveRoomGMVTrendResponseDataGmvTrendPerformances_2 = require("./analytics/V202502/GetLiveRoomGMVTrendResponseDataGmvTrendPerformances");
+const GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints_2 = require("./analytics/V202502/GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints");
+const GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv_2 = require("./analytics/V202502/GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv");
+const GetLiveRoomInteractiveTrendsResponse_2 = require("./analytics/V202502/GetLiveRoomInteractiveTrendsResponse");
+const GetLiveRoomInteractiveTrendsResponseData_2 = require("./analytics/V202502/GetLiveRoomInteractiveTrendsResponseData");
+const GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances_2 = require("./analytics/V202502/GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances");
+const GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints_2 = require("./analytics/V202502/GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints");
+const GetLiveRoomProductStatsResponse_2 = require("./analytics/V202502/GetLiveRoomProductStatsResponse");
+const GetLiveRoomProductStatsResponseData_2 = require("./analytics/V202502/GetLiveRoomProductStatsResponseData");
+const GetLiveRoomProductStatsResponseDataProductStats_2 = require("./analytics/V202502/GetLiveRoomProductStatsResponseDataProductStats");
+const GetLiveRoomProductStatsResponseDataProductStatsLocalGmv_2 = require("./analytics/V202502/GetLiveRoomProductStatsResponseDataProductStatsLocalGmv");
+const GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice_2 = require("./analytics/V202502/GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice");
+const GetLiveRoomTrafficPerformanceResponse_2 = require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponse");
+const GetLiveRoomTrafficPerformanceResponseData_2 = require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponseData");
+const GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances_2 = require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances");
+const GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource_2 = require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource");
+const GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources_2 = require("./analytics/V202502/GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources");
+const GetLiveRoomUserPortraitsResponse_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponse");
+const GetLiveRoomUserPortraitsResponseData_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponseData");
+const GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators");
+const GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators");
+const GetLiveRoomUserPortraitsResponseDataAllFanIndicators_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataAllFanIndicators");
+const GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators");
+const GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators");
+const GetLiveRoomUserPortraitsResponseDataPaidFanIndicators_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataPaidFanIndicators");
+const GetLiveRoomUserPortraitsResponseDataRegionIndicators_2 = require("./analytics/V202502/GetLiveRoomUserPortraitsResponseDataRegionIndicators");
+const GetLiveRoomViewTrendsResponse_2 = require("./analytics/V202502/GetLiveRoomViewTrendsResponse");
+const GetLiveRoomViewTrendsResponseData_2 = require("./analytics/V202502/GetLiveRoomViewTrendsResponseData");
+const GetLiveRoomViewTrendsResponseDataViewTrendPerformances_2 = require("./analytics/V202502/GetLiveRoomViewTrendsResponseDataViewTrendPerformances");
+const GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints_2 = require("./analytics/V202502/GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints");
 const GetShopLIVEPerformanceListResponse_1 = require("./analytics/V202508/GetShopLIVEPerformanceListResponse");
 const GetShopLIVEPerformanceListResponseData_1 = require("./analytics/V202508/GetShopLIVEPerformanceListResponseData");
 const GetShopLIVEPerformanceListResponseDataLiveStreamSessions_1 = require("./analytics/V202508/GetShopLIVEPerformanceListResponseDataLiveStreamSessions");
@@ -3295,17 +3466,17 @@ const GetShopProductPerformanceListResponseData_2 = require("./analytics/V202509
 const GetShopProductPerformanceListResponseDataProducts_2 = require("./analytics/V202509/GetShopProductPerformanceListResponseDataProducts");
 const GetShopProductPerformanceListResponseDataProductsOverallPerformance_1 = require("./analytics/V202509/GetShopProductPerformanceListResponseDataProductsOverallPerformance");
 const GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv_1 = require("./analytics/V202509/GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv");
+const GetShopSKUPerformanceDetailResponse_2 = require("./analytics/V202509/GetShopSKUPerformanceDetailResponse");
+const GetShopSKUPerformanceDetailResponseData_2 = require("./analytics/V202509/GetShopSKUPerformanceDetailResponseData");
+const GetShopSKUPerformanceDetailResponseDataPerformance_2 = require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformance");
+const GetShopSKUPerformanceDetailResponseDataPerformanceIntervals_2 = require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformanceIntervals");
+const GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv_2 = require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv");
+const GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown_2 = require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown");
+const GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsItemsSoldBreakdown_1 = require("./analytics/V202509/GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsItemsSoldBreakdown");
 const GetShopSKUPerformanceListResponse_2 = require("./analytics/V202509/GetShopSKUPerformanceListResponse");
 const GetShopSKUPerformanceListResponseData_2 = require("./analytics/V202509/GetShopSKUPerformanceListResponseData");
 const GetShopSKUPerformanceListResponseDataSkus_2 = require("./analytics/V202509/GetShopSKUPerformanceListResponseDataSkus");
 const GetShopSKUPerformanceListResponseDataSkusGmv_2 = require("./analytics/V202509/GetShopSKUPerformanceListResponseDataSkusGmv");
-const GetShopSKUPerformanceResponse_2 = require("./analytics/V202509/GetShopSKUPerformanceResponse");
-const GetShopSKUPerformanceResponseData_2 = require("./analytics/V202509/GetShopSKUPerformanceResponseData");
-const GetShopSKUPerformanceResponseDataPerformance_2 = require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformance");
-const GetShopSKUPerformanceResponseDataPerformanceIntervals_2 = require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervals");
-const GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv_2 = require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv");
-const GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown_2 = require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown");
-const GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown_1 = require("./analytics/V202509/GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown");
 const GetShopVideoPerformanceDetailsResponse_2 = require("./analytics/V202509/GetShopVideoPerformanceDetailsResponse");
 const GetShopVideoPerformanceDetailsResponseData_2 = require("./analytics/V202509/GetShopVideoPerformanceDetailsResponseData");
 const GetShopVideoPerformanceDetailsResponseDataPerformance_2 = require("./analytics/V202509/GetShopVideoPerformanceDetailsResponseDataPerformance");
@@ -3337,20 +3508,20 @@ const GetShopVideoProductPerformanceListResponse_2 = require("./analytics/V20250
 const GetShopVideoProductPerformanceListResponseData_2 = require("./analytics/V202509/GetShopVideoProductPerformanceListResponseData");
 const GetShopVideoProductPerformanceListResponseDataProducts_2 = require("./analytics/V202509/GetShopVideoProductPerformanceListResponseDataProducts");
 const GetShopVideoProductPerformanceListResponseDataProductsGmv_2 = require("./analytics/V202509/GetShopVideoProductPerformanceListResponseDataProductsGmv");
-const GetShopLIVEPerformancePerMinutesResponse_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponse");
-const GetShopLIVEPerformancePerMinutesResponseData_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseData");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformance_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformance");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall");
-const GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv_1 = require("./analytics/V202510/GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv");
+const GetShopLIVEMinutePerformanceResponse_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponse");
+const GetShopLIVEMinutePerformanceResponseData_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseData");
+const GetShopLIVEMinutePerformanceResponseDataPerformance_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformance");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervals_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervals");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversion_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversion");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionAvgPrice_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionAvgPrice");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionClickToOrderRate_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionClickToOrderRate");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsInteractions_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsInteractions");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSalesGmv_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSalesGmv");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceOverall_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceOverall");
+const GetShopLIVEMinutePerformanceResponseDataPerformanceOverallGmv_1 = require("./analytics/V202510/GetShopLIVEMinutePerformanceResponseDataPerformanceOverallGmv");
 const GetShopPerformancePerHourResponse_1 = require("./analytics/V202510/GetShopPerformancePerHourResponse");
 const GetShopPerformancePerHourResponseData_1 = require("./analytics/V202510/GetShopPerformancePerHourResponseData");
 const GetShopPerformancePerHourResponseDataPerformance_1 = require("./analytics/V202510/GetShopPerformancePerHourResponseDataPerformance");
@@ -3361,9 +3532,9 @@ const GetShopPerformancePerHourResponseDataPerformanceOverallGmv_1 = require("./
 const GetBestsellingCreatorsResponse_1 = require("./analytics/V202511/GetBestsellingCreatorsResponse");
 const GetBestsellingCreatorsResponseData_1 = require("./analytics/V202511/GetBestsellingCreatorsResponseData");
 const GetBestsellingCreatorsResponseDataCreators_1 = require("./analytics/V202511/GetBestsellingCreatorsResponseDataCreators");
-const GetBestsellingLIVEsResponse_1 = require("./analytics/V202511/GetBestsellingLIVEsResponse");
-const GetBestsellingLIVEsResponseData_1 = require("./analytics/V202511/GetBestsellingLIVEsResponseData");
-const GetBestsellingLIVEsResponseDataLives_1 = require("./analytics/V202511/GetBestsellingLIVEsResponseDataLives");
+const GetBestsellingLIVESessionsResponse_1 = require("./analytics/V202511/GetBestsellingLIVESessionsResponse");
+const GetBestsellingLIVESessionsResponseData_1 = require("./analytics/V202511/GetBestsellingLIVESessionsResponseData");
+const GetBestsellingLIVESessionsResponseDataLives_1 = require("./analytics/V202511/GetBestsellingLIVESessionsResponseDataLives");
 const GetBestsellingProductsResponse_1 = require("./analytics/V202511/GetBestsellingProductsResponse");
 const GetBestsellingProductsResponseData_1 = require("./analytics/V202511/GetBestsellingProductsResponseData");
 const GetBestsellingProductsResponseDataProducts_1 = require("./analytics/V202511/GetBestsellingProductsResponseDataProducts");
@@ -3703,6 +3874,11 @@ const RedeemInfoCallbackRequestBodyOrderInfoListRedeemInfo_1 = require("./fulfil
 const RedeemInfoCallbackResponse_1 = require("./fulfillment/V202601/RedeemInfoCallbackResponse");
 const RedeemInfoCallbackResponseData_1 = require("./fulfillment/V202601/RedeemInfoCallbackResponseData");
 const RedeemInfoCallbackResponseDataOrderStatuses_1 = require("./fulfillment/V202601/RedeemInfoCallbackResponseDataOrderStatuses");
+const GetPodDetailRequestBody_1 = require("./fulfillment/V202606/GetPodDetailRequestBody");
+const GetPodDetailRequestBodyQueryOrderLines_1 = require("./fulfillment/V202606/GetPodDetailRequestBodyQueryOrderLines");
+const GetPodDetailResponse_1 = require("./fulfillment/V202606/GetPodDetailResponse");
+const GetPodDetailResponseData_1 = require("./fulfillment/V202606/GetPodDetailResponseData");
+const GetPodDetailResponseDataPodDetails_1 = require("./fulfillment/V202606/GetPodDetailResponseDataPodDetails");
 const GetGlobalSellerWarehouseResponse_1 = require("./logistics/V202309/GetGlobalSellerWarehouseResponse");
 const GetGlobalSellerWarehouseResponseData_1 = require("./logistics/V202309/GetGlobalSellerWarehouseResponseData");
 const GetGlobalSellerWarehouseResponseDataGlobalWarehouses_1 = require("./logistics/V202309/GetGlobalSellerWarehouseResponseDataGlobalWarehouses");
@@ -3793,6 +3969,11 @@ const UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResults_1 = require
 const UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResultsBlindBoxOrderLineList_1 = require("./order/V202605/UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResultsBlindBoxOrderLineList");
 const UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults_2 = require("./order/V202605/UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults");
 const UpdateTheBlindBoxOpeningResultsResponse_2 = require("./order/V202605/UpdateTheBlindBoxOpeningResultsResponse");
+const PodDetailsRequestBody_1 = require("./order/V202606/PodDetailsRequestBody");
+const PodDetailsRequestBodyQueryOrderLines_1 = require("./order/V202606/PodDetailsRequestBodyQueryOrderLines");
+const PodDetailsResponse_1 = require("./order/V202606/PodDetailsResponse");
+const PodDetailsResponseData_1 = require("./order/V202606/PodDetailsResponseData");
+const PodDetailsResponseDataPodDetails_1 = require("./order/V202606/PodDetailsResponseDataPodDetails");
 const ActivateProductRequestBody_1 = require("./product/V202309/ActivateProductRequestBody");
 const ActivateProductResponse_1 = require("./product/V202309/ActivateProductResponse");
 const ActivateProductResponseData_1 = require("./product/V202309/ActivateProductResponseData");
@@ -3885,6 +4066,7 @@ const CreateProductRequestBodyPackageWeight_1 = require("./product/V202309/Creat
 const CreateProductRequestBodyProductAttributes_1 = require("./product/V202309/CreateProductRequestBodyProductAttributes");
 const CreateProductRequestBodyProductAttributesValues_1 = require("./product/V202309/CreateProductRequestBodyProductAttributesValues");
 const CreateProductRequestBodyProductTagOperations_1 = require("./product/V202309/CreateProductRequestBodyProductTagOperations");
+const CreateProductRequestBodyPurchaseOrderQuantityLimit_1 = require("./product/V202309/CreateProductRequestBodyPurchaseOrderQuantityLimit");
 const CreateProductRequestBodyScheduledSale_1 = require("./product/V202309/CreateProductRequestBodyScheduledSale");
 const CreateProductRequestBodySizeChart_1 = require("./product/V202309/CreateProductRequestBodySizeChart");
 const CreateProductRequestBodySizeChartImage_1 = require("./product/V202309/CreateProductRequestBodySizeChartImage");
@@ -4107,6 +4289,7 @@ const GetProductResponseDataSkusListPrice_1 = require("./product/V202309/GetProd
 const GetProductResponseDataSkusPreSale_1 = require("./product/V202309/GetProductResponseDataSkusPreSale");
 const GetProductResponseDataSkusPreSaleFulfillmentType_1 = require("./product/V202309/GetProductResponseDataSkusPreSaleFulfillmentType");
 const GetProductResponseDataSkusPrice_1 = require("./product/V202309/GetProductResponseDataSkusPrice");
+const GetProductResponseDataSkusPurchaseOrderQuantityLimit_1 = require("./product/V202309/GetProductResponseDataSkusPurchaseOrderQuantityLimit");
 const GetProductResponseDataSkusSalesAttributes_1 = require("./product/V202309/GetProductResponseDataSkusSalesAttributes");
 const GetProductResponseDataSkusSalesAttributesSkuImg_1 = require("./product/V202309/GetProductResponseDataSkusSalesAttributesSkuImg");
 const GetProductResponseDataSkusSalesAttributesSupplementarySkuImages_1 = require("./product/V202309/GetProductResponseDataSkusSalesAttributesSupplementarySkuImages");
@@ -4419,6 +4602,7 @@ const EditProductRequestBodyPackageWeight_2 = require("./product/V202509/EditPro
 const EditProductRequestBodyProductAttributes_2 = require("./product/V202509/EditProductRequestBodyProductAttributes");
 const EditProductRequestBodyProductAttributesValues_2 = require("./product/V202509/EditProductRequestBodyProductAttributesValues");
 const EditProductRequestBodyProductTagOperations_2 = require("./product/V202509/EditProductRequestBodyProductTagOperations");
+const EditProductRequestBodyPurchaseOrderQuantityLimit_1 = require("./product/V202509/EditProductRequestBodyPurchaseOrderQuantityLimit");
 const EditProductRequestBodyReplicatedProducts_2 = require("./product/V202509/EditProductRequestBodyReplicatedProducts");
 const EditProductRequestBodyReplicatedProductsSkus_2 = require("./product/V202509/EditProductRequestBodyReplicatedProductsSkus");
 const EditProductRequestBodyReplicatedProductsSkusInventory_2 = require("./product/V202509/EditProductRequestBodyReplicatedProductsSkusInventory");
@@ -4593,20 +4777,20 @@ const ListProductsSKPPStatusResponse_2 = require("./product/V202606/ListProducts
 const ListProductsSKPPStatusResponseData_2 = require("./product/V202606/ListProductsSKPPStatusResponseData");
 const ListProductsSKPPStatusResponseDataProducts_2 = require("./product/V202606/ListProductsSKPPStatusResponseDataProducts");
 const ListProductsSKPPStatusResponseDataProductsRewards_2 = require("./product/V202606/ListProductsSKPPStatusResponseDataProductsRewards");
-const CreateActivityRequestBody_1 = require("./promotion/V202309/CreateActivityRequestBody");
-const CreateActivityRequestBodyDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscount");
-const CreateActivityRequestBodyDiscountBmsmDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscount");
-const CreateActivityRequestBodyDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountBmsmDiscountDetails");
-const CreateActivityRequestBodyDiscountBxgyDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountBxgyDiscount");
-const CreateActivityRequestBodyDiscountGiftDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscount");
-const CreateActivityRequestBodyDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscountGiftInfos");
-const CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails");
-const CreateActivityRequestBodyDiscountShippingDiscount_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountShippingDiscount");
-const CreateActivityRequestBodyDiscountShippingDiscountAreaScope_1 = require("./promotion/V202309/CreateActivityRequestBodyDiscountShippingDiscountAreaScope");
-const CreateActivityRequestBodyParticipationLimit_1 = require("./promotion/V202309/CreateActivityRequestBodyParticipationLimit");
-const CreateActivityRequestBodyTargetUserInfo_1 = require("./promotion/V202309/CreateActivityRequestBodyTargetUserInfo");
-const CreateActivityResponse_1 = require("./promotion/V202309/CreateActivityResponse");
-const CreateActivityResponseData_1 = require("./promotion/V202309/CreateActivityResponseData");
+const CreatePromotionActivityRequestBody_1 = require("./promotion/V202309/CreatePromotionActivityRequestBody");
+const CreatePromotionActivityRequestBodyDiscount_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscount");
+const CreatePromotionActivityRequestBodyDiscountBmsmDiscount_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountBmsmDiscount");
+const CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails");
+const CreatePromotionActivityRequestBodyDiscountBxgyDiscount_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountBxgyDiscount");
+const CreatePromotionActivityRequestBodyDiscountGiftDiscount_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountGiftDiscount");
+const CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos");
+const CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails");
+const CreatePromotionActivityRequestBodyDiscountShippingDiscount_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountShippingDiscount");
+const CreatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope");
+const CreatePromotionActivityRequestBodyParticipationLimit_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyParticipationLimit");
+const CreatePromotionActivityRequestBodyTargetUserInfo_1 = require("./promotion/V202309/CreatePromotionActivityRequestBodyTargetUserInfo");
+const CreatePromotionActivityResponse_1 = require("./promotion/V202309/CreatePromotionActivityResponse");
+const CreatePromotionActivityResponseData_1 = require("./promotion/V202309/CreatePromotionActivityResponseData");
 const DeactivateActivityResponse_1 = require("./promotion/V202309/DeactivateActivityResponse");
 const DeactivateActivityResponseData_1 = require("./promotion/V202309/DeactivateActivityResponseData");
 const GetActivityResponse_1 = require("./promotion/V202309/GetActivityResponse");
@@ -4627,42 +4811,42 @@ const GetActivityResponseDataProductsActivityPrice_1 = require("./promotion/V202
 const GetActivityResponseDataProductsSkus_1 = require("./promotion/V202309/GetActivityResponseDataProductsSkus");
 const GetActivityResponseDataProductsSkusActivityPrice_1 = require("./promotion/V202309/GetActivityResponseDataProductsSkusActivityPrice");
 const GetActivityResponseDataTargetUserInfo_1 = require("./promotion/V202309/GetActivityResponseDataTargetUserInfo");
-const RemoveActivityProductRequestBody_1 = require("./promotion/V202309/RemoveActivityProductRequestBody");
-const RemoveActivityProductResponse_1 = require("./promotion/V202309/RemoveActivityProductResponse");
-const RemoveActivityProductResponseData_1 = require("./promotion/V202309/RemoveActivityProductResponseData");
-const SearchActivitiesRequestBody_1 = require("./promotion/V202309/SearchActivitiesRequestBody");
-const SearchActivitiesResponse_1 = require("./promotion/V202309/SearchActivitiesResponse");
-const SearchActivitiesResponseData_1 = require("./promotion/V202309/SearchActivitiesResponseData");
-const SearchActivitiesResponseDataActivities_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivities");
-const SearchActivitiesResponseDataActivitiesDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscount");
-const SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount");
-const SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails");
-const SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount");
-const SearchActivitiesResponseDataActivitiesDiscountGiftDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscount");
-const SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos");
-const SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails");
-const SearchActivitiesResponseDataActivitiesDiscountShippingDiscount_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountShippingDiscount");
-const SearchActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope");
-const SearchActivitiesResponseDataActivitiesParticipationLimit_1 = require("./promotion/V202309/SearchActivitiesResponseDataActivitiesParticipationLimit");
-const UpdateActivityProductRequestBody_1 = require("./promotion/V202309/UpdateActivityProductRequestBody");
-const UpdateActivityProductRequestBodyProducts_1 = require("./promotion/V202309/UpdateActivityProductRequestBodyProducts");
-const UpdateActivityProductRequestBodyProductsSkus_1 = require("./promotion/V202309/UpdateActivityProductRequestBodyProductsSkus");
-const UpdateActivityProductResponse_1 = require("./promotion/V202309/UpdateActivityProductResponse");
-const UpdateActivityProductResponseData_1 = require("./promotion/V202309/UpdateActivityProductResponseData");
-const UpdateActivityRequestBody_1 = require("./promotion/V202309/UpdateActivityRequestBody");
-const UpdateActivityRequestBodyDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscount");
-const UpdateActivityRequestBodyDiscountBmsmDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountBmsmDiscount");
-const UpdateActivityRequestBodyDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountBmsmDiscountDetails");
-const UpdateActivityRequestBodyDiscountBxgyDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountBxgyDiscount");
-const UpdateActivityRequestBodyDiscountGiftDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscount");
-const UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos");
-const UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails");
-const UpdateActivityRequestBodyDiscountShippingDiscount_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountShippingDiscount");
-const UpdateActivityRequestBodyDiscountShippingDiscountAreaScope_1 = require("./promotion/V202309/UpdateActivityRequestBodyDiscountShippingDiscountAreaScope");
-const UpdateActivityRequestBodyParticipationLimit_1 = require("./promotion/V202309/UpdateActivityRequestBodyParticipationLimit");
-const UpdateActivityRequestBodyTargetUserInfo_1 = require("./promotion/V202309/UpdateActivityRequestBodyTargetUserInfo");
-const UpdateActivityResponse_1 = require("./promotion/V202309/UpdateActivityResponse");
-const UpdateActivityResponseData_1 = require("./promotion/V202309/UpdateActivityResponseData");
+const RemovePromotionActivityProductsRequestBody_1 = require("./promotion/V202309/RemovePromotionActivityProductsRequestBody");
+const RemovePromotionActivityProductsResponse_1 = require("./promotion/V202309/RemovePromotionActivityProductsResponse");
+const RemovePromotionActivityProductsResponseData_1 = require("./promotion/V202309/RemovePromotionActivityProductsResponseData");
+const SearchPromotionActivitiesRequestBody_1 = require("./promotion/V202309/SearchPromotionActivitiesRequestBody");
+const SearchPromotionActivitiesResponse_1 = require("./promotion/V202309/SearchPromotionActivitiesResponse");
+const SearchPromotionActivitiesResponseData_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseData");
+const SearchPromotionActivitiesResponseDataActivities_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivities");
+const SearchPromotionActivitiesResponseDataActivitiesDiscount_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscount");
+const SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscount_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscount");
+const SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails");
+const SearchPromotionActivitiesResponseDataActivitiesDiscountBxgyDiscount_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountBxgyDiscount");
+const SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount");
+const SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos");
+const SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails");
+const SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount");
+const SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope");
+const SearchPromotionActivitiesResponseDataActivitiesParticipationLimit_1 = require("./promotion/V202309/SearchPromotionActivitiesResponseDataActivitiesParticipationLimit");
+const UpdatePromotionActivityProductsRequestBody_1 = require("./promotion/V202309/UpdatePromotionActivityProductsRequestBody");
+const UpdatePromotionActivityProductsRequestBodyProducts_1 = require("./promotion/V202309/UpdatePromotionActivityProductsRequestBodyProducts");
+const UpdatePromotionActivityProductsRequestBodyProductsSkus_1 = require("./promotion/V202309/UpdatePromotionActivityProductsRequestBodyProductsSkus");
+const UpdatePromotionActivityProductsResponse_1 = require("./promotion/V202309/UpdatePromotionActivityProductsResponse");
+const UpdatePromotionActivityProductsResponseData_1 = require("./promotion/V202309/UpdatePromotionActivityProductsResponseData");
+const UpdatePromotionActivityRequestBody_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBody");
+const UpdatePromotionActivityRequestBodyDiscount_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscount");
+const UpdatePromotionActivityRequestBodyDiscountBmsmDiscount_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountBmsmDiscount");
+const UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails");
+const UpdatePromotionActivityRequestBodyDiscountBxgyDiscount_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountBxgyDiscount");
+const UpdatePromotionActivityRequestBodyDiscountGiftDiscount_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountGiftDiscount");
+const UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos");
+const UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails");
+const UpdatePromotionActivityRequestBodyDiscountShippingDiscount_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountShippingDiscount");
+const UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope");
+const UpdatePromotionActivityRequestBodyParticipationLimit_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyParticipationLimit");
+const UpdatePromotionActivityRequestBodyTargetUserInfo_1 = require("./promotion/V202309/UpdatePromotionActivityRequestBodyTargetUserInfo");
+const UpdatePromotionActivityResponse_1 = require("./promotion/V202309/UpdatePromotionActivityResponse");
+const UpdatePromotionActivityResponseData_1 = require("./promotion/V202309/UpdatePromotionActivityResponseData");
 const GetCouponResponse_1 = require("./promotion/V202406/GetCouponResponse");
 const GetCouponResponseData_1 = require("./promotion/V202406/GetCouponResponseData");
 const GetCouponResponseDataCoupon_1 = require("./promotion/V202406/GetCouponResponseDataCoupon");
@@ -4676,18 +4860,18 @@ const GetCouponResponseDataCouponThreshold_1 = require("./promotion/V202406/GetC
 const GetCouponResponseDataCouponThresholdMinSpend_1 = require("./promotion/V202406/GetCouponResponseDataCouponThresholdMinSpend");
 const GetCouponResponseDataCouponUsageLimits_1 = require("./promotion/V202406/GetCouponResponseDataCouponUsageLimits");
 const GetCouponResponseDataCouponUsageStats_1 = require("./promotion/V202406/GetCouponResponseDataCouponUsageStats");
-const SearchCouponsRequestBody_1 = require("./promotion/V202406/SearchCouponsRequestBody");
-const SearchCouponsResponse_1 = require("./promotion/V202406/SearchCouponsResponse");
-const SearchCouponsResponseData_1 = require("./promotion/V202406/SearchCouponsResponseData");
-const SearchCouponsResponseDataCoupons_1 = require("./promotion/V202406/SearchCouponsResponseDataCoupons");
-const SearchCouponsResponseDataCouponsClaimDuration_1 = require("./promotion/V202406/SearchCouponsResponseDataCouponsClaimDuration");
-const SearchCouponsResponseDataCouponsDiscount_1 = require("./promotion/V202406/SearchCouponsResponseDataCouponsDiscount");
-const SearchCouponsResponseDataCouponsDiscountMaxDiscount_1 = require("./promotion/V202406/SearchCouponsResponseDataCouponsDiscountMaxDiscount");
-const SearchCouponsResponseDataCouponsDiscountReductionAmount_1 = require("./promotion/V202406/SearchCouponsResponseDataCouponsDiscountReductionAmount");
-const SearchCouponsResponseDataCouponsRedemptionDuration_1 = require("./promotion/V202406/SearchCouponsResponseDataCouponsRedemptionDuration");
-const SearchCouponsResponseDataCouponsThreshold_1 = require("./promotion/V202406/SearchCouponsResponseDataCouponsThreshold");
-const SearchCouponsResponseDataCouponsThresholdMinSpend_1 = require("./promotion/V202406/SearchCouponsResponseDataCouponsThresholdMinSpend");
-const SearchCouponsResponseDataCouponsUsageLimits_1 = require("./promotion/V202406/SearchCouponsResponseDataCouponsUsageLimits");
+const SearchCouponListRequestBody_1 = require("./promotion/V202406/SearchCouponListRequestBody");
+const SearchCouponListResponse_1 = require("./promotion/V202406/SearchCouponListResponse");
+const SearchCouponListResponseData_1 = require("./promotion/V202406/SearchCouponListResponseData");
+const SearchCouponListResponseDataCoupons_1 = require("./promotion/V202406/SearchCouponListResponseDataCoupons");
+const SearchCouponListResponseDataCouponsClaimDuration_1 = require("./promotion/V202406/SearchCouponListResponseDataCouponsClaimDuration");
+const SearchCouponListResponseDataCouponsDiscount_1 = require("./promotion/V202406/SearchCouponListResponseDataCouponsDiscount");
+const SearchCouponListResponseDataCouponsDiscountMaxDiscount_1 = require("./promotion/V202406/SearchCouponListResponseDataCouponsDiscountMaxDiscount");
+const SearchCouponListResponseDataCouponsDiscountReductionAmount_1 = require("./promotion/V202406/SearchCouponListResponseDataCouponsDiscountReductionAmount");
+const SearchCouponListResponseDataCouponsRedemptionDuration_1 = require("./promotion/V202406/SearchCouponListResponseDataCouponsRedemptionDuration");
+const SearchCouponListResponseDataCouponsThreshold_1 = require("./promotion/V202406/SearchCouponListResponseDataCouponsThreshold");
+const SearchCouponListResponseDataCouponsThresholdMinSpend_1 = require("./promotion/V202406/SearchCouponListResponseDataCouponsThresholdMinSpend");
+const SearchCouponListResponseDataCouponsUsageLimits_1 = require("./promotion/V202406/SearchCouponListResponseDataCouponsUsageLimits");
 const ApproveCancellationResponse_1 = require("./returnRefund/V202309/ApproveCancellationResponse");
 const ApproveReturnRequestBody_1 = require("./returnRefund/V202309/ApproveReturnRequestBody");
 const ApproveReturnRequestBodyPartialRefund_1 = require("./returnRefund/V202309/ApproveReturnRequestBodyPartialRefund");
@@ -4909,11 +5093,11 @@ const GetActiveShopsResponseData_1 = require("./seller/V202309/GetActiveShopsRes
 const GetActiveShopsResponseDataShops_1 = require("./seller/V202309/GetActiveShopsResponseDataShops");
 const GetSellerPermissionsResponse_1 = require("./seller/V202309/GetSellerPermissionsResponse");
 const GetSellerPermissionsResponseData_1 = require("./seller/V202309/GetSellerPermissionsResponseData");
-const GetShopGroupResponse_1 = require("./seller/V202601/GetShopGroupResponse");
-const GetShopGroupResponseData_1 = require("./seller/V202601/GetShopGroupResponseData");
-const GetShopGroupResponseDataShopGroupData_1 = require("./seller/V202601/GetShopGroupResponseDataShopGroupData");
-const GetShopGroupResponseDataShopGroupDataShopGroup_1 = require("./seller/V202601/GetShopGroupResponseDataShopGroupDataShopGroup");
-const GetShopGroupResponseDataShopGroupDataShops_1 = require("./seller/V202601/GetShopGroupResponseDataShopGroupDataShops");
+const GetShopGroupsResponse_1 = require("./seller/V202601/GetShopGroupsResponse");
+const GetShopGroupsResponseData_1 = require("./seller/V202601/GetShopGroupsResponseData");
+const GetShopGroupsResponseDataShopGroupData_1 = require("./seller/V202601/GetShopGroupsResponseDataShopGroupData");
+const GetShopGroupsResponseDataShopGroupDataShopGroup_1 = require("./seller/V202601/GetShopGroupsResponseDataShopGroupDataShopGroup");
+const GetShopGroupsResponseDataShopGroupDataShops_1 = require("./seller/V202601/GetShopGroupsResponseDataShopGroupDataShops");
 const ConfirmPackageShipmentRequestBody_1 = require("./supplyChain/V202309/ConfirmPackageShipmentRequestBody");
 const ConfirmPackageShipmentRequestBodyPackages_1 = require("./supplyChain/V202309/ConfirmPackageShipmentRequestBodyPackages");
 const ConfirmPackageShipmentRequestBodyPackagesDimension_1 = require("./supplyChain/V202309/ConfirmPackageShipmentRequestBodyPackagesDimension");
@@ -5141,6 +5325,11 @@ let typeMap = {
     "AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsShopAdsCommission": GetOpenCollaborationProductListByProductIdsResponseDataProductsShopAdsCommission_1.AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsShopAdsCommission,
     "AffiliateCreator202512CreatorGetSampleRequestDeeplinkResponse": CreatorGetSampleRequestDeeplinkResponse_1.AffiliateCreator202512CreatorGetSampleRequestDeeplinkResponse,
     "AffiliateCreator202512CreatorGetSampleRequestDeeplinkResponseData": CreatorGetSampleRequestDeeplinkResponseData_1.AffiliateCreator202512CreatorGetSampleRequestDeeplinkResponseData,
+    "AffiliateCreator202607TokoProductMapperV2RequestBody": TokoProductMapperV2RequestBody_1.AffiliateCreator202607TokoProductMapperV2RequestBody,
+    "AffiliateCreator202607TokoProductMapperV2Response": TokoProductMapperV2Response_1.AffiliateCreator202607TokoProductMapperV2Response,
+    "AffiliateCreator202607TokoProductMapperV2ResponseData": TokoProductMapperV2ResponseData_1.AffiliateCreator202607TokoProductMapperV2ResponseData,
+    "AffiliateCreator202607TokoProductMapperV2ResponseDataError": TokoProductMapperV2ResponseDataError_1.AffiliateCreator202607TokoProductMapperV2ResponseDataError,
+    "AffiliateCreator202607TokoProductMapperV2ResponseDataProduct": TokoProductMapperV2ResponseDataProduct_1.AffiliateCreator202607TokoProductMapperV2ResponseDataProduct,
     "AffiliatePartner202405CreateAffiliatePartnerCampaignRequestBody": CreateAffiliatePartnerCampaignRequestBody_1.AffiliatePartner202405CreateAffiliatePartnerCampaignRequestBody,
     "AffiliatePartner202405CreateAffiliatePartnerCampaignRequestBodyContactInfo": CreateAffiliatePartnerCampaignRequestBodyContactInfo_1.AffiliatePartner202405CreateAffiliatePartnerCampaignRequestBodyContactInfo,
     "AffiliatePartner202405CreateAffiliatePartnerCampaignResponse": CreateAffiliatePartnerCampaignResponse_1.AffiliatePartner202405CreateAffiliatePartnerCampaignResponse,
@@ -5613,6 +5802,43 @@ let typeMap = {
     "AffiliateSeller202605CheckTargetCollaborationConflictsResponse": CheckTargetCollaborationConflictsResponse_1.AffiliateSeller202605CheckTargetCollaborationConflictsResponse,
     "AffiliateSeller202605CheckTargetCollaborationConflictsResponseData": CheckTargetCollaborationConflictsResponseData_1.AffiliateSeller202605CheckTargetCollaborationConflictsResponseData,
     "AffiliateSeller202605CheckTargetCollaborationConflictsResponseDataConflictItems": CheckTargetCollaborationConflictsResponseDataConflictItems_1.AffiliateSeller202605CheckTargetCollaborationConflictsResponseDataConflictItems,
+    "Analytics202309GetLiveRoomCoreStatsResponse": GetLiveRoomCoreStatsResponse_1.Analytics202309GetLiveRoomCoreStatsResponse,
+    "Analytics202309GetLiveRoomCoreStatsResponseData": GetLiveRoomCoreStatsResponseData_1.Analytics202309GetLiveRoomCoreStatsResponseData,
+    "Analytics202309GetLiveRoomCoreStatsResponseDataStats": GetLiveRoomCoreStatsResponseDataStats_1.Analytics202309GetLiveRoomCoreStatsResponseDataStats,
+    "Analytics202309GetLiveRoomCoreStatsResponseDataStatsLocalGmv": GetLiveRoomCoreStatsResponseDataStatsLocalGmv_1.Analytics202309GetLiveRoomCoreStatsResponseDataStatsLocalGmv,
+    "Analytics202309GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice": GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice_1.Analytics202309GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice,
+    "Analytics202309GetLiveRoomGMVTrendResponse": GetLiveRoomGMVTrendResponse_1.Analytics202309GetLiveRoomGMVTrendResponse,
+    "Analytics202309GetLiveRoomGMVTrendResponseData": GetLiveRoomGMVTrendResponseData_1.Analytics202309GetLiveRoomGMVTrendResponseData,
+    "Analytics202309GetLiveRoomGMVTrendResponseDataGmvTrendPerformances": GetLiveRoomGMVTrendResponseDataGmvTrendPerformances_1.Analytics202309GetLiveRoomGMVTrendResponseDataGmvTrendPerformances,
+    "Analytics202309GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints": GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints_1.Analytics202309GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints,
+    "Analytics202309GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv": GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv_1.Analytics202309GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv,
+    "Analytics202309GetLiveRoomInteractiveTrendsResponse": GetLiveRoomInteractiveTrendsResponse_1.Analytics202309GetLiveRoomInteractiveTrendsResponse,
+    "Analytics202309GetLiveRoomInteractiveTrendsResponseData": GetLiveRoomInteractiveTrendsResponseData_1.Analytics202309GetLiveRoomInteractiveTrendsResponseData,
+    "Analytics202309GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances": GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances_1.Analytics202309GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances,
+    "Analytics202309GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints": GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints_1.Analytics202309GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints,
+    "Analytics202309GetLiveRoomProductStatsResponse": GetLiveRoomProductStatsResponse_1.Analytics202309GetLiveRoomProductStatsResponse,
+    "Analytics202309GetLiveRoomProductStatsResponseData": GetLiveRoomProductStatsResponseData_1.Analytics202309GetLiveRoomProductStatsResponseData,
+    "Analytics202309GetLiveRoomProductStatsResponseDataProductStats": GetLiveRoomProductStatsResponseDataProductStats_1.Analytics202309GetLiveRoomProductStatsResponseDataProductStats,
+    "Analytics202309GetLiveRoomProductStatsResponseDataProductStatsLocalGmv": GetLiveRoomProductStatsResponseDataProductStatsLocalGmv_1.Analytics202309GetLiveRoomProductStatsResponseDataProductStatsLocalGmv,
+    "Analytics202309GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice": GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice_1.Analytics202309GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice,
+    "Analytics202309GetLiveRoomTrafficPerformanceResponse": GetLiveRoomTrafficPerformanceResponse_1.Analytics202309GetLiveRoomTrafficPerformanceResponse,
+    "Analytics202309GetLiveRoomTrafficPerformanceResponseData": GetLiveRoomTrafficPerformanceResponseData_1.Analytics202309GetLiveRoomTrafficPerformanceResponseData,
+    "Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances": GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances_1.Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances,
+    "Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource": GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource_1.Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource,
+    "Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources": GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources_1.Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources,
+    "Analytics202309GetLiveRoomUserPortraitsResponse": GetLiveRoomUserPortraitsResponse_1.Analytics202309GetLiveRoomUserPortraitsResponse,
+    "Analytics202309GetLiveRoomUserPortraitsResponseData": GetLiveRoomUserPortraitsResponseData_1.Analytics202309GetLiveRoomUserPortraitsResponseData,
+    "Analytics202309GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators": GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators_1.Analytics202309GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators,
+    "Analytics202309GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators": GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators_1.Analytics202309GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators,
+    "Analytics202309GetLiveRoomUserPortraitsResponseDataAllFanIndicators": GetLiveRoomUserPortraitsResponseDataAllFanIndicators_1.Analytics202309GetLiveRoomUserPortraitsResponseDataAllFanIndicators,
+    "Analytics202309GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators": GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators_1.Analytics202309GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators,
+    "Analytics202309GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators": GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators_1.Analytics202309GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators,
+    "Analytics202309GetLiveRoomUserPortraitsResponseDataPaidFanIndicators": GetLiveRoomUserPortraitsResponseDataPaidFanIndicators_1.Analytics202309GetLiveRoomUserPortraitsResponseDataPaidFanIndicators,
+    "Analytics202309GetLiveRoomUserPortraitsResponseDataRegionIndicators": GetLiveRoomUserPortraitsResponseDataRegionIndicators_1.Analytics202309GetLiveRoomUserPortraitsResponseDataRegionIndicators,
+    "Analytics202309GetLiveRoomViewTrendsResponse": GetLiveRoomViewTrendsResponse_1.Analytics202309GetLiveRoomViewTrendsResponse,
+    "Analytics202309GetLiveRoomViewTrendsResponseData": GetLiveRoomViewTrendsResponseData_1.Analytics202309GetLiveRoomViewTrendsResponseData,
+    "Analytics202309GetLiveRoomViewTrendsResponseDataViewTrendPerformances": GetLiveRoomViewTrendsResponseDataViewTrendPerformances_1.Analytics202309GetLiveRoomViewTrendsResponseDataViewTrendPerformances,
+    "Analytics202309GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints": GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints_1.Analytics202309GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints,
     "Analytics202405GetShopPerformanceResponse": GetShopPerformanceResponse_1.Analytics202405GetShopPerformanceResponse,
     "Analytics202405GetShopPerformanceResponseData": GetShopPerformanceResponseData_1.Analytics202405GetShopPerformanceResponseData,
     "Analytics202405GetShopPerformanceResponseDataPerformance": GetShopPerformanceResponseDataPerformance_1.Analytics202405GetShopPerformanceResponseDataPerformance,
@@ -5657,21 +5883,21 @@ let typeMap = {
     "Analytics202405GetShopProductPerformanceListResponseData": GetShopProductPerformanceListResponseData_1.Analytics202405GetShopProductPerformanceListResponseData,
     "Analytics202405GetShopProductPerformanceListResponseDataProducts": GetShopProductPerformanceListResponseDataProducts_1.Analytics202405GetShopProductPerformanceListResponseDataProducts,
     "Analytics202405GetShopProductPerformanceListResponseDataProductsGmv": GetShopProductPerformanceListResponseDataProductsGmv_1.Analytics202405GetShopProductPerformanceListResponseDataProductsGmv,
+    "Analytics202406GetShopSKUPerformanceDetailResponse": GetShopSKUPerformanceDetailResponse_1.Analytics202406GetShopSKUPerformanceDetailResponse,
+    "Analytics202406GetShopSKUPerformanceDetailResponseData": GetShopSKUPerformanceDetailResponseData_1.Analytics202406GetShopSKUPerformanceDetailResponseData,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformance": GetShopSKUPerformanceDetailResponseDataPerformance_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformance,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervals": GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervals_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervals,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv": GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmv,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdown": GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdown_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsGmvBreakdown,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown": GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervals": GetShopSKUPerformanceDetailResponseDataPerformanceIntervals_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervals,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv": GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown": GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown,
+    "Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsUnitsSoldBreakdown": GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsUnitsSoldBreakdown_1.Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsUnitsSoldBreakdown,
     "Analytics202406GetShopSKUPerformanceListResponse": GetShopSKUPerformanceListResponse_1.Analytics202406GetShopSKUPerformanceListResponse,
     "Analytics202406GetShopSKUPerformanceListResponseData": GetShopSKUPerformanceListResponseData_1.Analytics202406GetShopSKUPerformanceListResponseData,
     "Analytics202406GetShopSKUPerformanceListResponseDataSkus": GetShopSKUPerformanceListResponseDataSkus_1.Analytics202406GetShopSKUPerformanceListResponseDataSkus,
     "Analytics202406GetShopSKUPerformanceListResponseDataSkusGmv": GetShopSKUPerformanceListResponseDataSkusGmv_1.Analytics202406GetShopSKUPerformanceListResponseDataSkusGmv,
-    "Analytics202406GetShopSKUPerformanceResponse": GetShopSKUPerformanceResponse_1.Analytics202406GetShopSKUPerformanceResponse,
-    "Analytics202406GetShopSKUPerformanceResponseData": GetShopSKUPerformanceResponseData_1.Analytics202406GetShopSKUPerformanceResponseData,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformance": GetShopSKUPerformanceResponseDataPerformance_1.Analytics202406GetShopSKUPerformanceResponseDataPerformance,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformanceComparisonIntervals": GetShopSKUPerformanceResponseDataPerformanceComparisonIntervals_1.Analytics202406GetShopSKUPerformanceResponseDataPerformanceComparisonIntervals,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmv": GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmv_1.Analytics202406GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmv,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdown": GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdown_1.Analytics202406GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsGmvBreakdown,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown": GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown_1.Analytics202406GetShopSKUPerformanceResponseDataPerformanceComparisonIntervalsUnitsSoldBreakdown,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformanceIntervals": GetShopSKUPerformanceResponseDataPerformanceIntervals_1.Analytics202406GetShopSKUPerformanceResponseDataPerformanceIntervals,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv": GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv_1.Analytics202406GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown": GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown_1.Analytics202406GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown,
-    "Analytics202406GetShopSKUPerformanceResponseDataPerformanceIntervalsUnitsSoldBreakdown": GetShopSKUPerformanceResponseDataPerformanceIntervalsUnitsSoldBreakdown_1.Analytics202406GetShopSKUPerformanceResponseDataPerformanceIntervalsUnitsSoldBreakdown,
     "Analytics202409GetShopVideoPerformanceDetailsResponse": GetShopVideoPerformanceDetailsResponse_1.Analytics202409GetShopVideoPerformanceDetailsResponse,
     "Analytics202409GetShopVideoPerformanceDetailsResponseData": GetShopVideoPerformanceDetailsResponseData_1.Analytics202409GetShopVideoPerformanceDetailsResponseData,
     "Analytics202409GetShopVideoPerformanceDetailsResponseDataEngagementData": GetShopVideoPerformanceDetailsResponseDataEngagementData_1.Analytics202409GetShopVideoPerformanceDetailsResponseDataEngagementData,
@@ -5696,6 +5922,43 @@ let typeMap = {
     "Analytics202409GetShopVideoProductPerformanceListResponseData": GetShopVideoProductPerformanceListResponseData_1.Analytics202409GetShopVideoProductPerformanceListResponseData,
     "Analytics202409GetShopVideoProductPerformanceListResponseDataProducts": GetShopVideoProductPerformanceListResponseDataProducts_1.Analytics202409GetShopVideoProductPerformanceListResponseDataProducts,
     "Analytics202409GetShopVideoProductPerformanceListResponseDataProductsGmv": GetShopVideoProductPerformanceListResponseDataProductsGmv_1.Analytics202409GetShopVideoProductPerformanceListResponseDataProductsGmv,
+    "Analytics202502GetLiveRoomCoreStatsResponse": GetLiveRoomCoreStatsResponse_2.Analytics202502GetLiveRoomCoreStatsResponse,
+    "Analytics202502GetLiveRoomCoreStatsResponseData": GetLiveRoomCoreStatsResponseData_2.Analytics202502GetLiveRoomCoreStatsResponseData,
+    "Analytics202502GetLiveRoomCoreStatsResponseDataStats": GetLiveRoomCoreStatsResponseDataStats_2.Analytics202502GetLiveRoomCoreStatsResponseDataStats,
+    "Analytics202502GetLiveRoomCoreStatsResponseDataStatsLocalGmv": GetLiveRoomCoreStatsResponseDataStatsLocalGmv_2.Analytics202502GetLiveRoomCoreStatsResponseDataStatsLocalGmv,
+    "Analytics202502GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice": GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice_2.Analytics202502GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice,
+    "Analytics202502GetLiveRoomGMVTrendResponse": GetLiveRoomGMVTrendResponse_2.Analytics202502GetLiveRoomGMVTrendResponse,
+    "Analytics202502GetLiveRoomGMVTrendResponseData": GetLiveRoomGMVTrendResponseData_2.Analytics202502GetLiveRoomGMVTrendResponseData,
+    "Analytics202502GetLiveRoomGMVTrendResponseDataGmvTrendPerformances": GetLiveRoomGMVTrendResponseDataGmvTrendPerformances_2.Analytics202502GetLiveRoomGMVTrendResponseDataGmvTrendPerformances,
+    "Analytics202502GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints": GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints_2.Analytics202502GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPoints,
+    "Analytics202502GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv": GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv_2.Analytics202502GetLiveRoomGMVTrendResponseDataGmvTrendPerformancesDataPointsGmv,
+    "Analytics202502GetLiveRoomInteractiveTrendsResponse": GetLiveRoomInteractiveTrendsResponse_2.Analytics202502GetLiveRoomInteractiveTrendsResponse,
+    "Analytics202502GetLiveRoomInteractiveTrendsResponseData": GetLiveRoomInteractiveTrendsResponseData_2.Analytics202502GetLiveRoomInteractiveTrendsResponseData,
+    "Analytics202502GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances": GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances_2.Analytics202502GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformances,
+    "Analytics202502GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints": GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints_2.Analytics202502GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints,
+    "Analytics202502GetLiveRoomProductStatsResponse": GetLiveRoomProductStatsResponse_2.Analytics202502GetLiveRoomProductStatsResponse,
+    "Analytics202502GetLiveRoomProductStatsResponseData": GetLiveRoomProductStatsResponseData_2.Analytics202502GetLiveRoomProductStatsResponseData,
+    "Analytics202502GetLiveRoomProductStatsResponseDataProductStats": GetLiveRoomProductStatsResponseDataProductStats_2.Analytics202502GetLiveRoomProductStatsResponseDataProductStats,
+    "Analytics202502GetLiveRoomProductStatsResponseDataProductStatsLocalGmv": GetLiveRoomProductStatsResponseDataProductStatsLocalGmv_2.Analytics202502GetLiveRoomProductStatsResponseDataProductStatsLocalGmv,
+    "Analytics202502GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice": GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice_2.Analytics202502GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice,
+    "Analytics202502GetLiveRoomTrafficPerformanceResponse": GetLiveRoomTrafficPerformanceResponse_2.Analytics202502GetLiveRoomTrafficPerformanceResponse,
+    "Analytics202502GetLiveRoomTrafficPerformanceResponseData": GetLiveRoomTrafficPerformanceResponseData_2.Analytics202502GetLiveRoomTrafficPerformanceResponseData,
+    "Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances": GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances_2.Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances,
+    "Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource": GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource_2.Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource,
+    "Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources": GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources_2.Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources,
+    "Analytics202502GetLiveRoomUserPortraitsResponse": GetLiveRoomUserPortraitsResponse_2.Analytics202502GetLiveRoomUserPortraitsResponse,
+    "Analytics202502GetLiveRoomUserPortraitsResponseData": GetLiveRoomUserPortraitsResponseData_2.Analytics202502GetLiveRoomUserPortraitsResponseData,
+    "Analytics202502GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators": GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators_2.Analytics202502GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicators,
+    "Analytics202502GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators": GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators_2.Analytics202502GetLiveRoomUserPortraitsResponseDataAllAdsGenderIndicators,
+    "Analytics202502GetLiveRoomUserPortraitsResponseDataAllFanIndicators": GetLiveRoomUserPortraitsResponseDataAllFanIndicators_2.Analytics202502GetLiveRoomUserPortraitsResponseDataAllFanIndicators,
+    "Analytics202502GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators": GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators_2.Analytics202502GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndicators,
+    "Analytics202502GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators": GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators_2.Analytics202502GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators,
+    "Analytics202502GetLiveRoomUserPortraitsResponseDataPaidFanIndicators": GetLiveRoomUserPortraitsResponseDataPaidFanIndicators_2.Analytics202502GetLiveRoomUserPortraitsResponseDataPaidFanIndicators,
+    "Analytics202502GetLiveRoomUserPortraitsResponseDataRegionIndicators": GetLiveRoomUserPortraitsResponseDataRegionIndicators_2.Analytics202502GetLiveRoomUserPortraitsResponseDataRegionIndicators,
+    "Analytics202502GetLiveRoomViewTrendsResponse": GetLiveRoomViewTrendsResponse_2.Analytics202502GetLiveRoomViewTrendsResponse,
+    "Analytics202502GetLiveRoomViewTrendsResponseData": GetLiveRoomViewTrendsResponseData_2.Analytics202502GetLiveRoomViewTrendsResponseData,
+    "Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformances": GetLiveRoomViewTrendsResponseDataViewTrendPerformances_2.Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformances,
+    "Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints": GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints_2.Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints,
     "Analytics202508GetShopLIVEPerformanceListResponse": GetShopLIVEPerformanceListResponse_1.Analytics202508GetShopLIVEPerformanceListResponse,
     "Analytics202508GetShopLIVEPerformanceListResponseData": GetShopLIVEPerformanceListResponseData_1.Analytics202508GetShopLIVEPerformanceListResponseData,
     "Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessions": GetShopLIVEPerformanceListResponseDataLiveStreamSessions_1.Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessions,
@@ -5762,17 +6025,17 @@ let typeMap = {
     "Analytics202509GetShopProductPerformanceListResponseDataProducts": GetShopProductPerformanceListResponseDataProducts_2.Analytics202509GetShopProductPerformanceListResponseDataProducts,
     "Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance": GetShopProductPerformanceListResponseDataProductsOverallPerformance_1.Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance,
     "Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv": GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv_1.Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv,
+    "Analytics202509GetShopSKUPerformanceDetailResponse": GetShopSKUPerformanceDetailResponse_2.Analytics202509GetShopSKUPerformanceDetailResponse,
+    "Analytics202509GetShopSKUPerformanceDetailResponseData": GetShopSKUPerformanceDetailResponseData_2.Analytics202509GetShopSKUPerformanceDetailResponseData,
+    "Analytics202509GetShopSKUPerformanceDetailResponseDataPerformance": GetShopSKUPerformanceDetailResponseDataPerformance_2.Analytics202509GetShopSKUPerformanceDetailResponseDataPerformance,
+    "Analytics202509GetShopSKUPerformanceDetailResponseDataPerformanceIntervals": GetShopSKUPerformanceDetailResponseDataPerformanceIntervals_2.Analytics202509GetShopSKUPerformanceDetailResponseDataPerformanceIntervals,
+    "Analytics202509GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv": GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv_2.Analytics202509GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv,
+    "Analytics202509GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown": GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown_2.Analytics202509GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmvBreakdown,
+    "Analytics202509GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsItemsSoldBreakdown": GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsItemsSoldBreakdown_1.Analytics202509GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsItemsSoldBreakdown,
     "Analytics202509GetShopSKUPerformanceListResponse": GetShopSKUPerformanceListResponse_2.Analytics202509GetShopSKUPerformanceListResponse,
     "Analytics202509GetShopSKUPerformanceListResponseData": GetShopSKUPerformanceListResponseData_2.Analytics202509GetShopSKUPerformanceListResponseData,
     "Analytics202509GetShopSKUPerformanceListResponseDataSkus": GetShopSKUPerformanceListResponseDataSkus_2.Analytics202509GetShopSKUPerformanceListResponseDataSkus,
     "Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv": GetShopSKUPerformanceListResponseDataSkusGmv_2.Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv,
-    "Analytics202509GetShopSKUPerformanceResponse": GetShopSKUPerformanceResponse_2.Analytics202509GetShopSKUPerformanceResponse,
-    "Analytics202509GetShopSKUPerformanceResponseData": GetShopSKUPerformanceResponseData_2.Analytics202509GetShopSKUPerformanceResponseData,
-    "Analytics202509GetShopSKUPerformanceResponseDataPerformance": GetShopSKUPerformanceResponseDataPerformance_2.Analytics202509GetShopSKUPerformanceResponseDataPerformance,
-    "Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervals": GetShopSKUPerformanceResponseDataPerformanceIntervals_2.Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervals,
-    "Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv": GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv_2.Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmv,
-    "Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown": GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown_2.Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsGmvBreakdown,
-    "Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown": GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown_1.Analytics202509GetShopSKUPerformanceResponseDataPerformanceIntervalsItemsSoldBreakdown,
     "Analytics202509GetShopVideoPerformanceDetailsResponse": GetShopVideoPerformanceDetailsResponse_2.Analytics202509GetShopVideoPerformanceDetailsResponse,
     "Analytics202509GetShopVideoPerformanceDetailsResponseData": GetShopVideoPerformanceDetailsResponseData_2.Analytics202509GetShopVideoPerformanceDetailsResponseData,
     "Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformance": GetShopVideoPerformanceDetailsResponseDataPerformance_2.Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformance,
@@ -5804,20 +6067,20 @@ let typeMap = {
     "Analytics202509GetShopVideoProductPerformanceListResponseData": GetShopVideoProductPerformanceListResponseData_2.Analytics202509GetShopVideoProductPerformanceListResponseData,
     "Analytics202509GetShopVideoProductPerformanceListResponseDataProducts": GetShopVideoProductPerformanceListResponseDataProducts_2.Analytics202509GetShopVideoProductPerformanceListResponseDataProducts,
     "Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv": GetShopVideoProductPerformanceListResponseDataProductsGmv_2.Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponse": GetShopLIVEPerformancePerMinutesResponse_1.Analytics202510GetShopLIVEPerformancePerMinutesResponse,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseData": GetShopLIVEPerformancePerMinutesResponseData_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseData,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformance": GetShopLIVEPerformancePerMinutesResponseDataPerformance_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformance,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervals,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversion,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionAvgPrice,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionClickToOrderRate,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsConversionGpm,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsInteractions,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSales,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsSalesGmv,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic": GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceIntervalsTraffic,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall": GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverall,
-    "Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv": GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv_1.Analytics202510GetShopLIVEPerformancePerMinutesResponseDataPerformanceOverallGmv,
+    "Analytics202510GetShopLIVEMinutePerformanceResponse": GetShopLIVEMinutePerformanceResponse_1.Analytics202510GetShopLIVEMinutePerformanceResponse,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseData": GetShopLIVEMinutePerformanceResponseData_1.Analytics202510GetShopLIVEMinutePerformanceResponseData,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformance": GetShopLIVEMinutePerformanceResponseDataPerformance_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformance,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervals": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervals_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervals,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversion": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversion_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversion,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionAvgPrice": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionAvgPrice_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionAvgPrice,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionClickToOrderRate": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionClickToOrderRate_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionClickToOrderRate,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsInteractions": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsInteractions_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsInteractions,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSalesGmv": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSalesGmv_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSalesGmv,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic": GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceOverall": GetShopLIVEMinutePerformanceResponseDataPerformanceOverall_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceOverall,
+    "Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceOverallGmv": GetShopLIVEMinutePerformanceResponseDataPerformanceOverallGmv_1.Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceOverallGmv,
     "Analytics202510GetShopPerformancePerHourResponse": GetShopPerformancePerHourResponse_1.Analytics202510GetShopPerformancePerHourResponse,
     "Analytics202510GetShopPerformancePerHourResponseData": GetShopPerformancePerHourResponseData_1.Analytics202510GetShopPerformancePerHourResponseData,
     "Analytics202510GetShopPerformancePerHourResponseDataPerformance": GetShopPerformancePerHourResponseDataPerformance_1.Analytics202510GetShopPerformancePerHourResponseDataPerformance,
@@ -5828,9 +6091,9 @@ let typeMap = {
     "Analytics202511GetBestsellingCreatorsResponse": GetBestsellingCreatorsResponse_1.Analytics202511GetBestsellingCreatorsResponse,
     "Analytics202511GetBestsellingCreatorsResponseData": GetBestsellingCreatorsResponseData_1.Analytics202511GetBestsellingCreatorsResponseData,
     "Analytics202511GetBestsellingCreatorsResponseDataCreators": GetBestsellingCreatorsResponseDataCreators_1.Analytics202511GetBestsellingCreatorsResponseDataCreators,
-    "Analytics202511GetBestsellingLIVEsResponse": GetBestsellingLIVEsResponse_1.Analytics202511GetBestsellingLIVEsResponse,
-    "Analytics202511GetBestsellingLIVEsResponseData": GetBestsellingLIVEsResponseData_1.Analytics202511GetBestsellingLIVEsResponseData,
-    "Analytics202511GetBestsellingLIVEsResponseDataLives": GetBestsellingLIVEsResponseDataLives_1.Analytics202511GetBestsellingLIVEsResponseDataLives,
+    "Analytics202511GetBestsellingLIVESessionsResponse": GetBestsellingLIVESessionsResponse_1.Analytics202511GetBestsellingLIVESessionsResponse,
+    "Analytics202511GetBestsellingLIVESessionsResponseData": GetBestsellingLIVESessionsResponseData_1.Analytics202511GetBestsellingLIVESessionsResponseData,
+    "Analytics202511GetBestsellingLIVESessionsResponseDataLives": GetBestsellingLIVESessionsResponseDataLives_1.Analytics202511GetBestsellingLIVESessionsResponseDataLives,
     "Analytics202511GetBestsellingProductsResponse": GetBestsellingProductsResponse_1.Analytics202511GetBestsellingProductsResponse,
     "Analytics202511GetBestsellingProductsResponseData": GetBestsellingProductsResponseData_1.Analytics202511GetBestsellingProductsResponseData,
     "Analytics202511GetBestsellingProductsResponseDataProducts": GetBestsellingProductsResponseDataProducts_1.Analytics202511GetBestsellingProductsResponseDataProducts,
@@ -6170,6 +6433,11 @@ let typeMap = {
     "Fulfillment202601RedeemInfoCallbackResponse": RedeemInfoCallbackResponse_1.Fulfillment202601RedeemInfoCallbackResponse,
     "Fulfillment202601RedeemInfoCallbackResponseData": RedeemInfoCallbackResponseData_1.Fulfillment202601RedeemInfoCallbackResponseData,
     "Fulfillment202601RedeemInfoCallbackResponseDataOrderStatuses": RedeemInfoCallbackResponseDataOrderStatuses_1.Fulfillment202601RedeemInfoCallbackResponseDataOrderStatuses,
+    "Fulfillment202606GetPodDetailRequestBody": GetPodDetailRequestBody_1.Fulfillment202606GetPodDetailRequestBody,
+    "Fulfillment202606GetPodDetailRequestBodyQueryOrderLines": GetPodDetailRequestBodyQueryOrderLines_1.Fulfillment202606GetPodDetailRequestBodyQueryOrderLines,
+    "Fulfillment202606GetPodDetailResponse": GetPodDetailResponse_1.Fulfillment202606GetPodDetailResponse,
+    "Fulfillment202606GetPodDetailResponseData": GetPodDetailResponseData_1.Fulfillment202606GetPodDetailResponseData,
+    "Fulfillment202606GetPodDetailResponseDataPodDetails": GetPodDetailResponseDataPodDetails_1.Fulfillment202606GetPodDetailResponseDataPodDetails,
     "Logistics202309GetGlobalSellerWarehouseResponse": GetGlobalSellerWarehouseResponse_1.Logistics202309GetGlobalSellerWarehouseResponse,
     "Logistics202309GetGlobalSellerWarehouseResponseData": GetGlobalSellerWarehouseResponseData_1.Logistics202309GetGlobalSellerWarehouseResponseData,
     "Logistics202309GetGlobalSellerWarehouseResponseDataGlobalWarehouses": GetGlobalSellerWarehouseResponseDataGlobalWarehouses_1.Logistics202309GetGlobalSellerWarehouseResponseDataGlobalWarehouses,
@@ -6260,6 +6528,11 @@ let typeMap = {
     "Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResultsBlindBoxOrderLineList": UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResultsBlindBoxOrderLineList_1.Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResultsBlindBoxOrderLineList,
     "Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults": UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults_2.Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults,
     "Order202605UpdateTheBlindBoxOpeningResultsResponse": UpdateTheBlindBoxOpeningResultsResponse_2.Order202605UpdateTheBlindBoxOpeningResultsResponse,
+    "Order202606PodDetailsRequestBody": PodDetailsRequestBody_1.Order202606PodDetailsRequestBody,
+    "Order202606PodDetailsRequestBodyQueryOrderLines": PodDetailsRequestBodyQueryOrderLines_1.Order202606PodDetailsRequestBodyQueryOrderLines,
+    "Order202606PodDetailsResponse": PodDetailsResponse_1.Order202606PodDetailsResponse,
+    "Order202606PodDetailsResponseData": PodDetailsResponseData_1.Order202606PodDetailsResponseData,
+    "Order202606PodDetailsResponseDataPodDetails": PodDetailsResponseDataPodDetails_1.Order202606PodDetailsResponseDataPodDetails,
     "Product202309ActivateProductRequestBody": ActivateProductRequestBody_1.Product202309ActivateProductRequestBody,
     "Product202309ActivateProductResponse": ActivateProductResponse_1.Product202309ActivateProductResponse,
     "Product202309ActivateProductResponseData": ActivateProductResponseData_1.Product202309ActivateProductResponseData,
@@ -6352,6 +6625,7 @@ let typeMap = {
     "Product202309CreateProductRequestBodyProductAttributes": CreateProductRequestBodyProductAttributes_1.Product202309CreateProductRequestBodyProductAttributes,
     "Product202309CreateProductRequestBodyProductAttributesValues": CreateProductRequestBodyProductAttributesValues_1.Product202309CreateProductRequestBodyProductAttributesValues,
     "Product202309CreateProductRequestBodyProductTagOperations": CreateProductRequestBodyProductTagOperations_1.Product202309CreateProductRequestBodyProductTagOperations,
+    "Product202309CreateProductRequestBodyPurchaseOrderQuantityLimit": CreateProductRequestBodyPurchaseOrderQuantityLimit_1.Product202309CreateProductRequestBodyPurchaseOrderQuantityLimit,
     "Product202309CreateProductRequestBodyScheduledSale": CreateProductRequestBodyScheduledSale_1.Product202309CreateProductRequestBodyScheduledSale,
     "Product202309CreateProductRequestBodySizeChart": CreateProductRequestBodySizeChart_1.Product202309CreateProductRequestBodySizeChart,
     "Product202309CreateProductRequestBodySizeChartImage": CreateProductRequestBodySizeChartImage_1.Product202309CreateProductRequestBodySizeChartImage,
@@ -6574,6 +6848,7 @@ let typeMap = {
     "Product202309GetProductResponseDataSkusPreSale": GetProductResponseDataSkusPreSale_1.Product202309GetProductResponseDataSkusPreSale,
     "Product202309GetProductResponseDataSkusPreSaleFulfillmentType": GetProductResponseDataSkusPreSaleFulfillmentType_1.Product202309GetProductResponseDataSkusPreSaleFulfillmentType,
     "Product202309GetProductResponseDataSkusPrice": GetProductResponseDataSkusPrice_1.Product202309GetProductResponseDataSkusPrice,
+    "Product202309GetProductResponseDataSkusPurchaseOrderQuantityLimit": GetProductResponseDataSkusPurchaseOrderQuantityLimit_1.Product202309GetProductResponseDataSkusPurchaseOrderQuantityLimit,
     "Product202309GetProductResponseDataSkusSalesAttributes": GetProductResponseDataSkusSalesAttributes_1.Product202309GetProductResponseDataSkusSalesAttributes,
     "Product202309GetProductResponseDataSkusSalesAttributesSkuImg": GetProductResponseDataSkusSalesAttributesSkuImg_1.Product202309GetProductResponseDataSkusSalesAttributesSkuImg,
     "Product202309GetProductResponseDataSkusSalesAttributesSupplementarySkuImages": GetProductResponseDataSkusSalesAttributesSupplementarySkuImages_1.Product202309GetProductResponseDataSkusSalesAttributesSupplementarySkuImages,
@@ -6886,6 +7161,7 @@ let typeMap = {
     "Product202509EditProductRequestBodyProductAttributes": EditProductRequestBodyProductAttributes_2.Product202509EditProductRequestBodyProductAttributes,
     "Product202509EditProductRequestBodyProductAttributesValues": EditProductRequestBodyProductAttributesValues_2.Product202509EditProductRequestBodyProductAttributesValues,
     "Product202509EditProductRequestBodyProductTagOperations": EditProductRequestBodyProductTagOperations_2.Product202509EditProductRequestBodyProductTagOperations,
+    "Product202509EditProductRequestBodyPurchaseOrderQuantityLimit": EditProductRequestBodyPurchaseOrderQuantityLimit_1.Product202509EditProductRequestBodyPurchaseOrderQuantityLimit,
     "Product202509EditProductRequestBodyReplicatedProducts": EditProductRequestBodyReplicatedProducts_2.Product202509EditProductRequestBodyReplicatedProducts,
     "Product202509EditProductRequestBodyReplicatedProductsSkus": EditProductRequestBodyReplicatedProductsSkus_2.Product202509EditProductRequestBodyReplicatedProductsSkus,
     "Product202509EditProductRequestBodyReplicatedProductsSkusInventory": EditProductRequestBodyReplicatedProductsSkusInventory_2.Product202509EditProductRequestBodyReplicatedProductsSkusInventory,
@@ -7060,20 +7336,20 @@ let typeMap = {
     "Product202606ListProductsSKPPStatusResponseData": ListProductsSKPPStatusResponseData_2.Product202606ListProductsSKPPStatusResponseData,
     "Product202606ListProductsSKPPStatusResponseDataProducts": ListProductsSKPPStatusResponseDataProducts_2.Product202606ListProductsSKPPStatusResponseDataProducts,
     "Product202606ListProductsSKPPStatusResponseDataProductsRewards": ListProductsSKPPStatusResponseDataProductsRewards_2.Product202606ListProductsSKPPStatusResponseDataProductsRewards,
-    "Promotion202309CreateActivityRequestBody": CreateActivityRequestBody_1.Promotion202309CreateActivityRequestBody,
-    "Promotion202309CreateActivityRequestBodyDiscount": CreateActivityRequestBodyDiscount_1.Promotion202309CreateActivityRequestBodyDiscount,
-    "Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount": CreateActivityRequestBodyDiscountBmsmDiscount_1.Promotion202309CreateActivityRequestBodyDiscountBmsmDiscount,
-    "Promotion202309CreateActivityRequestBodyDiscountBmsmDiscountDetails": CreateActivityRequestBodyDiscountBmsmDiscountDetails_1.Promotion202309CreateActivityRequestBodyDiscountBmsmDiscountDetails,
-    "Promotion202309CreateActivityRequestBodyDiscountBxgyDiscount": CreateActivityRequestBodyDiscountBxgyDiscount_1.Promotion202309CreateActivityRequestBodyDiscountBxgyDiscount,
-    "Promotion202309CreateActivityRequestBodyDiscountGiftDiscount": CreateActivityRequestBodyDiscountGiftDiscount_1.Promotion202309CreateActivityRequestBodyDiscountGiftDiscount,
-    "Promotion202309CreateActivityRequestBodyDiscountGiftDiscountGiftInfos": CreateActivityRequestBodyDiscountGiftDiscountGiftInfos_1.Promotion202309CreateActivityRequestBodyDiscountGiftDiscountGiftInfos,
-    "Promotion202309CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails": CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309CreateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails,
-    "Promotion202309CreateActivityRequestBodyDiscountShippingDiscount": CreateActivityRequestBodyDiscountShippingDiscount_1.Promotion202309CreateActivityRequestBodyDiscountShippingDiscount,
-    "Promotion202309CreateActivityRequestBodyDiscountShippingDiscountAreaScope": CreateActivityRequestBodyDiscountShippingDiscountAreaScope_1.Promotion202309CreateActivityRequestBodyDiscountShippingDiscountAreaScope,
-    "Promotion202309CreateActivityRequestBodyParticipationLimit": CreateActivityRequestBodyParticipationLimit_1.Promotion202309CreateActivityRequestBodyParticipationLimit,
-    "Promotion202309CreateActivityRequestBodyTargetUserInfo": CreateActivityRequestBodyTargetUserInfo_1.Promotion202309CreateActivityRequestBodyTargetUserInfo,
-    "Promotion202309CreateActivityResponse": CreateActivityResponse_1.Promotion202309CreateActivityResponse,
-    "Promotion202309CreateActivityResponseData": CreateActivityResponseData_1.Promotion202309CreateActivityResponseData,
+    "Promotion202309CreatePromotionActivityRequestBody": CreatePromotionActivityRequestBody_1.Promotion202309CreatePromotionActivityRequestBody,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscount": CreatePromotionActivityRequestBodyDiscount_1.Promotion202309CreatePromotionActivityRequestBodyDiscount,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscountBmsmDiscount": CreatePromotionActivityRequestBodyDiscountBmsmDiscount_1.Promotion202309CreatePromotionActivityRequestBodyDiscountBmsmDiscount,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails": CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails_1.Promotion202309CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscountBxgyDiscount": CreatePromotionActivityRequestBodyDiscountBxgyDiscount_1.Promotion202309CreatePromotionActivityRequestBodyDiscountBxgyDiscount,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscount": CreatePromotionActivityRequestBodyDiscountGiftDiscount_1.Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscount,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos": CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos_1.Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails": CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscountShippingDiscount": CreatePromotionActivityRequestBodyDiscountShippingDiscount_1.Promotion202309CreatePromotionActivityRequestBodyDiscountShippingDiscount,
+    "Promotion202309CreatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope": CreatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope_1.Promotion202309CreatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope,
+    "Promotion202309CreatePromotionActivityRequestBodyParticipationLimit": CreatePromotionActivityRequestBodyParticipationLimit_1.Promotion202309CreatePromotionActivityRequestBodyParticipationLimit,
+    "Promotion202309CreatePromotionActivityRequestBodyTargetUserInfo": CreatePromotionActivityRequestBodyTargetUserInfo_1.Promotion202309CreatePromotionActivityRequestBodyTargetUserInfo,
+    "Promotion202309CreatePromotionActivityResponse": CreatePromotionActivityResponse_1.Promotion202309CreatePromotionActivityResponse,
+    "Promotion202309CreatePromotionActivityResponseData": CreatePromotionActivityResponseData_1.Promotion202309CreatePromotionActivityResponseData,
     "Promotion202309DeactivateActivityResponse": DeactivateActivityResponse_1.Promotion202309DeactivateActivityResponse,
     "Promotion202309DeactivateActivityResponseData": DeactivateActivityResponseData_1.Promotion202309DeactivateActivityResponseData,
     "Promotion202309GetActivityResponse": GetActivityResponse_1.Promotion202309GetActivityResponse,
@@ -7094,42 +7370,42 @@ let typeMap = {
     "Promotion202309GetActivityResponseDataProductsSkus": GetActivityResponseDataProductsSkus_1.Promotion202309GetActivityResponseDataProductsSkus,
     "Promotion202309GetActivityResponseDataProductsSkusActivityPrice": GetActivityResponseDataProductsSkusActivityPrice_1.Promotion202309GetActivityResponseDataProductsSkusActivityPrice,
     "Promotion202309GetActivityResponseDataTargetUserInfo": GetActivityResponseDataTargetUserInfo_1.Promotion202309GetActivityResponseDataTargetUserInfo,
-    "Promotion202309RemoveActivityProductRequestBody": RemoveActivityProductRequestBody_1.Promotion202309RemoveActivityProductRequestBody,
-    "Promotion202309RemoveActivityProductResponse": RemoveActivityProductResponse_1.Promotion202309RemoveActivityProductResponse,
-    "Promotion202309RemoveActivityProductResponseData": RemoveActivityProductResponseData_1.Promotion202309RemoveActivityProductResponseData,
-    "Promotion202309SearchActivitiesRequestBody": SearchActivitiesRequestBody_1.Promotion202309SearchActivitiesRequestBody,
-    "Promotion202309SearchActivitiesResponse": SearchActivitiesResponse_1.Promotion202309SearchActivitiesResponse,
-    "Promotion202309SearchActivitiesResponseData": SearchActivitiesResponseData_1.Promotion202309SearchActivitiesResponseData,
-    "Promotion202309SearchActivitiesResponseDataActivities": SearchActivitiesResponseDataActivities_1.Promotion202309SearchActivitiesResponseDataActivities,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscount": SearchActivitiesResponseDataActivitiesDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscount,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount": SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountBmsmDiscount,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails": SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount": SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountBxgyDiscount,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscount": SearchActivitiesResponseDataActivitiesDiscountGiftDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscount,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos": SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails": SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountShippingDiscount": SearchActivitiesResponseDataActivitiesDiscountShippingDiscount_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountShippingDiscount,
-    "Promotion202309SearchActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope": SearchActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope_1.Promotion202309SearchActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope,
-    "Promotion202309SearchActivitiesResponseDataActivitiesParticipationLimit": SearchActivitiesResponseDataActivitiesParticipationLimit_1.Promotion202309SearchActivitiesResponseDataActivitiesParticipationLimit,
-    "Promotion202309UpdateActivityProductRequestBody": UpdateActivityProductRequestBody_1.Promotion202309UpdateActivityProductRequestBody,
-    "Promotion202309UpdateActivityProductRequestBodyProducts": UpdateActivityProductRequestBodyProducts_1.Promotion202309UpdateActivityProductRequestBodyProducts,
-    "Promotion202309UpdateActivityProductRequestBodyProductsSkus": UpdateActivityProductRequestBodyProductsSkus_1.Promotion202309UpdateActivityProductRequestBodyProductsSkus,
-    "Promotion202309UpdateActivityProductResponse": UpdateActivityProductResponse_1.Promotion202309UpdateActivityProductResponse,
-    "Promotion202309UpdateActivityProductResponseData": UpdateActivityProductResponseData_1.Promotion202309UpdateActivityProductResponseData,
-    "Promotion202309UpdateActivityRequestBody": UpdateActivityRequestBody_1.Promotion202309UpdateActivityRequestBody,
-    "Promotion202309UpdateActivityRequestBodyDiscount": UpdateActivityRequestBodyDiscount_1.Promotion202309UpdateActivityRequestBodyDiscount,
-    "Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscount": UpdateActivityRequestBodyDiscountBmsmDiscount_1.Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscount,
-    "Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscountDetails": UpdateActivityRequestBodyDiscountBmsmDiscountDetails_1.Promotion202309UpdateActivityRequestBodyDiscountBmsmDiscountDetails,
-    "Promotion202309UpdateActivityRequestBodyDiscountBxgyDiscount": UpdateActivityRequestBodyDiscountBxgyDiscount_1.Promotion202309UpdateActivityRequestBodyDiscountBxgyDiscount,
-    "Promotion202309UpdateActivityRequestBodyDiscountGiftDiscount": UpdateActivityRequestBodyDiscountGiftDiscount_1.Promotion202309UpdateActivityRequestBodyDiscountGiftDiscount,
-    "Promotion202309UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos": UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos_1.Promotion202309UpdateActivityRequestBodyDiscountGiftDiscountGiftInfos,
-    "Promotion202309UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails": UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309UpdateActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails,
-    "Promotion202309UpdateActivityRequestBodyDiscountShippingDiscount": UpdateActivityRequestBodyDiscountShippingDiscount_1.Promotion202309UpdateActivityRequestBodyDiscountShippingDiscount,
-    "Promotion202309UpdateActivityRequestBodyDiscountShippingDiscountAreaScope": UpdateActivityRequestBodyDiscountShippingDiscountAreaScope_1.Promotion202309UpdateActivityRequestBodyDiscountShippingDiscountAreaScope,
-    "Promotion202309UpdateActivityRequestBodyParticipationLimit": UpdateActivityRequestBodyParticipationLimit_1.Promotion202309UpdateActivityRequestBodyParticipationLimit,
-    "Promotion202309UpdateActivityRequestBodyTargetUserInfo": UpdateActivityRequestBodyTargetUserInfo_1.Promotion202309UpdateActivityRequestBodyTargetUserInfo,
-    "Promotion202309UpdateActivityResponse": UpdateActivityResponse_1.Promotion202309UpdateActivityResponse,
-    "Promotion202309UpdateActivityResponseData": UpdateActivityResponseData_1.Promotion202309UpdateActivityResponseData,
+    "Promotion202309RemovePromotionActivityProductsRequestBody": RemovePromotionActivityProductsRequestBody_1.Promotion202309RemovePromotionActivityProductsRequestBody,
+    "Promotion202309RemovePromotionActivityProductsResponse": RemovePromotionActivityProductsResponse_1.Promotion202309RemovePromotionActivityProductsResponse,
+    "Promotion202309RemovePromotionActivityProductsResponseData": RemovePromotionActivityProductsResponseData_1.Promotion202309RemovePromotionActivityProductsResponseData,
+    "Promotion202309SearchPromotionActivitiesRequestBody": SearchPromotionActivitiesRequestBody_1.Promotion202309SearchPromotionActivitiesRequestBody,
+    "Promotion202309SearchPromotionActivitiesResponse": SearchPromotionActivitiesResponse_1.Promotion202309SearchPromotionActivitiesResponse,
+    "Promotion202309SearchPromotionActivitiesResponseData": SearchPromotionActivitiesResponseData_1.Promotion202309SearchPromotionActivitiesResponseData,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivities": SearchPromotionActivitiesResponseDataActivities_1.Promotion202309SearchPromotionActivitiesResponseDataActivities,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscount": SearchPromotionActivitiesResponseDataActivitiesDiscount_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscount,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscount": SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscount_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscount,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails": SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscountDetails,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountBxgyDiscount": SearchPromotionActivitiesResponseDataActivitiesDiscountBxgyDiscount_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountBxgyDiscount,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount": SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos": SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails": SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfosGiftDetails,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount": SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope": SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscountAreaScope,
+    "Promotion202309SearchPromotionActivitiesResponseDataActivitiesParticipationLimit": SearchPromotionActivitiesResponseDataActivitiesParticipationLimit_1.Promotion202309SearchPromotionActivitiesResponseDataActivitiesParticipationLimit,
+    "Promotion202309UpdatePromotionActivityProductsRequestBody": UpdatePromotionActivityProductsRequestBody_1.Promotion202309UpdatePromotionActivityProductsRequestBody,
+    "Promotion202309UpdatePromotionActivityProductsRequestBodyProducts": UpdatePromotionActivityProductsRequestBodyProducts_1.Promotion202309UpdatePromotionActivityProductsRequestBodyProducts,
+    "Promotion202309UpdatePromotionActivityProductsRequestBodyProductsSkus": UpdatePromotionActivityProductsRequestBodyProductsSkus_1.Promotion202309UpdatePromotionActivityProductsRequestBodyProductsSkus,
+    "Promotion202309UpdatePromotionActivityProductsResponse": UpdatePromotionActivityProductsResponse_1.Promotion202309UpdatePromotionActivityProductsResponse,
+    "Promotion202309UpdatePromotionActivityProductsResponseData": UpdatePromotionActivityProductsResponseData_1.Promotion202309UpdatePromotionActivityProductsResponseData,
+    "Promotion202309UpdatePromotionActivityRequestBody": UpdatePromotionActivityRequestBody_1.Promotion202309UpdatePromotionActivityRequestBody,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscount": UpdatePromotionActivityRequestBodyDiscount_1.Promotion202309UpdatePromotionActivityRequestBodyDiscount,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscount": UpdatePromotionActivityRequestBodyDiscountBmsmDiscount_1.Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscount,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails": UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails_1.Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscountBxgyDiscount": UpdatePromotionActivityRequestBodyDiscountBxgyDiscount_1.Promotion202309UpdatePromotionActivityRequestBodyDiscountBxgyDiscount,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscount": UpdatePromotionActivityRequestBodyDiscountGiftDiscount_1.Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscount,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos": UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos_1.Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails": UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails_1.Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscount": UpdatePromotionActivityRequestBodyDiscountShippingDiscount_1.Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscount,
+    "Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope": UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope_1.Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope,
+    "Promotion202309UpdatePromotionActivityRequestBodyParticipationLimit": UpdatePromotionActivityRequestBodyParticipationLimit_1.Promotion202309UpdatePromotionActivityRequestBodyParticipationLimit,
+    "Promotion202309UpdatePromotionActivityRequestBodyTargetUserInfo": UpdatePromotionActivityRequestBodyTargetUserInfo_1.Promotion202309UpdatePromotionActivityRequestBodyTargetUserInfo,
+    "Promotion202309UpdatePromotionActivityResponse": UpdatePromotionActivityResponse_1.Promotion202309UpdatePromotionActivityResponse,
+    "Promotion202309UpdatePromotionActivityResponseData": UpdatePromotionActivityResponseData_1.Promotion202309UpdatePromotionActivityResponseData,
     "Promotion202406GetCouponResponse": GetCouponResponse_1.Promotion202406GetCouponResponse,
     "Promotion202406GetCouponResponseData": GetCouponResponseData_1.Promotion202406GetCouponResponseData,
     "Promotion202406GetCouponResponseDataCoupon": GetCouponResponseDataCoupon_1.Promotion202406GetCouponResponseDataCoupon,
@@ -7143,18 +7419,18 @@ let typeMap = {
     "Promotion202406GetCouponResponseDataCouponThresholdMinSpend": GetCouponResponseDataCouponThresholdMinSpend_1.Promotion202406GetCouponResponseDataCouponThresholdMinSpend,
     "Promotion202406GetCouponResponseDataCouponUsageLimits": GetCouponResponseDataCouponUsageLimits_1.Promotion202406GetCouponResponseDataCouponUsageLimits,
     "Promotion202406GetCouponResponseDataCouponUsageStats": GetCouponResponseDataCouponUsageStats_1.Promotion202406GetCouponResponseDataCouponUsageStats,
-    "Promotion202406SearchCouponsRequestBody": SearchCouponsRequestBody_1.Promotion202406SearchCouponsRequestBody,
-    "Promotion202406SearchCouponsResponse": SearchCouponsResponse_1.Promotion202406SearchCouponsResponse,
-    "Promotion202406SearchCouponsResponseData": SearchCouponsResponseData_1.Promotion202406SearchCouponsResponseData,
-    "Promotion202406SearchCouponsResponseDataCoupons": SearchCouponsResponseDataCoupons_1.Promotion202406SearchCouponsResponseDataCoupons,
-    "Promotion202406SearchCouponsResponseDataCouponsClaimDuration": SearchCouponsResponseDataCouponsClaimDuration_1.Promotion202406SearchCouponsResponseDataCouponsClaimDuration,
-    "Promotion202406SearchCouponsResponseDataCouponsDiscount": SearchCouponsResponseDataCouponsDiscount_1.Promotion202406SearchCouponsResponseDataCouponsDiscount,
-    "Promotion202406SearchCouponsResponseDataCouponsDiscountMaxDiscount": SearchCouponsResponseDataCouponsDiscountMaxDiscount_1.Promotion202406SearchCouponsResponseDataCouponsDiscountMaxDiscount,
-    "Promotion202406SearchCouponsResponseDataCouponsDiscountReductionAmount": SearchCouponsResponseDataCouponsDiscountReductionAmount_1.Promotion202406SearchCouponsResponseDataCouponsDiscountReductionAmount,
-    "Promotion202406SearchCouponsResponseDataCouponsRedemptionDuration": SearchCouponsResponseDataCouponsRedemptionDuration_1.Promotion202406SearchCouponsResponseDataCouponsRedemptionDuration,
-    "Promotion202406SearchCouponsResponseDataCouponsThreshold": SearchCouponsResponseDataCouponsThreshold_1.Promotion202406SearchCouponsResponseDataCouponsThreshold,
-    "Promotion202406SearchCouponsResponseDataCouponsThresholdMinSpend": SearchCouponsResponseDataCouponsThresholdMinSpend_1.Promotion202406SearchCouponsResponseDataCouponsThresholdMinSpend,
-    "Promotion202406SearchCouponsResponseDataCouponsUsageLimits": SearchCouponsResponseDataCouponsUsageLimits_1.Promotion202406SearchCouponsResponseDataCouponsUsageLimits,
+    "Promotion202406SearchCouponListRequestBody": SearchCouponListRequestBody_1.Promotion202406SearchCouponListRequestBody,
+    "Promotion202406SearchCouponListResponse": SearchCouponListResponse_1.Promotion202406SearchCouponListResponse,
+    "Promotion202406SearchCouponListResponseData": SearchCouponListResponseData_1.Promotion202406SearchCouponListResponseData,
+    "Promotion202406SearchCouponListResponseDataCoupons": SearchCouponListResponseDataCoupons_1.Promotion202406SearchCouponListResponseDataCoupons,
+    "Promotion202406SearchCouponListResponseDataCouponsClaimDuration": SearchCouponListResponseDataCouponsClaimDuration_1.Promotion202406SearchCouponListResponseDataCouponsClaimDuration,
+    "Promotion202406SearchCouponListResponseDataCouponsDiscount": SearchCouponListResponseDataCouponsDiscount_1.Promotion202406SearchCouponListResponseDataCouponsDiscount,
+    "Promotion202406SearchCouponListResponseDataCouponsDiscountMaxDiscount": SearchCouponListResponseDataCouponsDiscountMaxDiscount_1.Promotion202406SearchCouponListResponseDataCouponsDiscountMaxDiscount,
+    "Promotion202406SearchCouponListResponseDataCouponsDiscountReductionAmount": SearchCouponListResponseDataCouponsDiscountReductionAmount_1.Promotion202406SearchCouponListResponseDataCouponsDiscountReductionAmount,
+    "Promotion202406SearchCouponListResponseDataCouponsRedemptionDuration": SearchCouponListResponseDataCouponsRedemptionDuration_1.Promotion202406SearchCouponListResponseDataCouponsRedemptionDuration,
+    "Promotion202406SearchCouponListResponseDataCouponsThreshold": SearchCouponListResponseDataCouponsThreshold_1.Promotion202406SearchCouponListResponseDataCouponsThreshold,
+    "Promotion202406SearchCouponListResponseDataCouponsThresholdMinSpend": SearchCouponListResponseDataCouponsThresholdMinSpend_1.Promotion202406SearchCouponListResponseDataCouponsThresholdMinSpend,
+    "Promotion202406SearchCouponListResponseDataCouponsUsageLimits": SearchCouponListResponseDataCouponsUsageLimits_1.Promotion202406SearchCouponListResponseDataCouponsUsageLimits,
     "ReturnRefund202309ApproveCancellationResponse": ApproveCancellationResponse_1.ReturnRefund202309ApproveCancellationResponse,
     "ReturnRefund202309ApproveReturnRequestBody": ApproveReturnRequestBody_1.ReturnRefund202309ApproveReturnRequestBody,
     "ReturnRefund202309ApproveReturnRequestBodyPartialRefund": ApproveReturnRequestBodyPartialRefund_1.ReturnRefund202309ApproveReturnRequestBodyPartialRefund,
@@ -7376,11 +7652,11 @@ let typeMap = {
     "Seller202309GetActiveShopsResponseDataShops": GetActiveShopsResponseDataShops_1.Seller202309GetActiveShopsResponseDataShops,
     "Seller202309GetSellerPermissionsResponse": GetSellerPermissionsResponse_1.Seller202309GetSellerPermissionsResponse,
     "Seller202309GetSellerPermissionsResponseData": GetSellerPermissionsResponseData_1.Seller202309GetSellerPermissionsResponseData,
-    "Seller202601GetShopGroupResponse": GetShopGroupResponse_1.Seller202601GetShopGroupResponse,
-    "Seller202601GetShopGroupResponseData": GetShopGroupResponseData_1.Seller202601GetShopGroupResponseData,
-    "Seller202601GetShopGroupResponseDataShopGroupData": GetShopGroupResponseDataShopGroupData_1.Seller202601GetShopGroupResponseDataShopGroupData,
-    "Seller202601GetShopGroupResponseDataShopGroupDataShopGroup": GetShopGroupResponseDataShopGroupDataShopGroup_1.Seller202601GetShopGroupResponseDataShopGroupDataShopGroup,
-    "Seller202601GetShopGroupResponseDataShopGroupDataShops": GetShopGroupResponseDataShopGroupDataShops_1.Seller202601GetShopGroupResponseDataShopGroupDataShops,
+    "Seller202601GetShopGroupsResponse": GetShopGroupsResponse_1.Seller202601GetShopGroupsResponse,
+    "Seller202601GetShopGroupsResponseData": GetShopGroupsResponseData_1.Seller202601GetShopGroupsResponseData,
+    "Seller202601GetShopGroupsResponseDataShopGroupData": GetShopGroupsResponseDataShopGroupData_1.Seller202601GetShopGroupsResponseDataShopGroupData,
+    "Seller202601GetShopGroupsResponseDataShopGroupDataShopGroup": GetShopGroupsResponseDataShopGroupDataShopGroup_1.Seller202601GetShopGroupsResponseDataShopGroupDataShopGroup,
+    "Seller202601GetShopGroupsResponseDataShopGroupDataShops": GetShopGroupsResponseDataShopGroupDataShops_1.Seller202601GetShopGroupsResponseDataShopGroupDataShops,
     "SupplyChain202309ConfirmPackageShipmentRequestBody": ConfirmPackageShipmentRequestBody_1.SupplyChain202309ConfirmPackageShipmentRequestBody,
     "SupplyChain202309ConfirmPackageShipmentRequestBodyPackages": ConfirmPackageShipmentRequestBodyPackages_1.SupplyChain202309ConfirmPackageShipmentRequestBodyPackages,
     "SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesDimension": ConfirmPackageShipmentRequestBodyPackagesDimension_1.SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesDimension,

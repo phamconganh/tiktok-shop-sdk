@@ -98,6 +98,10 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     */
     'cofundedPromotionServiceFeeAmount'?: string;
     /**
+    * Sales tax applied to GMV Max ad fee
+    */
+    'cpsShopAdsCommissionTaxAmount'?: string;
+    /**
     * The handling fee charged when the buyer pays with a credit card.
     */
     'creditCardHandlingFeeAmount'?: string;
@@ -133,6 +137,10 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     * A percentage deducted from your net sales per order for GMV Max (net sales performance goal) advertising.
     */
     'gmvMaxAdFeeAmount'?: string;
+    /**
+    * The cost of GMV Max coupons.
+    */
+    'gmvMaxCouponFee'?: string;
     /**
     * The fee TikTok Shop charges you for using platform installation service
     */
@@ -193,6 +201,10 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     * A flat service fee charged for each order under the Shipping Fee Guarantee Program
     */
     'shippingFeeGuaranteeServiceFee'?: string;
+    /**
+    * finance_statement_item_shipping_insurance_fee_tax_tooltip
+    */
+    'shippingInsuranceFeeTaxAmount'?: string;
     /**
     * This fee includes funds from TikTok Shop to help provide promotions to customers
     */
@@ -327,6 +339,11 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
             "type": "string"
         },
         {
+            "name": "cpsShopAdsCommissionTaxAmount",
+            "baseName": "cps_shop_ads_commission_tax_amount",
+            "type": "string"
+        },
+        {
             "name": "creditCardHandlingFeeAmount",
             "baseName": "credit_card_handling_fee_amount",
             "type": "string"
@@ -369,6 +386,11 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "gmvMaxAdFeeAmount",
             "baseName": "gmv_max_ad_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "gmvMaxCouponFee",
+            "baseName": "gmv_max_coupon_fee",
             "type": "string"
         },
         {
@@ -444,6 +466,11 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "shippingFeeGuaranteeServiceFee",
             "baseName": "shipping_fee_guarantee_service_fee",
+            "type": "string"
+        },
+        {
+            "name": "shippingInsuranceFeeTaxAmount",
+            "baseName": "shipping_insurance_fee_tax_amount",
             "type": "string"
         },
         {

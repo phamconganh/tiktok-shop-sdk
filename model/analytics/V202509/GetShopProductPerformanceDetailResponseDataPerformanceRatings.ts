@@ -22,7 +22,7 @@ export class Analytics202509GetShopProductPerformanceDetailResponseDataPerforman
     */
     'percentage'?: string;
     /**
-    * Possible values: - 1_STAR - 2_STAR - 3_STAR - 4_STAR - 5_STAR
+    * Rating star bucket. Possible values: - 1_STAR: One-star rating. - 2_STAR: Two-star rating. - 3_STAR: Three-star rating. - 4_STAR: Four-star rating. - 5_STAR: Five-star rating.
     */
     'stars'?: string;
 

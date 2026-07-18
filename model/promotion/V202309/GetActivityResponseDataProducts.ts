@@ -36,6 +36,10 @@ export class Promotion202309GetActivityResponseDataProducts {
     * Available only if `product_level==VARIATION`.
     */
     'skus'?: Array<Promotion202309GetActivityResponseDataProductsSkus>;
+    /**
+    * The quantity of products that have already taken effect in the activity.
+    */
+    'usedQuantity'?: number;
 
     static discriminator: string | undefined = undefined;
 
@@ -69,6 +73,11 @@ export class Promotion202309GetActivityResponseDataProducts {
             "name": "skus",
             "baseName": "skus",
             "type": "Array<Promotion202309GetActivityResponseDataProductsSkus>"
+        },
+        {
+            "name": "usedQuantity",
+            "baseName": "used_quantity",
+            "type": "number"
         }    ];
 
     static getAttributeTypeMap() {

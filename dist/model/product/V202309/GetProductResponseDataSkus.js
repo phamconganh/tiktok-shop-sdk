@@ -86,6 +86,11 @@ Product202309GetProductResponseDataSkus.attributeTypeMap = [
         "type": "Product202309GetProductResponseDataSkusPrice"
     },
     {
+        "name": "purchaseOrderQuantityLimit",
+        "baseName": "purchase_order_quantity_limit",
+        "type": "Product202309GetProductResponseDataSkusPurchaseOrderQuantityLimit"
+    },
+    {
         "name": "salesAttributes",
         "baseName": "sales_attributes",
         "type": "Array<Product202309GetProductResponseDataSkusSalesAttributes>"

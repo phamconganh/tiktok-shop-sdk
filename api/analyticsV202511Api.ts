@@ -16,7 +16,7 @@ import http from 'http';
 
 /* tslint:disable:no-unused-locals */
 import { Analytics202511GetBestsellingCreatorsResponse } from '../model/analytics/V202511/GetBestsellingCreatorsResponse';
-import { Analytics202511GetBestsellingLIVEsResponse } from '../model/analytics/V202511/GetBestsellingLIVEsResponse';
+import { Analytics202511GetBestsellingLIVESessionsResponse } from '../model/analytics/V202511/GetBestsellingLIVESessionsResponse';
 import { Analytics202511GetBestsellingProductsResponse } from '../model/analytics/V202511/GetBestsellingProductsResponse';
 import { Analytics202511GetBestsellingVideosResponse } from '../model/analytics/V202511/GetBestsellingVideosResponse';
 
@@ -94,12 +94,12 @@ export class AnalyticsV202511Api {
     /**
      * Get the top 100 performing creators of the target date range
      * @summary GetBestsellingCreators
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
      * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 30 days This field determines the maximum range that can be queried using the date field.
      * @param authorType The creator\&#39;s user type. This is an enumerated type with values: OFFICIAL, CHANNEL, AFFILIATE If not provided, it will default to all.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher 
      */
     public async CreatorsBestsellingGet (date: string, timeSlot: string, authorType: string, xTtsAccessToken: string, contentType: string, currency?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202511GetBestsellingCreatorsResponse;  }> {
@@ -209,15 +209,15 @@ export class AnalyticsV202511Api {
     }
     /**
      * Get the top 100 performing lives of the target date range
-     * @summary GetBestsellingLIVEs
+     * @summary GetBestsellingLIVESessions
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
-     * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 14 days This field determines the maximum range that can be queried using the date field.
-     * @param currency USD or LOCAL
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param timeSlot Specifies the query time range. Supported values are:  - 1D: query data for 1 day  - 7D: query data for 7 days  - 30D: query data for 30 days  This field determines the maximum range that can be queried using the date field.
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher 
      */
-    public async LivesBestsellingGet (xTtsAccessToken: string, contentType: string, date?: string, timeSlot?: string, currency?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202511GetBestsellingLIVEsResponse;  }> {
+    public async LivesBestsellingGet (xTtsAccessToken: string, contentType: string, date?: string, timeSlot?: string, currency?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202511GetBestsellingLIVESessionsResponse;  }> {
         const localVarPath = this.basePath + '/analytics/202511/lives/bestselling';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -287,13 +287,13 @@ export class AnalyticsV202511Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Analytics202511GetBestsellingLIVEsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Analytics202511GetBestsellingLIVESessionsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Analytics202511GetBestsellingLIVEsResponse");
+                            body = ObjectSerializer.deserialize(body, "Analytics202511GetBestsellingLIVESessionsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -306,12 +306,12 @@ export class AnalyticsV202511Api {
     /**
      * Get the top 100 performing products of the target date range
      * @summary GetBestsellingProducts
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
      * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 30 days This field determines the maximum range that can be queried using the date field.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param categoryId Only accept L1 categories
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher 
      */
     public async ProductsBestsellingGet (date: string, timeSlot: string, xTtsAccessToken: string, contentType: string, categoryId?: string, currency?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202511GetBestsellingProductsResponse;  }> {
@@ -417,11 +417,11 @@ export class AnalyticsV202511Api {
     /**
      * Get the top 100 performing videos of the target date range
      * @summary GetBestsellingVideos
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop’s registered timezone.  The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
-     * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 14 days This field determines the maximum range that can be queried using the date field.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param timeSlot Specifies the query time range. Supported values are:  - 1D: query data for 1 day  - 7D: query data for 7 days  - 30D: query data for 30 days  This field determines the maximum range that can be queried using the date field.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher 
      */
     public async VideosBestsellingGet (date: string, timeSlot: string, xTtsAccessToken: string, contentType: string, currency?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202511GetBestsellingVideosResponse;  }> {

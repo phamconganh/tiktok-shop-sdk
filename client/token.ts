@@ -7,7 +7,6 @@ const refresh_token_path = "/api/v2/token/refresh";
 const get_access_token_path = "/api/v2/token/get";
 
 const grant_type = "authorized_code";
-const grant_type_refresh = "refresh_token";
 
 export type AccessTokenProps = {
   access_token: string;
@@ -108,7 +107,7 @@ class AccessToken {
       throw new Error("refresh_token is required");
     }
     const qs = {
-      grant_type: grant_type_refresh,
+      grant_type,
       refresh_token,
       app_key,
       app_secret,
@@ -243,7 +242,7 @@ class AccessTokenTool {
     const path = auth_host + refresh_token_path;
     // 请求逻辑
     const qs = {
-      grant_type: grant_type_refresh,
+      grant_type,
       refresh_token,
       app_key: _app_key,
       app_secret: _app_secret,

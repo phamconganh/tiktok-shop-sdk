@@ -35,7 +35,7 @@ export declare class LogisticsV202510Api {
     setApiKey(key: LogisticsV202510ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * get seller\'s available shipping template and return the reason  why the template is not available
+     * get seller\'s available shipping template and return the reason  why the template is not available，this api is now only available for JP and UK market
      * @summary GetAvailableShippingTemplate
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

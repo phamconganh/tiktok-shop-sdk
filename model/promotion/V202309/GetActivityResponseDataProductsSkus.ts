@@ -31,6 +31,10 @@ export class Promotion202309GetActivityResponseDataProductsSkus {
     * Limit of SKU purchase per buyer. The range is `[1, 99]`, or `-1` for unlimited.
     */
     'quantityPerUser'?: number;
+    /**
+    * The quantity of SKU that have already taken effect in the activity.
+    */
+    'usedQuantity'?: number;
 
     static discriminator: string | undefined = undefined;
 
@@ -58,6 +62,11 @@ export class Promotion202309GetActivityResponseDataProductsSkus {
         {
             "name": "quantityPerUser",
             "baseName": "quantity_per_user",
+            "type": "number"
+        },
+        {
+            "name": "usedQuantity",
+            "baseName": "used_quantity",
             "type": "number"
         }    ];
 

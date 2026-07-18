@@ -88,7 +88,7 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsTot
     */
     'uniqueClickOrderRate'?: string;
     /**
-    * Unique clicks.
+    * Total number of unique product clicks across the product performance channels.
     */
     'uniqueClicks'?: number;
     /**

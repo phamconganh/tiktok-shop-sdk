@@ -15,7 +15,7 @@ import { Analytics202509GetShopProductPerformanceListResponseDataProductsOverall
 
 export class Analytics202509GetShopProductPerformanceListResponseDataProducts {
     /**
-    * Product ID
+    * The ID of the product in the returned product performance record.
     */
     'id'?: string;
     'overallPerformance'?: Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance;

@@ -126,6 +126,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
         "type": "string"
     },
     {
+        "name": "cpsShopAdsCommissionTaxAmount",
+        "baseName": "cps_shop_ads_commission_tax_amount",
+        "type": "string"
+    },
+    {
         "name": "creditCardHandlingFeeAmount",
         "baseName": "credit_card_handling_fee_amount",
         "type": "string"
@@ -168,6 +173,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
     {
         "name": "gmvMaxAdFeeAmount",
         "baseName": "gmv_max_ad_fee_amount",
+        "type": "string"
+    },
+    {
+        "name": "gmvMaxCouponFee",
+        "baseName": "gmv_max_coupon_fee",
         "type": "string"
     },
     {
@@ -243,6 +253,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
     {
         "name": "shippingFeeGuaranteeServiceFee",
         "baseName": "shipping_fee_guarantee_service_fee",
+        "type": "string"
+    },
+    {
+        "name": "shippingInsuranceFeeTaxAmount",
+        "baseName": "shipping_insurance_fee_tax_amount",
         "type": "string"
     },
     {

@@ -51,6 +51,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'campaignPeriodFeeSpTaxAmount'?: string;
     /**
+    * Sales tax applied to GMV Max ad fee
+    */
+    'cpsShopAdsCommissionTaxAmount'?: string;
+    /**
     * The handling fee charged when the buyer pays with a credit card.
     */
     'creditCardHandlingFeeAmount'?: string;
@@ -114,6 +118,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     * The service fee charged for participation in the [Seller Free Shipping Programme].
     */
     'sfpServiceFeeAmount'?: string;
+    /**
+    * Tax applied to the shipping protection fee.
+    */
+    'shippingInsuranceFeeTaxAmount'?: string;
     /**
     * This fee includes funds from TikTok Shop to help provide promotions to customers
     */

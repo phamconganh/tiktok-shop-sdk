@@ -527,7 +527,7 @@ export class AffiliatePartnerV202405Api {
      * @summary ReviewAffiliatePartnerCampaignProduct
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
-     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995). 
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995). 
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param ReviewAffiliatePartnerCampaignProductRequestBody 

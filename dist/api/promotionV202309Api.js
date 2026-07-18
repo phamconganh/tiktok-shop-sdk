@@ -235,14 +235,14 @@ class PromotionV202309Api {
     }
     /**
      * Use this API to remove products or SKUs from the existing product discount or flash sale promotion activity.
-     * @summary RemoveActivityProduct
-     * @param activityId Activity ID
+     * @summary RemovePromotionActivityProducts
+     * @param activityId The unique identifier of the promotion activity.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param RemoveActivityProductRequestBody
+     * @param RemovePromotionActivityProductsRequestBody
      */
-    async ActivitiesActivityIdProductsDelete(activityId, xTtsAccessToken, contentType, shopCipher, RemoveActivityProductRequestBody, options = { headers: {} }) {
+    async ActivitiesActivityIdProductsDelete(activityId, xTtsAccessToken, contentType, shopCipher, RemovePromotionActivityProductsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/promotion/202309/activities/{activity_id}/products'
             .replace('{' + 'activity_id' + '}', encodeURIComponent(String(activityId)));
         let localVarQueryParameters = {};
@@ -282,7 +282,7 @@ class PromotionV202309Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(RemoveActivityProductRequestBody, "Promotion202309RemoveActivityProductRequestBody")
+            body: models_1.ObjectSerializer.serialize(RemovePromotionActivityProductsRequestBody, "Promotion202309RemovePromotionActivityProductsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -306,7 +306,7 @@ class PromotionV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309RemoveActivityProductResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309RemovePromotionActivityProductsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -319,14 +319,14 @@ class PromotionV202309Api {
     }
     /**
      * Use this API to add the products or SKUs to the list of a product discount activity or a flash deal activity. You can also change the discounts on existing products or SKUs. To remove the products or SKUs from the list, use [Remove Activity Product](https://partner.tiktokshop.com/docv2/page/650acfd84a0bb702c072b4eb).
-     * @summary UpdateActivityProduct
-     * @param activityId Activity ID
+     * @summary UpdatePromotionActivityProducts
+     * @param activityId The unique identifier of the promotion activity.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param UpdateActivityProductRequestBody
+     * @param UpdatePromotionActivityProductsRequestBody
      */
-    async ActivitiesActivityIdProductsPut(activityId, xTtsAccessToken, contentType, shopCipher, UpdateActivityProductRequestBody, options = { headers: {} }) {
+    async ActivitiesActivityIdProductsPut(activityId, xTtsAccessToken, contentType, shopCipher, UpdatePromotionActivityProductsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/promotion/202309/activities/{activity_id}/products'
             .replace('{' + 'activity_id' + '}', encodeURIComponent(String(activityId)));
         let localVarQueryParameters = {};
@@ -366,7 +366,7 @@ class PromotionV202309Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(UpdateActivityProductRequestBody, "Promotion202309UpdateActivityProductRequestBody")
+            body: models_1.ObjectSerializer.serialize(UpdatePromotionActivityProductsRequestBody, "Promotion202309UpdatePromotionActivityProductsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -390,7 +390,7 @@ class PromotionV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309UpdateActivityProductResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309UpdatePromotionActivityProductsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -403,14 +403,14 @@ class PromotionV202309Api {
     }
     /**
      * Change the title and the beginning and end time of the existing product discount or flash sale promotion activity.
-     * @summary UpdateActivity
-     * @param activityId Activity ID
+     * @summary UpdatePromotionActivity
+     * @param activityId The unique identifier of the promotion activity.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param UpdateActivityRequestBody
+     * @param UpdatePromotionActivityRequestBody
      */
-    async ActivitiesActivityIdPut(activityId, xTtsAccessToken, contentType, shopCipher, UpdateActivityRequestBody, options = { headers: {} }) {
+    async ActivitiesActivityIdPut(activityId, xTtsAccessToken, contentType, shopCipher, UpdatePromotionActivityRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/promotion/202309/activities/{activity_id}'
             .replace('{' + 'activity_id' + '}', encodeURIComponent(String(activityId)));
         let localVarQueryParameters = {};
@@ -450,7 +450,7 @@ class PromotionV202309Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(UpdateActivityRequestBody, "Promotion202309UpdateActivityRequestBody")
+            body: models_1.ObjectSerializer.serialize(UpdatePromotionActivityRequestBody, "Promotion202309UpdatePromotionActivityRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -474,7 +474,7 @@ class PromotionV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309UpdateActivityResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309UpdatePromotionActivityResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -487,13 +487,13 @@ class PromotionV202309Api {
     }
     /**
      * Use this API to create a product discount activity or a flash deal activity. You cannot create a coupon activity with this API. To do that, you\'ll need to go to the seller center or the seller app. To update the products or SKUs included in the activity, use [Update Activity Product](https://partner.tiktokshop.com/docv2/page/650d32c42aaa3602b86ccb5c).
-     * @summary CreateActivity
+     * @summary CreatePromotionActivity
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param CreateActivityRequestBody
+     * @param CreatePromotionActivityRequestBody
      */
-    async ActivitiesPost(xTtsAccessToken, contentType, shopCipher, CreateActivityRequestBody, options = { headers: {} }) {
+    async ActivitiesPost(xTtsAccessToken, contentType, shopCipher, CreatePromotionActivityRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/promotion/202309/activities';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -528,7 +528,7 @@ class PromotionV202309Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(CreateActivityRequestBody, "Promotion202309CreateActivityRequestBody")
+            body: models_1.ObjectSerializer.serialize(CreatePromotionActivityRequestBody, "Promotion202309CreatePromotionActivityRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -552,7 +552,7 @@ class PromotionV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309CreateActivityResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309CreatePromotionActivityResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -565,13 +565,13 @@ class PromotionV202309Api {
     }
     /**
      * Get a list of product discount or flash deal promotion activities. For coupon activities, use [Search Coupons](https://partner.tiktokshop.com/docv2/page/6699dcdf115ebe02f841e4cd).
-     * @summary SearchActivities
+     * @summary SearchPromotionActivities
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param SearchActivitiesRequestBody
+     * @param SearchPromotionActivitiesRequestBody
      */
-    async ActivitiesSearchPost(xTtsAccessToken, contentType, shopCipher, SearchActivitiesRequestBody, options = { headers: {} }) {
+    async ActivitiesSearchPost(xTtsAccessToken, contentType, shopCipher, SearchPromotionActivitiesRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/promotion/202309/activities/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -606,7 +606,7 @@ class PromotionV202309Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SearchActivitiesRequestBody, "Promotion202309SearchActivitiesRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchPromotionActivitiesRequestBody, "Promotion202309SearchPromotionActivitiesRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -630,7 +630,7 @@ class PromotionV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309SearchActivitiesResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202309SearchPromotionActivitiesResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

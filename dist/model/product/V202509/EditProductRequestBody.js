@@ -126,6 +126,11 @@ Product202509EditProductRequestBody.attributeTypeMap = [
         "type": "Array<Product202509EditProductRequestBodyProductTagOperations>"
     },
     {
+        "name": "purchaseOrderQuantityLimit",
+        "baseName": "purchase_order_quantity_limit",
+        "type": "Product202509EditProductRequestBodyPurchaseOrderQuantityLimit"
+    },
+    {
         "name": "replicatedProducts",
         "baseName": "replicated_products",
         "type": "Array<Product202509EditProductRequestBodyReplicatedProducts>"

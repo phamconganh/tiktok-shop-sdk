@@ -70,6 +70,10 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'isGift'?: boolean;
     /**
+    * Identifies if this SKU contains print on demand customization
+    */
+    'isPodCustomized'?: boolean;
+    /**
     * If `true`, indicates the sku is a blind box item that will need be unboxed to reveal the actual product to the buyer. The actual product sku name and picture can also be updated to TikTok after the unboxing is completed.   Note: This is currently only available in the US market.
     */
     'isUnboxingItem'?: boolean;
@@ -102,6 +106,10 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'platformDiscount'?: string;
     /**
+    * ID of the print on demand customization details. This ID can be used to query for the exact details of the customization
+    */
+    'podInfoId'?: string;
+    /**
     * Product ID.
     */
     'productId'?: string;
@@ -113,6 +121,10 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     * RDF (retail delivery fee). Available only in the US market.
     */
     'retailDeliveryFee'?: string;
+    /**
+    * The unique ID of the LIVE session where the order line item was created. If the order line item was not created from a LIVE session, this field returns an empty string.
+    */
+    'roomId'?: string;
     /**
     * The time seller shipped line order (call Ship Order endpoint successfully). Unix timestamp.
     */
@@ -251,6 +263,11 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
             "type": "boolean"
         },
         {
+            "name": "isPodCustomized",
+            "baseName": "is_pod_customized",
+            "type": "boolean"
+        },
+        {
             "name": "isUnboxingItem",
             "baseName": "is_unboxing_item",
             "type": "boolean"
@@ -291,6 +308,11 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
             "type": "string"
         },
         {
+            "name": "podInfoId",
+            "baseName": "pod_info_id",
+            "type": "string"
+        },
+        {
             "name": "productId",
             "baseName": "product_id",
             "type": "string"
@@ -303,6 +325,11 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
         {
             "name": "retailDeliveryFee",
             "baseName": "retail_delivery_fee",
+            "type": "string"
+        },
+        {
+            "name": "roomId",
+            "baseName": "room_id",
             "type": "string"
         },
         {

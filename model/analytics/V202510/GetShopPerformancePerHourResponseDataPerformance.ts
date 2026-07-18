@@ -16,11 +16,11 @@ import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall 
 
 export class Analytics202510GetShopPerformancePerHourResponseDataPerformance {
     /**
-    * intervals data
+    * Hourly interval data for the requested date, including hour index, GMV, customers, items sold, and visitors.
     */
     'intervals'?: Array<Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervals>;
     /**
-    * The latest time where data is ready . UNIX timestamp.
+    * The latest time when the data is ready, as a UNIX timestamp.
     */
     'latestAvailableTimestamp'?: number;
     'overall'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall;

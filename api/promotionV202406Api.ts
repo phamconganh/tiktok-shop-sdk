@@ -16,8 +16,8 @@ import http from 'http';
 
 /* tslint:disable:no-unused-locals */
 import { Promotion202406GetCouponResponse } from '../model/promotion/V202406/GetCouponResponse';
-import { Promotion202406SearchCouponsRequestBody } from '../model/promotion/V202406/SearchCouponsRequestBody';
-import { Promotion202406SearchCouponsResponse } from '../model/promotion/V202406/SearchCouponsResponse';
+import { Promotion202406SearchCouponListRequestBody } from '../model/promotion/V202406/SearchCouponListRequestBody';
+import { Promotion202406SearchCouponListResponse } from '../model/promotion/V202406/SearchCouponListResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -93,7 +93,7 @@ export class PromotionV202406Api {
     /**
      * Use this API to get the full details of a coupon matching the {coupon_id}.
      * @summary GetCoupon
-     * @param couponId Coupon id.
+     * @param couponId The unique identifier of the coupon.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
@@ -180,15 +180,15 @@ export class PromotionV202406Api {
     }
     /**
      * Use this API to get a list of coupons, narrowed down further based on search parameters.  The coupons are created in Seller Center or Seller App. For further details of the specific coupon, use `GET Coupon`.
-     * @summary SearchCoupons
+     * @summary SearchCouponList
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param pageToken Page cursor. Omitting this parameter will return the first page of results.
      * @param pageSize The number of coupons returned in one page of results. The range is &#x60;[1, 100]&#x60;, with a default value of &#x60;50&#x60;.
      * @param shopCipher 
-     * @param SearchCouponsRequestBody 
+     * @param SearchCouponListRequestBody 
      */
-    public async CouponsSearchPost (xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SearchCouponsRequestBody?: Promotion202406SearchCouponsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Promotion202406SearchCouponsResponse;  }> {
+    public async CouponsSearchPost (xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SearchCouponListRequestBody?: Promotion202406SearchCouponListRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Promotion202406SearchCouponListResponse;  }> {
         const localVarPath = this.basePath + '/promotion/202406/coupons/search';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -236,7 +236,7 @@ export class PromotionV202406Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(SearchCouponsRequestBody, "Promotion202406SearchCouponsRequestBody")
+            body: ObjectSerializer.serialize(SearchCouponListRequestBody, "Promotion202406SearchCouponListRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -255,13 +255,13 @@ export class PromotionV202406Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Promotion202406SearchCouponsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Promotion202406SearchCouponListResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Promotion202406SearchCouponsResponse");
+                            body = ObjectSerializer.deserialize(body, "Promotion202406SearchCouponListResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

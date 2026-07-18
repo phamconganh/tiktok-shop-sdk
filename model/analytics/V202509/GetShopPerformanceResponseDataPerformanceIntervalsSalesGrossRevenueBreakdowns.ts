@@ -18,7 +18,7 @@ export class Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSa
     */
     'percentage'?: string;
     /**
-    * For SEA,MX and BR markets: - NON_GMV_MAX - GMV_MAX For UK and EU markets: - ADS - ORGANIC  For the US and JP market:  not applicable
+    * Gross revenue breakdown type by market. For SEA, MX, and BR markets, possible values are NON_GMV_MAX and GMV_MAX. For UK and EU markets, possible values are ADS and ORGANIC. This breakdown is not applicable for US and JP markets.
     */
     'type'?: string;
 

@@ -11,7 +11,7 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Seller202601GetShopGroupResponse } from '../model/seller/V202601/GetShopGroupResponse';
+import { Seller202601GetShopGroupsResponse } from '../model/seller/V202601/GetShopGroupsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum SellerV202601ApiApiKeys {
 }
@@ -35,7 +35,7 @@ export declare class SellerV202601Api {
     addInterceptor(interceptor: Interceptor): void;
     /**
      * Query the shop scope of product interoperability groups. For example, in the scenario of the United States and Mexico, which two shops have interoperable products.
-     * @summary GetShopGroup
+     * @summary GetShopGroups
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -45,7 +45,7 @@ export declare class SellerV202601Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Seller202601GetShopGroupResponse;
+        body: Seller202601GetShopGroupsResponse;
     }>;
 }
 export declare const SellerV202601ApiOperationNames: {

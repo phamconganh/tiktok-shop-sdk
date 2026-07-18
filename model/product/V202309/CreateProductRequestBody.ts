@@ -17,6 +17,7 @@ import { Product202309CreateProductRequestBodyPackageDimensions } from './Create
 import { Product202309CreateProductRequestBodyPackageWeight } from './CreateProductRequestBodyPackageWeight';
 import { Product202309CreateProductRequestBodyProductAttributes } from './CreateProductRequestBodyProductAttributes';
 import { Product202309CreateProductRequestBodyProductTagOperations } from './CreateProductRequestBodyProductTagOperations';
+import { Product202309CreateProductRequestBodyPurchaseOrderQuantityLimit } from './CreateProductRequestBodyPurchaseOrderQuantityLimit';
 import { Product202309CreateProductRequestBodyScheduledSale } from './CreateProductRequestBodyScheduledSale';
 import { Product202309CreateProductRequestBodySizeChart } from './CreateProductRequestBodySizeChart';
 import { Product202309CreateProductRequestBodySkus } from './CreateProductRequestBodySkus';
@@ -109,6 +110,7 @@ export class Product202309CreateProductRequestBody {
     * product tag to identity special type product.Possible values: AUCTION 
     */
     'productTagOperations'?: Array<Product202309CreateProductRequestBodyProductTagOperations>;
+    'purchaseOrderQuantityLimit'?: Product202309CreateProductRequestBodyPurchaseOrderQuantityLimit;
     /**
     * A comma-delimited list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1).  **Note**: Applicable only for the EU market in certain categories. Use the [Get Category Rules API](6509c0febace3e02b74594a9) to check the requirements.
     */
@@ -258,6 +260,11 @@ export class Product202309CreateProductRequestBody {
             "name": "productTagOperations",
             "baseName": "product_tag_operations",
             "type": "Array<Product202309CreateProductRequestBodyProductTagOperations>"
+        },
+        {
+            "name": "purchaseOrderQuantityLimit",
+            "baseName": "purchase_order_quantity_limit",
+            "type": "Product202309CreateProductRequestBodyPurchaseOrderQuantityLimit"
         },
         {
             "name": "responsiblePersonIds",

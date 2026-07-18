@@ -83,7 +83,7 @@ export declare class AnalyticsV202409Api {
     /**
      * Returns detailed performance metrics for a (requested) video.
      * @summary GetShopVideoPerformanceDetails
-     * @param videoId Video ID
+     * @param videoId The unique identifier of the shop video whose performance metrics are being queried.
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param xTtsAccessToken
@@ -104,7 +104,7 @@ export declare class AnalyticsV202409Api {
     /**
      * Returns performance metrics for a list of products promoted in a given video.
      * @summary GetShopVideoProductPerformanceList
-     * @param videoId Video ID
+     * @param videoId The unique identifier of the shop video whose promoted product performance is being queried.
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param xTtsAccessToken

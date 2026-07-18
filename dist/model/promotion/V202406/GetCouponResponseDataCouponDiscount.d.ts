@@ -14,7 +14,7 @@ import { Promotion202406GetCouponResponseDataCouponDiscountReductionAmount } fro
 export declare class Promotion202406GetCouponResponseDataCouponDiscount {
     'maxDiscount'?: Promotion202406GetCouponResponseDataCouponDiscountMaxDiscount;
     /**
-    * The discount offered by the coupon, in percentage points. Will appear when `type == PERCENT_OFF\'`.
+    * The discount offered by the coupon, in percentage points. Will appear when `type == \'PERCENT_OFF\'`.
     */
     'percentage'?: string;
     'reductionAmount'?: Promotion202406GetCouponResponseDataCouponDiscountReductionAmount;

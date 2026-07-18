@@ -28,7 +28,7 @@ export declare class Analytics202405GetShopPerformanceResponseDataPerformanceCom
     */
     'avgProductPageVisitors'?: number;
     /**
-    * Buyer breakdowns.
+    * Unique buyer breakdowns for the shop by the corresponding type.
     */
     'buyerBreakdowns'?: Array<Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsBuyerBreakdowns>;
     /**
@@ -53,7 +53,7 @@ export declare class Analytics202405GetShopPerformanceResponseDataPerformanceCom
     */
     'orders'?: number;
     /**
-    * Product impression breakdowns.
+    * Product impression breakdowns for the shop by the corresponding type.
     */
     'productImpressionBreakdowns'?: Array<Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsProductImpressionBreakdowns>;
     /**
@@ -61,7 +61,7 @@ export declare class Analytics202405GetShopPerformanceResponseDataPerformanceCom
     */
     'productImpressions'?: number;
     /**
-    * Product page view breakdowns.
+    * Product page view breakdowns for the shop by the corresponding type.
     */
     'productPageViewBreakdowns'?: Array<Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsProductPageViewBreakdowns>;
     /**

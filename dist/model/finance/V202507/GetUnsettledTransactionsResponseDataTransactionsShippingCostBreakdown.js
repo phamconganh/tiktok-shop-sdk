@@ -94,6 +94,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdo
         "name": "supplementaryComponent",
         "baseName": "supplementary_component",
         "type": "Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdownSupplementaryComponent"
+    },
+    {
+        "name": "tiktokShopShippingIncentiveAmount",
+        "baseName": "tiktok_shop_shipping_incentive_amount",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdown.js.map

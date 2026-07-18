@@ -26,6 +26,11 @@ AffiliateCreator202505CreatorGenerateGeneralLinkRequestBodyMaterial.attributeTyp
         "type": "Array<string>"
     },
     {
+        "name": "promotionCampaignSchema",
+        "baseName": "promotion_campaign_schema",
+        "type": "string"
+    },
+    {
         "name": "type",
         "baseName": "type",
         "type": "string"

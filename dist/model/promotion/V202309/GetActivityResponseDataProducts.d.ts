@@ -33,6 +33,10 @@ export declare class Promotion202309GetActivityResponseDataProducts {
     * Available only if `product_level==VARIATION`.
     */
     'skus'?: Array<Promotion202309GetActivityResponseDataProductsSkus>;
+    /**
+    * The quantity of products that have already taken effect in the activity.
+    */
+    'usedQuantity'?: number;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

@@ -186,9 +186,9 @@ class AnalyticsV202406Api {
         });
     }
     /**
-     * Return SKU performance metrics.
-     * @summary GetShopSKUPerformance
-     * @param skuId SKU ID
+     * Returns performance metrics for the specified shop SKU over the requested date range.
+     * @summary GetShopSKUPerformanceDetail
+     * @param skuId The unique identifier of the SKU whose performance metrics are being queried.
      * @param startDateGe Start time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.
      * @param endDateLt End time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
      * @param xTtsAccessToken
@@ -284,7 +284,7 @@ class AnalyticsV202406Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202406GetShopSKUPerformanceResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202406GetShopSKUPerformanceDetailResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

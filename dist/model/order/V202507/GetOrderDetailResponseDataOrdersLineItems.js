@@ -86,6 +86,11 @@ Order202507GetOrderDetailResponseDataOrdersLineItems.attributeTypeMap = [
         "type": "boolean"
     },
     {
+        "name": "isPodCustomized",
+        "baseName": "is_pod_customized",
+        "type": "boolean"
+    },
+    {
         "name": "isUnboxingItem",
         "baseName": "is_unboxing_item",
         "type": "boolean"
@@ -126,6 +131,11 @@ Order202507GetOrderDetailResponseDataOrdersLineItems.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "podInfoId",
+        "baseName": "pod_info_id",
+        "type": "string"
+    },
+    {
         "name": "productId",
         "baseName": "product_id",
         "type": "string"
@@ -138,6 +148,11 @@ Order202507GetOrderDetailResponseDataOrdersLineItems.attributeTypeMap = [
     {
         "name": "retailDeliveryFee",
         "baseName": "retail_delivery_fee",
+        "type": "string"
+    },
+    {
+        "name": "roomId",
+        "baseName": "room_id",
         "type": "string"
     },
     {

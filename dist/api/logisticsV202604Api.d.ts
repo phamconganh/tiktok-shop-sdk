@@ -34,7 +34,7 @@ export declare class LogisticsV202604Api {
     setApiKey(key: LogisticsV202604ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * This API can use the order number to obtain the corresponding logistics tracking information. This API can obtain more comprehensive logistics tracking information, which is more detailed than the Get tracking API.
+     * This API can use the order number to obtain the corresponding logistics tracking information, it can obtain more comprehensive logistics tracking information, which is more detailed than the Get tracking API, but only for CBT orders now. Refer: action_code/action_code_name mapping details https://partner.tiktokshop.com/docv2/page/37tihrdq
      * @summary GetLogisticsTracking
      * @param orderId TikTok Shop order ID.
      * @param xTtsAccessToken

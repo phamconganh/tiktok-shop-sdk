@@ -136,6 +136,11 @@ Product202309CreateProductRequestBody.attributeTypeMap = [
         "type": "Array<Product202309CreateProductRequestBodyProductTagOperations>"
     },
     {
+        "name": "purchaseOrderQuantityLimit",
+        "baseName": "purchase_order_quantity_limit",
+        "type": "Product202309CreateProductRequestBodyPurchaseOrderQuantityLimit"
+    },
+    {
         "name": "responsiblePersonIds",
         "baseName": "responsible_person_ids",
         "type": "Array<string>"

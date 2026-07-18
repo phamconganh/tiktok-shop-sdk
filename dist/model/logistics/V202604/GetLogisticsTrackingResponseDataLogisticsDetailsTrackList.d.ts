@@ -11,7 +11,7 @@
  */
 export declare class Logistics202604GetLogisticsTrackingResponseDataLogisticsDetailsTrackList {
     /**
-    * Action code of this tracking event. It is an enumerated status value; the full enumeration list is maintained by the business side.
+    * Action code of this tracking event. It is an enumerated status value; the full enumeration list is maintained by the business side. Refer: action_code/action_code_name mapping details https://partner.tiktokshop.com/docv2/page/37tihrdq
     */
     'actionCode'?: number;
     /**

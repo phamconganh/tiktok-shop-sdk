@@ -89,14 +89,14 @@ export class AnalyticsV202512Api {
     }
 
     /**
-     * Shop related LIVE session (official account & marketing accounts） Sale performance of each product
+     * Returns sale performance for each product in a shop-related LIVE session from the official account or marketing accounts.
      * @summary GetShopLIVEProductsPerformanceList
      * @param liveId TTS LIVE session ID
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param sortOrder Sort direction. Available values: ASC, DESC Default value: DESC
+     * @param sortOrder Sort direction.  Available values: ASC, DESC  Default value: DESC  * ASC: ascending  * DESC: descending
      * @param sortField Field to sort on. Default: gmv Available values: - direct_gmv - items_sold - customers - created_sku_orders - sku_orders - main_orders - product_impressions - produt_clicks
-     * @param currency USD or LOCAL
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher 
      */
     public async ShopLiveIdProductsPerformanceGet (liveId: string, xTtsAccessToken: string, contentType: string, sortOrder?: string, sortField?: string, currency?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202512GetShopLIVEProductsPerformanceListResponse;  }> {

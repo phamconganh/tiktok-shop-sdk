@@ -20,7 +20,7 @@ export class Analytics202405GetShopProductPerformanceListResponseDataProducts {
     'clickThroughRate'?: string;
     'gmv'?: Analytics202405GetShopProductPerformanceListResponseDataProductsGmv;
     /**
-    * Product ID
+    * The unique identifier of the product in the returned product performance list.
     */
     'id'?: number;
     /**

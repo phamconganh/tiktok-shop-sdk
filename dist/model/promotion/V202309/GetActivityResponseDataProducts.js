@@ -49,6 +49,11 @@ Promotion202309GetActivityResponseDataProducts.attributeTypeMap = [
         "name": "skus",
         "baseName": "skus",
         "type": "Array<Promotion202309GetActivityResponseDataProductsSkus>"
+    },
+    {
+        "name": "usedQuantity",
+        "baseName": "used_quantity",
+        "type": "number"
     }
 ];
 //# sourceMappingURL=GetActivityResponseDataProducts.js.map

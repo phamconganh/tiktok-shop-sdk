@@ -18,6 +18,10 @@ export class AffiliateCreator202505CreatorGenerateGeneralLinkRequestBodyMaterial
     */
     'ids'?: Array<string>;
     /**
+    * When type is set to CAMPAIGN, this field is required. This schema is associated with the Campaign page.
+    */
+    'promotionCampaignSchema'?: string;
+    /**
     * Right now, the only possible value is `PRODUCT`. When `material_ids==PRODUCT`, use pids for material IDs. 
     */
     'type'?: string;
@@ -29,6 +33,11 @@ export class AffiliateCreator202505CreatorGenerateGeneralLinkRequestBodyMaterial
             "name": "ids",
             "baseName": "ids",
             "type": "Array<string>"
+        },
+        {
+            "name": "promotionCampaignSchema",
+            "baseName": "promotion_campaign_schema",
+            "type": "string"
         },
         {
             "name": "type",

@@ -72,7 +72,7 @@ class PromotionV202406Api {
     /**
      * Use this API to get the full details of a coupon matching the {coupon_id}.
      * @summary GetCoupon
-     * @param couponId Coupon id.
+     * @param couponId The unique identifier of the coupon.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
@@ -153,15 +153,15 @@ class PromotionV202406Api {
     }
     /**
      * Use this API to get a list of coupons, narrowed down further based on search parameters.  The coupons are created in Seller Center or Seller App. For further details of the specific coupon, use `GET Coupon`.
-     * @summary SearchCoupons
+     * @summary SearchCouponList
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken Page cursor. Omitting this parameter will return the first page of results.
      * @param pageSize The number of coupons returned in one page of results. The range is &#x60;[1, 100]&#x60;, with a default value of &#x60;50&#x60;.
      * @param shopCipher
-     * @param SearchCouponsRequestBody
+     * @param SearchCouponListRequestBody
      */
-    async CouponsSearchPost(xTtsAccessToken, contentType, pageToken, pageSize, shopCipher, SearchCouponsRequestBody, options = { headers: {} }) {
+    async CouponsSearchPost(xTtsAccessToken, contentType, pageToken, pageSize, shopCipher, SearchCouponListRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/promotion/202406/coupons/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -202,7 +202,7 @@ class PromotionV202406Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SearchCouponsRequestBody, "Promotion202406SearchCouponsRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchCouponListRequestBody, "Promotion202406SearchCouponListRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -226,7 +226,7 @@ class PromotionV202406Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202406SearchCouponsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Promotion202406SearchCouponListResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

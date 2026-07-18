@@ -13,7 +13,7 @@ import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesG
 export declare class Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdowns {
     'gmv'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv;
     /**
-    * Breakdown type. Possible values: - VIDEO - LIVE - PRODUCT_CARD
+    * GMV breakdown type. Possible values: - VIDEO: Video content. - LIVE: Live stream content. - PRODUCT_CARD: Product card.
     */
     'type'?: string;
     static discriminator: string | undefined;

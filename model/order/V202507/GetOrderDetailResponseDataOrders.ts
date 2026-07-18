@@ -119,7 +119,7 @@ export class Order202507GetOrderDetailResponseDataOrders {
     */
     'exchangeSourceOrderId'?: string;
     /**
-    * A badge presented on the merchandise to tell the buyer that the seller participates in the fast delivery program, such that the order should arrive in a promised time period. Possible values: - `3_DAY_DELIVERY` Not returned if order did not meet fast delivery program requirements. Note: Applicable only for the US market.
+    * A badge presented on the merchandise to tell the buyer that the seller participates in the fast delivery program, such that the order should arrive in a promised time period. Possible values: - `3_DAY_DELIVERY` - `3_DAY_POTENTIAL_SHIPPING` - `3_DAY_POTENTIAL_TRANSIT` Not returned if order did not meet fast delivery program requirements. Note: Applicable only for the US market.
     */
     'fastDeliveryProgram'?: string;
     /**

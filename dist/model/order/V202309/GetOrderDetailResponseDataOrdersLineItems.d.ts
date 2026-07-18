@@ -67,6 +67,10 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'isGift'?: boolean;
     /**
+    * Identifies if this SKU contains print on demand customization
+    */
+    'isPodCustomized'?: boolean;
+    /**
     * If `true`, indicates the sku is a blind box item that will need be unboxed to reveal the actual product to the buyer. The actual product sku name and picture can also be updated to TikTok after the unboxing is completed.   Note: This is currently only available in the US market.
     */
     'isUnboxingItem'?: boolean;
@@ -99,6 +103,10 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'platformDiscount'?: string;
     /**
+    * ID of the print on demand customization details. This ID can be used to query for the exact details of the customization
+    */
+    'podInfoId'?: string;
+    /**
     * Product ID.
     */
     'productId'?: string;
@@ -110,6 +118,10 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     * RDF (retail delivery fee). Available only in the US market.
     */
     'retailDeliveryFee'?: string;
+    /**
+    * The unique ID of the LIVE session where the order line item was created. If the order line item was not created from a LIVE session, this field returns an empty string.
+    */
+    'roomId'?: string;
     /**
     * The time seller shipped line order (call Ship Order endpoint successfully). Unix timestamp.
     */

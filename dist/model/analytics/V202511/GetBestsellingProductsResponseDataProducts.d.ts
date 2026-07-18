@@ -12,7 +12,7 @@
 import { Analytics202511GetBestsellingProductsResponseDataProductsProductImage } from './GetBestsellingProductsResponseDataProductsProductImage';
 export declare class Analytics202511GetBestsellingProductsResponseDataProducts {
     /**
-    * Gmv Range
+    * GMV range of the product.
     */
     'gmvRange'?: string;
     /**
@@ -33,7 +33,7 @@ export declare class Analytics202511GetBestsellingProductsResponseDataProducts {
     */
     'rating'?: string;
     /**
-    * An internal identifier for the TikTok Shop.
+    * The ID of the TikTok Shop associated with the product.
     */
     'shopId'?: string;
     /**

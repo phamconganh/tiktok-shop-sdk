@@ -46,8 +46,8 @@ export declare class AnalyticsV202605Api {
      * @param sortField Field to sort on. Default: gmv Available values: - gmv - items_sold - orders
      * @param sortOrder Sort direction. Available values: ASC, DESC Default value: DESC * ASC: ascending * DESC: descending
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
-     * @param categoryFilter Category id array
-     * @param productStatusFilter LIVE INACTIVE ALL (default)
+     * @param categoryFilter Category ID array used to filter the returned shop product performance list.
+     * @param productStatusFilter Product status filter.  Available values:  - LIVE: live products  - INACTIVE: inactive products  - ALL: all product statuses; this is the default
      * @param shopCipher
      */
     ShopProductsPerformanceGet(startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, pageSize?: number, pageToken?: string, sortField?: string, sortOrder?: string, currency?: string, categoryFilter?: Array<string>, productStatusFilter?: string, shopCipher?: string, options?: {
@@ -65,12 +65,12 @@ export declare class AnalyticsV202605Api {
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageSize Number of products per page. Max value: 100 Default value: 10
-     * @param sortField Sort on. Default value: gmv Available values:  - gmv - gpm - avg_customers - sku_orders - items_sold - views - click_through_rate
+     * @param pageSize Number of videos per page. Max value: 100 Default value: 10
+     * @param sortField Field used to sort the shop video performance list. Default value: gmv Available values: - gmv: sort by overall Gross Merchandise Value (GMV). - gpm: sort by average GMV generated from 1,000 views. - avg_customers: sort by daily average customers. - sku_orders: sort by paid SKU orders. - items_sold: sort by units sold. - views: sort by video views. - click_through_rate: sort by the ratio of product clicks to video views.
      * @param sortOrder Sort direction. Available values: ASC, DESC Default value: DESC * ASC: ascending * DESC: descending
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
      * @param pageToken Page token, indicating the current position. Used for requesting next page data. Leave this field empty for first time queries.
-     * @param accountType Types of the accounts under which videos were created. Available values: ALL, OFFICIAL_ACCOUNTS, MARKETING_ACCOUNTS, AFFILIATE_ACCOUNTS Default value: ALL - ALL: all account types - OFFICIAL_ACCOUNTS, - MARKETING_ACCOUNTS, - AFFILIATE_ACCOUNTS
+     * @param accountType Types of the accounts under which videos were created. Available values: ALL, OFFICIAL_ACCOUNTS, MARKETING_ACCOUNTS, AFFILIATE_ACCOUNTS Default value: ALL - ALL: all account types - OFFICIAL_ACCOUNTS: official accounts - MARKETING_ACCOUNTS: marketing accounts - AFFILIATE_ACCOUNTS: affiliate accounts
      * @param shopCipher
      */
     ShopVideosPerformanceGet(startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, pageSize?: number, sortField?: string, sortOrder?: string, currency?: string, pageToken?: string, accountType?: string, shopCipher?: string, options?: {

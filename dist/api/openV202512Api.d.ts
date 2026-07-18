@@ -35,7 +35,7 @@ export declare class OpenV202512Api {
     setApiKey(key: OpenV202512ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * To upload a large file to Tiktok Shop (e.g., a video), follow these three steps: 1. Initialize the upload session for the video. 2. Upload the video file to the TTS server. Files smaller than 5 MB must be uploaded as a single, non‑chunked request. 3. Call the API corresponding to the target path and pass the ResourceId returned in step 2 as a parameter.  For more detailed content, refer to the document:https://partner.tiktokshop.com/docv2/page/wfi3nz36
+     * To upload a large file to TikTok Shop, such as a video, first use this API to initialize the upload session. Then upload the file to the returned upload URL; files smaller than 5 MB must be uploaded as a single, non-chunked request. After the upload step returns a ResourceId, pass that ResourceId to the API for the target path.  For more details, see https://partner.tiktokshop.com/docv2/page/wfi3nz36.
      * @summary UploadFileInit
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

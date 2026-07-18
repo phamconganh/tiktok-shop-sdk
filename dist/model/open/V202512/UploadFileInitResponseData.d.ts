@@ -11,7 +11,7 @@
  */
 export declare class Open202512UploadFileInitResponseData {
     /**
-    * An identifier to upload a file
+    * The upload token used when uploading the file to the returned upload URL.
     */
     'uploadToken'?: string;
     /**

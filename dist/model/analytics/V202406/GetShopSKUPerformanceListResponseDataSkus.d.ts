@@ -17,7 +17,7 @@ export declare class Analytics202406GetShopSKUPerformanceListResponseDataSkus {
     */
     'id'?: number;
     /**
-    * Product ID
+    * The unique identifier of the product that contains the returned SKU.
     */
     'productId'?: number;
     /**

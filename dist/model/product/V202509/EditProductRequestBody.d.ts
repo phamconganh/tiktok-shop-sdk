@@ -15,6 +15,7 @@ import { Product202509EditProductRequestBodyPackageDimensions } from './EditProd
 import { Product202509EditProductRequestBodyPackageWeight } from './EditProductRequestBodyPackageWeight';
 import { Product202509EditProductRequestBodyProductAttributes } from './EditProductRequestBodyProductAttributes';
 import { Product202509EditProductRequestBodyProductTagOperations } from './EditProductRequestBodyProductTagOperations';
+import { Product202509EditProductRequestBodyPurchaseOrderQuantityLimit } from './EditProductRequestBodyPurchaseOrderQuantityLimit';
 import { Product202509EditProductRequestBodyReplicatedProducts } from './EditProductRequestBodyReplicatedProducts';
 import { Product202509EditProductRequestBodyScheduledSale } from './EditProductRequestBodyScheduledSale';
 import { Product202509EditProductRequestBodySizeChart } from './EditProductRequestBodySizeChart';
@@ -100,6 +101,7 @@ export declare class Product202509EditProductRequestBody {
     * product tag to identity special type product eg. \"AUCTION\"
     */
     'productTagOperations'?: Array<Product202509EditProductRequestBodyProductTagOperations>;
+    'purchaseOrderQuantityLimit'?: Product202509EditProductRequestBodyPurchaseOrderQuantityLimit;
     /**
     * The list of local market replicas to which updates should be synced. As this is a full edit endpoint, all fields will be synced. Note that **category changes** and **sales attribute changes** (in sales attribute id/name) must be synced to other markets. Therefore, you must provide the `seller_sku` above and complete the details in this object. The API call will fail if you don\'t provide these details.
     */

@@ -54,6 +54,10 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     */
     'campaignPeriodFeeSpTaxAmount'?: string;
     /**
+    * Sales tax applied to GMV Max ad fee
+    */
+    'cpsShopAdsCommissionTaxAmount'?: string;
+    /**
     * The handling fee charged when the buyer pays with a credit card.
     */
     'creditCardHandlingFeeAmount'?: string;
@@ -118,6 +122,10 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     */
     'sfpServiceFeeAmount'?: string;
     /**
+    * Tax applied to the shipping protection fee.
+    */
+    'shippingInsuranceFeeTaxAmount'?: string;
+    /**
     * This fee includes funds from TikTok Shop to help provide promotions to customers
     */
     'smartPromotionFeeAmount'?: string;
@@ -181,6 +189,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
         {
             "name": "campaignPeriodFeeSpTaxAmount",
             "baseName": "campaign_period_fee_sp_tax_amount",
+            "type": "string"
+        },
+        {
+            "name": "cpsShopAdsCommissionTaxAmount",
+            "baseName": "cps_shop_ads_commission_tax_amount",
             "type": "string"
         },
         {
@@ -261,6 +274,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
         {
             "name": "sfpServiceFeeAmount",
             "baseName": "sfp_service_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "shippingInsuranceFeeTaxAmount",
+            "baseName": "shipping_insurance_fee_tax_amount",
             "type": "string"
         },
         {

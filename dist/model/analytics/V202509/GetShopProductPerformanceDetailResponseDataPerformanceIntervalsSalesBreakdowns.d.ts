@@ -12,7 +12,7 @@
 import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales } from './GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales';
 export declare class Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdowns {
     /**
-    * Breakdown type. Possible values: - VIDEO - LIVE - PRODUCT_CARD
+    * Sales breakdown content type. Possible values: - VIDEO: Video content. - LIVE: Live stream content. - PRODUCT_CARD: Product card.
     */
     'contentType'?: string;
     'sales'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales;

@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceViewerProfileGenderDistribution {
     /**
-    * Possible values: - MALE - FEMALE
+    * Viewer gender. Possible values:  - MALE: male viewers  - FEMALE: female viewers
     */
     'gender'?: string;
     /**

@@ -27,7 +27,7 @@ export class Analytics202509GetShopVideoProductPerformanceListResponseData {
     */
     'products'?: Array<Analytics202509GetShopVideoProductPerformanceListResponseDataProducts>;
     /**
-    * Total number of videos.
+    * Total number of products.
     */
     'totalCount'?: number;
 

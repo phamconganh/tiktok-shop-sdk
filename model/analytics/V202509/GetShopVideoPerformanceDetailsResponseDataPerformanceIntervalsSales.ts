@@ -16,7 +16,7 @@ import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceInt
 
 export class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSales {
     /**
-    * bradkdown data
+    * Breakdown data for product-level sales performance in each interval.
     */
     'breakdowns'?: Array<Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdowns>;
     'overall'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall;

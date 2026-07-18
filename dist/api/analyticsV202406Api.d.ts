@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
+import { Analytics202406GetShopSKUPerformanceDetailResponse } from '../model/analytics/V202406/GetShopSKUPerformanceDetailResponse';
 import { Analytics202406GetShopSKUPerformanceListResponse } from '../model/analytics/V202406/GetShopSKUPerformanceListResponse';
-import { Analytics202406GetShopSKUPerformanceResponse } from '../model/analytics/V202406/GetShopSKUPerformanceResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AnalyticsV202406ApiApiKeys {
 }
@@ -58,9 +58,9 @@ export declare class AnalyticsV202406Api {
         body: Analytics202406GetShopSKUPerformanceListResponse;
     }>;
     /**
-     * Return SKU performance metrics.
-     * @summary GetShopSKUPerformance
-     * @param skuId SKU ID
+     * Returns performance metrics for the specified shop SKU over the requested date range.
+     * @summary GetShopSKUPerformanceDetail
+     * @param skuId The unique identifier of the SKU whose performance metrics are being queried.
      * @param startDateGe Start time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.
      * @param endDateLt End time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
      * @param xTtsAccessToken
@@ -76,7 +76,7 @@ export declare class AnalyticsV202406Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Analytics202406GetShopSKUPerformanceResponse;
+        body: Analytics202406GetShopSKUPerformanceDetailResponse;
     }>;
 }
 export declare const AnalyticsV202406ApiOperationNames: {

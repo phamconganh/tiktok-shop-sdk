@@ -16,11 +16,11 @@ import { Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv } from './G
 export class Analytics202509GetShopSKUPerformanceListResponseDataSkus {
     'gmv'?: Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv;
     /**
-    * SKU ID
+    * The ID of the SKU in the returned SKU performance record.
     */
     'id'?: number;
     /**
-    * Product ID
+    * The ID of the product that the returned SKU belongs to.
     */
     'productId'?: number;
     /**

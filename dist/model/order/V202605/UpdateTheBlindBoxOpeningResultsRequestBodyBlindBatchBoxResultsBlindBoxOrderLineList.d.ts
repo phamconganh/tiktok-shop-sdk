@@ -23,7 +23,7 @@ export declare class Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindB
     */
     'blindResultSkuId'?: string;
     /**
-    * Unboxing product type, enum is NORMAL(0), GIFT(1)
+    * Unboxing product type. Possible values: - `NORMAL` (`0`): A normal unboxed product. - `GIFT` (`1`): A gift unboxed product.
     */
     'productType'?: string;
     static discriminator: string | undefined;

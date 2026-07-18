@@ -44,6 +44,11 @@ Promotion202309GetActivityResponseDataProductsSkus.attributeTypeMap = [
         "name": "quantityPerUser",
         "baseName": "quantity_per_user",
         "type": "number"
+    },
+    {
+        "name": "usedQuantity",
+        "baseName": "used_quantity",
+        "type": "number"
     }
 ];
 //# sourceMappingURL=GetActivityResponseDataProductsSkus.js.map

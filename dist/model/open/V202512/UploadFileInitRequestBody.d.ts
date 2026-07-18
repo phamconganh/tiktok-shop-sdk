@@ -11,7 +11,7 @@
  */
 export declare class Open202512UploadFileInitRequestBody {
     /**
-    * file name
+    * The name of the file to upload for this upload session.
     */
     'fileName'?: string;
     /**
@@ -19,7 +19,7 @@ export declare class Open202512UploadFileInitRequestBody {
     */
     'fileSize'?: number;
     /**
-    * Supported file types. current only support video
+    * The type of file to upload. Currently, only video is supported.
     */
     'fileType'?: string;
     /**

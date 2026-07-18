@@ -70,7 +70,7 @@ class OrderV202511Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * After the merchant completes the blind box opening in the live room, then the blind box results are transmitted back to the platform, after which the user can view the unboxing results in the order details
+     * After the merchant completes blind box opening in a live room, use this callback to send the blind box opening results for an order back to the platform. Buyers can then view the unboxing results in the order details.
      * @summary UpdateTheBlindBoxOpeningResults
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
