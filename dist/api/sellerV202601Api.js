@@ -70,8 +70,8 @@ class SellerV202601Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Query the shop scope of product interoperability groups. For example, in the scenario of the United States and Mexico, which two shops have interoperable products.
-     * @summary GetShopGroups
+     * Retrieves the product interoperability group and related shops for the authenticated shop. For example, a group can include a U.S. shop and a Mexico shop.
+     * @summary GetShopGroupandRelatedShops
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -130,7 +130,7 @@ class SellerV202601Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Seller202601GetShopGroupsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Seller202601GetShopGroupandRelatedShopsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

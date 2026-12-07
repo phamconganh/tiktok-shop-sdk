@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class AffiliateSeller202511UploadMessageImageResponseData {
     /**
-    * Image height
+    * Image height in pixels.
     */
     'height'?: number;
     /**
@@ -22,7 +22,7 @@ export class AffiliateSeller202511UploadMessageImageResponseData {
     */
     'url'?: string;
     /**
-    * Image width
+    * Image width in pixels.
     */
     'width'?: number;
 

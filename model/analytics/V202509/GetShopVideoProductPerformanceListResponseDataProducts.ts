@@ -12,13 +12,30 @@
 
 import { RequestFile } from '../../models';
 import { Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv } from './GetShopVideoProductPerformanceListResponseDataProductsGmv';
+import { Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGpm } from './GetShopVideoProductPerformanceListResponseDataProductsGpm';
+import { Analytics202509GetShopVideoProductPerformanceListResponseDataProductsProductImage } from './GetShopVideoProductPerformanceListResponseDataProductsProductImage';
 
 export class Analytics202509GetShopVideoProductPerformanceListResponseDataProducts {
+    /**
+    * Ratio of product clicks to product impressions in raw decimal format.
+    */
+    'ctr'?: string;
+    /**
+    * Number of customers who purchased the product.
+    */
+    'customers'?: number;
     /**
     * Average number of buyers per day for the current product.
     */
     'dailyAvgBuyers'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the product.
+    */
     'gmv'?: Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv;
+    /**
+    * Average GMV generated per 1,000 product impressions.
+    */
+    'gpm'?: Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGpm;
     /**
     * The ID of the product promoted in the video.
     */
@@ -28,6 +45,22 @@ export class Analytics202509GetShopVideoProductPerformanceListResponseDataProduc
     */
     'name'?: string;
     /**
+    * Number of product clicks.
+    */
+    'productClicks'?: number;
+    /**
+    * URL of the product detail page.
+    */
+    'productDetailUrl'?: string;
+    /**
+    * Product image information.
+    */
+    'productImage'?: Analytics202509GetShopVideoProductPerformanceListResponseDataProductsProductImage;
+    /**
+    * Number of product impressions.
+    */
+    'productImpressions'?: number;
+    /**
     * Number of units sold for the current product.
     */
     'unitsSold'?: number;
@@ -35,6 +68,16 @@ export class Analytics202509GetShopVideoProductPerformanceListResponseDataProduc
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "ctr",
+            "baseName": "ctr",
+            "type": "string"
+        },
+        {
+            "name": "customers",
+            "baseName": "customers",
+            "type": "number"
+        },
         {
             "name": "dailyAvgBuyers",
             "baseName": "daily_avg_buyers",
@@ -46,6 +89,11 @@ export class Analytics202509GetShopVideoProductPerformanceListResponseDataProduc
             "type": "Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv"
         },
         {
+            "name": "gpm",
+            "baseName": "gpm",
+            "type": "Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGpm"
+        },
+        {
             "name": "id",
             "baseName": "id",
             "type": "string"
@@ -54,6 +102,26 @@ export class Analytics202509GetShopVideoProductPerformanceListResponseDataProduc
             "name": "name",
             "baseName": "name",
             "type": "string"
+        },
+        {
+            "name": "productClicks",
+            "baseName": "product_clicks",
+            "type": "number"
+        },
+        {
+            "name": "productDetailUrl",
+            "baseName": "product_detail_url",
+            "type": "string"
+        },
+        {
+            "name": "productImage",
+            "baseName": "product_image",
+            "type": "Analytics202509GetShopVideoProductPerformanceListResponseDataProductsProductImage"
+        },
+        {
+            "name": "productImpressions",
+            "baseName": "product_impressions",
+            "type": "number"
         },
         {
             "name": "unitsSold",

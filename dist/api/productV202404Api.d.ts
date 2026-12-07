@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Product202404OptimizedImagesRequestBody } from '../model/product/V202404/OptimizedImagesRequestBody';
-import { Product202404OptimizedImagesResponse } from '../model/product/V202404/OptimizedImagesResponse';
+import { Product202404OptimizeImagesRequestBody } from '../model/product/V202404/OptimizeImagesRequestBody';
+import { Product202404OptimizeImagesResponse } from '../model/product/V202404/OptimizeImagesResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum ProductV202404ApiApiKeys {
 }
@@ -35,20 +35,20 @@ export declare class ProductV202404Api {
     setApiKey(key: ProductV202404ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Optimize images used in your TikTok Shop by changing the background to white. This is especially useful for images displayed in the product image gallery as it enhances product visibility.  **Note**:  - The images to be optimized must first be uploaded to TikTok Shop through the [Upload Product Image API](https://partner.tiktokshop.com/docv2/page/6509df95defece02be598a22). You will not be able to optimize any images that are not hosted by TikTok Shop. - Images that were previously optimized will not be processed again. - The optimization is processed asynchronously and typically completes within a few seconds. Therefore, the `optimize_status` returned in the first API request for an image is always `PROCESSING`, indicating that optimization is underway. Please call the API again after a few seconds to get the final optimization status.
-     * @summary OptimizedImages
+     * Optimize images used in your TikTok Shop by changing the background to white. This is especially useful for images displayed in the product image gallery as it enhances product visibility.  **Note**:  - The images to be optimized must first be uploaded to TikTok Shop through the [Upload Product Image API](https://partner.tiktokshop.com/docv2/page/6509df95defece02be598a22). You will not be able to optimize any images that are not hosted by TikTok Shop. - Images that were previously optimized will not be processed again. - The optimization is processed asynchronously and typically completes within a few seconds. If no stored optimization result exists, `optimize_status` is `PROCESSING`, indicating that optimization is underway. If a stored final result already exists, the API may return it immediately. When `optimize_status` is `PROCESSING`, call the API again after a few seconds to get the final optimization status.
+     * @summary OptimizeImages
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param OptimizedImagesRequestBody
+     * @param OptimizeImagesRequestBody
      */
-    ImagesOptimizePost(xTtsAccessToken: string, contentType: string, shopCipher?: string, OptimizedImagesRequestBody?: Product202404OptimizedImagesRequestBody, options?: {
+    ImagesOptimizePost(xTtsAccessToken: string, contentType: string, shopCipher?: string, OptimizeImagesRequestBody?: Product202404OptimizeImagesRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Product202404OptimizedImagesResponse;
+        body: Product202404OptimizeImagesResponse;
     }>;
 }
 export declare const ProductV202404ApiOperationNames: {

@@ -15,10 +15,10 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliateSeller202605CancelTargetCollaborationConflictsRequestBody } from '../model/affiliateSeller/V202605/CancelTargetCollaborationConflictsRequestBody';
-import { AffiliateSeller202605CancelTargetCollaborationConflictsResponse } from '../model/affiliateSeller/V202605/CancelTargetCollaborationConflictsResponse';
 import { AffiliateSeller202605CheckTargetCollaborationConflictsRequestBody } from '../model/affiliateSeller/V202605/CheckTargetCollaborationConflictsRequestBody';
 import { AffiliateSeller202605CheckTargetCollaborationConflictsResponse } from '../model/affiliateSeller/V202605/CheckTargetCollaborationConflictsResponse';
+import { AffiliateSeller202605ResolveTargetCollaborationConflictsRequestBody } from '../model/affiliateSeller/V202605/ResolveTargetCollaborationConflictsRequestBody';
+import { AffiliateSeller202605ResolveTargetCollaborationConflictsResponse } from '../model/affiliateSeller/V202605/ResolveTargetCollaborationConflictsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -176,13 +176,13 @@ export class AffiliateSellerV202605Api {
     }
     /**
      * Execute resolution actions on resolvable conflict items within the scope of seller authorization.
-     * @summary CancelTargetCollaborationConflicts
+     * @summary ResolveTargetCollaborationConflicts
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
-     * @param CancelTargetCollaborationConflictsRequestBody 
+     * @param ResolveTargetCollaborationConflictsRequestBody 
      */
-    public async TargetCollaborationsConflictsResolvePost (xTtsAccessToken: string, contentType: string, shopCipher?: string, CancelTargetCollaborationConflictsRequestBody?: AffiliateSeller202605CancelTargetCollaborationConflictsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202605CancelTargetCollaborationConflictsResponse;  }> {
+    public async TargetCollaborationsConflictsResolvePost (xTtsAccessToken: string, contentType: string, shopCipher?: string, ResolveTargetCollaborationConflictsRequestBody?: AffiliateSeller202605ResolveTargetCollaborationConflictsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202605ResolveTargetCollaborationConflictsResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_seller/202605/target_collaborations/conflicts/resolve';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -222,7 +222,7 @@ export class AffiliateSellerV202605Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(CancelTargetCollaborationConflictsRequestBody, "AffiliateSeller202605CancelTargetCollaborationConflictsRequestBody")
+            body: ObjectSerializer.serialize(ResolveTargetCollaborationConflictsRequestBody, "AffiliateSeller202605ResolveTargetCollaborationConflictsRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -241,13 +241,13 @@ export class AffiliateSellerV202605Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202605CancelTargetCollaborationConflictsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202605ResolveTargetCollaborationConflictsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202605CancelTargetCollaborationConflictsResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202605ResolveTargetCollaborationConflictsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

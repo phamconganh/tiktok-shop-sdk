@@ -18,6 +18,9 @@ export class Analytics202509GetShopProductPerformanceDetailResponseDataPerforman
     * Traffic breakdown content type. Possible values: - VIDEO: Video content. - LIVE: Live stream content. - PRODUCT_CARD: Product card.
     */
     'contentType'?: string;
+    /**
+    * Traffic performance of the corresponding content type.
+    */
     'traffic'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTrafficBreakdownsTraffic;
 
     static discriminator: string | undefined = undefined;

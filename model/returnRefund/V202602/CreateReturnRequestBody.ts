@@ -16,7 +16,7 @@ import { ReturnRefund202602CreateReturnRequestBodySkus } from './CreateReturnReq
 
 export class ReturnRefund202602CreateReturnRequestBody {
     /**
-    * Currency for refund which should be same as currency in TikTok Ship Order.
+    * Currency of the refund amount. It should be the same as the currency of the TikTok Shop order. Required when `refund_total` is provided.
     */
     'currency'?: string;
     /**
@@ -28,11 +28,11 @@ export class ReturnRefund202602CreateReturnRequestBody {
     */
     'orderId'?: string;
     /**
-    * Specifies the order line IDs to include in the return request. If the order has been split into multiple packages, use order line IDs to create the return request. If neither order_line_item_ids nor skus is provided, the default is all order lines in the order. **Note:** This is a legacy field for new integrations use `order_line_list` instead.
+    * Specifies the order line IDs to include in the return request. Use this field to select order lines when an order is split into multiple packages. Do not provide non-empty values in both `order_line_item_ids` and `order_line_list` in the same request. If `order_line_item_ids`, `order_line_list`, and `skus` are all omitted, all order lines in the order are included. **Note:** This is a legacy field; new integrations should use `order_line_list` instead.
     */
     'orderLineItemIds'?: Array<string>;
     /**
-    * Specifies the line items to include in the return request and supports bundle order splitting. In one request, use either `order_line_item_id` for normal order lines or `sub_order_line_item_id` for bundle sub-items. **Note:** This field is completely backward compatible with the previous `order_line_items_ids` field.
+    * Specifies the line items to include in the return request and supports bundle order splitting. Every entry must include `order_line_item_id`. For a bundle sub-item, also include `sub_order_line_item_id`; omit `sub_order_line_item_id` for a normal order line. Do not mix normal order lines and bundle sub-items in the same request. **Note:** This field is completely backward compatible with the legacy `order_line_item_ids` field.
     */
     'orderLineList'?: Array<ReturnRefund202602CreateReturnRequestBodyOrderLineList>;
     /**

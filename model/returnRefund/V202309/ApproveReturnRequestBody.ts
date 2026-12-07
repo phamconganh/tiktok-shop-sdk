@@ -15,13 +15,16 @@ import { ReturnRefund202309ApproveReturnRequestBodyPartialRefund } from './Appro
 
 export class ReturnRefund202309ApproveReturnRequestBody {
     /**
-    * **Optional**. Use this field only when decision is set to `APPROVE_RETURN`. If set to `true`, the seller issues a returnless refund, which means the buyer receives a full refund and keeps the item.
+    * **Optional**. Use this field only when decision is set to `APPROVE_RETURN`. If set to `true`, the seller issues a returnless refund, which means the buyer receives a full refund and keeps the item. If set to `false` or omitted, the seller approves the return-and-refund flow and the buyer returns the item.
     */
     'buyerKeepItem'?: boolean;
     /**
     * Seller\'s decision for the return request, available values: - `APPROVE_REFUND`: seller approve a refund-only request - `APPROVE_RETURN`: seller approve the initial return-and-refund request - `APPROVE_RECEIVED_PACKAGE`: seller approve return-and-refund request after the buyer has already shipped or handed over the item. - `APPROVE_REPLACEMENT`: seller approve replacement request - `ISSUE_REPLACEMENT_REFUND`: seller decline the replacement request and directly refund the buyer instead. - `OFFER_PARTIAL_REFUND`: seller offers a partial refund amount to the buyer without requiring the item(s) to be returned. - `DIRECT_REFUND`: seller issues a returnless refund, meaning the buyer receives a full refund and keeps the item
     */
     'decision'?: string;
+    /**
+    * **Required** when `decision` is set to `OFFER_PARTIAL_REFUND`. When `partial_refund` is provided, both `amount` and `currency` are required. Omit this field for all other decisions.
+    */
     'partialRefund'?: ReturnRefund202309ApproveReturnRequestBodyPartialRefund;
 
     static discriminator: string | undefined = undefined;

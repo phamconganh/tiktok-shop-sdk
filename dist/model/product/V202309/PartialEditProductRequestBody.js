@@ -56,6 +56,11 @@ Product202309PartialEditProductRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "isBlindBox",
+        "baseName": "is_blind_box",
+        "type": "boolean"
+    },
+    {
         "name": "isCodAllowed",
         "baseName": "is_cod_allowed",
         "type": "boolean"

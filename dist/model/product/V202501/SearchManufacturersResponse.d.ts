@@ -15,6 +15,9 @@ export declare class Product202501SearchManufacturersResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Product202501SearchManufacturersResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

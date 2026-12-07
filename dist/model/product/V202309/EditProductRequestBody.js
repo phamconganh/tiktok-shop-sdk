@@ -66,8 +66,18 @@ Product202309EditProductRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "isBlindBox",
+        "baseName": "is_blind_box",
+        "type": "boolean"
+    },
+    {
         "name": "isCodAllowed",
         "baseName": "is_cod_allowed",
+        "type": "boolean"
+    },
+    {
+        "name": "isLiveQuick",
+        "baseName": "is_live_quick",
         "type": "boolean"
     },
     {
@@ -149,6 +159,11 @@ Product202309EditProductRequestBody.attributeTypeMap = [
         "name": "searchTerms",
         "baseName": "search_terms",
         "type": "Array<string>"
+    },
+    {
+        "name": "sellingFormat",
+        "baseName": "selling_format",
+        "type": "string"
     },
     {
         "name": "shippingInsuranceRequirement",

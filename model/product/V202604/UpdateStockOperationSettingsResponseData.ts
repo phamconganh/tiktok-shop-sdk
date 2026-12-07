@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { Product202604UpdateStockOperationSettingsResponseDataStockOperation } from './UpdateStockOperationSettingsResponseDataStockOperation';
 
 export class Product202604UpdateStockOperationSettingsResponseData {
+    /**
+    * The update result of stock operation
+    */
     'stockOperation'?: Product202604UpdateStockOperationSettingsResponseDataStockOperation;
 
     static discriminator: string | undefined = undefined;

@@ -11,6 +11,9 @@
  */
 import { AffiliateSeller202409GetOpenCollaborationSettingsResponseDataOpenCollaborationSettings } from './GetOpenCollaborationSettingsResponseDataOpenCollaborationSettings';
 export declare class AffiliateSeller202409GetOpenCollaborationSettingsResponseData {
+    /**
+    * Open collaboration settings for the shop.
+    */
     'openCollaborationSettings'?: AffiliateSeller202409GetOpenCollaborationSettingsResponseDataOpenCollaborationSettings;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

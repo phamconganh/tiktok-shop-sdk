@@ -18,7 +18,7 @@ export class Analytics202502GetLiveRoomProductStatsResponseDataProductStatsLocal
     */
     'amount'?: string;
     /**
-    * Currency Code
+    * The ISO 4217 currency code for the GMV amount.
     */
     'currency'?: string;
 

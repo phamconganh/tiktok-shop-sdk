@@ -29,6 +29,11 @@ Product202407SearchSizeChartsRequestBody.attributeTypeMap = [
         "name": "keyword",
         "baseName": "keyword",
         "type": "string"
+    },
+    {
+        "name": "sizeChartMode",
+        "baseName": "size_chart_mode",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=SearchSizeChartsRequestBody.js.map

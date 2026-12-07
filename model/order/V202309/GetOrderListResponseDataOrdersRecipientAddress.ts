@@ -16,7 +16,7 @@ import { Order202309GetOrderListResponseDataOrdersRecipientAddressDistrictInfo }
 
 export class Order202309GetOrderListResponseDataOrdersRecipientAddress {
     /**
-    * Full recipient detailed address.
+    * The detailed street-address portion of the recipient address, combined from the address detail lines.
     */
     'addressDetail'?: string;
     /**
@@ -28,16 +28,19 @@ export class Order202309GetOrderListResponseDataOrdersRecipientAddress {
     */
     'addressLine2'?: string;
     /**
-    * The third line of the street address. Usually only for the Brazilian market
+    * The third line of the street address.
     */
     'addressLine3'?: string;
     /**
-    * The fourth line of the street address. Usually only for the Brazilian market
+    * The fourth line of the street address.
     */
     'addressLine4'?: string;
+    /**
+    * Contains all of the delivery instructions provided by the recipient for the shipping address. Currently, only available in the US market.
+    */
     'deliveryPreferences'?: Order202309GetOrderListResponseDataOrdersRecipientAddressDeliveryPreferences;
     /**
-    * `district_info` is unavailable under `UNPAID` and `ON_HOLD` statuses.
+    * `district_info` is unavailable for orders with `UNPAID`, `ON_HOLD`, or `CANCELLED` status.
     */
     'districtInfo'?: Array<Order202309GetOrderListResponseDataOrdersRecipientAddressDistrictInfo>;
     /**

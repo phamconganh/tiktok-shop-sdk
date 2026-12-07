@@ -15,7 +15,7 @@ export declare class SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesW
     */
     'unit'?: string;
     /**
-    * Package weight value
+    * Package weight. Must be greater than or equal to `0`.
     */
     'value'?: number;
     static discriminator: string | undefined;

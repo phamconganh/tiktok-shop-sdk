@@ -20,7 +20,7 @@ export declare class AffiliateSeller202412GetConversationListResponseData {
     */
     'hasMore'?: boolean;
     /**
-    * Cursor for the next page request.
+    * Pagination cursor for the next page. When `has_more` is `true`, pass this value as `page_token` in the next request.
     */
     'nextPageToken'?: string;
     static discriminator: string | undefined;

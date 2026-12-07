@@ -11,10 +11,10 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliateSeller202605CancelTargetCollaborationConflictsRequestBody } from '../model/affiliateSeller/V202605/CancelTargetCollaborationConflictsRequestBody';
-import { AffiliateSeller202605CancelTargetCollaborationConflictsResponse } from '../model/affiliateSeller/V202605/CancelTargetCollaborationConflictsResponse';
 import { AffiliateSeller202605CheckTargetCollaborationConflictsRequestBody } from '../model/affiliateSeller/V202605/CheckTargetCollaborationConflictsRequestBody';
 import { AffiliateSeller202605CheckTargetCollaborationConflictsResponse } from '../model/affiliateSeller/V202605/CheckTargetCollaborationConflictsResponse';
+import { AffiliateSeller202605ResolveTargetCollaborationConflictsRequestBody } from '../model/affiliateSeller/V202605/ResolveTargetCollaborationConflictsRequestBody';
+import { AffiliateSeller202605ResolveTargetCollaborationConflictsResponse } from '../model/affiliateSeller/V202605/ResolveTargetCollaborationConflictsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliateSellerV202605ApiApiKeys {
 }
@@ -54,19 +54,19 @@ export declare class AffiliateSellerV202605Api {
     }>;
     /**
      * Execute resolution actions on resolvable conflict items within the scope of seller authorization.
-     * @summary CancelTargetCollaborationConflicts
+     * @summary ResolveTargetCollaborationConflicts
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param CancelTargetCollaborationConflictsRequestBody
+     * @param ResolveTargetCollaborationConflictsRequestBody
      */
-    TargetCollaborationsConflictsResolvePost(xTtsAccessToken: string, contentType: string, shopCipher?: string, CancelTargetCollaborationConflictsRequestBody?: AffiliateSeller202605CancelTargetCollaborationConflictsRequestBody, options?: {
+    TargetCollaborationsConflictsResolvePost(xTtsAccessToken: string, contentType: string, shopCipher?: string, ResolveTargetCollaborationConflictsRequestBody?: AffiliateSeller202605ResolveTargetCollaborationConflictsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202605CancelTargetCollaborationConflictsResponse;
+        body: AffiliateSeller202605ResolveTargetCollaborationConflictsResponse;
     }>;
 }
 export declare const AffiliateSellerV202605ApiOperationNames: {

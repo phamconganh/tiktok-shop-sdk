@@ -21,6 +21,11 @@ exports.Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreak
 Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax.discriminator = undefined;
 Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax.attributeTypeMap = [
     {
+        "name": "autoPostShoppableVideoSalesTax",
+        "baseName": "auto_post_shoppable_video_sales_tax",
+        "type": "string"
+    },
+    {
         "name": "cedularTax",
         "baseName": "cedular_tax",
         "type": "string"
@@ -43,6 +48,11 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax.
     {
         "name": "importVatAmount",
         "baseName": "import_vat_amount",
+        "type": "string"
+    },
+    {
+        "name": "newCustomerGrowthPackageFeeTax",
+        "baseName": "new_customer_growth_package_fee_tax",
         "type": "string"
     },
     {
@@ -73,6 +83,16 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax.
     {
         "name": "sstAmount",
         "baseName": "sst_amount",
+        "type": "string"
+    },
+    {
+        "name": "storeGmvGrowthPackageFeeSalesTax",
+        "baseName": "store_gmv_growth_package_fee_sales_tax",
+        "type": "string"
+    },
+    {
+        "name": "targetProductGmvGrowthPackageTax",
+        "baseName": "target_product_gmv_growth_package_tax",
         "type": "string"
     },
     {

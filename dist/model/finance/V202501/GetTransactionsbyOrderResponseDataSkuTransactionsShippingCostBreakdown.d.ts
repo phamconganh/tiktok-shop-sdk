@@ -52,9 +52,29 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'freeReturnSubsidyAmount'?: string;
     /**
+    * Fee charged for the additional handling required to ship a parcel containing hazardous materials. Charged when the parcel is delivered.
+    */
+    'hazmatHandlingFee'?: string;
+    /**
+    * Fee charged when a parcel containing hazardous materials is shipped without the required declaration or compliant packaging, as assessed by the carrier. Charged when the parcel is delivered.
+    */
+    'hazmatNoncomplianceFee'?: string;
+    /**
+    * The delivery fee charged to the seller for the international leg of a cross-border shipment
+    */
+    'internationalLegLogisticsAmount'?: string;
+    /**
     * A fee charged to sellers throughout the order lifecycle for logistics-related services, including processing, coordination, handling of delivery-related matters, and basic shipping incentives. It is an amount per order, which is based on the parcel\'s weight tier and shipping route. It allows the platform to continuously enhance a high-quality, sustainable logistics network that serves both sellers and customers better over the long term, amidst changing global conditions.
     */
     'logisticsServiceFee'?: string;
+    /**
+    * Fee charged when a parcel exceeds the standard size range. The rate is set by TikTok Shop and charged when the parcel is delivered.
+    */
+    'nonStandardDimensionFee'?: string;
+    /**
+    * Fee charged when a parcel exceeds the standard weight range. The rate is set by TikTok Shop and charged when the parcel is delivered.
+    */
+    'nonStandardWeightFee'?: string;
     /**
     * The shipping fee paid by the seller for the delivery of goods replacement. Applicable only for Indonesia.
     */
@@ -91,6 +111,9 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * The fee incurred for packages requiring signature confirmation services
     */
     'signatureConfirmationFeeAmount'?: string;
+    /**
+    * Supplementary costs for your reference. These amounts do not directly contribute to `shipping_cost_amount`.
+    */
     'supplementaryComponent'?: Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsShippingCostBreakdownSupplementaryComponent;
     /**
     * The shipping fee incentive provided by TikTok Shop.

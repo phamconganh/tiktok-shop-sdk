@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class AffiliateCreator202405GetShowcaseProductsResponseDataProductsStatus {
     /**
-    * The product showcase status. This is an enumerated type with values: - NOT_ADDED - ADDED - REJECTED
+    * The product\'s add status for the request origin. For `SHOWCASE`, `ADDED` indicates that the product is in the showcase, while `REJECTED` indicates that the product is rejected for use in the current context. For `LIVE`, `ADDED` means the product is already in the Live room\'s product list (live bag), `NOT_ADDED` means the product can be added, and `REJECTED` means the product cannot be added.
     */
     'addedStatus'?: string;
     /**
@@ -26,7 +26,7 @@ export class AffiliateCreator202405GetShowcaseProductsResponseDataProductsStatus
     */
     'isHidden'?: boolean;
     /**
-    * The product review status. This is an enumerated type with values: - APPROVED - CHANGES_UNDER_REVIEW - UNAVAILABLE - ZERO_COMMISSION
+    * The product review status. This is an enumerated type with values: - APPROVED - UNDER_REVIEW - CHANGES_UNDER_REVIEW - UNAVAILABLE - REJECTED - ZERO_COMMISSION
     */
     'reviewStatus'?: string;
 

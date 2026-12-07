@@ -12,7 +12,7 @@
 import { Logistics202604GetLogisticsTrackingResponseDataLogisticsDetails } from './GetLogisticsTrackingResponseDataLogisticsDetails';
 export declare class Logistics202604GetLogisticsTrackingResponseData {
     /**
-    * A list of logistics details. One order may contain multiple parcels.
+    * A list of parcels in the order. Each item describes one parcel and can include its carrier, latest tracking number, and tracking-event history.
     */
     'logisticsDetails'?: Array<Logistics202604GetLogisticsTrackingResponseDataLogisticsDetails>;
     /**

@@ -18,7 +18,7 @@ export class Promotion202309DeactivateActivityResponseData {
     */
     'activityId'?: string;
     /**
-    * Activity status. Values: - DRAFT: Promotion activities with this status are not available to TikTok users. - NOT_START: Promotion activities with this status are not available to TikTok users until the the set activity start time. - ONGOING: Promotion activities with this status are available to TikTok users. - EXPIRED: Promotion activities with this status are not available to TikTok users because it has expired. - DEACTIVATED: The activity has been deactivated by the seller and is not available to TikTok users. - NOT_EFFECTIVE:  The activity is not in effect and is not available to TikTok users.
+    * Activity status after successful deactivation. Possible value: - DEACTIVATED: The activity has been deactivated by the seller and is not available to TikTok users.
     */
     'status'?: string;
     /**
@@ -26,7 +26,7 @@ export class Promotion202309DeactivateActivityResponseData {
     */
     'title'?: string;
     /**
-    * Activity update time, unix timestamp.
+    * The time when the deactivation response was created, as a Unix timestamp in seconds.
     */
     'updateTime'?: number;
 

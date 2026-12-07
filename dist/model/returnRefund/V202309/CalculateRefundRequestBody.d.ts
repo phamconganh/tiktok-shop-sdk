@@ -12,7 +12,7 @@
 import { ReturnRefund202309CalculateRefundRequestBodySkus } from './CalculateRefundRequestBodySkus';
 export declare class ReturnRefund202309CalculateRefundRequestBody {
     /**
-    * Which handover method buyer chooses to use when returning goods to seller by platform - DROP_OFF: buyer drops off the parcel in logistics service collect point. - PICKUP: logistics service picks up the buyer package.
+    * Which handover method the buyer uses when returning goods to the seller through platform logistics. Required when `request_type` is `RETURN_AND_REFUND` and `shipment_type` is `PLATFORM`. - DROP_OFF: The buyer drops off the parcel at a logistics service collection point. - PICKUP: The logistics service picks up the parcel from the buyer.
     */
     'handoverMethod'?: string;
     /**
@@ -36,7 +36,7 @@ export declare class ReturnRefund202309CalculateRefundRequestBody {
     */
     'shipmentType'?: string;
     /**
-    * skus
+    * SKUs and quantities to include in the refund calculation. If both `skus` and `order_line_item_ids` are omitted, the service derives the order-line selection from `order_id`.
     */
     'skus'?: Array<ReturnRefund202309CalculateRefundRequestBodySkus>;
     static discriminator: string | undefined;

@@ -149,14 +149,14 @@ class AffiliateSellerV202405Api {
     }
     /**
      * This API is used to remove creators from open collaboration. Please note, due to current platform design, creators can still rejoin an open collaboration after removal. Partners/Sellers can call this API again to remove the creator again.
-     * @summary RemoveCreatorFromOpenCollaboration
+     * @summary RemoveCreatorFromOpenCollaborationProduct
      * @param openCollaborationId Open collaboration ID. This API is only applicable to the seller removing creators from open collaboration.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param RemoveCreatorFromOpenCollaborationRequestBody
+     * @param RemoveCreatorFromOpenCollaborationProductRequestBody
      */
-    async OpenCollaborationsOpenCollaborationIdRemoveCreatorPost(openCollaborationId, xTtsAccessToken, contentType, shopCipher, RemoveCreatorFromOpenCollaborationRequestBody, options = { headers: {} }) {
+    async OpenCollaborationsOpenCollaborationIdRemoveCreatorPost(openCollaborationId, xTtsAccessToken, contentType, shopCipher, RemoveCreatorFromOpenCollaborationProductRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202405/open_collaborations/{open_collaboration_id}/remove_creator'
             .replace('{' + 'open_collaboration_id' + '}', encodeURIComponent(String(openCollaborationId)));
         let localVarQueryParameters = {};
@@ -196,7 +196,7 @@ class AffiliateSellerV202405Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(RemoveCreatorFromOpenCollaborationRequestBody, "AffiliateSeller202405RemoveCreatorFromOpenCollaborationRequestBody")
+            body: models_1.ObjectSerializer.serialize(RemoveCreatorFromOpenCollaborationProductRequestBody, "AffiliateSeller202405RemoveCreatorFromOpenCollaborationProductRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -220,7 +220,7 @@ class AffiliateSellerV202405Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202405RemoveCreatorFromOpenCollaborationResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202405RemoveCreatorFromOpenCollaborationProductResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -310,8 +310,8 @@ class AffiliateSellerV202405Api {
         });
     }
     /**
-     * This API is used to search the information of products with open collaboration by category, commission rate, and keywords. It will return all products on the TikTok Shop Affiliate Product Marketplace that are in an open collaboration. Sellers can only search for open collaboration within the regions they are registered to sell in.
-     * @summary SellerSearchAffiliateOpenCollaborationProduct
+     * Searches for open-collaboration products on the TikTok Shop Affiliate Product Marketplace within the regions where the seller is registered to sell. Category, commission rate, sales price, and title keyword filters are optional. When multiple filter groups are supplied, a product must match every supplied group. When none of these filter groups is supplied, no filter from these groups is applied; results remain scoped to eligible open-collaboration products in the seller\'s registered regions and are returned through pagination.
+     * @summary SellerSearchOpenCollaborationProducts
      * @param pageSize The number of results to be returned per page. Valid range: [1-20].
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -319,9 +319,9 @@ class AffiliateSellerV202405Api {
      * @param sortField The returned results will be sorted by the specified field. See the description of the field values in the request body for more information about each field. Default: commission_rate Possible values: - commission_rate - product_sales_price - commission - units_sold
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the next_page_token from a previous response. It is not needed for the first page.
      * @param shopCipher
-     * @param SellerSearchAffiliateOpenCollaborationProductRequestBody
+     * @param SellerSearchOpenCollaborationProductsRequestBody
      */
-    async OpenCollaborationsProductsSearchPost(pageSize, xTtsAccessToken, contentType, sortOrder, sortField, pageToken, shopCipher, SellerSearchAffiliateOpenCollaborationProductRequestBody, options = { headers: {} }) {
+    async OpenCollaborationsProductsSearchPost(pageSize, xTtsAccessToken, contentType, sortOrder, sortField, pageToken, shopCipher, SellerSearchOpenCollaborationProductsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202405/open_collaborations/products/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -372,7 +372,7 @@ class AffiliateSellerV202405Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SellerSearchAffiliateOpenCollaborationProductRequestBody, "AffiliateSeller202405SellerSearchAffiliateOpenCollaborationProductRequestBody")
+            body: models_1.ObjectSerializer.serialize(SellerSearchOpenCollaborationProductsRequestBody, "AffiliateSeller202405SellerSearchOpenCollaborationProductsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -396,7 +396,7 @@ class AffiliateSellerV202405Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202405SellerSearchAffiliateOpenCollaborationProductResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202405SellerSearchOpenCollaborationProductsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -500,88 +500,6 @@ class AffiliateSellerV202405Api {
         });
     }
     /**
-     * The user of this API is a partner developer, on behalf of Sellers. This API is used to generate affiliate exclusive product link based on all open collaboration products available within the TikTok Shop Affiliate Product Marketplace. This API generates a link, at the product ID level (which belongs to a Seller). This link, can be distributed to creators, by the partner developer(the user of this API). The creator adds this product to the creators\' showcase through this url. This link, represents an affiliate partner\'s ability to bring higher matchmaking effectiveness on behalf of a seller. If a creator does indeed add the product to showcase through this link, then the downstream consumer purchases will be able to be attributed to this partner due to the link generation capabilities.
-     * @summary GenerateAffiliateProductPromotionLink
-     * @param productId The product identifier.
-     * @param xTtsAccessToken
-     * @param contentType Allowed type: application/json
-     * @param shopCipher
-     */
-    async ProductsProductIdPromotionLinkGeneratePost(productId, xTtsAccessToken, contentType, shopCipher, options = { headers: {} }) {
-        const localVarPath = this.basePath + '/affiliate_seller/202405/products/{product_id}/promotion_link/generate'
-            .replace('{' + 'product_id' + '}', encodeURIComponent(String(productId)));
-        let localVarQueryParameters = {};
-        let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
-        const produces = ['application/json'];
-        // give precedence to 'application/json'
-        if (produces.indexOf('application/json') >= 0) {
-            localVarHeaderParams.Accept = 'application/json';
-        }
-        else {
-            localVarHeaderParams.Accept = produces.join(',');
-        }
-        let localVarFormParams = {};
-        // verify required parameter 'productId' is not null or undefined
-        if (productId === null || productId === undefined) {
-            throw new Error('Required parameter productId was null or undefined when calling ProductsProductIdPromotionLinkGeneratePost.');
-        }
-        // verify required parameter 'xTtsAccessToken' is not null or undefined
-        if (xTtsAccessToken === null || xTtsAccessToken === undefined) {
-            throw new Error('Required parameter xTtsAccessToken was null or undefined when calling ProductsProductIdPromotionLinkGeneratePost.');
-        }
-        // verify required parameter 'contentType' is not null or undefined
-        if (contentType === null || contentType === undefined) {
-            throw new Error('Required parameter contentType was null or undefined when calling ProductsProductIdPromotionLinkGeneratePost.');
-        }
-        if (shopCipher !== undefined) {
-            localVarQueryParameters['shop_cipher'] = models_1.ObjectSerializer.serialize(shopCipher, "string");
-        }
-        localVarHeaderParams['x-tts-access-token'] = models_1.ObjectSerializer.serialize(xTtsAccessToken, "string");
-        localVarHeaderParams['Content-Type'] = models_1.ObjectSerializer.serialize(contentType, "string");
-        Object.assign(localVarHeaderParams, options.headers);
-        let localVarUseFormData = false;
-        let localVarRequestOptions = {
-            method: 'POST',
-            qs: localVarQueryParameters,
-            headers: localVarHeaderParams,
-            uri: localVarPath,
-            useQuerystring: this._useQuerystring,
-            json: true,
-        };
-        let authenticationPromise = Promise.resolve();
-        authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
-        let interceptorPromise = authenticationPromise;
-        for (const interceptor of this.interceptors) {
-            interceptorPromise = interceptorPromise.then(() => interceptor(localVarRequestOptions));
-        }
-        return interceptorPromise.then(() => {
-            if (Object.keys(localVarFormParams).length) {
-                if (localVarUseFormData) {
-                    localVarRequestOptions.formData = localVarFormParams;
-                }
-                else {
-                    localVarRequestOptions.form = localVarFormParams;
-                }
-            }
-            return new Promise((resolve, reject) => {
-                (0, request_1.default)(localVarRequestOptions, (error, response, body) => {
-                    if (error) {
-                        reject(error);
-                    }
-                    else {
-                        if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202405GenerateAffiliateProductPromotionLinkResponse");
-                            resolve({ response: response, body: body });
-                        }
-                        else {
-                            reject(new apis_1.HttpError(response, body, response.statusCode));
-                        }
-                    }
-                });
-            });
-        });
-    }
-    /**
      * This API is used to create a target collaboration. A target collaboration is a collaboration between a seller selected set of products (including a commission payout) and a set of creators the seller has added (invited) to the collaboration. Target collaborations are private and not visible in the Creator Marketplace to all creators; they are only visible to those that have been added to the collaboration.
      * @summary CreateTargetCollaboration
      * @param xTtsAccessToken
@@ -663,6 +581,6 @@ class AffiliateSellerV202405Api {
 exports.AffiliateSellerV202405Api = AffiliateSellerV202405Api;
 AffiliateSellerV202405Api.apiName = 'AffiliateSellerV202405Api';
 exports.AffiliateSellerV202405ApiOperationNames = {
-    OpenCollaborationSettingsPost: 'OpenCollaborationSettingsPost', OpenCollaborationsOpenCollaborationIdRemoveCreatorPost: 'OpenCollaborationsOpenCollaborationIdRemoveCreatorPost', OpenCollaborationsPost: 'OpenCollaborationsPost', OpenCollaborationsProductsSearchPost: 'OpenCollaborationsProductsSearchPost', OrdersSearchPost: 'OrdersSearchPost', ProductsProductIdPromotionLinkGeneratePost: 'ProductsProductIdPromotionLinkGeneratePost', TargetCollaborationsPost: 'TargetCollaborationsPost',
+    OpenCollaborationSettingsPost: 'OpenCollaborationSettingsPost', OpenCollaborationsOpenCollaborationIdRemoveCreatorPost: 'OpenCollaborationsOpenCollaborationIdRemoveCreatorPost', OpenCollaborationsPost: 'OpenCollaborationsPost', OpenCollaborationsProductsSearchPost: 'OpenCollaborationsProductsSearchPost', OrdersSearchPost: 'OrdersSearchPost', TargetCollaborationsPost: 'TargetCollaborationsPost',
 };
 //# sourceMappingURL=affiliateSellerV202405Api.js.map

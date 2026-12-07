@@ -20,15 +20,15 @@ export class Product202309GetGlobalAttributesResponseDataAttributes {
     */
     'id'?: string;
     /**
-    * A flag to indicate if the product attribute value can be customized by sellers when creating or editing a product.  Applicable only if `type=PRODUCT_PROPERTY`. 
+    * A flag to indicate if the attribute value can be customized by sellers when creating or editing a product.
     */
     'isCustomizable'?: boolean;
     /**
-    * A flag to indicate if multiple values can be provided for a product attribute when creating or editing a product.  Applicable only if `type=PRODUCT_PROPERTY`.
+    * A flag to indicate if multiple values can be provided for the attribute when creating or editing a product.
     */
     'isMultipleSelection'?: boolean;
     /**
-    * A flag to indicate if the product attribute is required **globally** when creating or editing a product. - true: The attribute is required in all regions. - false: The attribute is required only in some regions, or if certain conditions are met. Refer to `required_regions` and `requirement_conditions` for the specific requirements.  Applicable only if `type=PRODUCT_PROPERTY`.
+    * A flag indicating whether the product attribute is required across all of the seller\'s markets when creating or editing a product. - true: The attribute is required in all of the seller\'s markets. - false: The attribute is not required in all of the seller\'s markets; it may be required in some markets, required only under certain conditions, or optional. Refer to `required_regions`, `optional_regions`, and `requirement_conditions` for the specific requirements.  Applicable only if `type=PRODUCT_PROPERTY`.
     */
     'isRequried'?: boolean;
     /**
@@ -36,15 +36,15 @@ export class Product202309GetGlobalAttributesResponseDataAttributes {
     */
     'name'?: string;
     /**
-    * The markets where the attribute is purely optional, or required only under certain conditions. Refer to `requirement_conditions` for details on markets with conditional requirements.  Possible values: - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IT: Italy - IE: Ireland - JP: Japan - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam - MX: Mexico Applicable only if `is_requried=false`.
+    * The markets where the attribute is purely optional, or required only under certain conditions. Refer to `requirement_conditions` for details on markets with conditional requirements. This field is omitted when there are no optional markets.  Possible values: - AT: Austria - BE: Belgium - CZ: Czech Republic - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - GR: Greece - HU: Hungary - ID: Indonesia - IT: Italy - IE: Ireland - JP: Japan - MY: Malaysia - NL: Netherlands - PH: Philippines - PL: Poland - PT: Portugal - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam - MX: Mexico Applicable only if `is_requried=false`.
     */
     'optionalRegions'?: Array<string>;
     /**
-    * The markets where the attribute is required, without conditions. Possible values: - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IT: Italy - IE: Ireland - JP: Japan - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam - MX: Mexico Applicable only if `is_requried=false`.
+    * The markets where the attribute is required without conditions. When `is_requried=true`, this list contains all of the seller\'s markets. When `is_requried=false`, it contains only the markets where the attribute is unconditionally required. This field is omitted when there are no unconditionally required markets.  Possible values: - AT: Austria - BE: Belgium - CZ: Czech Republic - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - GR: Greece - HU: Hungary - ID: Indonesia - IT: Italy - IE: Ireland - JP: Japan - MY: Malaysia - NL: Netherlands - PH: Philippines - PL: Poland - PT: Portugal - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam - MX: Mexico
     */
     'requiredRegions'?: Array<string>;
     /**
-    * A list of conditions that determine if the product attribute is required based on the seller\'s inputs for other attributes. If any of the conditions is met, the attribute is required; otherwise, it is optional.  For example, there\'s a condition that states that the \"\"Battery type\"\" attribute is required if the seller selects the value \"\"Batteries\"\" for the attribute \"\"Contains Batteries or Cells?\"\". For more scenario-based guidance on using this parameter, refer to the [Solution Guide](https://partner.tiktokshop.com/openlearn/guide/usecase?parent_id=7256668359046153985).  Applicable only if `type=PRODUCT_PROPERTY` and `optional_regions` is not empty.
+    * A list of market-specific conditions that determine whether the product attribute is required based on the seller\'s inputs for other attributes. If any condition for a market is met, the attribute is required in that market; otherwise, it is optional in that market. This field is omitted when no conditions apply.  For example, a condition can state that the \"Battery type\" attribute is required if the seller selects the value \"Batteries\" for the attribute \"Contains Batteries or Cells?\". For more scenario-based guidance on using this parameter, refer to the [Solution Guide](https://partner.tiktokshop.com/openlearn/guide/usecase?parent_id=7256668359046153985).  Applicable only if `type=PRODUCT_PROPERTY` and `optional_regions` is not empty.
     */
     'requirementConditions'?: Array<Product202309GetGlobalAttributesResponseDataAttributesRequirementConditions>;
     /**

@@ -12,11 +12,11 @@
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkus';
 export declare class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrders {
     /**
-    * Time and date of order created, UTC+0 timing
+    * The time when the order was created, as a Unix timestamp in seconds (UTC).
     */
     'createTime'?: number;
     /**
-    * Time and date order delivered, UTC+0 timing
+    * The time when the order was delivered, as a Unix timestamp in seconds (UTC).
     */
     'deliveryTime'?: number;
     /**

@@ -12,8 +12,8 @@
 /// <reference types="node" />
 import http from 'http';
 import { AffiliateSeller202406GetMarketplaceCreatorPerformanceResponse } from '../model/affiliateSeller/V202406/GetMarketplaceCreatorPerformanceResponse';
-import { AffiliateSeller202406SellerSearchCreatoronMarketplaceRequestBody } from '../model/affiliateSeller/V202406/SellerSearchCreatoronMarketplaceRequestBody';
-import { AffiliateSeller202406SellerSearchCreatoronMarketplaceResponse } from '../model/affiliateSeller/V202406/SellerSearchCreatoronMarketplaceResponse';
+import { AffiliateSeller202406SearchCreatorsinCreatorMarketplaceRequestBody } from '../model/affiliateSeller/V202406/SearchCreatorsinCreatorMarketplaceRequestBody';
+import { AffiliateSeller202406SearchCreatorsinCreatorMarketplaceResponse } from '../model/affiliateSeller/V202406/SearchCreatorsinCreatorMarketplaceResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliateSellerV202406ApiApiKeys {
 }
@@ -36,14 +36,15 @@ export declare class AffiliateSellerV202406Api {
     setApiKey(key: AffiliateSellerV202406ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get the Creator Affiliate\'s Marketplace information and performance metrics in the last 30 days.
+     * Retrieves marketplace information and performance metrics for an affiliate creator.
      * @summary GetMarketplaceCreatorPerformance
-     * @param creatorUserId Creators\&#39; TikTok User ID
+     * @param creatorUserId The creator\&#39;s TikTok user ID. The creator must have e-commerce permission and be available in the same marketplace region as the seller\&#39;s shop.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
+     * @param dataGroups Creator\&#39;s Data Group, get all group by default, which include:  - BASIC_CREATOR_INFORMATION - CONTENT_PERFORMANCE - FOLLOWER_INFORMATION - COLLABORATION - SALES_AND_GMV
      * @param shopCipher
      */
-    MarketplaceCreatorsCreatorUserIdGet(creatorUserId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options?: {
+    MarketplaceCreatorsCreatorUserIdGet(creatorUserId: string, xTtsAccessToken: string, contentType: string, dataGroups?: Array<string>, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };
@@ -53,21 +54,21 @@ export declare class AffiliateSellerV202406Api {
     }>;
     /**
      * This API is used by Sellers to search for Creators in the Creator Marketplace. Sellers can search based on filters such as GMV, keywords, and Creator follower demographics. All the data returned is for the last 30 days.
-     * @summary SellerSearchCreatoronMarketplace
+     * @summary SearchCreatorsinCreatorMarketplace
      * @param pageSize The value of \&quot;page_size\&quot; must be 12 or 20
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request
+     * @param pageToken Pagination token that identifies where to continue the search. Leave this parameter empty for the first request. For subsequent requests, pass the &#x60;next_page_token&#x60; returned by the previous response.
      * @param shopCipher
-     * @param SellerSearchCreatoronMarketplaceRequestBody
+     * @param SearchCreatorsinCreatorMarketplaceRequestBody
      */
-    MarketplaceCreatorsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, SellerSearchCreatoronMarketplaceRequestBody?: AffiliateSeller202406SellerSearchCreatoronMarketplaceRequestBody, options?: {
+    MarketplaceCreatorsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, SearchCreatorsinCreatorMarketplaceRequestBody?: AffiliateSeller202406SearchCreatorsinCreatorMarketplaceRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202406SellerSearchCreatoronMarketplaceResponse;
+        body: AffiliateSeller202406SearchCreatorsinCreatorMarketplaceResponse;
     }>;
 }
 export declare const AffiliateSellerV202406ApiOperationNames: {

@@ -15,7 +15,7 @@ export declare class Analytics202502GetLiveRoomUserPortraitsResponseDataPaidAdsA
     */
     'type'?: string;
     /**
-    * The number of type
+    * The count for the corresponding paid-advertising age indicator.
     */
     'value'?: string;
     static discriminator: string | undefined;

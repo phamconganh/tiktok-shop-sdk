@@ -11,18 +11,74 @@
  */
 
 import { RequestFile } from '../../models';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallAvgOrderValue } from './GetShopPerformancePerHourResponseDataPerformanceOverallAvgOrderValue';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallAvgSkuOrderValue } from './GetShopPerformancePerHourResponseDataPerformanceOverallAvgSkuOrderValue';
 import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallGmv } from './GetShopPerformancePerHourResponseDataPerformanceOverallGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallLiveAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceOverallLiveAttributedGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallProductCardAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceOverallProductCardAttributedGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallVideoAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceOverallVideoAttributedGmv';
 
 export class Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall {
+    /**
+    * Average order value during the requested date.
+    */
+    'avgOrderValue'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallAvgOrderValue;
+    /**
+    * Average SKU order value during the requested date.
+    */
+    'avgSkuOrderValue'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallAvgSkuOrderValue;
     /**
     * The number of individual customers who made a purchase. This metric counts each customer once, even if they made multiple purchases.
     */
     'customers'?: number;
+    /**
+    * Number of unique users who paid for orders during the requested date.
+    */
+    'customersCount'?: number;
+    /**
+    * The total amount paid by customers, including shipping fees, but subtracts platform co-funding and seller promotions. GMV does not subtract cancellations or refunds.
+    */
     'gmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallGmv;
     /**
     * The total number of individual items sold. Example: If a customer buys 3 units of SKU A and 2 units of SKU B, the items sold would be 5.
     */
     'itemsSold'?: number;
+    /**
+    * GMV attributed to live streams during the requested date.
+    */
+    'liveAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallLiveAttributedGmv;
+    /**
+    * The number of paid orders during the requested date.
+    */
+    'ordersCount'?: number;
+    /**
+    * GMV attributed to product cards during the requested date.
+    */
+    'productCardAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallProductCardAttributedGmv;
+    /**
+    * Total number of product clicks during the requested date.
+    */
+    'productClicks'?: number;
+    /**
+    * Total number of product impressions during the requested date.
+    */
+    'productImpressions'?: number;
+    /**
+    * The number of distinct SKUs sold during the requested date.
+    */
+    'skuOrdersCount'?: number;
+    /**
+    * Total number of unique product clicks during the requested date.
+    */
+    'uniqueClicks'?: number;
+    /**
+    * Total number of unique product impressions during the requested date.
+    */
+    'uniqueProductImpressions'?: number;
+    /**
+    * GMV attributed to videos during the requested date.
+    */
+    'videoAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallVideoAttributedGmv;
     /**
     * Number of unique users who visited your product detail pages before the most recent update time.
     */
@@ -32,8 +88,23 @@ export class Analytics202510GetShopPerformancePerHourResponseDataPerformanceOver
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
         {
+            "name": "avgOrderValue",
+            "baseName": "avg_order_value",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallAvgOrderValue"
+        },
+        {
+            "name": "avgSkuOrderValue",
+            "baseName": "avg_sku_order_value",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallAvgSkuOrderValue"
+        },
+        {
             "name": "customers",
             "baseName": "customers",
+            "type": "number"
+        },
+        {
+            "name": "customersCount",
+            "baseName": "customers_count",
             "type": "number"
         },
         {
@@ -45,6 +116,51 @@ export class Analytics202510GetShopPerformancePerHourResponseDataPerformanceOver
             "name": "itemsSold",
             "baseName": "items_sold",
             "type": "number"
+        },
+        {
+            "name": "liveAttributedGmv",
+            "baseName": "live_attributed_gmv",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallLiveAttributedGmv"
+        },
+        {
+            "name": "ordersCount",
+            "baseName": "orders_count",
+            "type": "number"
+        },
+        {
+            "name": "productCardAttributedGmv",
+            "baseName": "product_card_attributed_gmv",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallProductCardAttributedGmv"
+        },
+        {
+            "name": "productClicks",
+            "baseName": "product_clicks",
+            "type": "number"
+        },
+        {
+            "name": "productImpressions",
+            "baseName": "product_impressions",
+            "type": "number"
+        },
+        {
+            "name": "skuOrdersCount",
+            "baseName": "sku_orders_count",
+            "type": "number"
+        },
+        {
+            "name": "uniqueClicks",
+            "baseName": "unique_clicks",
+            "type": "number"
+        },
+        {
+            "name": "uniqueProductImpressions",
+            "baseName": "unique_product_impressions",
+            "type": "number"
+        },
+        {
+            "name": "videoAttributedGmv",
+            "baseName": "video_attributed_gmv",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallVideoAttributedGmv"
         },
         {
             "name": "visitors",

@@ -16,6 +16,10 @@ import { Order202309GetOrderListResponseDataOrdersPayment } from './GetOrderList
 import { Order202309GetOrderListResponseDataOrdersRecipientAddress } from './GetOrderListResponseDataOrdersRecipientAddress';
 export declare class Order202309GetOrderListResponseDataOrders {
     /**
+    * If true, order requires authentication. Use an approved in-house authentication service after an order has been placed for verification. This must be completed before shipment.
+    */
+    'authenticationRequired'?: boolean;
+    /**
     * An identifier assigned to orders from the same customer during a LIVE session to facilitate combined order shipping when \"auto-combination\" is activated in Seller Center.
     */
     'autoCombineGroupId'?: string;
@@ -44,7 +48,7 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'cancelReason'?: string;
     /**
-    * The time an order\'s status was updated to `CANCELLED`. Unix timestamp.
+    * The time an order\'s status was updated to `CANCELLED`. Unix timestamp in seconds.
     */
     'cancelTime'?: number;
     /**
@@ -60,7 +64,7 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'collectionTime'?: number;
     /**
-    * The platform where the order was placed. Possible values: - `TIKTOK_SHOP` - `TOKOPEDIA`  **Note**: Available only in the Indonesia market.
+    * The platform where the order was placed. Possible values: - `TIKTOK_SHOP` - `TOKOPEDIA` - `TIKTOK_SHOP_APP` **Note**: `Tokopedia` and `Tiktok Shop App` available only in the SEA market.
     */
     'commercePlatform'?: string;
     /**
@@ -76,7 +80,7 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'cpfName'?: string;
     /**
-    * The date and time that the order was created. Unix timestamp.
+    * The date and time that the order was created. Unix timestamp, in seconds.
     */
     'createTime'?: number;
     /**
@@ -88,7 +92,7 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'deliveryOptionId'?: string;
     /**
-    * Delivery option name. For display purposes only. Available values: - `Economy Shipping` - `Standard Shipping` - `Express Shipping`
+    * The name of the delivery option. For display purposes only.
     */
     'deliveryOptionName'?: string;
     /**
@@ -96,7 +100,7 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'deliveryOptionRequiredDeliveryTime'?: number;
     /**
-    * Order should arrive by this date to be considered on-time and to avoid late delivery penalties.
+    * The time by which the order should arrive to be considered on time and avoid late-delivery penalties. Unix timestamp in seconds.
     */
     'deliverySlaTime'?: number;
     /**
@@ -112,6 +116,10 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'exchangeSourceOrderId'?: string;
     /**
+    * Indicate fast fulfillment SLA for collection action. Applicable for SEA market only. Unix timestamp
+    */
+    'fastCollectionSlaTime'?: number;
+    /**
     * A badge presented on the merchandise to tell the buyer that the seller participates in the fast delivery program, such that the order should arrive in a promised time period. Possible values: - `3_DAY_DELIVERY` - `3_DAY_POTENTIAL_SHIPPING` - `3_DAY_POTENTIAL_TRANSIT` Not returned if order did not meet fast delivery program requirements. Note: Applicable only for the US market.
     */
     'fastDeliveryProgram'?: string;
@@ -120,13 +128,20 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'fastDispatchSlaTime'?: number;
     /**
+    * Indicate fast fulfillment SLA for shipping action. Applicable for SEA market only. Unix timestamp
+    */
+    'fastRtsSlaTime'?: number;
+    /**
     * Fulfillment priority value that can be used to prioritize shipping (only available in SEA)  100 = Instant 200 = Sameday 8 Hours  300 = Sameday  400 = Next Day Delivery 500 = Express 600 = Standard 700 = Economy 800 = Cargo
     */
     'fulfillmentPriorityLevel'?: number;
     /**
-    * Fulfillment type. Only orders with fulfillment type can be shipped by sellers. Available values: - `FULFILLMENT_BY_SELLER`: a method where sellers fulfill orders directly from their own inventory, without using TikTok\'s fulfillment centers. In this model, the seller is responsible for storing, packaging, and shipping the products to customers. - `FULFILLMENT_BY_TIKTOK`: a service offered by TikTok where sellers can send their products to TikTok\'s fulfillment centers. TikTok then takes care of storing, picking, packing, and shipping the products to customers. - `FULFILLMENT_BY_DILAYANI_TOKOPEDIA`: a method where Tokopedia GoTo Logistics provides warehousing and logistics services to sellers and charges a fee for the service.
+    * The order fulfillment model. Available values: - `FULFILLMENT_BY_SELLER`: a method where sellers fulfill orders directly from their own inventory, without using TikTok\'s fulfillment centers. In this model, the seller is responsible for storing, packaging, and shipping the products to customers. - `FULFILLMENT_BY_TIKTOK`: a service offered by TikTok where sellers can send their products to TikTok\'s fulfillment centers. TikTok then takes care of storing, picking, packing, and shipping the products to customers. - `FULFILLMENT_BY_DILAYANI_TOKOPEDIA`: a method where Tokopedia GoTo Logistics provides warehousing and logistics services to sellers and charges a fee for the service.
     */
     'fulfillmentType'?: string;
+    /**
+    * The duration for the seller to process the order and hand it over to a shipping carrier after the order is placed.  Applicable only if the `order_type` is `MADE_TO_ORDER` or `BACK_ORDER`.
+    */
     'handlingDuration'?: Order202309GetOrderListResponseDataOrdersHandlingDuration;
     /**
     * Whether the recipient address has been updated or changed.
@@ -137,11 +152,15 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'id'?: string;
     /**
+    * The latest buyer pickup time for instore pickup method specified by the platform. Currently applicable for SEA market. Unix timestamp in seconds.
+    */
+    'instorePickupSlaTime'?: number;
+    /**
     * Whether the buyer has a pending cancellation request.
     */
     'isBuyerRequestCancel'?: boolean;
     /**
-    * This option is for sellers that accept cash payment on delivery (COD). Buyers will pay in cash upon receiving the package.   Default: FALSE  Only applicable to countries where COD is supported.
+    * Whether the order uses cash on delivery (COD). If `true`, the buyer pays in cash when the package is delivered.  Only applicable to countries where COD is supported.
     */
     'isCod'?: boolean;
     /**
@@ -149,9 +168,13 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'isExchangeOrder'?: boolean;
     /**
-    * Indicates whether the order has been changed to or will be updated to `ON_HOLD` status.
+    * Whether the order entered an ON_HOLD period after the buyer completed payment. This does not indicate that the order\'s current status is ON_HOLD.
     */
     'isOnHoldOrder'?: boolean;
+    /**
+    * Whether the order is a refundable sample. This flag is independent of `is_sample_order`; a refundable-sample order can have `is_sample_order` set to `false`. Refundable samples let sellers collaborate with creators by refunding product costs only when creators meet sales thresholds.
+    */
+    'isRefundableSample'?: boolean;
     /**
     * Whether this is a replacement order.
     */
@@ -173,11 +196,15 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'needUploadInvoice'?: string;
     /**
-    * Order tag identifier if has certain rights within the order based on the program subscribed by sellers. 1 = Shipping Fee Reimbursement Program 2 = Horizon+ Program  Applicable for SEA market only
+    * Order rights granted through programs joined by the seller. Multiple values can be returned together; the field is omitted when none of the listed rights apply. Possible values: - `1`: Shipping Fee Reimbursement Program - `2`: Horizon+ Program  **Note**: Available only in the SEA market.
     */
     'orderRights'?: Array<number>;
     /**
-    * The order type. Possible values based on region:  **All regions** - `NORMAL`: An item that is in stock and available for immediate purchase and fulfillment. - `ZERO_LOTTERY`: An order placed during a lottery event in TikTok LIVE.  **US** - `PRE_ORDER`: An advance order for items that are not yet available or released. Fulfillment starts on a specific date in the future. - `MADE_TO_ORDER`: An order for items that are produced only after the order is received. Fulfillment starts after the product is produced. - `BACK_ORDER`: An order for items that are out of stock but expected to be restocked. Fulfillment starts after the product is restocked. - `VIRTUAL_ORDER`: An order for items that are digital goods, requiring no physical delivery. Fulfillment is immediate or automated upon payment confirmation.  Returns an empty value for standard orders or other types that don\'t fall into the above categories.
+    * The order tag. Possible values based on region: **All regions** - `TEAM_BREAK`: An order tag placed for a Team Break event in a LIVE auction. The buyer purchases a slot/team spot, and the final item is determined by the break outcome; the SKU name may be assigned or updated by the seller after the break. -`SURPRISE_SET`:  An order tag placed for a Surprise Set event in a LIVE auction. The buyer purchases a surprise/mystery set, and the final items are determined by the platform\'s Surprise/Randomizer result during the LIVE session.
+    */
+    'orderTag'?: Array<string>;
+    /**
+    * The order type. Possible values based on region:  **All regions** - `NORMAL`: An item that is in stock and available for immediate purchase and fulfillment. - `ZERO_LOTTERY`: An order placed during a lottery event in TikTok LIVE. - `AUCTION`: An order placed during auction, where the price of the product is not fixed. **US** - `PRE_ORDER`: An advance order for items that are not yet available or released. Fulfillment starts on a specific date in the future. - `MADE_TO_ORDER`: An order for items that are produced only after the order is received. Fulfillment starts after the product is produced. - `BACK_ORDER`: An order for items that are out of stock but expected to be restocked. Fulfillment starts after the product is restocked. - `VIRTUAL_ORDER`: An order for items that are digital goods, requiring no physical delivery. Fulfillment is immediate or automated upon payment confirmation.  Returns an empty value for standard orders or other types that don\'t fall into the above categories.
     */
     'orderType'?: string;
     /**
@@ -188,6 +215,9 @@ export declare class Order202309GetOrderListResponseDataOrders {
     * The date and time that the order was paid. Unix timestamp.
     */
     'paidTime'?: number;
+    /**
+    * Payment info about this order.
+    */
     'payment'?: Order202309GetOrderListResponseDataOrdersPayment;
     /**
     * Payment method name, for display purposes.
@@ -197,6 +227,9 @@ export declare class Order202309GetOrderListResponseDataOrders {
     * To avoid LDR, you must ensure the package is picked up by this time. Only applicable in South East Asia regions.
     */
     'pickUpCutOffTime'?: number;
+    /**
+    * Recipient address information is unavailable for orders with `UNPAID`, `ON_HOLD`, or `CANCELLED` status.
+    */
     'recipientAddress'?: Order202309GetOrderListResponseDataOrdersRecipientAddress;
     /**
     * Recommended time to ship based on the each LSP service type (only available in SEA)
@@ -211,7 +244,7 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'replacedOrderId'?: string;
     /**
-    * Buyer request cancellation time. Unix timestamp.
+    * The time when the buyer submitted the pending cancellation request. Unix timestamp in seconds.
     */
     'requestCancelTime'?: number;
     /**
@@ -259,11 +292,11 @@ export declare class Order202309GetOrderListResponseDataOrders {
     */
     'ttsSlaTime'?: number;
     /**
-    * Time of order status change. Unix timestamp.
+    * The date and time when the order was last updated. Unix timestamp in seconds.
     */
     'updateTime'?: number;
     /**
-    * Buyer user ID.
+    * The ID of the buyer who placed the order. This is the value matched by the `buyer_user_id` request filter.
     */
     'userId'?: string;
     /**

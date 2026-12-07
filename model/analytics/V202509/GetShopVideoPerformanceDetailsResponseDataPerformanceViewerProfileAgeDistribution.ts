@@ -18,7 +18,7 @@ export class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanc
     */
     'age'?: string;
     /**
-    * Percentage of the corresponding age.
+    * Proportion for the corresponding age group within this viewer profile, expressed as a decimal fraction.
     */
     'percentage'?: string;
 

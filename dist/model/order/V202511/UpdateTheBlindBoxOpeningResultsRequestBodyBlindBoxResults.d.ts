@@ -11,19 +11,19 @@
  */
 export declare class Order202511UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults {
     /**
-    * Unboxing timestamp. Only UNIX format is accepted.
+    * Unix timestamp in milliseconds indicating when the blind box was opened.
     */
     'blindOpenTime'?: number;
     /**
-    * Unboxing results corresponding to TikTok Shop product id.
+    * The TikTok Shop product ID revealed by opening the blind box.
     */
     'blindResultProductId'?: string;
     /**
-    * Unboxing results corresponding to TikTok Shop sku id.
+    * The TikTok Shop SKU ID revealed by opening the blind box.
     */
     'blindResultSkuId'?: string;
     /**
-    * Line item id in TikTok Shop.
+    * The TikTok Shop line item ID for the blind box in the specified order.
     */
     'orderLineId'?: string;
     static discriminator: string | undefined;

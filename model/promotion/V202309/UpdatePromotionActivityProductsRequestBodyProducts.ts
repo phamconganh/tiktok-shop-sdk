@@ -15,7 +15,7 @@ import { Promotion202309UpdatePromotionActivityProductsRequestBodyProductsSkus }
 
 export class Promotion202309UpdatePromotionActivityProductsRequestBodyProducts {
     /**
-    * Deal price.  You must specify the value when `product_level==PRODUCT` and `activity_type==FIXED_PRICE / FLASHSALE`. The currency is the same between activity price and product price.
+    * Deal price in the product\'s currency. Specify this field when `product_level==PRODUCT` and `activity_type` is `FIXED_PRICE` or `FLASHSALE`. Do not specify it when `activity_type==DIRECT_DISCOUNT` or when `product_level==VARIATION`.
     */
     'activityPriceAmount'?: string;
     /**
@@ -35,7 +35,7 @@ export class Promotion202309UpdatePromotionActivityProductsRequestBodyProducts {
     */
     'quantityPerUser'?: number;
     /**
-    * The SKUs to add to the list or to edit. The number of the SKUs across all products must not exceed 300 in an API call. You must specify the value to `[]` when `product_level==PRODUCT`.
+    * The SKUs to add to the list or to edit. The number of the SKUs across all products must not exceed 300 in an API call. For a product-discount or flash-deal activity with `product_level==VARIATION`, every product must contain at least one SKU. For those activity types with `product_level==PRODUCT`, specify `[]`.
     */
     'skus'?: Array<Promotion202309UpdatePromotionActivityProductsRequestBodyProductsSkus>;
 

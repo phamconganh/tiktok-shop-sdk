@@ -14,7 +14,13 @@ import { AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDat
 import { AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationListProperties } from './GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationListProperties';
 import { AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationListRegionPrices } from './GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationListRegionPrices';
 export declare class AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationList {
+    /**
+    * the base price of the sku
+    */
     'basePrice'?: AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationListBasePrice;
+    /**
+    * SKU inventory details.
+    */
     'inventory'?: AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationListInventory;
     /**
     * The properties of the sku

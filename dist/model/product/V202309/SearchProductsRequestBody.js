@@ -31,6 +31,11 @@ Product202309SearchProductsRequestBody.attributeTypeMap = [
         "type": "number"
     },
     {
+        "name": "includeLiveQuickProducts",
+        "baseName": "include_live_quick_products",
+        "type": "boolean"
+    },
+    {
         "name": "locale",
         "baseName": "locale",
         "type": "string"

@@ -71,7 +71,7 @@ class ProductV202405Api {
     }
     /**
      * Diagnose multiple existing live (status: `ACTIVATE`) products to obtain information that helps you to improve the product content, enhancing product visibility and customer trust. The returned information includes: - Listing quality information (available only for the US market). - Issues with the current product details and the overall recommendations - Auto-generated optimization suggestions targeted for specific product fields, including the title, description, and image. **Note**: This API focuses solely on optimizing product visibility and does not evaluate whether your product meets listing requirements. Quality issues identified by this API do not block your product from being listed. To verify listing requirements, use the [Check Product Listing API](650a0ee8f1fd3102b91c6493).
-     * @summary ProductInformationIssueDiagnosis
+     * @summary GetProductDiagnoses
      * @param productIds The list of product IDs that you want to diagnose.  **Note**: - Max number of IDs: 200 - The product must be live (status: &#x60;ACTIVATE&#x60;)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -142,7 +142,7 @@ class ProductV202405Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Product202405ProductInformationIssueDiagnosisResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Product202405GetProductDiagnosesResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

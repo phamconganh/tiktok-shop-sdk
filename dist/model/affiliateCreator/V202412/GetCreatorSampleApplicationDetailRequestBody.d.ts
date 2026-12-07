@@ -11,7 +11,7 @@
  */
 export declare class AffiliateCreator202412GetCreatorSampleApplicationDetailRequestBody {
     /**
-    * Free sample application ID, required when application type is \"FREE_SAMPLE\".
+    * Free sample application ID. When `application_type` is `FREE_SAMPLE`, provide `application_id`; if it is omitted, provide `main_order_id` in addition to the required `product_id`.
     */
     'applicationId'?: string;
     /**

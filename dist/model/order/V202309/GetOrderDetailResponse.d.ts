@@ -15,6 +15,9 @@ export declare class Order202309GetOrderDetailResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Order202309GetOrderDetailResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

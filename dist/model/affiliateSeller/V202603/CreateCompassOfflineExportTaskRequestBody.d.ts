@@ -15,7 +15,7 @@ export declare class AffiliateSeller202603CreateCompassOfflineExportTaskRequestB
     */
     'endDay'?: number;
     /**
-    * Allowed values: CREATOR, BASE.
+    * Type of Compass data to export. Allowed values: - CREATOR: Creator list data. - BASE: Core performance data.
     */
     'moduleType'?: string;
     /**
@@ -23,7 +23,7 @@ export declare class AffiliateSeller202603CreateCompassOfflineExportTaskRequestB
     */
     'planType'?: string;
     /**
-    * Time window type. Allowed values: PAST_24H, PAST_7_DAYS, PAST_30_DAYS.
+    * Time window included in the export, ending on end_day. Allowed values: PAST_24H, PAST_7_DAYS, PAST_30_DAYS.
     */
     'windowType'?: string;
     static discriminator: string | undefined;

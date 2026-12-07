@@ -27,7 +27,7 @@ export class Product202606GetProductSKPPDetailResponseDataRewards {
     */
     'claimConditions'?: Array<Product202606GetProductSKPPDetailResponseDataRewardsClaimConditions>;
     /**
-    * Possible values: ADS_CREDIT / TOP_CREATOR_MATCHMAKING / SHOPTAB_PV / BIG_PROMOTION_CAMPAIGN.
+    * Possible values: ADS_CREDIT / TOP_CREATOR_MATCHMAKING / SHOPTAB_PV / BIG_PROMOTION_CAMPAIGN / OFF_PLATFORM_BESTSELLER_ADS_CREDIT.
     */
     'rewardType'?: string;
     /**

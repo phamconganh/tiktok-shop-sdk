@@ -14,17 +14,29 @@ import { Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceInter
 import { Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales } from './GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales';
 import { Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic } from './GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic';
 export declare class Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervals {
+    /**
+    * Conversion data for the LIVE interval, including order rates, created SKU orders, GPM, and average price.
+    */
     'conversion'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversion;
     /**
-    * End time of this interval, unix timestamp GMT (UTC+00:00).
+    * End time of this interval as a Unix timestamp in seconds (UTC).
     */
     'endTime'?: number;
+    /**
+    * Interaction metrics for this LIVE interval, including new followers, shares, comments, likes, and their rates per view.
+    */
     'interactions'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsInteractions;
+    /**
+    * Sales performance for the LIVE interval.
+    */
     'sales'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSales;
     /**
-    * Start time of this interval, unix timestamp GMT (UTC+00:00).
+    * Start time of this interval as a Unix timestamp in seconds (UTC).
     */
     'startTime'?: number;
+    /**
+    * Traffic metrics for this LIVE interval, including viewers, views, LIVE impressions, product impressions, product clicks, click-through rate, and enter-room rate.
+    */
     'traffic'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsTraffic;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

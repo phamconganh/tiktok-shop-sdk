@@ -71,6 +71,11 @@ AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborati
         "type": "Array<AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationProducts>"
     },
     {
+        "name": "sampleFulfillmentContentType",
+        "baseName": "sample_fulfillment_content_type",
+        "type": "string"
+    },
+    {
         "name": "sellerContactInfo",
         "baseName": "seller_contact_info",
         "type": "AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationSellerContactInfo"

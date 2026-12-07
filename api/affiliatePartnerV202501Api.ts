@@ -15,10 +15,10 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse } from '../model/affiliatePartner/V202501/GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse';
-import { AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusListResponse } from '../model/affiliatePartner/V202501/GetAffiliateCampaignCreatorFulfillmentStatusListResponse';
 import { AffiliatePartner202501GetAffiliateCampaignCreatorProductContentStatisticsResponse } from '../model/affiliatePartner/V202501/GetAffiliateCampaignCreatorProductContentStatisticsResponse';
 import { AffiliatePartner202501GetAffiliateCampaignCreatorProductSampleStatusResponse } from '../model/affiliatePartner/V202501/GetAffiliateCampaignCreatorProductSampleStatusResponse';
+import { AffiliatePartner202501GetCampaignProductPerformanceListResponse } from '../model/affiliatePartner/V202501/GetCampaignProductPerformanceListResponse';
+import { AffiliatePartner202501GetCreatorPerformanceforCampaignProductResponse } from '../model/affiliatePartner/V202501/GetCreatorPerformanceforCampaignProductResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -92,15 +92,15 @@ export class AffiliatePartnerV202501Api {
     }
 
     /**
-     * This API offers the ability to get the product of the campaign fulfillment status for creators who added partner campaign products to their showcase. For details of a specified product involved in an affiliated campaign, use Get Affiliate Campaign Creator Fulfillment Status Info gateway.
-     * @summary GetAffiliateCampaignCreatorFulfillmentStatusList
+     * Retrieves a paginated list of product-level performance statistics for the specified partner campaign.
+     * @summary GetCampaignProductPerformanceList
      * @param campaignId the unique id of a campaign
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param pageSize The number of results to be returned per page. Valid range: 1-50.
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      */
-    public async CampaignsCampaignIdProductsPerformanceGet (campaignId: string, xTtsAccessToken: string, contentType: string, pageSize?: number, pageToken?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusListResponse;  }> {
+    public async CampaignsCampaignIdProductsPerformanceGet (campaignId: string, xTtsAccessToken: string, contentType: string, pageSize?: number, pageToken?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetCampaignProductPerformanceListResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_partner/202501/campaigns/{campaign_id}/products/performance'
             .replace('{' + 'campaign_id' + '}', encodeURIComponent(String(campaignId)));
         let localVarQueryParameters: any = {};
@@ -168,13 +168,13 @@ export class AffiliatePartnerV202501Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusListResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetCampaignProductPerformanceListResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusListResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202501GetCampaignProductPerformanceListResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -185,15 +185,15 @@ export class AffiliatePartnerV202501Api {
         });
     }
     /**
-     * Get statistics on creator\'s marketing video content 
+     * Retrieves performance statistics for a creator\'s videos or LIVE rooms associated with a product in an affiliate campaign.
      * @summary GetAffiliateCampaignCreatorProductContentStatistics
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
-     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour. This identifier is valid to retrieve content performance data associated with the creator. Refer to &#x60;promotion_creators.creator.creator_temp_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
-     * @param affiliateProductId The affiliate product identifier to be included in the response. Refer to &#x60;promotion_creators.affiliate_product_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
+     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour and is used to retrieve the creator\&#39;s content performance data.
+     * @param affiliateProductId The affiliate product identifier used to filter the returned content statistics.
      * @param xTtsAccessToken 
      * @param contentType2 Allowed type: application/json
-     * @param contentType Content type.Identify content as video or live. - 1: VIDEO - 2: LIVE_ROOM
+     * @param contentType Content type used to filter the returned statistics. Possible values: - &#x60;VIDEO&#x60;: Video content. - &#x60;LIVE_ROOM&#x60;: LIVE room content.
      */
     public async CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet (campaignId: string, productId: string, creatorTempId: string, affiliateProductId: string, xTtsAccessToken: string, contentType2: string, contentType?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetAffiliateCampaignCreatorProductContentStatisticsResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_partner/202501/campaigns/{campaign_id}/products/{product_id}/creator/{creator_temp_id}/content/statistics'
@@ -297,11 +297,11 @@ export class AffiliatePartnerV202501Api {
         });
     }
     /**
-     * Get progress on creator\'s sample status
+     * Retrieves delivery and tracking details for a creator\'s product sample. Use this API after the creator has applied for the sample.
      * @summary GetAffiliateCampaignCreatorProductSampleStatus
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
-     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour. This identifier is valid to retrieve content performance data associated with the creator.&#x60;promotion_creators.creator.creator_temp_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
+     * @param creatorTempId A time-limited creator identifier that is valid for one hour.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      */
@@ -394,8 +394,8 @@ export class AffiliatePartnerV202501Api {
         });
     }
     /**
-     * This API offers the ability to get the product fulfillment status for creators who added partner campaign products to their showcase
-     * @summary GetAffiliateCampaignCreatorFulfillmentStatusInfo
+     * Returns a paginated list of creators associated with a product in an affiliate partner campaign, together with available collaboration and performance details such as commission, free-sample status, follower count, and video and live broadcast counts.
+     * @summary GetCreatorPerformanceforCampaignProduct
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
      * @param xTtsAccessToken 
@@ -403,7 +403,7 @@ export class AffiliatePartnerV202501Api {
      * @param pageSize The number of results to be returned per page. Valid range: 1-50.
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      */
-    public async CampaignsCampaignIdProductsProductIdPerformanceGet (campaignId: string, productId: string, xTtsAccessToken: string, contentType: string, pageSize?: number, pageToken?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse;  }> {
+    public async CampaignsCampaignIdProductsProductIdPerformanceGet (campaignId: string, productId: string, xTtsAccessToken: string, contentType: string, pageSize?: number, pageToken?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetCreatorPerformanceforCampaignProductResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_partner/202501/campaigns/{campaign_id}/products/{product_id}/performance'
             .replace('{' + 'campaign_id' + '}', encodeURIComponent(String(campaignId)))
             .replace('{' + 'product_id' + '}', encodeURIComponent(String(productId)));
@@ -477,13 +477,13 @@ export class AffiliatePartnerV202501Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202501GetCreatorPerformanceforCampaignProductResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202501GetCreatorPerformanceforCampaignProductResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

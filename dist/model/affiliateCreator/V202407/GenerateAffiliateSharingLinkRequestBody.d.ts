@@ -15,6 +15,9 @@ export declare class AffiliateCreator202407GenerateAffiliateSharingLinkRequestBo
     * The customized promotion channel
     */
     'channel'?: string;
+    /**
+    * The material used to generate links.
+    */
     'material'?: AffiliateCreator202407GenerateAffiliateSharingLinkRequestBodyMaterial;
     /**
     * The parameter provided for creator to record his own tracking info

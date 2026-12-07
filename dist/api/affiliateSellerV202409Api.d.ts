@@ -15,16 +15,16 @@ import { AffiliateSeller202409GetOpenCollaborationSettingsResponse } from '../mo
 import { AffiliateSeller202409QueryTargetCollaborationDetailResponse } from '../model/affiliateSeller/V202409/QueryTargetCollaborationDetailResponse';
 import { AffiliateSeller202409RemoveOpenCollaborationResponse } from '../model/affiliateSeller/V202409/RemoveOpenCollaborationResponse';
 import { AffiliateSeller202409RemoveTargetCollaborationResponse } from '../model/affiliateSeller/V202409/RemoveTargetCollaborationResponse';
-import { AffiliateSeller202409SearchOpenCollaborationRequestBody } from '../model/affiliateSeller/V202409/SearchOpenCollaborationRequestBody';
-import { AffiliateSeller202409SearchOpenCollaborationResponse } from '../model/affiliateSeller/V202409/SearchOpenCollaborationResponse';
+import { AffiliateSeller202409ReviewaSampleApplicationRequestBody } from '../model/affiliateSeller/V202409/ReviewaSampleApplicationRequestBody';
+import { AffiliateSeller202409ReviewaSampleApplicationResponse } from '../model/affiliateSeller/V202409/ReviewaSampleApplicationResponse';
+import { AffiliateSeller202409SearchOpenCollaborationsRequestBody } from '../model/affiliateSeller/V202409/SearchOpenCollaborationsRequestBody';
+import { AffiliateSeller202409SearchOpenCollaborationsResponse } from '../model/affiliateSeller/V202409/SearchOpenCollaborationsResponse';
+import { AffiliateSeller202409SearchSampleApplicationFulfillmentsRequestBody } from '../model/affiliateSeller/V202409/SearchSampleApplicationFulfillmentsRequestBody';
+import { AffiliateSeller202409SearchSampleApplicationFulfillmentsResponse } from '../model/affiliateSeller/V202409/SearchSampleApplicationFulfillmentsResponse';
+import { AffiliateSeller202409SearchSampleApplicationsRequestBody } from '../model/affiliateSeller/V202409/SearchSampleApplicationsRequestBody';
+import { AffiliateSeller202409SearchSampleApplicationsResponse } from '../model/affiliateSeller/V202409/SearchSampleApplicationsResponse';
 import { AffiliateSeller202409SearchTargetCollaborationsRequestBody } from '../model/affiliateSeller/V202409/SearchTargetCollaborationsRequestBody';
 import { AffiliateSeller202409SearchTargetCollaborationsResponse } from '../model/affiliateSeller/V202409/SearchTargetCollaborationsResponse';
-import { AffiliateSeller202409SellerReviewSampleApplicationsRequestBody } from '../model/affiliateSeller/V202409/SellerReviewSampleApplicationsRequestBody';
-import { AffiliateSeller202409SellerReviewSampleApplicationsResponse } from '../model/affiliateSeller/V202409/SellerReviewSampleApplicationsResponse';
-import { AffiliateSeller202409SellerSearchSampleApplicationsFulfillmentsRequestBody } from '../model/affiliateSeller/V202409/SellerSearchSampleApplicationsFulfillmentsRequestBody';
-import { AffiliateSeller202409SellerSearchSampleApplicationsFulfillmentsResponse } from '../model/affiliateSeller/V202409/SellerSearchSampleApplicationsFulfillmentsResponse';
-import { AffiliateSeller202409SellerSearchSampleApplicationsRequestBody } from '../model/affiliateSeller/V202409/SellerSearchSampleApplicationsRequestBody';
-import { AffiliateSeller202409SellerSearchSampleApplicationsResponse } from '../model/affiliateSeller/V202409/SellerSearchSampleApplicationsResponse';
 import { AffiliateSeller202409UpdateTargetCollaborationRequestBody } from '../model/affiliateSeller/V202409/UpdateTargetCollaborationRequestBody';
 import { AffiliateSeller202409UpdateTargetCollaborationResponse } from '../model/affiliateSeller/V202409/UpdateTargetCollaborationResponse';
 import { Authentication, Interceptor } from '../model/models';
@@ -64,7 +64,7 @@ export declare class AffiliateSellerV202409Api {
         body: AffiliateSeller202409GetOpenCollaborationSettingsResponse;
     }>;
     /**
-     * Remove open collaboration for product.  You can only remove open collaboration when `status==NORMAL`. When you call this API, the open collaborations will be terminated at `terminated_effective_time`, not immediately, to protect the interests of the creators. After `terminated_effective_time`, the open collaboration is officially terminated and can not be found in the response in [Search Open Collaboration].
+     * Remove a product\'s open collaboration. You can remove only an open collaboration with `status == NORMAL`. Use the published `POST /affiliate_seller/202409/open_collaborations/search` endpoint to find the product\'s open collaboration and confirm that its status is `NORMAL` before calling this API. To protect creators\' interests, termination is not immediate and takes effect at the returned `terminated_effective_time`. After that time, call the same search endpoint to verify that the open collaboration is no longer returned.
      * @summary RemoveOpenCollaboration
      * @param productId The product id of the open collaboration to be terminated
      * @param xTtsAccessToken
@@ -80,76 +80,76 @@ export declare class AffiliateSellerV202409Api {
         body: AffiliateSeller202409RemoveOpenCollaborationResponse;
     }>;
     /**
-     * Retrieve all open collaboration information from merchants, including commission rate, add to showcase and post content creator count.
-     * @summary SearchOpenCollaboration
+     * Search the seller\'s open collaborations and return matching product and current commission details, plus counts of creators who added the product to a showcase or posted LIVE or VIDEO content.
+     * @summary SearchOpenCollaborations
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 100.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when you raise your first request.
+     * @param pageToken A pagination token returned in &#x60;next_page_token&#x60; from the previous response. Leave this parameter empty for the first request. For subsequent pages, pass the returned token and reuse the same request-body filters, &#x60;sort_field&#x60;, &#x60;sort_order&#x60;, and &#x60;page_size&#x60;.
      * @param sortOrder Default value of \&quot;sort_order\&quot; is DESC. Enum: - ASC：means to sort data in ascending order - DESC：means to sort data in descending order
      * @param sortField Some sorting fields are as follows: - product_original_price: sort by products\&#39; original price. By default, the open collaborations are sorted in descending order by creation time.
      * @param shopCipher
-     * @param SearchOpenCollaborationRequestBody
+     * @param SearchOpenCollaborationsRequestBody
      */
-    OpenCollaborationsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, sortOrder?: string, sortField?: string, shopCipher?: string, SearchOpenCollaborationRequestBody?: AffiliateSeller202409SearchOpenCollaborationRequestBody, options?: {
+    OpenCollaborationsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, sortOrder?: string, sortField?: string, shopCipher?: string, SearchOpenCollaborationsRequestBody?: AffiliateSeller202409SearchOpenCollaborationsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202409SearchOpenCollaborationResponse;
+        body: AffiliateSeller202409SearchOpenCollaborationsResponse;
     }>;
     /**
      * You, the seller, can use this API to get the fulfillment status of the specific sample application and whether the fulfillment resulted in orders. This allows Sellers to track the current progress or analyze the results of their sample distribution program.
-     * @summary SellerSearchSampleApplicationsFulfillments
+     * @summary SearchSampleApplicationFulfillments
      * @param applicationId The application identifier.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param SellerSearchSampleApplicationsFulfillmentsRequestBody
+     * @param SearchSampleApplicationFulfillmentsRequestBody
      */
-    SampleApplicationsApplicationIdFulfillmentsSearchPost(applicationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, SellerSearchSampleApplicationsFulfillmentsRequestBody?: AffiliateSeller202409SellerSearchSampleApplicationsFulfillmentsRequestBody, options?: {
+    SampleApplicationsApplicationIdFulfillmentsSearchPost(applicationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, SearchSampleApplicationFulfillmentsRequestBody?: AffiliateSeller202409SearchSampleApplicationFulfillmentsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202409SellerSearchSampleApplicationsFulfillmentsResponse;
+        body: AffiliateSeller202409SearchSampleApplicationFulfillmentsResponse;
     }>;
     /**
-     * This API allows the seller to approve or reject the creator\'s sample application in an open collaboration. When rejecting an application, the seller must provide a specific reason. This API facilitates the management of sample applications by giving sellers the ability to review and update applications according to their criteria and requirements.
-     * @summary SellerReviewSampleApplications
+     * A seller can approve or reject a creator\'s sample application in an open collaboration. Only applications in PENDING status can be reviewed. When review_result is REJECT, provide reject_reason.
+     * @summary ReviewaSampleApplication
      * @param applicationId The id of the sample application
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param SellerReviewSampleApplicationsRequestBody
+     * @param ReviewaSampleApplicationRequestBody
      */
-    SampleApplicationsApplicationIdReviewPost(applicationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, SellerReviewSampleApplicationsRequestBody?: AffiliateSeller202409SellerReviewSampleApplicationsRequestBody, options?: {
+    SampleApplicationsApplicationIdReviewPost(applicationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, ReviewaSampleApplicationRequestBody?: AffiliateSeller202409ReviewaSampleApplicationRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202409SellerReviewSampleApplicationsResponse;
+        body: AffiliateSeller202409ReviewaSampleApplicationResponse;
     }>;
     /**
-     * This API is provided for sellers to query sample applications based on various criteria such as products, creators, or application statuses. By using this API, sellers can retrieve detailed information about sample application records, including the creator\'s information and the specifics of each application.
-     * @summary SellerSearchSampleApplications
+     * Use this API to search sample applications by product, creator, application status, target collaboration, or sample order. If no business filters are provided, the API searches sample applications visible to the current shop. When order_id is not provided, all supplied non-empty business filters must match, and the general search can query only the most recent 10,000 applications. Results can include application, creator, product, and fulfillment details.
+     * @summary SearchSampleApplications
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken The page token returned in next_page_token by the previous response. Omit this parameter or leave it empty for the first request. For subsequent pages, send the same business filters and page_size as the preceding request.
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 50.
      * @param shopCipher
-     * @param SellerSearchSampleApplicationsRequestBody
+     * @param SearchSampleApplicationsRequestBody
      */
-    SampleApplicationsSearchPost(xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SellerSearchSampleApplicationsRequestBody?: AffiliateSeller202409SellerSearchSampleApplicationsRequestBody, options?: {
+    SampleApplicationsSearchPost(xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SearchSampleApplicationsRequestBody?: AffiliateSeller202409SearchSampleApplicationsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202409SellerSearchSampleApplicationsResponse;
+        body: AffiliateSeller202409SearchSampleApplicationsResponse;
     }>;
     /**
      * This API is used by Seller to search for all existing target collaborations. Sellers can search based on filters such as Invitation name, Invitation ID, Product name, Product ID and Creator name.
@@ -157,7 +157,7 @@ export declare class AffiliateSellerV202409Api {
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageSize The value of \&quot;page_size\&quot; must be 20, 50 or 100.
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken Pagination token. Leave this parameter empty for the first request. For subsequent requests, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same request-body filters and &#x60;page_size&#x60;.
      * @param shopCipher
      * @param SearchTargetCollaborationsRequestBody
      */
@@ -202,7 +202,7 @@ export declare class AffiliateSellerV202409Api {
         body: AffiliateSeller202409QueryTargetCollaborationDetailResponse;
     }>;
     /**
-     * This API is used by Seller to update STANDARD target collaboration.
+     * This API is used by Seller to update STANDARD target collaboration. A successful response can still include unsuccessful update steps in `data.update_failed`. Inspect `data.update_failed` before treating the update as complete.
      * @summary UpdateTargetCollaboration
      * @param targetCollaborationId The unique id of specific target collaboration.
      * @param xTtsAccessToken

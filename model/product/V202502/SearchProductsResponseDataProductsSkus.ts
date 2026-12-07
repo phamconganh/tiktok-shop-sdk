@@ -36,13 +36,25 @@ export class Product202502SearchProductsResponseDataProductsSkus {
     * SKU inventory information. **Note**: This field is not supported in post-live drafts, therefore the values here will always reflect those in the base version, even if you set `return_draft_version=true`.
     */
     'inventory'?: Array<Product202502SearchProductsResponseDataProductsSkusInventory>;
+    /**
+    * The SKU\'s list price information that has been verified to be legitimate by the audit team. This is equivalent to the manufacturer\'s suggested retail price (MSRP), or the recommended retail price (RRP). Applicable only for the US market.  **Note**:  - This field will be empty or display the last verified price if the submitted price fails verification. - This value may appear as the strikethrough price on the product page. However, whether the strikethrough price is shown and the amount shown are subject to the audit team\'s review and decision based on various pricing information.
+    */
     'listPrice'?: Product202502SearchProductsResponseDataProductsSkusListPrice;
+    /**
+    * SKU presale information, used to tag a product as a presale product based on its presale type.  If this is not returned, it indicates that the product is a regular non-presale item.
+    */
     'preSale'?: Product202502SearchProductsResponseDataProductsSkusPreSale;
+    /**
+    * SKU pricing information.
+    */
     'price'?: Product202502SearchProductsResponseDataProductsSkusPrice;
     /**
     * An internal code/name for managing SKUs, not visible to buyers. 
     */
     'sellerSku'?: string;
+    /**
+    * Status information of the SKU.
+    */
     'statusInfo'?: Product202502SearchProductsResponseDataProductsSkusStatusInfo;
 
     static discriminator: string | undefined = undefined;

@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class ReturnRefund202309CreateReturnRequestBodySkus {
     /**
-    * Quantity seller wants to create a return request
+    * Quantity of this SKU to include in the return request.
     */
     'quantity'?: number;
     /**

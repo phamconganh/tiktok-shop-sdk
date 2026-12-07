@@ -56,6 +56,11 @@ Product202509PartialEditProductRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "isBlindBox",
+        "baseName": "is_blind_box",
+        "type": "boolean"
+    },
+    {
         "name": "isCodAllowed",
         "baseName": "is_cod_allowed",
         "type": "boolean"
@@ -94,6 +99,11 @@ Product202509PartialEditProductRequestBody.attributeTypeMap = [
         "name": "packageWeight",
         "baseName": "package_weight",
         "type": "Product202509PartialEditProductRequestBodyPackageWeight"
+    },
+    {
+        "name": "podInfo",
+        "baseName": "pod_info",
+        "type": "Product202509PartialEditProductRequestBodyPodInfo"
     },
     {
         "name": "productAttributes",

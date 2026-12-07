@@ -70,8 +70,8 @@ class AffiliatePartnerV202501Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * This API offers the ability to get the product of the campaign fulfillment status for creators who added partner campaign products to their showcase. For details of a specified product involved in an affiliated campaign, use Get Affiliate Campaign Creator Fulfillment Status Info gateway.
-     * @summary GetAffiliateCampaignCreatorFulfillmentStatusList
+     * Retrieves a paginated list of product-level performance statistics for the specified partner campaign.
+     * @summary GetCampaignProductPerformanceList
      * @param campaignId the unique id of a campaign
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -144,7 +144,7 @@ class AffiliatePartnerV202501Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusListResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliatePartner202501GetCampaignProductPerformanceListResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -156,15 +156,15 @@ class AffiliatePartnerV202501Api {
         });
     }
     /**
-     * Get statistics on creator\'s marketing video content
+     * Retrieves performance statistics for a creator\'s videos or LIVE rooms associated with a product in an affiliate campaign.
      * @summary GetAffiliateCampaignCreatorProductContentStatistics
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
-     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour. This identifier is valid to retrieve content performance data associated with the creator. Refer to &#x60;promotion_creators.creator.creator_temp_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
-     * @param affiliateProductId The affiliate product identifier to be included in the response. Refer to &#x60;promotion_creators.affiliate_product_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
+     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour and is used to retrieve the creator\&#39;s content performance data.
+     * @param affiliateProductId The affiliate product identifier used to filter the returned content statistics.
      * @param xTtsAccessToken
      * @param contentType2 Allowed type: application/json
-     * @param contentType Content type.Identify content as video or live. - 1: VIDEO - 2: LIVE_ROOM
+     * @param contentType Content type used to filter the returned statistics. Possible values: - &#x60;VIDEO&#x60;: Video content. - &#x60;LIVE_ROOM&#x60;: LIVE room content.
      */
     async CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet(campaignId, productId, creatorTempId, affiliateProductId, xTtsAccessToken, contentType2, contentType, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_partner/202501/campaigns/{campaign_id}/products/{product_id}/creator/{creator_temp_id}/content/statistics'
@@ -258,11 +258,11 @@ class AffiliatePartnerV202501Api {
         });
     }
     /**
-     * Get progress on creator\'s sample status
+     * Retrieves delivery and tracking details for a creator\'s product sample. Use this API after the creator has applied for the sample.
      * @summary GetAffiliateCampaignCreatorProductSampleStatus
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
-     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour. This identifier is valid to retrieve content performance data associated with the creator.&#x60;promotion_creators.creator.creator_temp_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
+     * @param creatorTempId A time-limited creator identifier that is valid for one hour.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -348,8 +348,8 @@ class AffiliatePartnerV202501Api {
         });
     }
     /**
-     * This API offers the ability to get the product fulfillment status for creators who added partner campaign products to their showcase
-     * @summary GetAffiliateCampaignCreatorFulfillmentStatusInfo
+     * Returns a paginated list of creators associated with a product in an affiliate partner campaign, together with available collaboration and performance details such as commission, free-sample status, follower count, and video and live broadcast counts.
+     * @summary GetCreatorPerformanceforCampaignProduct
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
      * @param xTtsAccessToken
@@ -428,7 +428,7 @@ class AffiliatePartnerV202501Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliatePartner202501GetCreatorPerformanceforCampaignProductResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

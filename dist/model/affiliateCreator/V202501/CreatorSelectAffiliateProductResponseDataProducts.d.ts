@@ -20,6 +20,9 @@ export declare class AffiliateCreator202501CreatorSelectAffiliateProductResponse
     * The product\'s brand name
     */
     'brandName'?: string;
+    /**
+    * The commission info, including the amount and rate of the product
+    */
     'commission'?: AffiliateCreator202501CreatorSelectAffiliateProductResponseDataProductsCommission;
     /**
     * The product\'s unique id
@@ -29,10 +32,25 @@ export declare class AffiliateCreator202501CreatorSelectAffiliateProductResponse
     * The product\'s cover image url
     */
     'mainImageUrl'?: string;
+    /**
+    * The market performance summary of the product
+    */
     'marketPerformance'?: AffiliateCreator202501CreatorSelectAffiliateProductResponseDataProductsMarketPerformance;
+    /**
+    * The price info of the product
+    */
     'price'?: AffiliateCreator202501CreatorSelectAffiliateProductResponseDataProductsPrice;
+    /**
+    * The review of the product
+    */
     'review'?: AffiliateCreator202501CreatorSelectAffiliateProductResponseDataProductsReview;
+    /**
+    * The profile of shop to which the product belongs
+    */
     'shop'?: AffiliateCreator202501CreatorSelectAffiliateProductResponseDataProductsShop;
+    /**
+    * The stock info of the product
+    */
     'stock'?: AffiliateCreator202501CreatorSelectAffiliateProductResponseDataProductsStock;
     /**
     * The product\'s name

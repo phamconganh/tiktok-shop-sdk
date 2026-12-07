@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Analytics202605GetShopVideoPerformanceListResponseDataVideosGpm {
     /**
-    * GMV amount in the corresponding currency.
+    * Amount in the corresponding currency.
     */
     'amount'?: string;
     /**
-    * GMV currency code (ISO 4217 standard). If LOCAL currency is requested, the value will be the local currency code of where the shop is registered (e.g. GBP).
+    * Currency code (ISO 4217 standard).
     */
     'currency'?: string;
 

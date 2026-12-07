@@ -15,7 +15,7 @@ import { Fulfillment202309SearchPackageResponseDataPackages } from './SearchPack
 
 export class Fulfillment202309SearchPackageResponseData {
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the `page_token` parameter of your request if the current response does not return all the results.
+    * An opaque token used to retrieve the next page of a paginated result set. If this value is non-empty, provide it in the `page_token` parameter of the next request. If this value is empty, stop pagination.
     */
     'nextPageToken'?: string;
     /**

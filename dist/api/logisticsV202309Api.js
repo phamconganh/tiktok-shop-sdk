@@ -70,9 +70,9 @@ class LogisticsV202309Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * This API is used to obtain the shipping provider corresponding to the specified delivery option
+     * Returns the shipping providers available for the specified delivery option. If the delivery option is fulfilled by TikTok, the request returns an error and no shipping providers are returned.
      * @summary GetShippingProviders
-     * @param deliveryOptionId The specific delivery option identifier for getting the shipping provider list.
+     * @param deliveryOptionId The delivery option ID, represented as a decimal integer string.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param warehouseRegion Warehouse country, indicating the shipping country.
@@ -160,8 +160,8 @@ class LogisticsV202309Api {
         });
     }
     /**
-     * This API retrieves all global warehouse information associated with the seller. Warehouse information includes global warehouse ID, warehouse name, and warehouse ownership.
-     * @summary GetGlobalSellerWarehouse
+     * This API retrieves global warehouses associated with the seller, including each warehouse\'s global warehouse ID, name, and ownership.
+     * @summary GetGlobalSellerWarehouses
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -220,7 +220,7 @@ class LogisticsV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Logistics202309GetGlobalSellerWarehouseResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Logistics202309GetGlobalSellerWarehousesResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -232,7 +232,7 @@ class LogisticsV202309Api {
         });
     }
     /**
-     * This API retrieves all warehouse information associated with the seller. Warehouse information includes name, status, address, and other details.
+     * Retrieves warehouses associated with the seller, including names, effective statuses, types, default designations, and available address information.
      * @summary GetWarehouseList
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -310,10 +310,10 @@ class LogisticsV202309Api {
     /**
      * This API is used to obtain a list of delivery options available through the seller\'s designated warehouse.
      * @summary GetWarehouseDeliveryOptions
-     * @param warehouseId The warehouse ID.
+     * @param warehouseId The warehouse ID, represented as a decimal integer string.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param scope Specify the scope of delivery options to retrieve. - &#x60;WAREHOUSE&#x60;: Returns all delivery options currently active for the warehouse. By default, orders will be shipped based on these options. - &#x60;PRODUCT&#x60;: Returns the delivery options that can be assigned directly to a product. Use this if you want to enable custom delivery options for a product, overriding the default warehouse options. Only &#x60;delivery_options.id&#x60; and &#x60;delivery_options.name&#x60; will be included in the response when this is specified. Default: &#x60;WAREHOUSE&#x60;
+     * @param scope Specify which delivery options to retrieve. - &#x60;WAREHOUSE&#x60;: Returns the delivery options currently active for the warehouse. Orders use these options by default. - &#x60;PRODUCT&#x60;: Returns delivery options that can be assigned directly to a product to override the default warehouse options. The response can contain &#x60;id&#x60;, &#x60;name&#x60;, &#x60;type&#x60;, &#x60;description&#x60;, and &#x60;platform&#x60;; this scope does not populate &#x60;dimension_limit&#x60; or &#x60;weight_limit&#x60;. Default: &#x60;WAREHOUSE&#x60;
      * @param shopCipher
      */
     async WarehousesWarehouseIdDeliveryOptionsGet(warehouseId, xTtsAccessToken, contentType, scope, shopCipher, options = { headers: {} }) {

@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Product202602GetRecommendedProductPackageRequestBody } from '../model/product/V202602/GetRecommendedProductPackageRequestBody';
-import { Product202602GetRecommendedProductPackageResponse } from '../model/product/V202602/GetRecommendedProductPackageResponse';
+import { Product202602GetProductPackageRecommendationsRequestBody } from '../model/product/V202602/GetProductPackageRecommendationsRequestBody';
+import { Product202602GetProductPackageRecommendationsResponse } from '../model/product/V202602/GetProductPackageRecommendationsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum ProductV202602ApiApiKeys {
 }
@@ -35,22 +35,22 @@ export declare class ProductV202602Api {
     setApiKey(key: ProductV202602ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Retrieve a list of product recommended packages. (Only available in BR and MX)
-     * @summary GetRecommendedProductPackage
+     * Retrieve recommended weight and dimension ranges for product packages. Only available in BR and MX.
+     * @summary GetProductPackageRecommendations
      * @param pageSize The number of results to be returned per page. Valid range: [1-100]
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param shopCipher
-     * @param GetRecommendedProductPackageRequestBody
+     * @param GetProductPackageRecommendationsRequestBody
      */
-    PackagesRecommendPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, GetRecommendedProductPackageRequestBody?: Product202602GetRecommendedProductPackageRequestBody, options?: {
+    PackagesRecommendPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, GetProductPackageRecommendationsRequestBody?: Product202602GetProductPackageRecommendationsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Product202602GetRecommendedProductPackageResponse;
+        body: Product202602GetProductPackageRecommendationsResponse;
     }>;
 }
 export declare const ProductV202602ApiOperationNames: {

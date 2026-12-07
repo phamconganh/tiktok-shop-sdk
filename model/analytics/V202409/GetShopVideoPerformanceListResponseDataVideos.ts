@@ -19,6 +19,9 @@ export class Analytics202409GetShopVideoPerformanceListResponseDataVideos {
     * Ratio of the number of product clicks compared to number of video views in raw decimal format. To calculate the percentage, multiple it by 100%. Example: 0.0528 <=> 5.28%
     */
     'clickThroughRate'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the video.
+    */
     'gmv'?: Analytics202409GetShopVideoPerformanceListResponseDataVideosGmv;
     /**
     * Video ID

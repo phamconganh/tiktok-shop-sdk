@@ -18,6 +18,9 @@ export class Product202309RecoverProductsResponseDataErrors {
     * The main error code.
     */
     'code'?: number;
+    /**
+    * The details of the main error.
+    */
     'detail'?: Product202309RecoverProductsResponseDataErrorsDetail;
     /**
     * The main error message.

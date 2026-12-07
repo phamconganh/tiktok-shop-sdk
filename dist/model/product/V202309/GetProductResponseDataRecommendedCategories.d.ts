@@ -15,7 +15,7 @@ export declare class Product202309GetProductResponseDataRecommendedCategories {
     */
     'id'?: string;
     /**
-    * The name of the category in the country where the shop operates.
+    * The recommended category name in the requested locale.
     */
     'localName'?: string;
     static discriminator: string | undefined;

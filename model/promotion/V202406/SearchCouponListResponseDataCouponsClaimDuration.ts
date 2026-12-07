@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Promotion202406SearchCouponListResponseDataCouponsClaimDuration {
     /**
-    * The UNIX timestamp after which a shopper can no longer claim the coupon.
+    * The Unix timestamp, in seconds, after which a shopper can no longer claim the coupon.
     */
     'endTime'?: number;
     /**
-    * The UNIX timestamp from which a shopper can claim the coupon.
+    * The Unix timestamp, in seconds, from which a shopper can claim the coupon.
     */
     'startTime'?: number;
 

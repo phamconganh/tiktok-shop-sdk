@@ -15,9 +15,9 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
+import { Product202405GetProductDiagnosesResponse } from '../model/product/V202405/GetProductDiagnosesResponse';
 import { Product202405GetProductsSEOWordsResponse } from '../model/product/V202405/GetProductsSEOWordsResponse';
 import { Product202405GetRecommendedProductTitleAndDescriptionResponse } from '../model/product/V202405/GetRecommendedProductTitleAndDescriptionResponse';
-import { Product202405ProductInformationIssueDiagnosisResponse } from '../model/product/V202405/ProductInformationIssueDiagnosisResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -92,13 +92,13 @@ export class ProductV202405Api {
 
     /**
      * Diagnose multiple existing live (status: `ACTIVATE`) products to obtain information that helps you to improve the product content, enhancing product visibility and customer trust. The returned information includes: - Listing quality information (available only for the US market). - Issues with the current product details and the overall recommendations - Auto-generated optimization suggestions targeted for specific product fields, including the title, description, and image. **Note**: This API focuses solely on optimizing product visibility and does not evaluate whether your product meets listing requirements. Quality issues identified by this API do not block your product from being listed. To verify listing requirements, use the [Check Product Listing API](650a0ee8f1fd3102b91c6493).
-     * @summary ProductInformationIssueDiagnosis
+     * @summary GetProductDiagnoses
      * @param productIds The list of product IDs that you want to diagnose.  **Note**: - Max number of IDs: 200 - The product must be live (status: &#x60;ACTIVATE&#x60;)
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
      */
-    public async ProductsDiagnosesGet (productIds: Array<string>, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202405ProductInformationIssueDiagnosisResponse;  }> {
+    public async ProductsDiagnosesGet (productIds: Array<string>, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202405GetProductDiagnosesResponse;  }> {
         const localVarPath = this.basePath + '/product/202405/products/diagnoses';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -165,13 +165,13 @@ export class ProductV202405Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Product202405ProductInformationIssueDiagnosisResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Product202405GetProductDiagnosesResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Product202405ProductInformationIssueDiagnosisResponse");
+                            body = ObjectSerializer.deserialize(body, "Product202405GetProductDiagnosesResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

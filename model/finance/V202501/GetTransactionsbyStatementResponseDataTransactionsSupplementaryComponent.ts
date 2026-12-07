@@ -38,7 +38,7 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsSupp
     */
     'platformDiscountRefundAmount'?: string;
     /**
-    * The final retail delivery fee for deliveries in Colorado, US. For more information, see [Colorado Retail Delivery Fee FAQ](https://seller-us.tiktok.com/university/essay?knowledge_id=2459780628350762&default_language=en&identity=1).   Formula: retail_delivery_fee_payment + retail_delivery_fee_refund
+    * The final retail delivery fee for deliveries in Colorado, US. For more information, see [Colorado Retail Delivery Fee FAQ](https://seller-us.tiktok.com/university/essay?knowledge_id=2459780628350762&default_language=en&identity=1).  Formula: retail_delivery_fee_payment_amount + retail_delivery_fee_refund_amount
     */
     'retailDeliveryFeeAmount'?: string;
     /**

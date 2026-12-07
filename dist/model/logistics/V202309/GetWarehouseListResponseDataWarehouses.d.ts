@@ -11,9 +11,12 @@
  */
 import { Logistics202309GetWarehouseListResponseDataWarehousesAddress } from './GetWarehouseListResponseDataWarehousesAddress';
 export declare class Logistics202309GetWarehouseListResponseDataWarehouses {
+    /**
+    * Warehouse address.
+    */
     'address'?: Logistics202309GetWarehouseListResponseDataWarehousesAddress;
     /**
-    * Possible values: - ENABLED: All products in stock are available for sale. - DISABLED: All products in stock are unavailable for sale.  - RESTRICTED: The warehouse is either on \"holiday mode\" or \"order limit mode.\" All products in stock are unavailable for sale. -Holiday mode: When the seller cannot fulfill an order from a warehouse, the seller can turn on holiday mode for the warehouse in seller center.  - Order limit mode: When the seller violates TikTok Shop policies, TikTok Shop will limit the order volume that can be fulfilled by a warehouse.
+    * Indicates whether inventory at the warehouse is available for sale. Possible values: - `ENABLED`: All products in stock are available for sale. - `DISABLED`: All products in stock are unavailable for sale. - `RESTRICTED`: The warehouse is in holiday mode or order limit mode, so all products in stock are unavailable for sale.  The seller can enable holiday mode in Seller Center when the seller cannot fulfill orders from the warehouse. Order limit mode is applied when TikTok Shop limits the order volume that can be fulfilled by the warehouse because of policy violations.
     */
     'effectStatus'?: string;
     /**

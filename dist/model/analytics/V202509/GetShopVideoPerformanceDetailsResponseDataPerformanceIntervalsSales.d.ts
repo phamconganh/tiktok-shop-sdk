@@ -16,6 +16,9 @@ export declare class Analytics202509GetShopVideoPerformanceDetailsResponseDataPe
     * Breakdown data for product-level sales performance in each interval.
     */
     'breakdowns'?: Array<Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdowns>;
+    /**
+    * Overall performance
+    */
     'overall'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

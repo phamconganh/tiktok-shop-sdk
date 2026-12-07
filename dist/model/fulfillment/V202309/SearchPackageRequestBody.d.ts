@@ -11,23 +11,23 @@
  */
 export declare class Fulfillment202309SearchPackageRequestBody {
     /**
-    * Filter the packages to show only those that are created after (or at) the specified date and time. Unix timestamp.
+    * Filter packages to those created at or after the specified time. Unix timestamp, in seconds.
     */
     'createTimeGe'?: number;
     /**
-    * Filter the packages to show only those that are created before the specified date and time. Unix timestamp.
+    * Filter packages to those created before the specified time. Unix timestamp, in seconds.
     */
     'createTimeLt'?: number;
     /**
-    * Possible values: - `PROCESSING`: Package has been arranged by seller. Waiting for carrier to collect the parcel. - `FULFILLING`: Package has been collected by carrier and in transit. - `COMPLETED`: Package has been delivered. - `CANCELLED`: Package has been canceled. Normally, the package is canceled due to the package being lost or damaged.
+    * Possible values: - `TO_FULFILL` - `PROCESSING`: Package has been arranged by seller. Waiting for carrier to collect the parcel. - `FULFILLING`: Package has been collected by carrier and in transit. - `COMPLETED`: Package has been delivered. - `CANCELLED`: Package has been canceled. Normally, the package is canceled due to the package being lost or damaged.
     */
     'packageStatus'?: string;
     /**
-    * Filter the packages to show only those that are updated after (or at) the specified date and time. Unix timestamp.
+    * Filter packages to those updated at or after the specified time. Unix timestamp, in seconds.
     */
     'updateTimeGe'?: number;
     /**
-    * Filter the packages to show only those that are updated before the specified date and time. Unix timestamp.
+    * Filter packages to those updated before the specified time. Unix timestamp, in seconds.
     */
     'updateTimeLt'?: number;
     static discriminator: string | undefined;

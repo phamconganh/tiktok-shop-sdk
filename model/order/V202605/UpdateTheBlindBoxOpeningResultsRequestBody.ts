@@ -20,7 +20,7 @@ export class Order202605UpdateTheBlindBoxOpeningResultsRequestBody {
     */
     'blindBatchBoxResults'?: Array<Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResults>;
     /**
-    * Unboxing results for line items under orders.
+    * When using the legacy result shape, provide unboxing results for one or more blind-box line items in the specified order.
     */
     'blindBoxResults'?: Array<Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults>;
     /**

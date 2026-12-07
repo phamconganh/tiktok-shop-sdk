@@ -15,7 +15,7 @@ export declare class AffiliateCreator202410SearchCreatorAffiliateOrdersRequestBo
     */
     'createTimeGe'?: number;
     /**
-    * Filter orders to show only those that are created before the specified date and time. Unix timestamp. Refer to notes in `create_time_ge` for more usage information.
+    * Filter orders to show only those created before the specified time, expressed as a Unix timestamp in seconds. Refer to the notes in `create_time_ge` for more usage information.
     */
     'createTimeLt'?: number;
     static discriminator: string | undefined;

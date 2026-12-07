@@ -12,40 +12,43 @@
 import { AffiliatePartner202405CreateAffiliatePartnerCampaignRequestBodyContactInfo } from './CreateAffiliatePartnerCampaignRequestBodyContactInfo';
 export declare class AffiliatePartner202405CreateAffiliatePartnerCampaignRequestBody {
     /**
-    * The scheduled end time in Unix epoch time format for the campaign. Note that the end time must be less than 360 days from the start date. This field is no longer editable when the campaign status is set to `CLOSED`.
+    * The scheduled campaign end time as a Unix timestamp in seconds. It must be later than `campaign_start_time`, and the campaign period must be between 1 and 360 days, inclusive. In subsequent edits, this value cannot be changed when the campaign status is `CLOSED`.
     */
     'campaignEndTime'?: number;
     /**
-    * The scheduled start time in Unix epoch time format for the campaign. Note that this field can be updated when the campaign status is set to `READY` or `UPCOMING` only.
+    * The scheduled campaign start time as a Unix timestamp in seconds. It must not be earlier than the current time. In subsequent edits, this value can be changed only when the campaign status is `READY` or `UPCOMING`.
     */
     'campaignStartTime'?: number;
     /**
-    * The total commission rate in hundredths of a percent (0.01%) units proposed by the affiliate partner for display to sellers. Commission rate must be greater than 100 and less than 8000.
+    * The total commission rate, in hundredths of a percent (0.01%) units, proposed by the affiliate partner for display to sellers. The value must be between 100 and 8000, inclusive.
     */
     'commissionRate'?: number;
+    /**
+    * The partner\'s contact information.
+    */
     'contactInfo'?: AffiliatePartner202405CreateAffiliatePartnerCampaignRequestBodyContactInfo;
     /**
-    * The campaign description. The campaign description must be less than 1000 characters.
+    * The campaign description. Must contain 1 to 1000 characters, inclusive, and must not start with a space.
     */
     'description'?: string;
     /**
-    * The campaign name. The campaign name must be less than 50 characters.
+    * The campaign name. Must contain 1 to 50 characters, inclusive, and must not start with a space.
     */
     'name'?: string;
     /**
-    * The scheduled end time in Unix epoch time format for seller product registration. This field is no longer editable when the campaign status is set to `CLOSED`.
+    * The scheduled end time for seller product registration as a Unix timestamp in seconds. It must be later than `registration_start_time`; the registration period must be at least 1 day and must not extend beyond `campaign_end_time`. In subsequent edits, this value cannot be changed when the campaign status is `CLOSED`.
     */
     'registrationEndTime'?: number;
     /**
-    * The scheduled start time in Unix epoch format for seller product registration. Note that this field can be updated when the campaign status is set to `READY` or `UPCOMING` only.
+    * The scheduled start time for seller product registration as a Unix timestamp in seconds. It must be equal to `campaign_start_time`. In subsequent edits, this value can be changed only when the campaign status is `READY` or `UPCOMING`.
     */
     'registrationStartTime'?: number;
     /**
-    * A list of eligible seller types to allow to register for the campaign. Use this field to broadly target types of sellers instead of specific sellers in the `target_shop_codes` field. This is an enumerated type with possible values: - LOCAL - CROSS_BORDER
+    * A list of eligible seller types that may register for the campaign. Use this field to target seller types instead of specific sellers in `target_shop_codes`. Specify exactly one of `target_seller_types` and `target_shop_codes`. Possible values: - `LOCAL` - `CROSS_BORDER`
     */
     'targetSellerTypes'?: Array<string>;
     /**
-    * A list of TikTok Shop seller shop codes to allow to register for the campaign. The seller shop code in available in TikTok Shop Seller Central by clicking on the Seller Profile icon in the top right of the user interface. The list must be less than 100 items in length.
+    * A list of TikTok Shop seller shop codes that may register for the campaign. Find a seller\'s shop code in TikTok Shop Seller Central by selecting the Seller Profile icon in the top-right corner of the user interface. Specify exactly one of `target_shop_codes` and `target_seller_types`. The list must contain fewer than 100 items.
     */
     'targetShopCodes'?: Array<string>;
     static discriminator: string | undefined;

@@ -20,6 +20,9 @@ export class Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIn
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the SKU.
+    */
     'gmv'?: Analytics202406GetShopSKUPerformanceDetailResponseDataPerformanceIntervalsGmv;
     /**
     * GMV breakdowns for the SKU.

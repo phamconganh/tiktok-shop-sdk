@@ -17,35 +17,50 @@ import { Promotion202309UpdatePromotionActivityRequestBodyTargetUserInfo } from 
 
 export class Promotion202309UpdatePromotionActivityRequestBody {
     /**
-    * Activity start time. UNIX timestamp. The value must be greater than the value of the current time.
+    * Determines whether a shipping-discount activity supports auction products. This field is not processed for other activity types. Possible values: - `ALL`: Supports both standard and auction products. - `EXCLUDE_AUCTION`: Excludes auction products. When omitted for a shipping-discount update, defaults to `ALL`.
+    */
+    'auctionSupportType'?: string;
+    /**
+    * Activity start time as a Unix timestamp in seconds. For an INDEFINITE shipping-discount activity, set this field to 0. For a fixed-price, direct-discount, flash-sale, BMSM, BXGY, or GWP activity with a normal schedule, use a future time when the activity is upcoming; if it is ongoing, use its existing start time because that value cannot be changed.
     */
     'beginTime'?: number;
+    /**
+    * Discount information.
+    */
     'discount'?: Promotion202309UpdatePromotionActivityRequestBodyDiscount;
     /**
-    * The effective time type of the current activity - NORMAL:  `begin_time` and `end_time` must be filled - INDEFINITE: `begin_time` and `end_time` aren\'t required, and the promotion will be a long-term activity which runs indefinitely.  1.  `INDEFINITE` is only valid when `activity_type` is `SHIPPING_DISCOUNT`, 2. If `duration_type` is `INDEFINITE`, `start_time` and `end_time` should be 0 Default: NORMAL
+    * The activity schedule mode. - For BMSM, BXGY, and GWP activities, set this field to `NORMAL` and provide the scheduled `begin_time` and `end_time`. - For a shipping-discount activity, use `NORMAL` for a scheduled activity or `INDEFINITE` for an activity without a scheduled end. When this field is omitted for a shipping-discount update, it defaults to `NORMAL`. For `INDEFINITE`, set both `begin_time` and `end_time` to `0`. - This field is not processed when updating a fixed-price, direct-discount, or flash-sale activity.
     */
     'durationType'?: string;
     /**
-    * Activity end time. UNIX timestamp.
+    * Activity end time as a Unix timestamp in seconds. For an INDEFINITE shipping-discount activity, set this field to 0. For a normal-schedule fixed-price, direct-discount, flash-sale, BMSM, BXGY, or GWP update, end_time must be at least 600 seconds after begin_time.
     */
     'endTime'?: number;
     /**
-    * The number of times a buyer can participate in the promotion.
+    * The buyer participation limit. For BMSM, BXGY, and GWP updates, provide exactly one entry. If a BMSM or BXGY activity is ongoing, keep its existing participation limit unchanged.
     */
     'participationLimit'?: Array<Promotion202309UpdatePromotionActivityRequestBodyParticipationLimit>;
     /**
-    * Activity product dimension, values are: ​- PRODUCT: Promotion activity applies at the product (SPU) level. Any and all SKUs that are part of this product will be subject to the promotion. ​- VARIATION: Promotion activity only applies to specified SKUs. ​- SHOP: Promotion activity applies to all products in the shop.
+    * The promotion\'s product scope. You must provide this field when updating a BMSM, BXGY, GWP, or shipping-discount activity. - PRODUCT: Applies to a product and all of its SKUs. Use this value for GWP; BMSM, BXGY, and shipping-discount also support it. - VARIATION: Applies only to specified SKUs. It is not supported for BMSM, BXGY, GWP, or shipping-discount updates. - SHOP: Applies to all products in the shop. It is supported for BMSM, BXGY, and shipping-discount, but not GWP. This field is not processed for fixed-price, direct-discount, or flash-sale updates. For an ongoing BMSM or BXGY activity, keep its existing PRODUCT or SHOP scope.
     */
     'productLevel'?: string;
+    /**
+    * The promotion\'s target-user configuration. For an ongoing BMSM or BXGY activity, keep the existing target-user setting unchanged and include that existing value in the request.
+    */
     'targetUserInfo'?: Promotion202309UpdatePromotionActivityRequestBodyTargetUserInfo;
     /**
-    * Activity name (50 characters max). The name must be unique.
+    * Activity name. The name must be unique. Maximum length: 50 Unicode characters for a flash-sale activity; 50 characters for a shipping-discount activity; 100 Unicode characters for a fixed-price, direct-discount, BMSM, BXGY, or GWP activity.
     */
     'title'?: string;
 
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "auctionSupportType",
+            "baseName": "auction_support_type",
+            "type": "string"
+        },
         {
             "name": "beginTime",
             "baseName": "begin_time",

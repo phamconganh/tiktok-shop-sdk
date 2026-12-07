@@ -17,6 +17,7 @@ import { Fulfillment202309GetPackageDetailResponseDataOrders } from './GetPackag
 import { Fulfillment202309GetPackageDetailResponseDataPickupSlot } from './GetPackageDetailResponseDataPickupSlot';
 import { Fulfillment202309GetPackageDetailResponseDataRecipientAddress } from './GetPackageDetailResponseDataRecipientAddress';
 import { Fulfillment202309GetPackageDetailResponseDataSenderAddress } from './GetPackageDetailResponseDataSenderAddress';
+import { Fulfillment202309GetPackageDetailResponseDataShippingInfoList } from './GetPackageDetailResponseDataShippingInfoList';
 import { Fulfillment202309GetPackageDetailResponseDataWeight } from './GetPackageDetailResponseDataWeight';
 
 export class Fulfillment202309GetPackageDetailResponseData {
@@ -36,6 +37,9 @@ export class Fulfillment202309GetPackageDetailResponseData {
     * Delivery option name. For display purposes only.
     */
     'deliveryOptionName'?: string;
+    /**
+    * The dimensions of the scheduled package.
+    */
     'dimension'?: Fulfillment202309GetPackageDetailResponseDataDimension;
     /**
     * Whether the package is delivered by pick up or drop off. Possible values: - `PICKUP`: A Logistics carrier will pickup the package(s) from the seller\'s pickup address. - `DROP_OFF`: Seller will need to drop off the package(s) to a designated location.
@@ -45,6 +49,9 @@ export class Fulfillment202309GetPackageDetailResponseData {
     * Whether there are multiple SKU IDs in a package.
     */
     'hasMultiSkus'?: boolean;
+    /**
+    * Provides details of shipping insurance auto-enrolled during label purchase
+    */
     'insurance'?: Fulfillment202309GetPackageDetailResponseDataInsurance;
     /**
     * For cross-border order only. Cross-border order last mile tracking number. 
@@ -74,13 +81,26 @@ export class Fulfillment202309GetPackageDetailResponseData {
     * -ISSUE：Package allocation failed, need to contact the platform. -CREATED：Package has been created -STOCKING：Platform verification completed, waiting for the merchant to ship -RTSING：Purchasing shipping label and waiting for the carrier to return results. -RTS_success：Purchasing shipping label success,seller can print label. -HBW:Only for FBT order ,has been create to the warehouse -HBWING:Only for FBT order ,creating to the warehouse -TTS：Carriers pickup the package. -Delivery：The package has been delivered to the buyer. -Ship_exception：Cannot delivered to buyer, maybe damaged or lost.
     */
     'packageSubStatus'?: string;
+    /**
+    * Time slots available for pickup.
+    */
     'pickupSlot'?: Fulfillment202309GetPackageDetailResponseDataPickupSlot;
+    /**
+    * Recipient address. 
+    */
     'recipientAddress'?: Fulfillment202309GetPackageDetailResponseDataRecipientAddress;
+    /**
+    * Sender address.
+    */
     'senderAddress'?: Fulfillment202309GetPackageDetailResponseDataSenderAddress;
     /**
     * -PACKAGE_DAMAGAED -PACKAGE_LOST -RETURNED_TO_SHIPPER -PACKAGE_SCRAP
     */
     'shipExceptionReason'?: string;
+    /**
+    * Only for seller shipping and single item, if seller uploads multiple tracking numbers we will return mutiple shipping info.
+    */
+    'shippingInfoList'?: Array<Fulfillment202309GetPackageDetailResponseDataShippingInfoList>;
     /**
     * Package shipping provider ID.
     */
@@ -105,6 +125,13 @@ export class Fulfillment202309GetPackageDetailResponseData {
     * The time the package has been updated. Unix timestamp.
     */
     'updateTime'?: number;
+    /**
+    * Seller Warehouse id for this package
+    */
+    'warehouseId'?: string;
+    /**
+    * The weight of the scheduled package.
+    */
     'weight'?: Fulfillment202309GetPackageDetailResponseDataWeight;
 
     static discriminator: string | undefined = undefined;
@@ -206,6 +233,11 @@ export class Fulfillment202309GetPackageDetailResponseData {
             "type": "string"
         },
         {
+            "name": "shippingInfoList",
+            "baseName": "shipping_info_list",
+            "type": "Array<Fulfillment202309GetPackageDetailResponseDataShippingInfoList>"
+        },
+        {
             "name": "shippingProviderId",
             "baseName": "shipping_provider_id",
             "type": "string"
@@ -234,6 +266,11 @@ export class Fulfillment202309GetPackageDetailResponseData {
             "name": "updateTime",
             "baseName": "update_time",
             "type": "number"
+        },
+        {
+            "name": "warehouseId",
+            "baseName": "warehouse_id",
+            "type": "string"
         },
         {
             "name": "weight",

@@ -19,9 +19,12 @@ export class CustomerService202601GetConversationResponseDataConversation {
     * Unix timestamp when the conversation was created. In seconds.
     */
     'createTime'?: number;
+    /**
+    * Information about the current open session. This field is returned when `need_session_info` is `true` and current open session information is available.
+    */
     'curSession'?: CustomerService202601GetConversationResponseDataConversationCurSession;
     /**
-    * Current session id.
+    * ID of the current open session. This field is returned when `need_session_id` or `need_session_info` is `true` and current open session information is available.
     */
     'curSessionId'?: string;
     /**

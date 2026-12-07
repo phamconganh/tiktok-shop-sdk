@@ -15,7 +15,7 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Seller202601GetShopGroupsResponse } from '../model/seller/V202601/GetShopGroupsResponse';
+import { Seller202601GetShopGroupandRelatedShopsResponse } from '../model/seller/V202601/GetShopGroupandRelatedShopsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -89,12 +89,12 @@ export class SellerV202601Api {
     }
 
     /**
-     * Query the shop scope of product interoperability groups. For example, in the scenario of the United States and Mexico, which two shops have interoperable products.
-     * @summary GetShopGroups
+     * Retrieves the product interoperability group and related shops for the authenticated shop. For example, a group can include a U.S. shop and a Mexico shop.
+     * @summary GetShopGroupandRelatedShops
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      */
-    public async ShopGroupsGet (xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Seller202601GetShopGroupsResponse;  }> {
+    public async ShopGroupsGet (xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Seller202601GetShopGroupandRelatedShopsResponse;  }> {
         const localVarPath = this.basePath + '/seller/202601/shop_groups';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -148,13 +148,13 @@ export class SellerV202601Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Seller202601GetShopGroupsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Seller202601GetShopGroupandRelatedShopsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Seller202601GetShopGroupsResponse");
+                            body = ObjectSerializer.deserialize(body, "Seller202601GetShopGroupandRelatedShopsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

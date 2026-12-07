@@ -12,9 +12,9 @@
 
 import { RequestFile } from '../../models';
 
-export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission {
+export class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission {
     /**
-    * Commission amount, such as Rp 1000
+    * The estimated creator Shop Ads commission amount without a currency symbol. Use `currency` to identify the currency.
     */
     'amount'?: string;
     /**
@@ -37,7 +37,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.attributeTypeMap;
     }
 }
 

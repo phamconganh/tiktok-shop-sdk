@@ -19,7 +19,7 @@ export declare class Product202309GetCategoryRulesResponseDataProductCertificati
     */
     'attributeValueId'?: string;
     /**
-    * The type of condition, such as matching values, or range comparisons. Possible values: - VALUE_ID_MATCH: The condition is true when the seller selects a value whose ID matches the one specified in this condition.
+    * The type of condition. Possible values: - VALUE_ID_MATCH: The condition is true when the seller selects a value whose ID matches the one specified in this condition.
     */
     'conditionType'?: string;
     static discriminator: string | undefined;

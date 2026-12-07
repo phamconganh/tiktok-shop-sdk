@@ -15,6 +15,9 @@ export declare class Product202309DeleteProductsResponseDataErrors {
     * The error code.
     */
     'code'?: number;
+    /**
+    * The details of the error.
+    */
     'detail'?: Product202309DeleteProductsResponseDataErrorsDetail;
     /**
     * The error message.

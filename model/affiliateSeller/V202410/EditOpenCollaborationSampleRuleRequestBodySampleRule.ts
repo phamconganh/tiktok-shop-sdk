@@ -19,7 +19,7 @@ export class AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodySamp
     */
     'activateStatus'?: string;
     /**
-    * The end time of the period during which a creator can apply for samples. You must specify `start_time` and `end_time` together.
+    * The end of the period during which a creator can apply for samples, as a Unix timestamp in seconds. You must specify `start_time` and `end_time` together.
     */
     'endTime'?: number;
     /**
@@ -31,9 +31,12 @@ export class AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodySamp
     */
     'sampleQuota'?: number;
     /**
-    * The start time of the period during which a creator can apply for samples. You must specify `start_time` and `end_time` together.
+    * The start of the period during which a creator can apply for samples, as a Unix timestamp in seconds. You must specify `start_time` and `end_time` together.
     */
     'startTime'?: number;
+    /**
+    * The threshold criteria that a creator must meet to be eligible to apply for the sample.
+    */
     'thresholds'?: AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodySampleRuleThresholds;
 
     static discriminator: string | undefined = undefined;

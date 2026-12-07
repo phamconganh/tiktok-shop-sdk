@@ -26,6 +26,9 @@ export class Fulfillment202309SchedulePackageHandoverRequestBody {
     * Line item ID list
     */
     'orderLineItemIds'?: Array<string>;
+    /**
+    * Shipping provider pickup times.
+    */
     'pickupSlot'?: Fulfillment202309SchedulePackageHandoverRequestBodyPickupSlot;
 
     static discriminator: string | undefined = undefined;

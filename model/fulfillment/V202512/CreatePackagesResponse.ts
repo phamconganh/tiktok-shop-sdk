@@ -18,6 +18,9 @@ export class Fulfillment202512CreatePackagesResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Fulfillment202512CreatePackagesResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

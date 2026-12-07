@@ -18,7 +18,7 @@ export class Logistics202604GetLogisticsTrackingResponseDataLogisticsDetailsTrac
     */
     'actionCode'?: number;
     /**
-    * Human-readable name of the action_code. It is an enumerated status value; the full enumeration list is maintained by the business side.
+    * Machine-readable status name corresponding to `action_code`. For action code and name mapping details, see https://partner.tiktokshop.com/docv2/page/37tihrdq.
     */
     'actionCodeName'?: string;
     /**

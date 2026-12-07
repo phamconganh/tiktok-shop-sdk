@@ -14,13 +14,16 @@ import { Finance202309GetPaymentsResponseDataPaymentsPaymentAmountBeforeExchange
 import { Finance202309GetPaymentsResponseDataPaymentsReserveAmount } from './GetPaymentsResponseDataPaymentsReserveAmount';
 import { Finance202309GetPaymentsResponseDataPaymentsSettlementAmount } from './GetPaymentsResponseDataPaymentsSettlementAmount';
 export declare class Finance202309GetPaymentsResponseDataPayments {
+    /**
+    * The final payment amount after currency exchange.
+    */
     'amount'?: Finance202309GetPaymentsResponseDataPaymentsAmount;
     /**
     * The seller\'s bank account number masked, revealing only the last 4 digits for privacy.
     */
     'bankAccount'?: string;
     /**
-    * The time when the payment was initiated in TikTok Shop. Unix timestamp.
+    * The time when the payment was initiated in TikTok Shop, as a Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -32,11 +35,20 @@ export declare class Finance202309GetPaymentsResponseDataPayments {
     */
     'id'?: string;
     /**
-    * The time when the payment was successfully processed. Unix timestamp.
+    * The time when the payment was successfully processed, as a Unix timestamp in seconds. A value of `0` means that no successful processing time is available.
     */
     'paidTime'?: number;
+    /**
+    * The original payment amount before currency exchange.
+    */
     'paymentAmountBeforeExchange'?: Finance202309GetPaymentsResponseDataPaymentsPaymentAmountBeforeExchange;
+    /**
+    * The reserved amount before currency exchange.
+    */
     'reserveAmount'?: Finance202309GetPaymentsResponseDataPaymentsReserveAmount;
+    /**
+    * The settlement amount before currency exchange.
+    */
     'settlementAmount'?: Finance202309GetPaymentsResponseDataPaymentsSettlementAmount;
     /**
     * The payment status, indicating whether payment has been transferred to the seller\'s bank account. Possible values: - PAID: Payment has been transferred to the seller. - FAILED: Payment transfer failed. - PROCESSING: Payment is currently being processed.

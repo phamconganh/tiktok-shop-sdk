@@ -15,7 +15,7 @@ export declare class Analytics202509GetShopProductPerformanceDetailResponseDataP
     */
     'count'?: number;
     /**
-    * Percentage of the corresponding rating.
+    * Share of all product reviews in the corresponding rating bucket. The value is the bucket\'s review count divided by the total product review count and is returned as a decimal from 0 to 1, rounded to four decimal places. For example, `0.23` means 23%.
     */
     'percentage'?: string;
     /**

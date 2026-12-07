@@ -11,7 +11,7 @@
  */
 export declare class AffiliateSeller202409RemoveOpenCollaborationResponseData {
     /**
-    * The effective time of open collaboration termination. Usually it\'s 00:00 tomorrow.
+    * The Unix timestamp, in seconds, when the open collaboration termination takes effect. This is usually 00:00 on the next day in the shop\'s time zone.
     */
     'terminatedEffectiveTime'?: number;
     static discriminator: string | undefined;

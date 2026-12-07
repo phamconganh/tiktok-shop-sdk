@@ -9,11 +9,16 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
+import { Product202309GetProductResponseDataProductAttributesValuesMetricStandardInfo } from './GetProductResponseDataProductAttributesValuesMetricStandardInfo';
 export declare class Product202309GetProductResponseDataProductAttributesValues {
     /**
     * The product attribute value ID.
     */
     'id'?: string;
+    /**
+    * Defines the measurement template information used to describe the measurement standards and metric values configured for the product.
+    */
+    'metricStandardInfo'?: Product202309GetProductResponseDataProductAttributesValuesMetricStandardInfo;
     /**
     * The product attribute value name.
     */

@@ -31,6 +31,11 @@ Promotion202406GetCouponResponseDataCouponUsageLimits.attributeTypeMap = [
         "type": "number"
     },
     {
+        "name": "singleBuyerLimitType",
+        "baseName": "single_buyer_limit_type",
+        "type": "string"
+    },
+    {
         "name": "totalClaimLimit",
         "baseName": "total_claim_limit",
         "type": "number"

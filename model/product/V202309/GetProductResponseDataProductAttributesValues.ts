@@ -11,12 +11,17 @@
  */
 
 import { RequestFile } from '../../models';
+import { Product202309GetProductResponseDataProductAttributesValuesMetricStandardInfo } from './GetProductResponseDataProductAttributesValuesMetricStandardInfo';
 
 export class Product202309GetProductResponseDataProductAttributesValues {
     /**
     * The product attribute value ID.
     */
     'id'?: string;
+    /**
+    * Defines the measurement template information used to describe the measurement standards and metric values configured for the product.
+    */
+    'metricStandardInfo'?: Product202309GetProductResponseDataProductAttributesValuesMetricStandardInfo;
     /**
     * The product attribute value name.
     */
@@ -29,6 +34,11 @@ export class Product202309GetProductResponseDataProductAttributesValues {
             "name": "id",
             "baseName": "id",
             "type": "string"
+        },
+        {
+            "name": "metricStandardInfo",
+            "baseName": "metric_standard_info",
+            "type": "Product202309GetProductResponseDataProductAttributesValuesMetricStandardInfo"
         },
         {
             "name": "name",

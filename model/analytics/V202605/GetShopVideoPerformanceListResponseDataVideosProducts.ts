@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Analytics202605GetShopVideoPerformanceListResponseDataVideosProducts {
     /**
-    * The unique identifier of a product promoted in the video.
+    * The unique identifier of the product.
     */
     'id'?: string;
     /**
-    * The name of a product promoted in the video.
+    * The product name.
     */
     'name'?: string;
 

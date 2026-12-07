@@ -19,6 +19,9 @@ export class Logistics202309GetWarehouseDeliveryOptionsResponseDataDeliveryOptio
     * Delivery option description.
     */
     'description'?: string;
+    /**
+    * The length, width, and height restrictions of the delivery option.
+    */
     'dimensionLimit'?: Logistics202309GetWarehouseDeliveryOptionsResponseDataDeliveryOptionsDimensionLimit;
     /**
     * Delivery option ID.
@@ -33,9 +36,12 @@ export class Logistics202309GetWarehouseDeliveryOptionsResponseDataDeliveryOptio
     */
     'platform'?: Array<string>;
     /**
-    * Delivery option type. This is an enumerated type with values: - STANDARD - EXPRESS - ECONOMY - SEND_BY_SELLER
+    * Delivery option type. Possible values: - STANDARD - EXPRESS - ECONOMY - SEND_BY_SELLER - INSTANT - SAMEDAY - NEXTDAY - CARGO
     */
     'type'?: string;
+    /**
+    * The weight restrictions of this delivery option.
+    */
     'weightLimit'?: Logistics202309GetWarehouseDeliveryOptionsResponseDataDeliveryOptionsWeightLimit;
 
     static discriminator: string | undefined = undefined;

@@ -70,13 +70,13 @@ class AffiliateSellerV202412Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Get chat history in one conversation.
-     * @summary GetMessageintheConversation
-     * @param conversationId The conversation identifier.
-     * @param pageSize The maximum number of queries. The maximum number is 20.
+     * Retrieves a page of messages from a conversation.
+     * @summary GetCreatorConversationMessages
+     * @param conversationId The identifier of a conversation that belongs to the current seller.
+     * @param pageSize The maximum number of messages to return. Must be between 1 and 20.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to query. It\&#39;s empty when you raise your first request.
+     * @param pageToken The pagination cursor. Omit this parameter for the first request. When &#x60;has_more&#x60; is &#x60;true&#x60;, pass the previous response\&#39;s &#x60;next_page_token&#x60; to retrieve the next page.
      * @param shopCipher
      */
     async ConversationConversationIdMessagesGet(conversationId, pageSize, xTtsAccessToken, contentType, pageToken, shopCipher, options = { headers: {} }) {
@@ -152,7 +152,7 @@ class AffiliateSellerV202412Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412GetMessageintheConversationResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412GetCreatorConversationMessagesResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -164,7 +164,7 @@ class AffiliateSellerV202412Api {
         });
     }
     /**
-     * The API for sending IM messages.
+     * Sends a message of the selected type in the specified conversation.
      * @summary SendIMMessage
      * @param conversationId conversation_id
      * @param xTtsAccessToken
@@ -248,15 +248,15 @@ class AffiliateSellerV202412Api {
         });
     }
     /**
-     * Get User\'s Conversation list.
+     * Retrieve the seller\'s IM conversations.
      * @summary GetConversationList
-     * @param pageSize The maximum number of queries. The maximum number is 50.
+     * @param pageSize Number of conversations to return per page. Range: 1–50.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to query. It\&#39;s empty when you raise your first request.
+     * @param pageToken Pagination cursor. Omit this parameter for the first request. For subsequent pages, use the &#x60;next_page_token&#x60; returned by the previous response.
      * @param onlyNeedConversationId - If &#x60;true&#x60;, only &#x60;conversation_id&#x60; in &#x60;conversation&#x60; is returned.  - If &#x60;false&#x60;, all fields in conversation&#x60; are returned. &#x60;true&#x60; by default.
-     * @param conversationStatus Filter the list of IM conversations returned based on the status. Possible values:  - ALL: Retrieve all conversations regardless of the status. - UNREAD: Retrieve all conversations with messages that the seller has not read yet. The messages stay unread until explicitly marked as read by calling [Mark Conversation Read](6791db761882810314a991a8). Replying to a message does not change the read / unread status. - UNREPLIED: Retrieve all conversations in which the seller is not the last message sender. This filter helps you to efficiently manage and prioritize conversations.
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
+     * @param conversationStatus Filter the returned IM conversations by status. If omitted, the API returns conversations from all statuses.  Possible values: - &#x60;ALL&#x60;: Retrieve all conversations regardless of status. - &#x60;UNREAD&#x60;: Retrieve conversations with messages the seller has not read. Messages remain unread until explicitly marked as read by calling [Mark Conversation Read](6791db761882810314a991a8); replying does not change the read status. - &#x60;UNREPLIED&#x60;: Retrieve conversations in which the seller is not the last message sender. - &#x60;STARRED&#x60;: Retrieve conversations the seller starred. - &#x60;ARCHIVED&#x60;: Retrieve conversations the seller archived.
+     * @param shopCipher
      * @param GetConversationListRequestBody
      */
     async ConversationsGet(pageSize, xTtsAccessToken, contentType, pageToken, onlyNeedConversationId, conversationStatus, shopCipher, GetConversationListRequestBody, options = { headers: {} }) {
@@ -422,14 +422,14 @@ class AffiliateSellerV202412Api {
         });
     }
     /**
-     * Get the existing conversation or create a new conversation with the specified TikTok creator for later communication.
-     * @summary CreateConversationwithcreator
+     * Get the existing conversation or create a new conversation with the specified TikTok creator. To send a message in the conversation, pass the returned `data.conversation_id` as the `conversation_id` path parameter of `POST /affiliate_seller/202412/conversations/{conversation_id}/messages` (Send IM Message).
+     * @summary GetorCreateCreatorConversation
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param CreateConversationwithcreatorRequestBody
+     * @param GetorCreateCreatorConversationRequestBody
      */
-    async ConversationsPost(xTtsAccessToken, contentType, shopCipher, CreateConversationwithcreatorRequestBody, options = { headers: {} }) {
+    async ConversationsPost(xTtsAccessToken, contentType, shopCipher, GetorCreateCreatorConversationRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202412/conversations';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -464,7 +464,7 @@ class AffiliateSellerV202412Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(CreateConversationwithcreatorRequestBody, "AffiliateSeller202412CreateConversationwithcreatorRequestBody")
+            body: models_1.ObjectSerializer.serialize(GetorCreateCreatorConversationRequestBody, "AffiliateSeller202412GetorCreateCreatorConversationRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -488,7 +488,7 @@ class AffiliateSellerV202412Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412CreateConversationwithcreatorResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412GetorCreateCreatorConversationResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -501,13 +501,13 @@ class AffiliateSellerV202412Api {
     }
     /**
      * Mark the messages in the specified conversations to be read.
-     * @summary MarkConversationRead
+     * @summary MarkConversationsasRead
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param MarkConversationReadRequestBody
+     * @param MarkConversationsasReadRequestBody
      */
-    async ConversatonsReadPost(xTtsAccessToken, contentType, shopCipher, MarkConversationReadRequestBody, options = { headers: {} }) {
+    async ConversatonsReadPost(xTtsAccessToken, contentType, shopCipher, MarkConversationsasReadRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202412/conversatons/read';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -542,7 +542,7 @@ class AffiliateSellerV202412Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(MarkConversationReadRequestBody, "AffiliateSeller202412MarkConversationReadRequestBody")
+            body: models_1.ObjectSerializer.serialize(MarkConversationsasReadRequestBody, "AffiliateSeller202412MarkConversationsasReadRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -566,7 +566,7 @@ class AffiliateSellerV202412Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412MarkConversationReadResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412MarkConversationsasReadResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -578,13 +578,13 @@ class AffiliateSellerV202412Api {
         });
     }
     /**
-     * This API allows the seller to get the creator content details of specified open collaboration.
-     * @summary GetOpenCollaborationCreatorContentDetail
+     * Retrieves product information and content details for creators promoting the specified product through open collaboration.
+     * @summary GetOpenCollaborationCreatorContentDetails
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 100.
      * @param productId The product ID that needs to be queried.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when you raise your first request.
+     * @param pageToken Pagination token. Leave this parameter empty for the first request. For subsequent requests, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same &#x60;product_id&#x60; and &#x60;page_size&#x60;.
      * @param shopCipher
      */
     async OpenCollaborationsCreatorContentDetailsGet(pageSize, productId, xTtsAccessToken, contentType, pageToken, shopCipher, options = { headers: {} }) {
@@ -662,7 +662,7 @@ class AffiliateSellerV202412Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412GetOpenCollaborationCreatorContentDetailResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412GetOpenCollaborationCreatorContentDetailsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -752,18 +752,18 @@ class AffiliateSellerV202412Api {
         });
     }
     /**
-     * Retrieve all open collaboration information from merchants, including commission rate, add to showcase and post content creator count.
-     * @summary SearchOpenCollaboration
+     * Search the merchant\'s open collaborations. The response includes product details, current commission information, the number of creators who added each product to their showcase, and the number of creators who posted LIVE or video content.
+     * @summary SearchOpenCollaborations
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 100.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when you raise your first request.
+     * @param pageToken Pagination token that determines where the search starts. Leave this parameter empty for the first request. For subsequent requests, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same request-body filters, &#x60;sort_field&#x60;, &#x60;sort_order&#x60;, and &#x60;page_size&#x60;.
      * @param sortOrder Default value of \&quot;sort_order\&quot; is DESC. Enum: - ASC：means to sort data in ascending order - DESC：means to sort data in descending order
      * @param sortField Some sorting fields are as follows: - product_original_price: sort by products\&#39; original price. By default, the open collaborations are sorted in descending order by creation time.
      * @param shopCipher
-     * @param SearchOpenCollaborationRequestBody
+     * @param SearchOpenCollaborationsRequestBody
      */
-    async OpenCollaborationsSearchPost(pageSize, xTtsAccessToken, contentType, pageToken, sortOrder, sortField, shopCipher, SearchOpenCollaborationRequestBody, options = { headers: {} }) {
+    async OpenCollaborationsSearchPost(pageSize, xTtsAccessToken, contentType, pageToken, sortOrder, sortField, shopCipher, SearchOpenCollaborationsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202412/open_collaborations/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -814,7 +814,7 @@ class AffiliateSellerV202412Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SearchOpenCollaborationRequestBody, "AffiliateSeller202412SearchOpenCollaborationRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchOpenCollaborationsRequestBody, "AffiliateSeller202412SearchOpenCollaborationsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -838,7 +838,7 @@ class AffiliateSellerV202412Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412SearchOpenCollaborationResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202412SearchOpenCollaborationsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

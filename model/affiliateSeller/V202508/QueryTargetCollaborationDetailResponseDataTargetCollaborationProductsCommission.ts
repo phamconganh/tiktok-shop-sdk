@@ -18,7 +18,7 @@ export class AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTarg
     */
     'currency'?: string;
     /**
-    * Commission effective time. It is a timestamp. 
+    * The time when the commission becomes effective, as a Unix timestamp in seconds represented as a string.
     */
     'effectiveTime'?: string;
     /**

@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202501SearchResponsiblePersonsResponseDataResponsiblePersonsRegionalProfilesAddress {
     /**
-    * (**Deprecated**: This field is deprecated and will return an empty string. Please refer to `street_address_line1` instead for the city name.)  The city name. Max length: 500 characters
+    * **Deprecated**: This field returns an empty string. Use `street_address_line1` for the city name.
     */
     'city'?: string;
     /**
@@ -30,7 +30,7 @@ export class Product202501SearchResponsiblePersonsResponseDataResponsiblePersons
     */
     'postalCode'?: string;
     /**
-    * (**Deprecated**: This field is deprecated and will return an empty string. Please refer to `street_address_line1` instead for the province name.)  The province, state, or region name. Max length: 500 characters
+    * **Deprecated**: This field returns an empty string. Use `street_address_line1` for the province, state, or region name.
     */
     'province'?: string;
     /**

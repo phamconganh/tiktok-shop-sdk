@@ -20,10 +20,15 @@ const createTransRequestOptionsInterceptor = (client) => async (option) => {
         ...option.qs,
     };
     if (option.qs) {
-        const newQs = {};
+        const newQs = Object.create(null);
         for (const key in option.qs) {
             if (Object.prototype.hasOwnProperty.call(option.qs, key)) {
                 const element = option.qs[key];
+                // Treat null/undefined as absent before both signing and sending.
+                // request otherwise encodes them as empty values, unlike the signer.
+                if (element === null || element === undefined) {
+                    continue;
+                }
                 if (Array.isArray(element)) {
                     newQs[key] = element.join(",");
                 }
@@ -41,6 +46,19 @@ const createTransRequestOptionsInterceptor = (client) => async (option) => {
         ...option.headers,
     };
     option.qs["sign"] = (0, generate_sign_1.generateSign)(option, app_secret);
+    if (Object.prototype.hasOwnProperty.call(option.qs, "__proto__")) {
+        // request.qs copies into {} when the URI has no query. Seed the managed
+        // sign parameter so it parses a dictionary instead; qs uses plainObjects,
+        // while Node's native querystring parser already returns such a dictionary.
+        // request then overwrites the same sign key and keeps every business key.
+        if (!("uri" in option) || typeof option.uri !== "string") {
+            throw new Error("special query parameters require the generated URI");
+        }
+        const uri = new URL(option.uri);
+        uri.searchParams.set("sign", option.qs["sign"]);
+        option.uri = uri.toString();
+        option.qsParseOptions = { ...option.qsParseOptions, plainObjects: true };
+    }
     return;
 };
 exports.createTransRequestOptionsInterceptor = createTransRequestOptionsInterceptor;

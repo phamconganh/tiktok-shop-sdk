@@ -12,7 +12,7 @@
 import { Product202405GetProductsSEOWordsResponseDataProducts } from './GetProductsSEOWordsResponseDataProducts';
 export declare class Product202405GetProductsSEOWordsResponseData {
     /**
-    * The list of requested products and the corresponding suggestions.
+    * The requested products for which SEO keyword suggestions were returned. Products without returned suggestions are omitted. When no suggestions are returned, `products` may be omitted or returned as an empty list.
     */
     'products'?: Array<Product202405GetProductsSEOWordsResponseDataProducts>;
     static discriminator: string | undefined;

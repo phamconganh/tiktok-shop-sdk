@@ -18,7 +18,7 @@ export declare class Product202411DiagnoseandOptimizeProductRequestBody {
     */
     'brandId'?: string;
     /**
-    * The ID of the category of this product. It must be a leaf category that corresponds to the category tree type specified in the `category_version` property. Use the [Get Categories API](https://partner.tiktokshop.com/docv2/page/6509c89d0fcef602bf1acd9b) to find out if a category is a leaf category in a particular `category_version`. **Note**: - For the US market, refer to [TikTok Shop Restricted Products Policy](https://seller-us.tiktok.com/university/essay?identity=1&role=1&knowledge_id=3238037484275457&from=policy) for information on product category restrictions. - For the Indonesia market, to list a product on both TikTok Shop and Tokopedia, you must use only categories that are available on both platforms.
+    * The ID of the category of this product. It must be a leaf category. Use the [Get Categories API](https://partner.tiktokshop.com/docv2/page/6509c89d0fcef602bf1acd9b) to find a leaf category. **Note**: - For the US market, refer to [TikTok Shop Restricted Products Policy](https://seller-us.tiktok.com/university/essay?identity=1&role=1&knowledge_id=3238037484275457&from=policy) for information on product category restrictions. - For the Indonesia market, to list a product on both TikTok Shop and Tokopedia, you must use only categories that are available on both platforms.
     */
     'categoryId'?: string;
     /**
@@ -41,6 +41,9 @@ export declare class Product202411DiagnoseandOptimizeProductRequestBody {
     * The product ID of an existing product in TikTok Shop. - Omit this if you are diagnosing a brand-new product not yet listed in TikTok Shop. - Provide this ID if the product is similar to an existing one, and you want the diagnosis to consider both the existing product\'s details and the new information in this request.
     */
     'productId'?: string;
+    /**
+    * The measurement details of the product to help buyers find the right size. **Note**: - For certain product categories, size charts may be required or not supported. Use the [Get Category Rules API](https://partner.tiktokshop.com/docv2/page/6509c0febace3e02b74594a9) to check the requirements. - Provide either a TikTok Shop size chart template ID or a size chart image; if both are provided, the ID takes priority.
+    */
     'sizeChart'?: Product202411DiagnoseandOptimizeProductRequestBodySizeChart;
     /**
     * The product title. Title length: - DE, ES, FR, IE, IT, JP, UK, US: [1, 255] - BR, MX: [1, 300] - Other regions: [25, 255]

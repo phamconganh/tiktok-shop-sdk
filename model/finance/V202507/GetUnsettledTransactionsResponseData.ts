@@ -15,7 +15,7 @@ import { Finance202507GetUnsettledTransactionsResponseDataTransactions } from '.
 
 export class Finance202507GetUnsettledTransactionsResponseData {
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the `page_token` parameter of your request if the current response does not return all the results.
+    * An opaque token used to retrieve the next page of a paginated result set. If this value is present and non-empty, provide it in the `page_token` parameter of the next request and reuse the same shop context, explicit `search_time_ge`, `search_time_lt`, `sort_field`, and `sort_order` values. If this value is absent or empty, pagination is complete.
     */
     'nextPageToken'?: string;
     /**
@@ -35,7 +35,7 @@ export class Finance202507GetUnsettledTransactionsResponseData {
     */
     'sumEstSettlementAmount'?: string;
     /**
-    * The number of transaction records in the statement.
+    * The total number of matching unsettled transaction records across all pages.
     */
     'totalCount'?: number;
     /**

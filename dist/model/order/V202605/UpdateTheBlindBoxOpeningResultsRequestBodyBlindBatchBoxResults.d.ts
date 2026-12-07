@@ -16,7 +16,7 @@ export declare class Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindB
     */
     'blindBoxOrderLineList'?: Array<Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResultsBlindBoxOrderLineList>;
     /**
-    * Line item id in TikTok Shop.
+    * The TikTok Shop line item ID of the blind box in the specified order to which this batch unboxing result belongs.
     */
     'orderLineId'?: string;
     static discriminator: string | undefined;

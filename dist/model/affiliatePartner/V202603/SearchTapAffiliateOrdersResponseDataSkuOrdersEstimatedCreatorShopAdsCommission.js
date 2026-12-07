@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission = void 0;
-class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission {
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission = void 0;
+class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission {
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission = AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.discriminator = undefined;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.attributeTypeMap = [
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission = AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.discriminator = undefined;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCrea
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission.js.map

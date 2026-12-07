@@ -15,18 +15,18 @@ import { Fulfillment202309BatchShipPackagesRequestBody } from '../model/fulfillm
 import { Fulfillment202309BatchShipPackagesResponse } from '../model/fulfillment/V202309/BatchShipPackagesResponse';
 import { Fulfillment202309CombinePackageRequestBody } from '../model/fulfillment/V202309/CombinePackageRequestBody';
 import { Fulfillment202309CombinePackageResponse } from '../model/fulfillment/V202309/CombinePackageResponse';
+import { Fulfillment202309ConfirmOrderSplitRequestBody } from '../model/fulfillment/V202309/ConfirmOrderSplitRequestBody';
+import { Fulfillment202309ConfirmOrderSplitResponse } from '../model/fulfillment/V202309/ConfirmOrderSplitResponse';
 import { Fulfillment202309CreatePackagesRequestBody } from '../model/fulfillment/V202309/CreatePackagesRequestBody';
 import { Fulfillment202309CreatePackagesResponse } from '../model/fulfillment/V202309/CreatePackagesResponse';
-import { Fulfillment202309FulfillmentUploadDeliveryFileResponse } from '../model/fulfillment/V202309/FulfillmentUploadDeliveryFileResponse';
-import { Fulfillment202309FulfillmentUploadDeliveryImageResponse } from '../model/fulfillment/V202309/FulfillmentUploadDeliveryImageResponse';
-import { Fulfillment202309GetEligibleShippingServiceRequestBody } from '../model/fulfillment/V202309/GetEligibleShippingServiceRequestBody';
-import { Fulfillment202309GetEligibleShippingServiceResponse } from '../model/fulfillment/V202309/GetEligibleShippingServiceResponse';
+import { Fulfillment202309GetEligibleShippingServicesRequestBody } from '../model/fulfillment/V202309/GetEligibleShippingServicesRequestBody';
+import { Fulfillment202309GetEligibleShippingServicesResponse } from '../model/fulfillment/V202309/GetEligibleShippingServicesResponse';
 import { Fulfillment202309GetHandoverTimeslotsResponse } from '../model/fulfillment/V202309/GetHandoverTimeslotsResponse';
 import { Fulfillment202309GetOrderSplitAttributesResponse } from '../model/fulfillment/V202309/GetOrderSplitAttributesResponse';
+import { Fulfillment202309GetOrderTrackingResponse } from '../model/fulfillment/V202309/GetOrderTrackingResponse';
 import { Fulfillment202309GetPackageDetailResponse } from '../model/fulfillment/V202309/GetPackageDetailResponse';
 import { Fulfillment202309GetPackageHandoverTimeSlotsResponse } from '../model/fulfillment/V202309/GetPackageHandoverTimeSlotsResponse';
 import { Fulfillment202309GetPackageShippingDocumentResponse } from '../model/fulfillment/V202309/GetPackageShippingDocumentResponse';
-import { Fulfillment202309GetTrackingResponse } from '../model/fulfillment/V202309/GetTrackingResponse';
 import { Fulfillment202309MarkPackageAsShippedRequestBody } from '../model/fulfillment/V202309/MarkPackageAsShippedRequestBody';
 import { Fulfillment202309MarkPackageAsShippedResponse } from '../model/fulfillment/V202309/MarkPackageAsShippedResponse';
 import { Fulfillment202309SchedulePackageHandoverRequestBody } from '../model/fulfillment/V202309/SchedulePackageHandoverRequestBody';
@@ -36,16 +36,16 @@ import { Fulfillment202309SearchPackageRequestBody } from '../model/fulfillment/
 import { Fulfillment202309SearchPackageResponse } from '../model/fulfillment/V202309/SearchPackageResponse';
 import { Fulfillment202309ShipPackageRequestBody } from '../model/fulfillment/V202309/ShipPackageRequestBody';
 import { Fulfillment202309ShipPackageResponse } from '../model/fulfillment/V202309/ShipPackageResponse';
-import { Fulfillment202309SplitOrdersRequestBody } from '../model/fulfillment/V202309/SplitOrdersRequestBody';
-import { Fulfillment202309SplitOrdersResponse } from '../model/fulfillment/V202309/SplitOrdersResponse';
 import { Fulfillment202309UncombinePackagesRequestBody } from '../model/fulfillment/V202309/UncombinePackagesRequestBody';
 import { Fulfillment202309UncombinePackagesResponse } from '../model/fulfillment/V202309/UncombinePackagesResponse';
+import { Fulfillment202309UpdateOrderShippingInfoRequestBody } from '../model/fulfillment/V202309/UpdateOrderShippingInfoRequestBody';
+import { Fulfillment202309UpdateOrderShippingInfoResponse } from '../model/fulfillment/V202309/UpdateOrderShippingInfoResponse';
 import { Fulfillment202309UpdatePackageDeliveryStatusRequestBody } from '../model/fulfillment/V202309/UpdatePackageDeliveryStatusRequestBody';
 import { Fulfillment202309UpdatePackageDeliveryStatusResponse } from '../model/fulfillment/V202309/UpdatePackageDeliveryStatusResponse';
 import { Fulfillment202309UpdatePackageShippingInfoRequestBody } from '../model/fulfillment/V202309/UpdatePackageShippingInfoRequestBody';
 import { Fulfillment202309UpdatePackageShippingInfoResponse } from '../model/fulfillment/V202309/UpdatePackageShippingInfoResponse';
-import { Fulfillment202309UpdateShippingInfoRequestBody } from '../model/fulfillment/V202309/UpdateShippingInfoRequestBody';
-import { Fulfillment202309UpdateShippingInfoResponse } from '../model/fulfillment/V202309/UpdateShippingInfoResponse';
+import { Fulfillment202309UploadProofofDeliveryFileResponse } from '../model/fulfillment/V202309/UploadProofofDeliveryFileResponse';
+import { Fulfillment202309UploadProofofDeliveryImageResponse } from '../model/fulfillment/V202309/UploadProofofDeliveryImageResponse';
 import { Authentication, Interceptor } from '../model/models';
 import { RequestFile } from './apis';
 export declare enum FulfillmentV202309ApiApiKeys {
@@ -75,9 +75,10 @@ export declare class FulfillmentV202309Api {
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
+     * @param orderIdList query by order_id, maximum number of order_id_list is 200
      * @param shopCipher
      */
-    CombinablePackagesSearchGet(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, options?: {
+    CombinablePackagesSearchGet(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, orderIdList?: Array<string>, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };
@@ -87,7 +88,7 @@ export declare class FulfillmentV202309Api {
     }>;
     /**
      * This API is used for the seller to upload the proof of delivery file for a package, and to generate the URL of the corresponding file. The generated URL is used for the [Update Package Delivery Status API](https://partner.tiktokshop.com/docv2/page/650aa332c16ffe02b8f0ba82?external_id=650aa332c16ffe02b8f0ba82).   This API only supports uploading qualification files in `PDF` format. The file size can not exceed 10MB.  Note: Only sellers utilizing the SOF (Seller Own Fleet) capability can use this API.
-     * @summary FulfillmentUploadDeliveryFile
+     * @summary UploadProofofDeliveryFile
      * @param xTtsAccessToken
      * @param contentType Allowed type: multipart/form-data
      * @param shopCipher
@@ -100,15 +101,15 @@ export declare class FulfillmentV202309Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202309FulfillmentUploadDeliveryFileResponse;
+        body: Fulfillment202309UploadProofofDeliveryFileResponse;
     }>;
     /**
      * This API is used for the seller to upload the proof of delivery image for a package, and to generate the URL of the corresponding file. The generated URL is used in the [Update Package Delivery Status API](https://partner.tiktokshop.com/docv2/page/650aa332c16ffe02b8f0ba82?external_id=650aa332c16ffe02b8f0ba82) to indicate that the parcel has been delivered.   Usage requirements: - The image format must be `JPEG`, `PNG`, or `JPG`.  - The image size can not exceed 5MB.
-     * @summary FulfillmentUploadDeliveryImage
+     * @summary UploadProofofDeliveryImage
      * @param xTtsAccessToken
      * @param contentType Allowed type: multipart/form-data
      * @param shopCipher
-     * @param data Image file data to be uploaded to TikTok Shop. The picture file is a string generated by base64 encoding. Prerequisites： - Image format must be &#x60;JPG&#x60;, &#x60;JPEG&#x60;, or &#x60;PNG&#x60;. - Image resolution must be between 100 x 100px and 20000 x 20000px. - Image size must not exceed 5MB.
+     * @param data The image file to upload as binary data in this multipart/form-data field.  Requirements: - Format: &#x60;JPG&#x60;, &#x60;JPEG&#x60;, or &#x60;PNG&#x60;. - Resolution: between 100 x 100 and 20,000 x 20,000 pixels. - File size: no more than 5 MB.
      */
     ImagesUploadPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, data?: RequestFile, options?: {
         headers: {
@@ -116,7 +117,7 @@ export declare class FulfillmentV202309Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202309FulfillmentUploadDeliveryImageResponse;
+        body: Fulfillment202309UploadProofofDeliveryImageResponse;
     }>;
     /**
      * Use this API to retrieve the time slots available for pickup, drop off or van collection for the seller\'s specified package by using order ID and order line item ID.
@@ -154,58 +155,58 @@ export declare class FulfillmentV202309Api {
     }>;
     /**
      * If the seller entered an incorrect tracking number, this API allows the seller to update the tracking number and shipping provider for an order that has already been shipped.  - This API is only applicable to orders (or packages) shipped by the seller.    - It is only used to update the tracking number and shipping provider for packages that have already been shipped.  - For orders that have been split for shipping, please use the [Update Package Shipping Info API](https://partner.tiktokshop.com/docv2/page/650aa666c16ffe02b8f1203c?external_id=650aa666c16ffe02b8f1203c).   Please note that TikTok Shop only allows merchants to update shipping information within 72 hours after shipping.
-     * @summary UpdateShippingInfo
+     * @summary UpdateOrderShippingInfo
      * @param orderId TikTok Shop order ID.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param UpdateShippingInfoRequestBody
+     * @param UpdateOrderShippingInfoRequestBody
      */
-    OrdersOrderIdShippingInfoUpdatePost(orderId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, UpdateShippingInfoRequestBody?: Fulfillment202309UpdateShippingInfoRequestBody, options?: {
+    OrdersOrderIdShippingInfoUpdatePost(orderId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, UpdateOrderShippingInfoRequestBody?: Fulfillment202309UpdateOrderShippingInfoRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202309UpdateShippingInfoResponse;
+        body: Fulfillment202309UpdateOrderShippingInfoResponse;
     }>;
     /**
-     * Use this API ( for US ) to query the list of available shipping services when specifying packages\' size or weight. Use this API ( for JP ) to query the list of available shipping services when specifying packages\' size or weight.The shipping fee and delivery time is an estimate only and is based on the package dimensions and weight you provided. Options listed may differ if you change the package attributes at the time of shipping.
-     * @summary GetEligibleShippingService
+     * Retrieve available shipping services in the US and JP. Package dimensions and weight are optional inputs used to calculate the available options. Shipping fees and delivery times are estimates based on the package attributes used for the query, and the available options may change if those attributes change at the time of shipping.
+     * @summary GetEligibleShippingServices
      * @param orderId TikTok Shop order ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param GetEligibleShippingServiceRequestBody
+     * @param GetEligibleShippingServicesRequestBody
      */
-    OrdersOrderIdShippingServicesQueryPost(orderId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, GetEligibleShippingServiceRequestBody?: Fulfillment202309GetEligibleShippingServiceRequestBody, options?: {
+    OrdersOrderIdShippingServicesQueryPost(orderId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, GetEligibleShippingServicesRequestBody?: Fulfillment202309GetEligibleShippingServicesRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202309GetEligibleShippingServiceResponse;
+        body: Fulfillment202309GetEligibleShippingServicesResponse;
     }>;
     /**
-     * Use this API to confirm an order split. Note that ​​supported split levels vary by region​​: - Some regions support ​​item-level splits​​ (splitting individual units of the same SKU). - Others only support ​​all-units splits​​ (splitting different SKUs into separate packages).  Here are two examples of supported splits: - ​​**Case 1**: all-units split​​, applicable for orders in BR, SEA, MX (local sellers) Split a buyer order of SKU A of quantity 2 and SKU B of quantity 1 into two separate packages:   - ​​Package 1​​: all units of SKU A ​​  - Package 2​​: all units of SKU B  - **​​Case 2**: item-level split​​, applicable for orders in EU, JP, MX (global sellers), UK, US Split the same order contents into three individual packages:   - ​​Package 1​​: 1 unit of SKU A ​  - ​Package 2​​: 1 unit of SKU A ​​  - Package 3​​: 1 unit of SKU B
-     * @summary SplitOrders
+     * Use this API to confirm an order split. Supported split levels vary by region: - Some regions support item-level splits (splitting individual units of the same SKU). - Others only support all-units splits (splitting different SKUs into separate packages).  Here are two examples of supported splits: - **Case 1: all-units split**, applicable for orders in BR, SEA, MX (local sellers)   Split a buyer order of SKU A of quantity 2 and SKU B of quantity 1 into two separate packages:   - **Package 1**: all units of SKU A   - **Package 2**: all units of SKU B  - **Case 2: item-level split**, applicable for orders in EU, JP, MX (global sellers), UK, US   Split the same order contents into three individual packages:   - **Package 1**: 1 unit of SKU A   - **Package 2**: 1 unit of SKU A   - **Package 3**: 1 unit of SKU B
+     * @summary ConfirmOrderSplit
      * @param orderId TikTok Shop order ID.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param SplitOrdersRequestBody
+     * @param ConfirmOrderSplitRequestBody
      */
-    OrdersOrderIdSplitPost(orderId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, SplitOrdersRequestBody?: Fulfillment202309SplitOrdersRequestBody, options?: {
+    OrdersOrderIdSplitPost(orderId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, ConfirmOrderSplitRequestBody?: Fulfillment202309ConfirmOrderSplitRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202309SplitOrdersResponse;
+        body: Fulfillment202309ConfirmOrderSplitResponse;
     }>;
     /**
      * This API can use the order number to obtain the corresponding logistics tracking information.
-     * @summary GetTracking
+     * @summary GetOrderTracking
      * @param orderId TikTok Shop order ID.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -217,12 +218,12 @@ export declare class FulfillmentV202309Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202309GetTrackingResponse;
+        body: Fulfillment202309GetOrderTrackingResponse;
     }>;
     /**
-     * Use this API to check whether an order(s) can be split into multiple packages or not.
+     * Checks whether one or more TikTok Shop orders can be split into multiple packages. For each evaluated order, the response indicates whether it can be split and may include a reason when splitting is not allowed and mandatory package-splitting limits when applicable.
      * @summary GetOrderSplitAttributes
-     * @param orderIds Query list of TikTok Shop order IDs.
+     * @param orderIds A comma-separated list of TikTok Shop order IDs to check for package split eligibility.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
@@ -236,7 +237,7 @@ export declare class FulfillmentV202309Api {
         body: Fulfillment202309GetOrderSplitAttributesResponse;
     }>;
     /**
-     * Use this API to combine packages into one fulfillment package.
+     * Use this API to combine orders from each specified package into new fulfillment packages.
      * @summary CombinePackage
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -252,7 +253,7 @@ export declare class FulfillmentV202309Api {
         body: Fulfillment202309CombinePackageResponse;
     }>;
     /**
-     * Use this API to update the delivery status of the package from in transit status. Please note that only sellers utilizing the SOF( Seller Own Fleet) capability can use this API to update the package status to \'DELIVERED\'. This API is only available for the SEA region.
+     * Use this API to report delivery outcomes for SOF (Seller Own Fleet) packages or confirm O2O (Store Pickup) package delivery. For SOF, use `DELIVERY_SUCCESS`, `DELIVERY_FAILED`, or `UPDATE_POD`. For O2O, use `DELIVERY_SUCCESS` and provide the pickup verification code. Only sellers using SOF or O2O can use this API. This API is available only in the SEA region.
      * @summary UpdatePackageDeliveryStatus
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -284,7 +285,7 @@ export declare class FulfillmentV202309Api {
         body: Fulfillment202309GetPackageDetailResponse;
     }>;
     /**
-     * Use this API to retrieve the time slots available for pickup, drop-off, or van collection for the seller\'s specified package by using package ID.
+     * Use this API to retrieve a specified package\'s door-to-door pickup time slots and handover availability for pickup, drop-off, and, in the UK, van collection. When available, the response also provides a URL for finding drop-off locations.
      * @summary GetPackageHandoverTimeSlots
      * @param packageId TikTok Shop package ID.
      * @param xTtsAccessToken
@@ -300,7 +301,7 @@ export declare class FulfillmentV202309Api {
         body: Fulfillment202309GetPackageHandoverTimeSlotsResponse;
     }>;
     /**
-     * Use this API to ship a package. There are two kinds of shipping options available: `TikTok Shipping` or `Seller Shipping`.  - `TikTok Shipping`: Schedule a package handover time for TikTok Shipping carriers to pickup a package from seller. - `Seller Shipping`: Seller arranges their own shipping, and uploads a tracking number and `shipping_provider_id`. Package ID can be obtained from [Get Order Detail](https://partner.tiktokshop.com/docv2/page/650aa8ccc16ffe02b8f167a0?external_id=650aa8ccc16ffe02b8f167a0#Back%20To%20Top).
+     * Use this API to ship a package. There are two kinds of shipping options available: `TikTok Shipping` or `Seller Shipping`.  - `TikTok Shipping`: Schedule a package handover time for TikTok Shipping carriers to pickup a package from seller. - `Seller Shipping`: Seller arranges their own shipping, and uploads a tracking number and `shipping_provider_id`. Package ID can be obtained from [Get Order Detail](https://partner.tiktokshop.com/docv2/page/650aa8ccc16ffe02b8f167a0?external_id=650aa8ccc16ffe02b8f167a0#Back%20To%20Top). - `In-store Pickup`: Confirms shipment and notifies the buyer that the order is ready for pickup.
      * @summary ShipPackage
      * @param packageId TikTok Shop package ID.
      * @param xTtsAccessToken
@@ -317,7 +318,7 @@ export declare class FulfillmentV202309Api {
         body: Fulfillment202309ShipPackageResponse;
     }>;
     /**
-     * For orders shipped by TikTok Shop, this API retrieves the URL of shipping documents (shipping label and packing slip) for a package specified by the package ID. This API is only applicable to \"TikTok Shipping\" orders. To obtain the shipping documents URL via this API, first call \"Ship Package\" to ship the corresponding package.
+     * For packages shipped with TikTok Shipping, use this API to retrieve the URL of the shipping document selected by `document_type` for the package specified by `package_id`. First call `Ship Package` to arrange shipment, then retrieve the document before the package is picked up.
      * @summary GetPackageShippingDocument
      * @param packageId TikTok Shop package ID.
      * @param documentType Available document types:  - &#x60;SHIPPING_LABEL&#x60;: Returns the shipping label in PDF format by default. - &#x60;PACKING_SLIP&#x60;: Returns the packing slip in PDF format by default. - &#x60;SHIPPING_LABEL_AND_PACKING_SLIP&#x60;: Returns both the shipping label and the packing slip for the package, both in PDF format by default.               - &#x60;SHIPPING_LABEL_PICTURE&#x60;: Returns the shipping label in PNG format.  - &#x60;HAZMAT_LABEL&#x60;: Returns the hazmat label in PDF format by default. You must only use this value when there are hazmat items in the package. When you use the value, &#x60;document_size&#x60; is fixed to A4, and you don\&#39;t need to specify &#x60;document_size&#x60;. - &#x60;INVOICE_LABEL&#x60;: For Brazil market only, document_size is fixed to A6, and you don\&#39;t need to specify &#x60;document_size&#x60;. Returns the invoice label in PDF format by default
@@ -403,7 +404,7 @@ export declare class FulfillmentV202309Api {
         body: Fulfillment202309SchedulePackageHandoverResponse;
     }>;
     /**
-     * Retrieve package IDs based on specified conditions. Package creation time and information update time are the common querying conditions.
+     * Retrieve packages, optionally filtered by creation time, update time, or package status.
      * @summary SearchPackage
      * @param pageSize The number of results to be returned per page. Valid range: [1-50].
      * @param xTtsAccessToken
@@ -423,7 +424,7 @@ export declare class FulfillmentV202309Api {
         body: Fulfillment202309SearchPackageResponse;
     }>;
     /**
-     * Use this API to batch ship packages by providing multiple package IDs. This API is available for TikTok shipping orders as well as seller shipping orders.   - `TikTok Shipping`: Schedule a package handover time for TikTok Shipping carriers to pickup a package from the Seller.  - `Seller Shipping`: Seller arranges their own shipping, and upload a `tracking_number` and `shipping_provider_id`. Package ID can be obtained from [Get Order Detail](https://partner.tiktokshop.com/docv2/page/650aa8ccc16ffe02b8f167a0?external_id=650aa8ccc16ffe02b8f167a0).
+     * Use this API to ship one or more packages in a single request. The API supports TikTok Shipping, Seller Shipping, and In-store Pickup.  - `TikTok Shipping`: Set each package\'s `handover_method` to `PICKUP` for carrier pickup from the seller\'s pickup address, or to `DROP_OFF` when the seller will drop it off at a designated location. - `Seller Shipping`: Provide `self_shipment.shipping_provider_id` and `self_shipment.tracking_number` for each package. Obtain package IDs from [Get Order Detail](https://partner.tiktokshop.com/docv2/page/650aa8ccc16ffe02b8f167a0?external_id=650aa8ccc16ffe02b8f167a0). - `In-store Pickup`: Confirm shipment and notify the buyer that the order is ready for pickup.  A response with a top-level `code` of `0` can still contain package-specific failures. Check `data.errors` before treating every package as shipped.
      * @summary BatchShipPackages
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

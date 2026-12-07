@@ -15,6 +15,9 @@ import { Product202501SearchResponsiblePersonsResponseDataResponsiblePersonsRegi
 import { Product202501SearchResponsiblePersonsResponseDataResponsiblePersonsRegionalProfilesPhoneNumber } from './SearchResponsiblePersonsResponseDataResponsiblePersonsRegionalProfilesPhoneNumber';
 
 export class Product202501SearchResponsiblePersonsResponseDataResponsiblePersonsRegionalProfiles {
+    /**
+    * The residential address of the responsible person.
+    */
     'address'?: Product202501SearchResponsiblePersonsResponseDataResponsiblePersonsRegionalProfilesAddress;
     /**
     * The email address of the responsible person.
@@ -28,6 +31,9 @@ export class Product202501SearchResponsiblePersonsResponseDataResponsiblePersons
     * The responsible person name. Max length: 200 characters
     */
     'name'?: string;
+    /**
+    * The phone number of the responsible person.
+    */
     'phoneNumber'?: Product202501SearchResponsiblePersonsResponseDataResponsiblePersonsRegionalProfilesPhoneNumber;
 
     static discriminator: string | undefined = undefined;

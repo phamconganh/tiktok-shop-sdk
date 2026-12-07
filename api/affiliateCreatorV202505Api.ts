@@ -15,10 +15,10 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliateCreator202505CreatorGenerateGeneralLinkRequestBody } from '../model/affiliateCreator/V202505/CreatorGenerateGeneralLinkRequestBody';
-import { AffiliateCreator202505CreatorGenerateGeneralLinkResponse } from '../model/affiliateCreator/V202505/CreatorGenerateGeneralLinkResponse';
-import { AffiliateCreator202505CreatorSearchAffiliateTraceOrdersRequestBody } from '../model/affiliateCreator/V202505/CreatorSearchAffiliateTraceOrdersRequestBody';
-import { AffiliateCreator202505CreatorSearchAffiliateTraceOrdersResponse } from '../model/affiliateCreator/V202505/CreatorSearchAffiliateTraceOrdersResponse';
+import { AffiliateCreator202505GenerateGeneralSharingLinksRequestBody } from '../model/affiliateCreator/V202505/GenerateGeneralSharingLinksRequestBody';
+import { AffiliateCreator202505GenerateGeneralSharingLinksResponse } from '../model/affiliateCreator/V202505/GenerateGeneralSharingLinksResponse';
+import { AffiliateCreator202505SearchAffiliateOrdersbyCreatorRequestBody } from '../model/affiliateCreator/V202505/SearchAffiliateOrdersbyCreatorRequestBody';
+import { AffiliateCreator202505SearchAffiliateOrdersbyCreatorResponse } from '../model/affiliateCreator/V202505/SearchAffiliateOrdersbyCreatorResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -93,12 +93,12 @@ export class AffiliateCreatorV202505Api {
 
     /**
      * You can use this API to generate material sharing links for your publishers. After that, you can encapsulate the sharing link with additional information like publisher ID. Right now, the material type must be `PRODUCT`. Please ensure that the material is included in the campaign by using [Generate Multi Affiliate Partner Campaign Product Links].
-     * @summary CreatorGenerateGeneralLink
+     * @summary GenerateGeneralSharingLinks
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param CreatorGenerateGeneralLinkRequestBody 
+     * @param GenerateGeneralSharingLinksRequestBody 
      */
-    public async AffiliateSharingLinksGeneralPublishersGenerateBatchPost (xTtsAccessToken: string, contentType: string, CreatorGenerateGeneralLinkRequestBody?: AffiliateCreator202505CreatorGenerateGeneralLinkRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202505CreatorGenerateGeneralLinkResponse;  }> {
+    public async AffiliateSharingLinksGeneralPublishersGenerateBatchPost (xTtsAccessToken: string, contentType: string, GenerateGeneralSharingLinksRequestBody?: AffiliateCreator202505GenerateGeneralSharingLinksRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202505GenerateGeneralSharingLinksResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_creator/202505/affiliate_sharing_links/general_publishers/generate_batch';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -134,7 +134,7 @@ export class AffiliateCreatorV202505Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(CreatorGenerateGeneralLinkRequestBody, "AffiliateCreator202505CreatorGenerateGeneralLinkRequestBody")
+            body: ObjectSerializer.serialize(GenerateGeneralSharingLinksRequestBody, "AffiliateCreator202505GenerateGeneralSharingLinksRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -153,13 +153,13 @@ export class AffiliateCreatorV202505Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202505CreatorGenerateGeneralLinkResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202505GenerateGeneralSharingLinksResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202505CreatorGenerateGeneralLinkResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202505GenerateGeneralSharingLinksResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -170,15 +170,15 @@ export class AffiliateCreatorV202505Api {
         });
     }
     /**
-     * This API allows the partner to retrieve a list of affiliate orders generated by a creator, returning the order ID and the product ID. Using this, the partner can track their affiliate-conversions on behalf of a creator, using the order ID.
-     * @summary CreatorSearchAffiliateTraceOrders
-     * @param pageSize The number of results to be returned per page. Default: 20 Valid Range: [1-100]
+     * Retrieves affiliate orders attributed to the creator represented by the current access token. Results can provide order status and timestamps, together with SKU-level product, shop, content, trace, quantity, price, and estimated or actual commission details.
+     * @summary SearchAffiliateOrdersbyCreator
+     * @param pageSize The number of results to return per page. Valid range: 1 to 100.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the next_page_token from a previous response. It is not needed for the first page.
-     * @param CreatorSearchAffiliateTraceOrdersRequestBody 
+     * @param SearchAffiliateOrdersbyCreatorRequestBody 
      */
-    public async OrdersTraceSearchPost (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, CreatorSearchAffiliateTraceOrdersRequestBody?: AffiliateCreator202505CreatorSearchAffiliateTraceOrdersRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202505CreatorSearchAffiliateTraceOrdersResponse;  }> {
+    public async OrdersTraceSearchPost (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchAffiliateOrdersbyCreatorRequestBody?: AffiliateCreator202505SearchAffiliateOrdersbyCreatorRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202505SearchAffiliateOrdersbyCreatorResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_creator/202505/orders/trace/search';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -227,7 +227,7 @@ export class AffiliateCreatorV202505Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(CreatorSearchAffiliateTraceOrdersRequestBody, "AffiliateCreator202505CreatorSearchAffiliateTraceOrdersRequestBody")
+            body: ObjectSerializer.serialize(SearchAffiliateOrdersbyCreatorRequestBody, "AffiliateCreator202505SearchAffiliateOrdersbyCreatorRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -246,13 +246,13 @@ export class AffiliateCreatorV202505Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202505CreatorSearchAffiliateTraceOrdersResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202505SearchAffiliateOrdersbyCreatorResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202505CreatorSearchAffiliateTraceOrdersResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202505SearchAffiliateOrdersbyCreatorResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

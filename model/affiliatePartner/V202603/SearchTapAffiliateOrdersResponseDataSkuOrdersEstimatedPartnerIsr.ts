@@ -12,9 +12,9 @@
 
 import { RequestFile } from '../../models';
 
-export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr {
+export class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr {
     /**
-    * Tax amount, such as Rp 1000
+    * The estimated ISR tax amount without a currency symbol. Use `currency` to identify the currency.
     */
     'amount'?: string;
     /**
@@ -37,7 +37,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr.attributeTypeMap;
     }
 }
 

@@ -22,7 +22,7 @@ export class Product202309GetGlobalCategoryRulesResponseDataManufacturer {
     */
     'optionalRegions'?: Array<string>;
     /**
-    * The markets where the manufacturer is required. Possible values: - DE: Germany - ES: Spain - FR: France - IT: Italy - IE: Ireland
+    * The markets where the manufacturer is required. Possible values: - AT: Austria - BE: Belgium - CZ: Czechia - DE: Germany - ES: Spain - FR: France - GR: Greece - HU: Hungary - IE: Ireland - IT: Italy - NL: Netherlands - PL: Poland - PT: Portugal
     */
     'requiredRegions'?: Array<string>;
 

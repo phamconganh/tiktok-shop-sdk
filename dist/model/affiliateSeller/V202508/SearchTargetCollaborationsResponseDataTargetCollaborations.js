@@ -26,6 +26,11 @@ AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborations.
         "type": "number"
     },
     {
+        "name": "createTime",
+        "baseName": "create_time",
+        "type": "number"
+    },
+    {
         "name": "creatorInivitedCount",
         "baseName": "creator_inivited_count",
         "type": "number"

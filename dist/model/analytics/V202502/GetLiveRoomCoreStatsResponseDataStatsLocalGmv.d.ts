@@ -15,7 +15,7 @@ export declare class Analytics202502GetLiveRoomCoreStatsResponseDataStatsLocalGm
     */
     'amount'?: string;
     /**
-    * Currency Code
+    * The ISO 4217 currency code for `amount`.
     */
     'currency'?: string;
     static discriminator: string | undefined;

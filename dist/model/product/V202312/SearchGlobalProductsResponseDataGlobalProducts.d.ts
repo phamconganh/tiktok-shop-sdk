@@ -12,7 +12,7 @@
 import { Product202312SearchGlobalProductsResponseDataGlobalProductsSkus } from './SearchGlobalProductsResponseDataGlobalProductsSkus';
 export declare class Product202312SearchGlobalProductsResponseDataGlobalProducts {
     /**
-    * The time when the product is created. Unix timestamp.
+    * The time when the product is created. Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -32,7 +32,7 @@ export declare class Product202312SearchGlobalProductsResponseDataGlobalProducts
     */
     'title'?: string;
     /**
-    * The time when the product is last updated. Unix timestamp.
+    * The time when the product is last updated. Unix timestamp in seconds.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

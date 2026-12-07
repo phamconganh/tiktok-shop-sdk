@@ -18,7 +18,7 @@ export class Fulfillment202510CreateFirstMileBundleV2RequestBody {
     */
     'handoverMethod'?: string;
     /**
-    * The IDs of all the orders sent in a single first-mile bundle. The orders must follow the restrictions: - Each of the orders must exist and be RTS and shipping label printed. - The orders are sent by the same seller. - The orders belong to a single group of TikTok Shop service districts. The groups are:   - Group 1: PH, SG, MY, VN, TH, and JP.   - Group 2: DE, FR, IT, ES.  You can not create first mile bundles for US/UK orders using this API.
+    * The IDs of all the orders sent in a single first-mile bundle. Maximum: 9,999 order IDs per request. The orders must follow the restrictions: - Each of the orders must exist and be RTS and shipping label printed. - The orders are sent by the same seller. - The orders belong to a single group of TikTok Shop service districts. The groups are:   - Group 1: PH, SG, MY, VN, TH, and JP.   - Group 2: DE, FR, IT, ES.  You can not create first mile bundles for US/UK orders using this API.
     */
     'orderIds'?: Array<string>;
     /**

@@ -22,11 +22,11 @@ export class Finance202309GetTransactionsbyStatementResponseDataStatementTransac
     */
     'actualShippingFeeAmount'?: string;
     /**
-    * The adjustment amount calculated by the platform when the order fees need to be changed, the specific adjustment type will be shown in fields type
+    * The adjustment amount for the transaction. For adjustment transactions, `type` identifies the adjustment type.
     */
     'adjustmentAmount'?: string;
     /**
-    * The unique ID of the adjustment transaction，One of Order ID and Adjustment ID must not be 0
+    * The unique ID of the adjustment transaction. Returned for adjustment transactions and omitted for regular order transactions. For each transaction, one of `order_id` and `adjustment_id` must be nonzero.
     */
     'adjustmentId'?: string;
     /**
@@ -54,7 +54,7 @@ export class Finance202309GetTransactionsbyStatementResponseDataStatementTransac
     */
     'afterSellerDiscountsSubtotalAmount'?: string;
     /**
-    * The three-digit currency code in ISO 4217 format.   
+    * The three-letter currency code in ISO 4217 format.
     */
     'currency'?: string;
     /**
@@ -70,7 +70,7 @@ export class Finance202309GetTransactionsbyStatementResponseDataStatementTransac
     */
     'customerPaidShippingFeeRefundAmount'?: string;
     /**
-    * The total amount paid by the customer, customer_payment = after_seller_discounts_subtotal_amount+customer_shipping_fee_amount-platform_discount_amount+sales_tax_payment_amount
+    * The total amount paid by the customer. customer_payment_amount = after_seller_discounts_subtotal_amount + customer_shipping_fee_amount - platform_discount_amount + sales_tax_payment_amount
     */
     'customerPaymentAmount'?: string;
     /**
@@ -102,7 +102,7 @@ export class Finance202309GetTransactionsbyStatementResponseDataStatementTransac
     */
     'fbtShippingCostAmount'?: string;
     /**
-    * The fees calculated by platform when the order meet the settlement rules (the order is deemed to settle X days after it is delivered with no return/refund ongoing)
+    * The fees calculated by the platform when the order meets the settlement rules, after delivery and when no return or refund is in progress.
     */
     'feeAmount'?: string;
     /**
@@ -130,11 +130,11 @@ export class Finance202309GetTransactionsbyStatementResponseDataStatementTransac
     */
     'netSalesAmount'?: string;
     /**
-    * The create time of the order
+    * The Unix timestamp, in seconds, when the order was created.
     */
     'orderCreateTime'?: number;
     /**
-    * The unique ID of the order，One of Order ID and Adjustment ID must not be 0
+    * The unique ID of the order. Returned for regular order transactions and omitted for adjustment transactions. For each transaction, one of `order_id` and `adjustment_id` must be nonzero.
     */
     'orderId'?: string;
     /**
@@ -194,7 +194,7 @@ export class Finance202309GetTransactionsbyStatementResponseDataStatementTransac
     */
     'returnShippingFeeAmount'?: string;
     /**
-    * Total revenue amount, revenue_amont = customer_payment_amount+platform_discount_amount+platform_discount_refund_amount+customer_order_refund_amount+shipping_fee_subsidy_amount
+    * Total revenue amount. revenue_amount = customer_payment_amount + platform_discount_amount + platform_discount_refund_amount + customer_order_refund_amount + shipping_fee_subsidy_amount
     */
     'revenueAmount'?: string;
     /**
@@ -222,7 +222,7 @@ export class Finance202309GetTransactionsbyStatementResponseDataStatementTransac
     */
     'settlementAmount'?: string;
     /**
-    * Only for UK and US Local Sellers, represent the total fees related to shipping. Equates to fbm_shipping_cost_amount + fbt_shipping_cost_amount + signature_confirmation_fee_amount + customer_paid_shipping_fee_amount + customer_paid_shipping_fee_refund_amount + shipping_cost_discount_amount + refund_shipping_cost_discount_amount + shipping_fee_subsidy_amount + return_shipping_fee_amount + shipping_insurance_amount + customer_shipping_fee_offset_amount + fbt_fulfillment_fee_amount + promo_shipping_incentive_amount
+    * Only for UK and US Local Sellers, represents the total fees related to shipping. Equates to fbm_shipping_cost_amount + fbt_shipping_cost_amount + signature_confirmation_fee_amount + customer_paid_shipping_fee_amount + customer_paid_shipping_fee_refund_amount + shipping_cost_discount_amount + refund_shipping_cost_discount_amount + shipping_fee_subsidy_amount + return_shipping_fee_amount + shipping_insurance_fee_amount + customer_shipping_fee_offset_amount + fbt_fulfillment_fee_amount + promo_shipping_incentive_amount
     */
     'shippingCostAmount'?: string;
     /**
@@ -230,7 +230,7 @@ export class Finance202309GetTransactionsbyStatementResponseDataStatementTransac
     */
     'shippingCostDiscountAmount'?: string;
     /**
-    * shipping_fee_amount = actual_shipping_fee_amount - platform_shipping_fee_discount_amount + acutal_return_shipping_fee_amount + signature_confirmation_fee_amount
+    * shipping_fee_amount = actual_shipping_fee_amount - platform_shipping_fee_discount_amount + actual_return_shipping_fee_amount + signature_confirmation_fee_amount
     */
     'shippingFeeAmount'?: string;
     /**

@@ -22,7 +22,7 @@ export class Product202309GetCategoriesResponseDataCategories {
     */
     'isLeaf'?: boolean;
     /**
-    * The name of the category in the country where the shop operates.
+    * The category name in the requested locale. If `locale` is omitted, the default locale of your shop is used.
     */
     'localName'?: string;
     /**
@@ -30,7 +30,7 @@ export class Product202309GetCategoriesResponseDataCategories {
     */
     'parentId'?: string;
     /**
-    * The shop\'s permission status for this category. Possible values: - `AVAILABLE`: You have the permission to create products in this category. - `INVITE_ONLY`: This is a restricted category and you do not have permission to use it. Submit an application through the Qualification Center on TikTok Shop Seller Center to gain access. In Seller Center, `INVITE_ONLY` is also known as \"restricted\". - `NON_MAIN_CATEGORY`: This category is out of scope for this shop, and you do not have permission to use it.  Contact your account manager for assistance. - `PROHIBITED`: This category is prohibited on TikTok Shop. Do not attempt to list products in this category as they will be rejected during audit. Applicable only for BR, MX, EU and SEA markets.
+    * The shop\'s permission statuses for this category. Possible values: - `AVAILABLE`: None of the category-permission restrictions listed below applies to this category. To create or edit a product in the category, `is_leaf` must be `true`. - `INVITE_ONLY`: This is a restricted category and you do not have permission to use it. Submit an application through the Qualification Center on TikTok Shop Seller Center to gain access. In Seller Center, `INVITE_ONLY` is also known as \"restricted\". - `NON_MAIN_CATEGORY`: This category is out of scope for this shop, and you do not have permission to use it. Contact your account manager for assistance. - `PROHIBITED`: This category is prohibited on TikTok Shop. Do not attempt to list products in this category as they will be rejected during audit. Applicable only for BR, MX, EU and SEA markets.
     */
     'permissionStatuses'?: Array<string>;
 

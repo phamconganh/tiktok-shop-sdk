@@ -12,7 +12,7 @@
 /// <reference types="node" />
 import http from 'http';
 import { Seller202309GetActiveShopsResponse } from '../model/seller/V202309/GetActiveShopsResponse';
-import { Seller202309GetSellerPermissionsResponse } from '../model/seller/V202309/GetSellerPermissionsResponse';
+import { Seller202309GetGlobalProductPermissionResponse } from '../model/seller/V202309/GetGlobalProductPermissionResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum SellerV202309ApiApiKeys {
 }
@@ -35,8 +35,8 @@ export declare class SellerV202309Api {
     setApiKey(key: SellerV202309ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Retrieves the cross-border operations that a cross-border seller is permitted to perform. You can use this API prior to listing products to check whether a seller has the ability to list global products. Target seller: Cross-border sellers
-     * @summary GetSellerPermissions
+     * Retrieves whether a cross-border seller is permitted to manage global products. You can use this API before listing global products to check this permission.
+     * @summary GetGlobalProductPermission
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -46,10 +46,10 @@ export declare class SellerV202309Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Seller202309GetSellerPermissionsResponse;
+        body: Seller202309GetGlobalProductPermissionResponse;
     }>;
     /**
-     * Retrieves all active shops that belong to a seller.  You can use this API to check the activation status of shops. Target seller: All
+     * Retrieves all active shops associated with the authenticated seller account. The response includes each active shop\'s ID and region.  Target seller: All
      * @summary GetActiveShops
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

@@ -15,6 +15,9 @@ export declare class Logistics202309GetShippingProvidersResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Logistics202309GetShippingProvidersResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

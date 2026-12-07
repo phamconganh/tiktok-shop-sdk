@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission {
     /**
-    * The estimated shop ads commission rate.
+    * The estimated shop ads commission amount.
     */
     'amount'?: string;
     /**

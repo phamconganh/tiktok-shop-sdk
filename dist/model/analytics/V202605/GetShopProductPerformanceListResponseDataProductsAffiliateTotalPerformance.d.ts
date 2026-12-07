@@ -24,7 +24,13 @@ export declare class Analytics202605GetShopProductPerformanceListResponseDataPro
     * Number of users who added to cart from affiliate.
     */
     'addCartUsers'?: number;
+    /**
+    * Average order value from affiliate.
+    */
     'aov'?: Analytics202605GetShopProductPerformanceListResponseDataProductsAffiliateTotalPerformanceAov;
+    /**
+    * GMV attributed from affiliate.
+    */
     'attributedGmv'?: Analytics202605GetShopProductPerformanceListResponseDataProductsAffiliateTotalPerformanceAttributedGmv;
     /**
     * Number of orders attributed from affiliate.

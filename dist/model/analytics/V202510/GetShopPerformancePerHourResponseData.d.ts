@@ -11,6 +11,9 @@
  */
 import { Analytics202510GetShopPerformancePerHourResponseDataPerformance } from './GetShopPerformancePerHourResponseDataPerformance';
 export declare class Analytics202510GetShopPerformancePerHourResponseData {
+    /**
+    * Shop performance data for the requested date, including hourly intervals, overall totals, and the latest available timestamp.
+    */
     'performance'?: Analytics202510GetShopPerformancePerHourResponseDataPerformance;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

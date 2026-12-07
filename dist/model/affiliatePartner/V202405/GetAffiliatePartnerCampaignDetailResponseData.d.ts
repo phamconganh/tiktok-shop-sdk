@@ -17,16 +17,19 @@ export declare class AffiliatePartner202405GetAffiliatePartnerCampaignDetailResp
     */
     'campaignEndTime'?: number;
     /**
-    * The scheduled start time in Unix epoch time format for the campaign. Note that this field can be updated when the campaign status is set to `READY` or `UPCOMING` only.
+    * The scheduled campaign start time as a Unix timestamp in seconds. This field can be updated only when the campaign status is `READY` or `UPCOMING`.
     */
     'campaignStartTime'?: number;
     /**
     * The total commission rate in hundredths of a percent (0.01%) units proposed by the affiliate partner for display to sellers. Commission rate must be greater than 100 and less than 8000.
     */
     'commissionRate'?: number;
+    /**
+    * The campaign creator\'s contact information.
+    */
     'contactInfo'?: AffiliatePartner202405GetAffiliatePartnerCampaignDetailResponseDataContactInfo;
     /**
-    * The campaign description. The campaign description must be less than 1000 characters.
+    * The campaign description. Maximum length: 1000 characters.
     */
     'description'?: string;
     /**
@@ -34,7 +37,7 @@ export declare class AffiliatePartner202405GetAffiliatePartnerCampaignDetailResp
     */
     'id'?: string;
     /**
-    * The campaign name. The campaign name must be less than 50 characters.
+    * The campaign name. Maximum length: 50 characters.
     */
     'name'?: string;
     /**
@@ -42,11 +45,11 @@ export declare class AffiliatePartner202405GetAffiliatePartnerCampaignDetailResp
     */
     'region'?: string;
     /**
-    * The scheduled end time in Unix epoch time format for seller product registration. This field is no longer editable when the campaign status is set to `CLOSED`.
+    * The scheduled end time for seller product registration as a Unix timestamp in seconds. This field is no longer editable when the campaign status is `CLOSED`.
     */
     'registrationEndTime'?: number;
     /**
-    * The scheduled start time in Unix epoch format for seller product registration. Note that this field can be updated when the campaign status is set to `READY` or `UPCOMING` only.
+    * The scheduled start time for seller product registration as a Unix timestamp in seconds. This field can be updated only when the campaign status is `READY` or `UPCOMING`.
     */
     'registrationStartTime'?: number;
     /**
@@ -54,7 +57,7 @@ export declare class AffiliatePartner202405GetAffiliatePartnerCampaignDetailResp
     */
     'status'?: string;
     /**
-    * A list of eligible seller types to allow to register for the campaign. Use this field to broadly target types of sellers instead of specific sellers in the `target_shop_codes` field. This is an enumerated type with possible values: - LOCAL - CROSS_BORDER
+    * A list of seller types eligible to register for the campaign. Use this field to broadly target seller types instead of the specific shops listed in `target_shops`. Possible values: - LOCAL - CROSS_BORDER
     */
     'targetSellerTypes'?: Array<string>;
     /**

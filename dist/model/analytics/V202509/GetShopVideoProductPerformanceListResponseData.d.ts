@@ -16,7 +16,7 @@ export declare class Analytics202509GetShopVideoProductPerformanceListResponseDa
     */
     'latestAvailableDate'?: string;
     /**
-    * Page token for the next page request.
+    * Page token for the next page request. If this value is nonempty, pass it as `page_token` in the next request and reuse the same `video_id`, `start_date_ge`, `end_date_lt`, `sort_field`, `sort_order`, `currency`, and `page_size` values. An empty value means that there are no more pages.
     */
     'nextPageToken'?: string;
     /**
@@ -24,7 +24,7 @@ export declare class Analytics202509GetShopVideoProductPerformanceListResponseDa
     */
     'products'?: Array<Analytics202509GetShopVideoProductPerformanceListResponseDataProducts>;
     /**
-    * Total number of products.
+    * Total number of products matching the request across all pages.
     */
     'totalCount'?: number;
     static discriminator: string | undefined;

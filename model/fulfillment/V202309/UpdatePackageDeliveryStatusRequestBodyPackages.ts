@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Fulfillment202309UpdatePackageDeliveryStatusRequestBodyPackages {
     /**
-    * Delivery status of the package. Possible values: - `DELIVERY_SUCCESS`: Package has been successfully delivered. - `DELIVERY_FAILED`: Package delivery has been unsuccessful. - `UPDATE_POD`: For packages that have been delivered, but you would like to update an attachment.
+    * Delivery status of the package. Possible values for in-store pick up: - `DELIVERY_SUCCESS`: The package has been successfully delivered.  Possible values for SOF (Seller Own Fleet):  - `DELIVERY_SUCCESS`: The package has been successfully delivered.   - `DELIVERY_FAILED`: The package could not be delivered successfully.   - `UPDATE_POD`: Updates the attachment for a package that has already been delivered.
     */
     'deliveryType'?: string;
     /**
@@ -33,6 +33,10 @@ export class Fulfillment202309UpdatePackageDeliveryStatusRequestBodyPackages {
     * The package ID.
     */
     'id'?: string;
+    /**
+    * The verification code required for order pickup.
+    */
+    'verificationCode'?: string;
 
     static discriminator: string | undefined = undefined;
 
@@ -60,6 +64,11 @@ export class Fulfillment202309UpdatePackageDeliveryStatusRequestBodyPackages {
         {
             "name": "id",
             "baseName": "id",
+            "type": "string"
+        },
+        {
+            "name": "verificationCode",
+            "baseName": "verification_code",
             "type": "string"
         }    ];
 

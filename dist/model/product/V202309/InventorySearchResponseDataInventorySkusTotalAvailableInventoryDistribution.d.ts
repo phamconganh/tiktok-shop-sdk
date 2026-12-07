@@ -21,6 +21,9 @@ export declare class Product202309InventorySearchResponseDataInventorySkusTotalA
     * Inventory that is allocated to TikTok creators.
     */
     'creatorInventory'?: Array<Product202309InventorySearchResponseDataInventorySkusTotalAvailableInventoryDistributionCreatorInventory>;
+    /**
+    * The remaining inventory available for the shop after deducting those allocated for campaigns and creators.
+    */
     'inShopInventory'?: Product202309InventorySearchResponseDataInventorySkusTotalAvailableInventoryDistributionInShopInventory;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

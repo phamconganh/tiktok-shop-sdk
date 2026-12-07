@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders = void 0;
-class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders {
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders = void 0;
+class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders {
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders = AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders.discriminator = undefined;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders.attributeTypeMap = [
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders = AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders.discriminator = undefined;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders.attributeTypeMap = [
     {
         "name": "createTime",
         "baseName": "create_time",
@@ -38,7 +38,7 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders.attributeTypeMa
     {
         "name": "skus",
         "baseName": "skus",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus"
     },
     {
         "name": "status",
@@ -46,4 +46,4 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders.attributeTypeMa
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataOrders.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataOrders.js.map

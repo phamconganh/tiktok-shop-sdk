@@ -31,11 +31,11 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'combinedListingSkus'?: Array<Order202309GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus>;
     /**
-    * Currency for payment.
+    * The currency used for this line item\'s prices, discounts, fees, tax amounts, and VAT amounts.
     */
     'currency'?: string;
     /**
-    * - `UNPAID`: The order is placed, but payment is not yet completed. - `AWAITING_SHIPMENT`: The order is ready for shipment, but no items are shipped yet. - `AWAITING_COLLECTION`:  The shipment is arranged, but the package is waiting to be collected by the carrier. - `IN_TRANSIT`: The package is collected by the carrier and delivery is in progress. - `DELIVERED`: The package is delivered to buyer. - `COMPLETED`: The order is completed, and no further returns or refunds are allowed. - `CANCELLED`: The order is canceled.
+    * The line-item display status. Possible values: - `UNPAID`: The order is placed, but payment is not yet completed. - `AWAITING_SHIPMENT`: The order is ready for shipment, but no items are shipped yet. - `AWAITING_COLLECTION`: The shipment is arranged, but the package is waiting to be collected by the carrier. - `IN_TRANSIT`: The package is collected by the carrier and delivery is in progress. - `DELIVERED`: The package is delivered to the buyer. - `COMPLETED`: The order is completed, and no further returns or refunds are allowed. - `CANCELLED`: The order is canceled. - `UNKNOWN`: The line item\'s status does not map to any of the states above.
     */
     'displayStatus'?: string;
     /**
@@ -51,7 +51,7 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'giftRetailPrice'?: string;
     /**
-    * [**Deprecated**: This field is deprecated and will be removed in a future API version. Use `handling_duration` instead.]  The number of business days required for the seller to process the order and hand it over to a shipping carrier after the order is placed.  Applicable only if the value for `sku_type` is `MADE_TO_ORDER`.
+    * [**Deprecated**: This field is deprecated and will be removed in a future API version. Use the order-level `handling_duration` object instead.]  The number of business days required for the seller to process the order and hand it over to a shipping carrier after the order is placed. Applicable only if `sku_type` is `MADE_TO_ORDER`.
     */
     'handlingDurationDays'?: string;
     /**
@@ -83,15 +83,15 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'needsPrescription'?: boolean;
     /**
-    * Item original price, please refer to the currency of `payment_info`.
+    * The line item\'s original price in the currency specified by `currency`.
     */
     'originalPrice'?: string;
     /**
-    * An order can contain one or more packages based on how the seller chooses to ship. Each package has a unique `package_id` (and also a `tracking_id`, which is used to track the progress of the package as it is shipped). For local sellers in the US and UK markets, the `package_id` and `package_status` property will not be returned before the package is shipped
+    * ID of the package containing this line item. It matches the `id` of an entry in the order\'s `packages` array. An order can contain one or more packages based on how the seller chooses to ship. For local sellers in the US and UK markets, `package_id` and `package_status` are not returned before the package is shipped.
     */
     'packageId'?: string;
     /**
-    * The package status of the item: - `TO_FULFILL`: package waiting seller to arrange shipment. - `PROCESSING`: package shipment has been arranged by seller. Waiting carrier to collect the parcel. - `FULFILLING`: package has been collected by carrier and in transit. - `COMPLETED`: package has been delivered. - `CANCELLED`: package has been canceled. Normally, the package is canceled due to the package being lost or damaged.
+    * The package status of the item: - `TO_FULFILL`: The package is waiting for the seller to arrange shipment. - `PROCESSING`: The seller has arranged shipment, and the package is waiting for carrier collection. - `FULFILLING`: The carrier has collected the package, and it is in transit. - `COMPLETED`: The package has been delivered. - `CANCELLED`: The package has been canceled, normally because it was lost or damaged. - `UNKNOWN`: The package status does not map to any of the states above.
     */
     'packageStatus'?: string;
     /**
@@ -99,7 +99,7 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'pfandFee'?: string;
     /**
-    * Platform discount amount, please refer to the currency of `payment_info`.
+    * The platform discount amount for the line item, in the currency specified by `currency`.
     */
     'platformDiscount'?: string;
     /**
@@ -110,6 +110,10 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     * Product ID.
     */
     'productId'?: string;
+    /**
+    * This describes the product listing type of the SKU.  Possible values: - `TEMPORARY_LISTING`
+    */
+    'productListingType'?: string;
     /**
     * Product name.
     */
@@ -123,7 +127,7 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'roomId'?: string;
     /**
-    * The time seller shipped line order (call Ship Order endpoint successfully). Unix timestamp.
+    * The Unix timestamp, in seconds, when the seller successfully submitted this line item for shipment through the Ship Order API.
     */
     'rtsTime'?: number;
     /**
@@ -131,7 +135,7 @@ export declare class Order202309GetOrderDetailResponseDataOrdersLineItems {
     */
     'salePrice'?: string;
     /**
-    * Seller discount amount. Please refer to the currency of `payment_info`.
+    * The seller discount amount for the line item, in the currency specified by `currency`.
     */
     'sellerDiscount'?: string;
     /**

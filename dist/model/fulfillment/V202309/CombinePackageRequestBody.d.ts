@@ -12,7 +12,7 @@
 import { Fulfillment202309CombinePackageRequestBodyCombinablePackages } from './CombinePackageRequestBodyCombinablePackages';
 export declare class Fulfillment202309CombinePackageRequestBody {
     /**
-    * Input list of combinable packages.
+    * The packages to combine. Provide at least one package. Each item identifies a package and can specify the order IDs to include.
     */
     'combinablePackages'?: Array<Fulfillment202309CombinePackageRequestBodyCombinablePackages>;
     static discriminator: string | undefined;

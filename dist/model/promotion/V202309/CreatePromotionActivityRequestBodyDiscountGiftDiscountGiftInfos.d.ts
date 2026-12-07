@@ -12,7 +12,7 @@
 import { Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails } from './CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails';
 export declare class Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos {
     /**
-    * Gift configurations related to Gift With Purchase (GWP) promotions.
+    * The gift SKUs for this tier. Across all tiers, provide at least one gift SKU in total, and do not repeat the same sku_id anywhere in the activity. For a MINIMAL_ITEM_QUANTITY tier, this list must not be empty.
     */
     'giftDetails'?: Array<Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails>;
     /**
@@ -20,7 +20,7 @@ export declare class Promotion202309CreatePromotionActivityRequestBodyDiscountGi
     */
     'thresholdType'?: string;
     /**
-    * The purchase threshold value of the gift, based on the `threshold_type`. Determined by user. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, buyer must purchase at least the specified number of eligible products (e.g. must purchase 3 or more eligible products to receive the benefit). If it represents a quantity, it must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, the eligible product subtotal for the buyer\'s order must meet or exceed the specified order value in local currency (e.g. buyer\'s order subtotal must be at least $3 to receive the benefit). If it represents an order value, it must be limited to two decimal places.
+    * The purchase threshold for the gift, determined by `threshold_type`. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, enter a positive integer number of eligible products. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, enter a positive eligible-product subtotal in local currency, with at most two decimal places.
     */
     'thresholdValue'?: string;
     /**

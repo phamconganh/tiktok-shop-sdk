@@ -15,11 +15,11 @@ import { Finance202309GetTransactionsbyStatementResponseDataStatementTransaction
 
 export class Finance202309GetTransactionsbyStatementResponseData {
     /**
-    * The total amount calculated by the platform when the order fees need to be changed, the specific adjustment type will be shown in fields type
+    * The total adjustment amount for the statement. For each adjustment transaction, `statement_transactions[].type` identifies the adjustment type.
     */
     'adjustmentAmount'?: string;
     /**
-    * The three-digit currency code in ISO 4217 format.   
+    * The three-letter currency code in ISO 4217 format.
     */
     'currency'?: string;
     /**
@@ -31,7 +31,7 @@ export class Finance202309GetTransactionsbyStatementResponseData {
     */
     'netSalesAmount'?: string;
     /**
-    * Cursor used for searching for more information
+    * Pagination token for retrieving the next page. An empty string indicates that there is no next page.
     */
     'nextPageToken'?: string;
     /**
@@ -51,15 +51,15 @@ export class Finance202309GetTransactionsbyStatementResponseData {
     */
     'statementId'?: string;
     /**
-    * Time of statement in UTC time zone
+    * The Unix timestamp, in seconds, for the start of the statement date in UTC. Returns `0` when no statement transaction records are found.
     */
     'statementTime'?: number;
     /**
-    * Statement list
+    * The order-level transactions and adjustment transactions included in the statement.
     */
     'statementTransactions'?: Array<Finance202309GetTransactionsbyStatementResponseDataStatementTransactions>;
     /**
-    * The number of transaction records
+    * The total number of transaction records across all pages.
     */
     'totalCount'?: number;
 

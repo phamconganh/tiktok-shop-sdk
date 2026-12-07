@@ -16,16 +16,19 @@ export declare class Product202309CreateGlobalProductRequestBodySkusSalesAttribu
     */
     'id'?: string;
     /**
-    * A self-defined custom sales attribute name if the built-in attributes do not satisfy your needs. The system will auto-generate an ID after listing.  **Note**:  - Do not include sensitive characters. - Max length: 20 characters
+    * A self-defined custom sales attribute name if the built-in attributes do not satisfy your needs. TikTok Shop generates an ID when the global product is created and returns it in `data.global_skus[].sales_attributes[].id`.  **Note**:  - Do not include sensitive characters. - Max length: 20 characters
     */
     'name'?: string;
+    /**
+    * An image to display for the SKU.  You can attach images to only 1 type of sales attribute, and you must attach an image for each value of the chosen attribute. For example, if a product has 2 colors and 3 sizes, you can choose to attach images for either the Color sales attribute or the Size sales attribute. If you choose to attach images for Color, you must attach 2 images, one for each color.
+    */
     'skuImg'?: Product202309CreateGlobalProductRequestBodySkusSalesAttributesSkuImg;
     /**
     * The ID of a built-in sales attribute value, retrieved from the [Get Global Attributes API](https://partner.tiktokshop.com/docv2/page/650a0483c16ffe02b8dfc80a).
     */
     'valueId'?: string;
     /**
-    * A self-defined custom sales attribute value if the built-in values do not satisfy your needs. The system will auto-generate an ID after listing.  **Note**: - No duplicates allowed under the same attribute. - Max length: 50 characters. - Supports only alphabets and numbers.
+    * A self-defined custom sales attribute value if the built-in values do not satisfy your needs. TikTok Shop generates an ID when the global product is created and returns it in `data.global_skus[].sales_attributes[].value_id`.  **Note**: - No duplicates allowed under the same attribute. - Max length: 50 characters. - Supports only alphabets and numbers.
     */
     'valueName'?: string;
     static discriminator: string | undefined;

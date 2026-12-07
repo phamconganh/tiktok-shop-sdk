@@ -11,11 +11,11 @@
  */
 export declare class Product202309CheckListingPrerequisitesResponseDataShopGne {
     /**
-    * Listing Prerequisites check: Whether the shop has configured extended producer responsibility(EPR) registration numbers. If it is not prepared, return a check failure and do not allow listing product.   Detailed explanation of JSON return results： - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met, and the detailed failure reasons will be returned through the \"fail_reasons\" field.
+    * Checks whether the shop has configured extended producer responsibility (EPR) registration numbers. If it has not, the prerequisite fails and the product cannot be listed.
     */
     'epr'?: string;
     /**
-    * Check if the number of product listings exceeds the limit.  Detailed explanation of JSON return results： - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met, and the detailed failure reasons will be returned through the \"fail_reasons\" field.
+    * Checks whether the number of product listings exceeds the limit.
     */
     'productQuantityLimit'?: string;
     static discriminator: string | undefined;

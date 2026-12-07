@@ -14,9 +14,21 @@ import { Promotion202309UpdatePromotionActivityRequestBodyDiscountBxgyDiscount }
 import { Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscount } from './UpdatePromotionActivityRequestBodyDiscountGiftDiscount';
 import { Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscount } from './UpdatePromotionActivityRequestBodyDiscountShippingDiscount';
 export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscount {
+    /**
+    * Configurations related to Buy More Save More (BMSM) promotions
+    */
     'bmsmDiscount'?: Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscount;
+    /**
+    * Configurations for Buy X Get Y (BXGY) promotions. Configure this object only for BXGY promotions. When updating an activity, `threshold_type` and `discount_type` must match the activity\'s existing values.
+    */
     'bxgyDiscount'?: Promotion202309UpdatePromotionActivityRequestBodyDiscountBxgyDiscount;
+    /**
+    * Configurations related to Gift With Purchase (GWP) promotions. Only needs to be configured for GWP promotions.
+    */
     'giftDiscount'?: Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscount;
+    /**
+    * Configurations for the shipping discount, including purchase criteria, discount value, shipping method, inventory type, and area scope.
+    */
     'shippingDiscount'?: Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscount;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

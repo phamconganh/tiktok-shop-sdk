@@ -28,7 +28,7 @@ export declare class Fulfillment202309GetPackageHandoverTimeSlotsResponseData {
     */
     'dropOffPointUrl'?: string;
     /**
-    * Time slot for door-to-door collection.
+    * Door-to-door collection time slots. Check `avaliable` to determine whether each time slot can be scheduled.
     */
     'pickupSlots'?: Array<Fulfillment202309GetPackageHandoverTimeSlotsResponseDataPickupSlots>;
     static discriminator: string | undefined;

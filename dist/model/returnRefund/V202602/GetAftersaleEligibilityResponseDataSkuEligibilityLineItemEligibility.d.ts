@@ -16,7 +16,7 @@ export declare class ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEli
     */
     'availableReasonNames'?: Array<string>;
     /**
-    * Use this field to recognize whether an item is eligible for an aftersale request: - `TRUE` - `FALSE`
+    * Indicates whether the order lines in this entry are eligible for the entry\'s aftersale request type: - `true`: The order lines are eligible for the request type. - `false`: The order lines are ineligible for the request type.
     */
     'eligible'?: boolean;
     /**
@@ -36,7 +36,7 @@ export declare class ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEli
     */
     'orderLineList'?: Array<ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibilityOrderLineList>;
     /**
-    * Aftersale request type. Possible values: - `CANCEL` - `RETURN` - `RETURN_AND_REFUND`
+    * Aftersale request type. Possible values: - `CANCEL` - `REFUND` - `RETURN_AND_REFUND`
     */
     'requestType'?: string;
     static discriminator: string | undefined;

@@ -15,9 +15,12 @@ import { Product202409CreateResponsiblePersonRequestBodyAddress } from './Create
 import { Product202409CreateResponsiblePersonRequestBodyPhoneNumber } from './CreateResponsiblePersonRequestBodyPhoneNumber';
 
 export class Product202409CreateResponsiblePersonRequestBody {
+    /**
+    * The residential address of the responsible person. Chinese characters are not supported in any address field.
+    */
     'address'?: Product202409CreateResponsiblePersonRequestBodyAddress;
     /**
-    * The email address of the responsible person.
+    * The email address of the responsible person. Chinese characters are not supported.
     */
     'email'?: string;
     /**
@@ -25,9 +28,12 @@ export class Product202409CreateResponsiblePersonRequestBody {
     */
     'locale'?: string;
     /**
-    * The responsible person name. Max length: 200 characters
+    * The responsible person name. Chinese characters are not supported. Max length: 200 characters
     */
     'name'?: string;
+    /**
+    * The phone number of the responsible person. Chinese characters are not supported in `local_number`.
+    */
     'phoneNumber'?: Product202409CreateResponsiblePersonRequestBodyPhoneNumber;
 
     static discriminator: string | undefined = undefined;

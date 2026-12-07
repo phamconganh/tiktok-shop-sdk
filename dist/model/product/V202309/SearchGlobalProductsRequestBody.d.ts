@@ -19,7 +19,7 @@ export declare class Product202309SearchGlobalProductsRequestBody {
     */
     'createTimeLe'?: number;
     /**
-    * Seller SKUs, a filtering condition used for global product search. This field allows you to search for all global products that contain these Seller SKUs.
+    * A Seller SKU used to filter global products. Provide no more than one Seller SKU. The API returns global products that include the specified Seller SKU.
     */
     'sellerSkus'?: Array<string>;
     /**
@@ -27,7 +27,7 @@ export declare class Product202309SearchGlobalProductsRequestBody {
     */
     'status'?: string;
     /**
-    * The fields \"update_time_ge\" and \"update_time_le\" together constitute the filter condition for the update time of the global product.  -  If you only fill in the \"update_time_le\", and the \"update_time_ge\" is empty , then we will set the earliest time of the shop to the field \"update_time_ge\" by default.  - If you only fill in the \"update_time_ge\", and the \"update_time_le\" is empty , then we will set the current time to the field \"update_time_le\" by default.
+    * The fields \"update_time_ge\" and \"update_time_le\" together constitute the filter condition for the update time of the global product. Values are Unix timestamps in seconds. - If you only fill in \"update_time_le\" and \"update_time_ge\" is empty, the earliest time of the shop is used as \"update_time_ge\" by default. - If you only fill in \"update_time_ge\" and \"update_time_le\" is empty, the current time is used as \"update_time_le\" by default.
     */
     'updateTimeGe'?: number;
     /**

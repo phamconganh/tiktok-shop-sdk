@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Fulfillment202309GetPackageShippingDocumentResponseData {
     /**
-    * The URL of the shipping label and packing slip generated for the specified package.  The URL is valid for 24 hours.
+    * The URL of the shipping document generated for the specified package according to the requested `document_type`. The URL is valid for 24 hours.
     */
     'docUrl'?: string;
     /**

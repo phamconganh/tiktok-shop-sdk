@@ -22,14 +22,20 @@ import { Product202309GetGlobalProductResponseDataSizeChart } from './GetGlobalP
 import { Product202309GetGlobalProductResponseDataSkus } from './GetGlobalProductResponseDataSkus';
 import { Product202309GetGlobalProductResponseDataVideo } from './GetGlobalProductResponseDataVideo';
 export declare class Product202309GetGlobalProductResponseData {
+    /**
+    * Product brand information.
+    */
     'brand'?: Product202309GetGlobalProductResponseDataBrand;
+    /**
+    * The category of the product.
+    */
     'category'?: Product202309GetGlobalProductResponseDataCategory;
     /**
     * The list of certifications for your product.
     */
     'certifications'?: Array<Product202309GetGlobalProductResponseDataCertifications>;
     /**
-    * The time when the product is created. Unix timestamp.
+    * The time when the product is created. Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -52,12 +58,21 @@ export declare class Product202309GetGlobalProductResponseData {
     * A list of images to display in the product image gallery.
     */
     'mainImages'?: Array<Product202309GetGlobalProductResponseDataMainImages>;
+    /**
+    * (**Deprecated**: This field is deprecated and will be removed in a future API version. Use `manufacturer_ids` instead.)  The product manufacturer\'s details. If there are more than one manufacturer information, only the first-added manufacturer will be returned in this field.
+    */
     'manufacturer'?: Product202309GetGlobalProductResponseDataManufacturer;
     /**
-    * A comma-delimited list of manufacturer IDs. Retrieve the IDs from the [Search Manufacturers API](67066a580dcee902fa03ccf9). **Note**: Applicable only for the EU market in certain categories.
+    * A list of manufacturer IDs. Retrieve the IDs from the [Search Manufacturers API](67066a580dcee902fa03ccf9). **Note**: Applicable only for the EU market in certain categories.
     */
     'manufacturerIds'?: Array<string>;
+    /**
+    * The dimensions of the product package.
+    */
     'packageDimensions'?: Product202309GetGlobalProductResponseDataPackageDimensions;
+    /**
+    * The weight of the product package.
+    */
     'packageWeight'?: Product202309GetGlobalProductResponseDataPackageWeight;
     /**
     * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant.
@@ -68,9 +83,12 @@ export declare class Product202309GetGlobalProductResponseData {
     */
     'products'?: Array<Product202309GetGlobalProductResponseDataProducts>;
     /**
-    * A comma-delimited list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1). **Note**: Applicable only for the EU market in certain categories.
+    * A list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1). **Note**: Applicable only for the EU market in certain categories.
     */
     'responsiblePersonIds'?: Array<string>;
+    /**
+    * The measurement details of the product to help buyers find the right size.
+    */
     'sizeChart'?: Product202309GetGlobalProductResponseDataSizeChart;
     /**
     * A list of global Stock Keeping Units (SKUs) used to identify distinct variants of the product.
@@ -85,9 +103,12 @@ export declare class Product202309GetGlobalProductResponseData {
     */
     'title'?: string;
     /**
-    * The time when the product is last updated. Unix timestamp.
+    * The time when the product is last updated. Unix timestamp in seconds.
     */
     'updateTime'?: number;
+    /**
+    * Product video information.
+    */
     'video'?: Product202309GetGlobalProductResponseDataVideo;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

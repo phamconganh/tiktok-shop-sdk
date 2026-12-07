@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202309EditProductResponseDataWarnings {
     /**
-    * A warning message for any critical problems/blockers. Please respond in a timely manner.
+    * A warning message describing an issue that the API caller should review and address when applicable.
     */
     'message'?: string;
 

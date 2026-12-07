@@ -19,7 +19,7 @@ export declare class Product202509EditProductRequestBodySkusSkuDimensions {
     */
     'length'?: string;
     /**
-    * The unit for the package dimensions. Possible values based on region: - US: CENTIMETER, INCH - Other  regions: CENTIMETER    Note: You must use the same system of measurement (metric system or imperial system) for package_weight and package_dimensions. In other words, if you are using KILOGRAM for the weight, you must use CENTIMETER for the dimensions.
+    * The unit for the SKU dimensions. Possible values based on region: - US: CENTIMETER, INCH - Other regions: CENTIMETER  Note: You must use the same system of measurement (metric system or imperial system) for `sku_weight` and `sku_dimensions`. In other words, if you use KILOGRAM for the weight, you must use CENTIMETER for the dimensions.
     */
     'unit'?: string;
     /**

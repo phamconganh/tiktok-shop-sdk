@@ -23,6 +23,9 @@ export declare class Analytics202605GetShopProductPerformanceListResponseDataPro
     * Number of users who added to cart from affiliate video.
     */
     'atcUsers'?: number;
+    /**
+    * GMV attributed from affiliate video.
+    */
     'attributedVideoGmv'?: Analytics202605GetShopProductPerformanceListResponseDataProductsAffiliateVideoPerformanceAttributedVideoGmv;
     /**
     * Click to order rate from affiliate video.

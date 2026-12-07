@@ -16,7 +16,7 @@ export declare class CustomerService202602SearchSessionsResponseData {
     */
     'nextPageToken'?: string;
     /**
-    * Session info.
+    * Customer service sessions that match the request filters.
     */
     'sessions'?: Array<CustomerService202602SearchSessionsResponseDataSessions>;
     static discriminator: string | undefined;

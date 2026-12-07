@@ -11,7 +11,7 @@
  */
 export declare class Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsGmv {
     /**
-    * GMV amount for the corresponding type and currency.
+    * GMV amount in the corresponding currency.
     */
     'amount'?: string;
     /**

@@ -20,7 +20,7 @@ export declare class Order202309GetOrderListResponseDataOrdersLineItemsSubItemIn
     */
     'cancelUser'?: string;
     /**
-    * Currency for payment.
+    * The ISO 4217 currency code for the sub-item\'s price, discount, tax, and fee amounts.
     */
     'currency'?: string;
     /**
@@ -40,11 +40,11 @@ export declare class Order202309GetOrderListResponseDataOrdersLineItemsSubItemIn
     */
     'itemTax'?: Array<Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfoItemTax>;
     /**
-    * Item original price. Please refer to the currency of `payment_info`.
+    * Sub-item original price. The currency is specified by `currency`.
     */
     'originalPrice'?: string;
     /**
-    * An order can contain one or more packages based on how the seller chooses to ship. Each package has a unique `package_id` and `tracking_id`.
+    * The ID of the package that contains this sub-item. Match this value to `packages[].id` when package information is available.
     */
     'packageId'?: string;
     /**
@@ -52,7 +52,7 @@ export declare class Order202309GetOrderListResponseDataOrdersLineItemsSubItemIn
     */
     'packageStatus'?: string;
     /**
-    * Platform discount amount. Please refer to the currency of `payment_info`.
+    * Platform discount amount for the sub-item. The currency is specified by `currency`.
     */
     'platformDiscount'?: string;
     /**
@@ -68,15 +68,15 @@ export declare class Order202309GetOrderListResponseDataOrdersLineItemsSubItemIn
     */
     'retailDeliveryFee'?: string;
     /**
-    * The time sellers shipped the order (called [Ship Package API](https://partner.tiktokshop.com/docv2/page/650aa4f1defece02be6e7cb1) successfully). Unix timestamp.
+    * The time the package containing this sub-item was shipped by a successful call to the [Ship Package API](https://partner.tiktokshop.com/docv2/page/650aa4f1defece02be6e7cb1). Unix timestamp in seconds.
     */
     'rtsTime'?: number;
     /**
-    * Item sale price. Please refer to the currency of `payment_info`.
+    * Sub-item sale price. The currency is specified by `currency`.
     */
     'salePrice'?: string;
     /**
-    * Seller discount amount. Please refer to the currency of `payment_info`.
+    * Seller discount amount for the sub-item. The currency is specified by `currency`.
     */
     'sellerDiscount'?: string;
     /**
@@ -108,7 +108,7 @@ export declare class Order202309GetOrderListResponseDataOrdersLineItemsSubItemIn
     */
     'trackingNumber'?: string;
     /**
-    * Seller warehouse ID.
+    * The ID of the seller warehouse assigned to this virtual-bundle component sub-item.
     */
     'warehouseId'?: string;
     static discriminator: string | undefined;

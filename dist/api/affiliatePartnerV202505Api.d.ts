@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody } from '../model/affiliatePartner/V202505/PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody';
-import { AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkResponse } from '../model/affiliatePartner/V202505/PartnerGenerateMultiAffiliateCampaignProductLinkResponse';
+import { AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchRequestBody } from '../model/affiliatePartner/V202505/GenerateCampaignProductPromotionLinksinBatchRequestBody';
+import { AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchResponse } from '../model/affiliatePartner/V202505/GenerateCampaignProductPromotionLinksinBatchResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliatePartnerV202505ApiApiKeys {
 }
@@ -35,21 +35,21 @@ export declare class AffiliatePartnerV202505Api {
     setApiKey(key: AffiliatePartnerV202505ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * This API offers the ability to generate promotion links for multiple products in a campaign.
-     * @summary PartnerGenerateMultiAffiliateCampaignProductLink
+     * Generate promotion links for multiple products in an online campaign. For OPS or seller-initiated campaigns, use the joined campaign ID created after the partner joins the campaign, not the original campaign ID.
+     * @summary GenerateCampaignProductPromotionLinksinBatch
      * @param campaignId The ID of the campaign
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
-     * @param PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param GenerateCampaignProductPromotionLinksinBatchRequestBody
      */
-    CampaignsCampaignIdProductsPromotionLinksGenerateBatchPost(campaignId: string, xTtsAccessToken: string, contentType: string, categoryAssetCipher?: string, PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody?: AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody, options?: {
+    CampaignsCampaignIdProductsPromotionLinksGenerateBatchPost(campaignId: string, xTtsAccessToken: string, contentType: string, categoryAssetCipher?: string, GenerateCampaignProductPromotionLinksinBatchRequestBody?: AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkResponse;
+        body: AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchResponse;
     }>;
 }
 export declare const AffiliatePartnerV202505ApiOperationNames: {

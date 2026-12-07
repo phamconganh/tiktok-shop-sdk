@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission = void 0;
-class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission {
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission = void 0;
+class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission {
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission = AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission.discriminator = undefined;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission.attributeTypeMap = [
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission = AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission.discriminator = undefined;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreato
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission.js.map

@@ -9,10 +9,10 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus } from './SearchTapAffiliateOrdersResponseDataOrdersSkus';
-export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders {
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus } from './SearchTAPAffiliateOrdersResponseDataOrdersSkus';
+export declare class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders {
     /**
-    * Time and date of order created, UTC+0 timing
+    * The order creation time as a Unix timestamp in seconds (UTC).
     */
     'createTime'?: number;
     /**
@@ -23,7 +23,10 @@ export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataO
     * Transaction main order ID
     */
     'id'?: string;
-    'skus'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus;
+    /**
+    * The SKU details for this SKU order entry.
+    */
+    'skus'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus;
     /**
     * Status order for product sales The order status. Possible values: 1. \"ALL\" 2. \"PROCESSING\" 3. \"COMPLETED\" 4. \"CANCELLED\" 5. \"FROZEN\" 6. \"DEDUCTED\"
     */

@@ -15,6 +15,9 @@ export declare class Fulfillment202309CombinePackageResponseDataErrors {
     * The failure reason code.
     */
     'code'?: number;
+    /**
+    * Error detail.
+    */
     'detail'?: Fulfillment202309CombinePackageResponseDataErrorsDetail;
     /**
     * The failure reason of an unsuccessful combined package action.

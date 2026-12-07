@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Promotion202406GetCouponResponseDataCouponRedemptionDuration {
     /**
-    * The UNIX timestamp at which the redemption period ends, if `type == \'ABSOLUTE\'`.
+    * The UNIX timestamp, in seconds, at which the redemption period ends, if `type == \'ABSOLUTE\'`.
     */
     'endTime'?: number;
     /**
@@ -22,7 +22,7 @@ export class Promotion202406GetCouponResponseDataCouponRedemptionDuration {
     */
     'relativeTime'?: number;
     /**
-    * The UNIX timestamp at which the redemption period starts, if `type == \'ABSOLUTE\'`.
+    * The UNIX timestamp, in seconds, at which the redemption period starts, if `type == \'ABSOLUTE\'`.
     */
     'startTime'?: number;
     /**

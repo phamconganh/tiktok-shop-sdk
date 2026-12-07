@@ -15,6 +15,9 @@ export declare class Analytics202409GetShopVideoProductPerformanceListResponseDa
     * Average number of buyers per day for the current product.
     */
     'dailyAvgBuyers'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the product.
+    */
     'gmv'?: Analytics202409GetShopVideoProductPerformanceListResponseDataProductsGmv;
     /**
     * Product ID

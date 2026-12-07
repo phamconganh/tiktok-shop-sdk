@@ -13,10 +13,10 @@
 import http from 'http';
 import { AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsRequestBody } from '../model/affiliateCreator/V202409/CreatorSearchSampleApplicationFulfillmentsRequestBody';
 import { AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsResponse } from '../model/affiliateCreator/V202409/CreatorSearchSampleApplicationFulfillmentsResponse';
+import { AffiliateCreator202409MoveShowcaseProductstotheTopRequestBody } from '../model/affiliateCreator/V202409/MoveShowcaseProductstotheTopRequestBody';
+import { AffiliateCreator202409MoveShowcaseProductstotheTopResponse } from '../model/affiliateCreator/V202409/MoveShowcaseProductstotheTopResponse';
 import { AffiliateCreator202409RemoveShowcaseProductsRequestBody } from '../model/affiliateCreator/V202409/RemoveShowcaseProductsRequestBody';
 import { AffiliateCreator202409RemoveShowcaseProductsResponse } from '../model/affiliateCreator/V202409/RemoveShowcaseProductsResponse';
-import { AffiliateCreator202409TopShowcaseProductsRequestBody } from '../model/affiliateCreator/V202409/TopShowcaseProductsRequestBody';
-import { AffiliateCreator202409TopShowcaseProductsResponse } from '../model/affiliateCreator/V202409/TopShowcaseProductsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliateCreatorV202409ApiApiKeys {
 }
@@ -44,7 +44,7 @@ export declare class AffiliateCreatorV202409Api {
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param sortOrder The sort order for the field specified in the sort_field parameter.  Default: ASC Possible values: ASC: Ascending order DESC: Descending order
-     * @param sortField Some sorting fields are as follows: - expired_time: sort by left time to fulfill. - create_time: sort by fulfillment content create time. Default value  is expired_time.
+     * @param sortField Possible values: - expired_time: Sort by the remaining time to fulfill. - create_time: Sort by the fulfillment record creation time. Default: expired_time.
      * @param CreatorSearchSampleApplicationFulfillmentsRequestBody
      */
     SampleApplicationsFulfillmentsSearchPost(xTtsAccessToken: string, contentType: string, sortOrder?: string, sortField?: string, CreatorSearchSampleApplicationFulfillmentsRequestBody?: AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsRequestBody, options?: {
@@ -71,19 +71,19 @@ export declare class AffiliateCreatorV202409Api {
         body: AffiliateCreator202409RemoveShowcaseProductsResponse;
     }>;
     /**
-     * Use this API to move products to the top in a creator\'s showcase. The platform will return the error code and error message if the pinning operation fails.
-     * @summary TopShowcaseProducts
+     * Use this API to move products to the top of the authenticated creator\'s showcase. The platform will return the error code and error message if the pinning operation fails.
+     * @summary MoveShowcaseProductstotheTop
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param TopShowcaseProductsRequestBody
+     * @param MoveShowcaseProductstotheTopRequestBody
      */
-    ShowcasesProductsTopPost(xTtsAccessToken: string, contentType: string, TopShowcaseProductsRequestBody?: AffiliateCreator202409TopShowcaseProductsRequestBody, options?: {
+    ShowcasesProductsTopPost(xTtsAccessToken: string, contentType: string, MoveShowcaseProductstotheTopRequestBody?: AffiliateCreator202409MoveShowcaseProductstotheTopRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateCreator202409TopShowcaseProductsResponse;
+        body: AffiliateCreator202409MoveShowcaseProductstotheTopResponse;
     }>;
 }
 export declare const AffiliateCreatorV202409ApiOperationNames: {

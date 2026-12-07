@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202309CheckProductListingResponseDataListingQuality {
     /**
-    * The current quality tier of this product listing. The quality tier of a product listing depends on the quality of the content in its product fields such as the title, image, attributes etc.  Possible values: - POOR - FAIR - GOOD  **Note**: Available only for the US market.
+    * The current quality tier of this product listing. The quality tier of a product listing depends on the quality of the content in its product fields such as the title, image, attributes etc.  Possible values: - POOR - FAIR - GOOD - EXCELLENT  **Note**: Available only for the US market.
     */
     'currentTier'?: string;
     /**

@@ -15,7 +15,7 @@ import { Finance202309GetStatementsResponseDataStatements } from './GetStatement
 
 export class Finance202309GetStatementsResponseData {
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the `page_token` parameter of your request if the current response does not return all the results.
+    * An opaque token used to retrieve the next page of a paginated result set. If this value is non-empty, provide it in the `page_token` parameter of the next request. An empty `next_page_token` means there are no more results.
     */
     'nextPageToken'?: string;
     /**

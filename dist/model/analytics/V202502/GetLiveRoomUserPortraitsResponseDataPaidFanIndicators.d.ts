@@ -15,7 +15,7 @@ export declare class Analytics202502GetLiveRoomUserPortraitsResponseDataPaidFanI
     */
     'type'?: string;
     /**
-    * The number of type
+    * The count for the corresponding paid follower-status indicator.
     */
     'value'?: string;
     static discriminator: string | undefined;

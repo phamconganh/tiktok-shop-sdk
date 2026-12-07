@@ -18,7 +18,7 @@ export class Analytics202502GetLiveRoomCoreStatsResponseDataStatsLocalGmv {
     */
     'amount'?: string;
     /**
-    * Currency Code
+    * The ISO 4217 currency code for `amount`.
     */
     'currency'?: string;
 

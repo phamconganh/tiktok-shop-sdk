@@ -15,7 +15,7 @@ import { Product202507ReplicateProductResponseDataErrors } from './ReplicateProd
 
 export class Product202507ReplicateProductResponseData {
     /**
-    * The list of errors that occurred.
+    * The pre-submission validation errors for target markets. When this list is non-empty, asynchronous replication is not submitted. Use each item\'s `detail.region` to identify the affected target market.
     */
     'errors'?: Array<Product202507ReplicateProductResponseDataErrors>;
 

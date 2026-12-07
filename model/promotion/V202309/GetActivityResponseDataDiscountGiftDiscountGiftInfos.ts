@@ -23,7 +23,7 @@ export class Promotion202309GetActivityResponseDataDiscountGiftDiscountGiftInfos
     */
     'thresholdType'?: string;
     /**
-    * The purchase threshold value of the gift, based on the `threshold_type`. Determined by user. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, buyer must purchase at least the specified number of eligible products (e.g. must purchase 3 or more eligible products to receive the benefit). If it represents a quantity, it must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, the eligible product subtotal for the buyer\'s order must meet or exceed the specified order value in local currency (e.g. buyer\'s order subtotal must be at least $3 to receive the benefit). If it represents an order value, it must be limited to two decimal places. 
+    * The purchase threshold value of the gift, based on `threshold_type`. Determined by the user. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, the buyer must purchase at least the specified number of eligible products (for example, 3 eligible products). If it represents a quantity, it must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, the eligible-product subtotal must meet or exceed the specified value in local currency (for example, 3 units of local currency). If it represents an order value, it must be limited to two decimal places.
     */
     'thresholdValue'?: string;
     /**

@@ -34,7 +34,7 @@ export class Product202604SubmitProductviaOpportunityResponseDataSubmission {
     */
     'status'?: string;
     /**
-    * Submission timestamp. second-level timestamp
+    * The submission time as a Unix timestamp in seconds (UTC).
     */
     'submitTime'?: number;
 

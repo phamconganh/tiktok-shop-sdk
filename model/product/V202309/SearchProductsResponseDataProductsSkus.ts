@@ -28,6 +28,9 @@ export class Product202309SearchProductsResponseDataProductsSkus {
     * SKU inventory information.
     */
     'inventory'?: Array<Product202309SearchProductsResponseDataProductsSkusInventory>;
+    /**
+    * SKU pricing information.
+    */
     'price'?: Product202309SearchProductsResponseDataProductsSkusPrice;
     /**
     * An internal code/name for managing SKUs, not visible to buyers. 

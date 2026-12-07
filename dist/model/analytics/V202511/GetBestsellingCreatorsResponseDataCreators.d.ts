@@ -15,7 +15,7 @@ export declare class Analytics202511GetBestsellingCreatorsResponseDataCreators {
     */
     'followersCount'?: number;
     /**
-    * Gmv range of the creator
+    * The creator\'s GMV range for the selected reporting period, expressed in the currency selected by `currency`.
     */
     'gmvRange'?: string;
     /**
@@ -23,7 +23,7 @@ export declare class Analytics202511GetBestsellingCreatorsResponseDataCreators {
     */
     'likesCount'?: number;
     /**
-    * Creator handle
+    * The creator\'s display name.
     */
     'nickName'?: string;
     /**
@@ -35,7 +35,7 @@ export declare class Analytics202511GetBestsellingCreatorsResponseDataCreators {
     */
     'rank'?: number;
     /**
-    * Creator user name
+    * The creator\'s account handle.
     */
     'userName'?: string;
     static discriminator: string | undefined;

@@ -23,11 +23,11 @@ export declare class Promotion202309UpdatePromotionActivityProductsResponseData 
     */
     'title'?: string;
     /**
-    * The number of items in this request. When `product_level==PRODUCT`, it\'s the number of products; when `product_level==VARIATION`, it\'s the number of SKUs across products.
+    * The number of items in this request. When `product_level==PRODUCT`, this is the number of products. When `product_level==VARIATION`, this is the total number of SKUs across all products. When `product_level==SHOP`, this value is `0`. IDs in `benefit_product_ids` and `exclude_product_ids` are not included.
     */
     'totalCount'?: number;
     /**
-    * Latest update time. UNIX timestamp.
+    * The time when the response was generated, as a Unix timestamp in seconds (UTC).
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

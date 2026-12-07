@@ -15,11 +15,17 @@ import { Analytics202409GetShopVideoPerformanceDetailsResponseDataEngagementData
 import { Analytics202409GetShopVideoPerformanceDetailsResponseDataPerformance } from './GetShopVideoPerformanceDetailsResponseDataPerformance';
 
 export class Analytics202409GetShopVideoPerformanceDetailsResponseData {
+    /**
+    * Engagement data for the video.
+    */
     'engagementData'?: Analytics202409GetShopVideoPerformanceDetailsResponseDataEngagementData;
     /**
     * Latest date in local timezone where data is ready (ISO 8601 format).
     */
     'latestAvailableDate'?: string;
+    /**
+    * Overall performance data for the video.
+    */
     'performance'?: Analytics202409GetShopVideoPerformanceDetailsResponseDataPerformance;
 
     static discriminator: string | undefined = undefined;

@@ -21,8 +21,23 @@ exports.Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall =
 Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall.discriminator = undefined;
 Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall.attributeTypeMap = [
     {
+        "name": "avgOrderValue",
+        "baseName": "avg_order_value",
+        "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallAvgOrderValue"
+    },
+    {
+        "name": "avgSkuOrderValue",
+        "baseName": "avg_sku_order_value",
+        "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallAvgSkuOrderValue"
+    },
+    {
         "name": "customers",
         "baseName": "customers",
+        "type": "number"
+    },
+    {
+        "name": "customersCount",
+        "baseName": "customers_count",
         "type": "number"
     },
     {
@@ -34,6 +49,51 @@ Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall.attribute
         "name": "itemsSold",
         "baseName": "items_sold",
         "type": "number"
+    },
+    {
+        "name": "liveAttributedGmv",
+        "baseName": "live_attributed_gmv",
+        "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallLiveAttributedGmv"
+    },
+    {
+        "name": "ordersCount",
+        "baseName": "orders_count",
+        "type": "number"
+    },
+    {
+        "name": "productCardAttributedGmv",
+        "baseName": "product_card_attributed_gmv",
+        "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallProductCardAttributedGmv"
+    },
+    {
+        "name": "productClicks",
+        "baseName": "product_clicks",
+        "type": "number"
+    },
+    {
+        "name": "productImpressions",
+        "baseName": "product_impressions",
+        "type": "number"
+    },
+    {
+        "name": "skuOrdersCount",
+        "baseName": "sku_orders_count",
+        "type": "number"
+    },
+    {
+        "name": "uniqueClicks",
+        "baseName": "unique_clicks",
+        "type": "number"
+    },
+    {
+        "name": "uniqueProductImpressions",
+        "baseName": "unique_product_impressions",
+        "type": "number"
+    },
+    {
+        "name": "videoAttributedGmv",
+        "baseName": "video_attributed_gmv",
+        "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverallVideoAttributedGmv"
     },
     {
         "name": "visitors",

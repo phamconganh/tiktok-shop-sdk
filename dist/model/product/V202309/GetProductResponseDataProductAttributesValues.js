@@ -26,6 +26,11 @@ Product202309GetProductResponseDataProductAttributesValues.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "metricStandardInfo",
+        "baseName": "metric_standard_info",
+        "type": "Product202309GetProductResponseDataProductAttributesValuesMetricStandardInfo"
+    },
+    {
         "name": "name",
         "baseName": "name",
         "type": "string"

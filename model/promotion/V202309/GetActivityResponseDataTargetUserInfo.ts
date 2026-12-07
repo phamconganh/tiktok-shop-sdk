@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Promotion202309GetActivityResponseDataTargetUserInfo {
     /**
-    * Possible enumerations are: `ALL_USER` `SHOP_NEW_CUSTOMER` `SHOP_EXISTING_CUSTOMER` `SHOP_REPEAT_CUSTOMER`
+    * The targeted user type. Possible values: - `ALL_USER` - `SHOP_NEW_CUSTOMER` - `SHOP_EXISTING_CUSTOMER` - `SHOP_REPEAT_CUSTOMER` - `SHOP_ABANDONED_CHECKOUTS_CUSTOMER`
     */
     'userType'?: string;
 

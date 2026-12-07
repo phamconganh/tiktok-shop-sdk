@@ -20,12 +20,12 @@ import { CustomerService202309CreateConversationResponse } from '../model/custom
 import { CustomerService202309GetAgentSettingsResponse } from '../model/customerService/V202309/GetAgentSettingsResponse';
 import { CustomerService202309GetConversationMessagesResponse } from '../model/customerService/V202309/GetConversationMessagesResponse';
 import { CustomerService202309GetConversationsResponse } from '../model/customerService/V202309/GetConversationsResponse';
-import { CustomerService202309ReadMessageResponse } from '../model/customerService/V202309/ReadMessageResponse';
+import { CustomerService202309MarkBuyerMessagesasReadResponse } from '../model/customerService/V202309/MarkBuyerMessagesasReadResponse';
 import { CustomerService202309SendMessageRequestBody } from '../model/customerService/V202309/SendMessageRequestBody';
 import { CustomerService202309SendMessageResponse } from '../model/customerService/V202309/SendMessageResponse';
 import { CustomerService202309UpdateAgentSettingsRequestBody } from '../model/customerService/V202309/UpdateAgentSettingsRequestBody';
 import { CustomerService202309UpdateAgentSettingsResponse } from '../model/customerService/V202309/UpdateAgentSettingsResponse';
-import { CustomerService202309UploadBuyerMessagesImageResponse } from '../model/customerService/V202309/UploadBuyerMessagesImageResponse';
+import { CustomerService202309UploadImageforBuyerMessagesResponse } from '../model/customerService/V202309/UploadImageforBuyerMessagesResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -180,7 +180,7 @@ export class CustomerServiceV202309Api {
         });
     }
     /**
-     * Use this API to update agent status on behalf of the agent. Agents can set whether they can accept auto assigned chats. Before using API, we recommend setting can_accept_chat to true, in order to accept chats.  Note:  1. The current API version can only update settings on behalf of the shop, or the owner account holder on Seller Center. The owner in this case is acting as the customer service agent. In the future, we plan to make this API available to subaccount holders (who has customer service role) in Seller Center.  2. This API is to allow the agent to update their own setting.  See more information in API overview 
+     * Use this API to set whether the shop owner\'s customer service account can accept auto-assigned chats. The authenticated shop owner can update only their own setting; customer service subaccounts are not supported in this API version. Set `can_accept_chat` to `true` to accept auto-assigned chats.
      * @summary UpdateAgentSettings
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
@@ -263,19 +263,19 @@ export class CustomerServiceV202309Api {
         });
     }
     /**
-     * Use this API to get all messages in a conversation between a buyer and a shop.  Calling this API does not mark the messages as read. You are suggested to call [Read Message](650a59f7c16ffe02b8e8db3f) to mark the messages read.
+     * Use this API to retrieve a page of messages in a conversation between a buyer and a shop. Calling this API does not mark messages as read. Call [Read Message](650a59f7c16ffe02b8e8db3f) to mark them as read.
      * @summary GetConversationMessages
      * @param conversationId Conversation ID
-     * @param pageSize Number of conversations in one page  Max 10.
+     * @param pageSize Number of messages to return per page. The value must be between 1 and 10, inclusive.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param pageToken Paging cursor, this means where this query should start. For the next page, use \&quot;next_page_token\&quot; in response.
      * @param locale System message\&#39;s display language. The messages sent by System will be returned in the setting language; The messages sent by the buyer, the shop, the CS agent will not be affected. The default value is en (English).  Possible enumerations: - de-DE (German, Germany) - en (English) - en-GB (English, United Kingdom) - es-ES (Spanish, Spain) - es-MX (Spanish, Latin America) - fr-FR (French, France) - id-ID (Indonesian, Indonesia) - it-IT (Italian, Italy) - ja-JP (Japanese) - ms-MY (Malay, Malaysia) - th-TH (Thai, Thailand) - vi-VN (Vietnamese, Vietnam) - pt-BR (Portuguese, Brazil) - zh-CN (Simplified Chinese, China)
      * @param sortOrder Sort order. Possible enumerations: - DESC(default) - ASC
      * @param sortField Sort messages by one of the following properties: - &#x60;create_time&#x60; (default) - &#x60;index&#x60;
-     * @param needData Need message.data
-     * @param needPlaintext Need message.plaintext
-     * @param timeZone Time zone for formatting date and time in messages. The timestamps in messages will be returned in the specified time zone; other message content will not be affected.  The value must follow the IANA time zone format (for example, Asia/Shanghai, America/Los_Angeles). The default value is UTC.
+     * @param needData Whether to request the &#x60;data&#x60; field for visible messages when structured data is available. Default: &#x60;false&#x60;.
+     * @param needPlaintext Whether to request the &#x60;plaintext&#x60; field for visible messages when a human-readable representation is available. Default: &#x60;false&#x60;.
+     * @param timeZone Time zone used to format date and time values in supported message content, including generated plaintext. This parameter does not change &#x60;create_time&#x60;, which remains a Unix timestamp in seconds. Use an IANA time zone name, such as &#x60;Asia/Shanghai&#x60; or &#x60;America/Los_Angeles&#x60;. Default: &#x60;UTC&#x60;.
      * @param shopCipher 
      */
     public async ConversationsConversationIdMessagesGet (conversationId: string, pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, locale?: string, sortOrder?: string, sortField?: string, needData?: boolean, needPlaintext?: boolean, timeZone?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202309GetConversationMessagesResponse;  }> {
@@ -396,7 +396,7 @@ export class CustomerServiceV202309Api {
         });
     }
     /**
-     * Use this API to send a message to the buyer in a conversation.
+     * Use this API to send a message to the buyer in a conversation. You cannot send messages after the conversation\'s messaging window expires.
      * @summary SendMessage
      * @param conversationId Conversation ID
      * @param xTtsAccessToken 
@@ -487,13 +487,13 @@ export class CustomerServiceV202309Api {
     }
     /**
      * Use this API to mark all messages sent by the buyer as read. You are suggested to call this API before replying to their messages.
-     * @summary ReadMessage
-     * @param conversationId 
+     * @summary MarkBuyerMessagesasRead
+     * @param conversationId The conversation ID, provided as a base-10 integer string. The conversation must belong to the authorized shop.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
      */
-    public async ConversationsConversationIdMessagesReadPost (conversationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202309ReadMessageResponse;  }> {
+    public async ConversationsConversationIdMessagesReadPost (conversationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202309MarkBuyerMessagesasReadResponse;  }> {
         const localVarPath = this.basePath + '/customer_service/202309/conversations/{conversation_id}/messages/read'
             .replace('{' + 'conversation_id' + '}', encodeURIComponent(String(conversationId)));
         let localVarQueryParameters: any = {};
@@ -557,13 +557,13 @@ export class CustomerServiceV202309Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: CustomerService202309ReadMessageResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: CustomerService202309MarkBuyerMessagesasReadResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "CustomerService202309ReadMessageResponse");
+                            body = ObjectSerializer.deserialize(body, "CustomerService202309MarkBuyerMessagesasReadResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -576,13 +576,13 @@ export class CustomerServiceV202309Api {
     /**
      * Use this API to retrieve a shop\'s conversations with buyers. 
      * @summary GetConversations
-     * @param pageSize Number of conversations on one page  Max 20. 
+     * @param pageSize Number of conversations to return per page. Must be between 1 and 20.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param pageToken Paging cursor, this means where this query should start. For the next page, use \&quot;next_page_token\&quot; in response.
      * @param locale System message\&#39;s display language. The messages sent by System will be returned in the setting language; The messages sent by the buyer, the shop, the CS agent will not be affected. The default value is en (English).  Possible enumerations: - de-DE (German, Germany) - en (English) - en-GB (English, United Kingdom) - es-ES (Spanish, Spain) - es-MX (Spanish, Latin America) - fr-FR (French, France) - id-ID (Indonesian, Indonesia) - it-IT (Italian, Italy) - ja-JP (Japanese) - ms-MY (Malay, Malaysia) - th-TH (Thai, Thailand) - vi-VN (Vietnamese, Vietnam) - pt-BR (Portuguese, Brazil) - zh-CN (Simplified Chinese, China)
-     * @param needSessionId Set to true when session id is required.
-     * @param needSessionInfo Set to true when session info is required.
+     * @param needSessionId Set to &#x60;true&#x60; to request &#x60;cur_session_id&#x60;. The field is returned only when the conversation has a current open session whose public phase is &#x60;AUTO_REPLY&#x60;, &#x60;QUEUED&#x60;, or &#x60;ASSIGNED&#x60;. Setting &#x60;need_session_info&#x60; to &#x60;true&#x60; also requests this field.
+     * @param needSessionInfo Set to &#x60;true&#x60; to request &#x60;cur_session&#x60; and &#x60;cur_session_id&#x60;. These fields are returned only when the conversation has a current open session whose public phase is &#x60;AUTO_REPLY&#x60;, &#x60;QUEUED&#x60;, or &#x60;ASSIGNED&#x60;.
      * @param shopCipher 
      */
     public async ConversationsGet (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, locale?: string, needSessionId?: boolean, needSessionInfo?: boolean, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202309GetConversationsResponse;  }> {
@@ -769,13 +769,13 @@ export class CustomerServiceV202309Api {
     }
     /**
      * You must use this API to upload the image first, before sending an image as a message using [Send Message](650a58bbbace3e02b7556286).
-     * @summary UploadBuyerMessagesImage
+     * @summary UploadImageforBuyerMessages
      * @param xTtsAccessToken 
      * @param contentType Allowed type: multipart/form-data
      * @param shopCipher 
      * @param data The format of the image must be jpg, gif, webp, or png. The size of the image must not exceed 10MB.
      */
-    public async ImagesUploadPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, data?: RequestFile, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202309UploadBuyerMessagesImageResponse;  }> {
+    public async ImagesUploadPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, data?: RequestFile, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202309UploadImageforBuyerMessagesResponse;  }> {
         const localVarPath = this.basePath + '/customer_service/202309/images/upload';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -838,13 +838,13 @@ export class CustomerServiceV202309Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: CustomerService202309UploadBuyerMessagesImageResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: CustomerService202309UploadImageforBuyerMessagesResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "CustomerService202309UploadBuyerMessagesImageResponse");
+                            body = ObjectSerializer.deserialize(body, "CustomerService202309UploadImageforBuyerMessagesResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

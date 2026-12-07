@@ -19,7 +19,7 @@ export declare class Fulfillment202512CreatePackagesRequestBodyDimension {
     */
     'length'?: string;
     /**
-    * The unit of measurement for the package dimensions.  Available values: - `CM` - `INCH`
+    * The unit of measurement for the package dimensions. Available values: - CM: Used in the UK, EMEA, and JP - INCH: Used in the US
     */
     'unit'?: string;
     /**

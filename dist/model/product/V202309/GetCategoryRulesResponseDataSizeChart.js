@@ -29,6 +29,21 @@ Product202309GetCategoryRulesResponseDataSizeChart.attributeTypeMap = [
         "name": "isSupported",
         "baseName": "is_supported",
         "type": "boolean"
+    },
+    {
+        "name": "measurementAndOptions",
+        "baseName": "measurement_and_options",
+        "type": "Array<Product202309GetCategoryRulesResponseDataSizeChartMeasurementAndOptions>"
+    },
+    {
+        "name": "sizeSystems",
+        "baseName": "size_systems",
+        "type": "Array<string>"
+    },
+    {
+        "name": "sizeTypes",
+        "baseName": "size_types",
+        "type": "Array<string>"
     }
 ];
 //# sourceMappingURL=GetCategoryRulesResponseDataSizeChart.js.map

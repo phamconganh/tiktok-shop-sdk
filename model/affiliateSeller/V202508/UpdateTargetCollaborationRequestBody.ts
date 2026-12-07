@@ -21,9 +21,12 @@ export class AffiliateSeller202508UpdateTargetCollaborationRequestBody {
     */
     'creatorUserOpenIds'?: Array<string>;
     /**
-    * The end time of the target collaboration.
+    * The end time of the target collaboration, as a Unix timestamp in seconds.
     */
     'endTime'?: string;
+    /**
+    * The free sample rules set by the seller in the target collaboration.
+    */
     'freeSampleRule'?: AffiliateSeller202508UpdateTargetCollaborationRequestBodyFreeSampleRule;
     /**
     * The name of the target collaboration.
@@ -33,6 +36,9 @@ export class AffiliateSeller202508UpdateTargetCollaborationRequestBody {
     * The information about the products provided by the seller for target collaboration with creators in the target collaboration. The maximum number of products is 100. When a product is deleted from the product list, if the deleted product has been added to the showcase by the creator, it will take effect at 0:00 the next day, otherwise it will take effect immediately.
     */
     'products'?: Array<AffiliateSeller202508UpdateTargetCollaborationRequestBodyProducts>;
+    /**
+    * Contact information for the seller in the target collaboration.
+    */
     'sellerContactInfo'?: AffiliateSeller202508UpdateTargetCollaborationRequestBodySellerContactInfo;
 
     static discriminator: string | undefined = undefined;

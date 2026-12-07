@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202309CreateProductRequestBodyProductTagOperations {
     /**
-    * true or false
+    * For the `AUCTION` product tag, set this to `true` to enable auction support. Set it to `false` to remove auction support and use fixed-price behavior. This legacy field is used only when `selling_format` is omitted; when both are provided, `selling_format` takes priority.
     */
     'enable'?: boolean;
     /**

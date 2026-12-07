@@ -70,7 +70,7 @@ class ProductV202312Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Retrieve a list of global products that meet the specified conditions.  This API will only return the key product properties. You can pass a returned global product ID to the [Get Global Product API](https://partner.tiktokshop.com/docv2/page/6509e2b0bace3e02b7490c96) to obtain more details about the product.
+     * Retrieve a list of global products that meet the specified conditions. Results are sorted by creation time in descending order. This API returns only key product properties. To obtain more details, pass a returned global product ID to the [Get Global Product API](https://partner.tiktokshop.com/docv2/page/6509e2b0bace3e02b7490c96).
      * @summary SearchGlobalProducts
      * @param pageSize The number of results to be returned per page.  Valid range: [1-100]
      * @param xTtsAccessToken

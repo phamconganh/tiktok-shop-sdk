@@ -12,7 +12,7 @@
 import { ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons } from './GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons';
 export declare class ReturnRefund202601GetDecisionEligibilityResponseDataDecisions {
     /**
-    * The reject reason name seller can use to reject buyer\'s return or cancellation request.
+    * The reject reasons available for an eligible reject decision. Each reason includes a name and localized display text.
     */
     'availableRejectReasons'?: Array<ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons>;
     /**
@@ -20,15 +20,15 @@ export declare class ReturnRefund202601GetDecisionEligibilityResponseDataDecisio
     */
     'decision'?: string;
     /**
-    * Use this field to recognize whether an decision is eligible for an return or cancellation: - TRUE - FALSE
+    * Whether this seller decision is currently eligible for the specified aftersales request. `true` means eligible; `false` means ineligible.
     */
     'eligible'?: boolean;
     /**
-    * The reason code for an ineligible decision.
+    * The reason code for an ineligible decision. This field is returned when eligible is false.
     */
     'ineligibleCode'?: number;
     /**
-    * The reason for an ineligible decision.
+    * The reason for an ineligible decision. This field is returned when eligible is false.
     */
     'ineligibleReason'?: string;
     static discriminator: string | undefined;

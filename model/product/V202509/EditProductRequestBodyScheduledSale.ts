@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202509EditProductRequestBodyScheduledSale {
     /**
-    * Whether scheduled listing is enabled for this product. If true, scheduled_sale_time must be provided.
+    * Whether scheduled listing is enabled for this product. If `true`, `schedule_sale_time` must be provided.
     */
     'isEnabledScheduledSale'?: boolean;
     /**

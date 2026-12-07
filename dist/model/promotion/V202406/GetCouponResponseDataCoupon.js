@@ -21,6 +21,11 @@ exports.Promotion202406GetCouponResponseDataCoupon = Promotion202406GetCouponRes
 Promotion202406GetCouponResponseDataCoupon.discriminator = undefined;
 Promotion202406GetCouponResponseDataCoupon.attributeTypeMap = [
     {
+        "name": "autoRenewal",
+        "baseName": "auto_renewal",
+        "type": "Promotion202406GetCouponResponseDataCouponAutoRenewal"
+    },
+    {
         "name": "claimDuration",
         "baseName": "claim_duration",
         "type": "Promotion202406GetCouponResponseDataCouponClaimDuration"
@@ -33,6 +38,11 @@ Promotion202406GetCouponResponseDataCoupon.attributeTypeMap = [
     {
         "name": "creationSource",
         "baseName": "creation_source",
+        "type": "string"
+    },
+    {
+        "name": "creatorOpenId",
+        "baseName": "creator_open_id",
         "type": "string"
     },
     {
@@ -53,6 +63,11 @@ Promotion202406GetCouponResponseDataCoupon.attributeTypeMap = [
     {
         "name": "id",
         "baseName": "id",
+        "type": "string"
+    },
+    {
+        "name": "liveEligibility",
+        "baseName": "live_eligibility",
         "type": "string"
     },
     {
@@ -79,6 +94,11 @@ Promotion202406GetCouponResponseDataCoupon.attributeTypeMap = [
         "name": "redemptionDuration",
         "baseName": "redemption_duration",
         "type": "Promotion202406GetCouponResponseDataCouponRedemptionDuration"
+    },
+    {
+        "name": "reviewRequirement",
+        "baseName": "review_requirement",
+        "type": "Promotion202406GetCouponResponseDataCouponReviewRequirement"
     },
     {
         "name": "sellerTnc",

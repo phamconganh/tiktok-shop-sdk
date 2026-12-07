@@ -19,16 +19,19 @@ export class Analytics202509GetShopVideoPerformanceOverviewResponseDataPerforman
     */
     'avgCustomers'?: number;
     /**
-    * Ratio of the number of product clicks compared to number of video views in raw decimal format. To calculate the percentage, multiple it by 100%. Example: 0.0528 <=> 5.28%
+    * Ratio of product clicks to video views, returned as a raw decimal string. Multiply it by 100 to calculate the percentage. When no metric data is available for an interval, this field is an empty string. Example: 0.0528 represents 5.28%.
     */
     'clickThroughRate'?: string;
     /**
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for videos.
+    */
     'gmv'?: Analytics202509GetShopVideoPerformanceOverviewResponseDataPerformanceIntervalsGmv;
     /**
-    * The number of product clicks from the video.
+    * The total number of product clicks from videos in the requested account_type during the interval. If account_type is omitted, all account types are included.
     */
     'productClicks'?: number;
     /**

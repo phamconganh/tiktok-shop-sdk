@@ -19,7 +19,7 @@ export class Analytics202509GetShopSKUPerformanceListResponseData {
     */
     'latestAvailableDate'?: string;
     /**
-    * Page token for the next page request.
+    * If nonempty, pass this token unchanged as `page_token` in the next request and reuse the same `start_date_ge`, `end_date_lt`, `page_size`, `sort_field`, `sort_order`, `currency`, `category_filter`, `product_status_filter`, and `product_ids` values. For optional parameters, preserve whether each parameter was omitted or present. An empty string means there are no more pages.
     */
     'nextPageToken'?: string;
     /**
@@ -27,7 +27,7 @@ export class Analytics202509GetShopSKUPerformanceListResponseData {
     */
     'skus'?: Array<Analytics202509GetShopSKUPerformanceListResponseDataSkus>;
     /**
-    * Total number of SKUs.
+    * Total number of SKUs matching the request filters across all pages.
     */
     'totalCount'?: number;
 

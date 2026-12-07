@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202309CreateCustomBrandsRequestBody {
     /**
-    * The brand name.  **Note**: - Length: [2, 30] - No language restrictions, but do not use Chinese. - The name will not be translated into multiple languages.
+    * The brand name.  **Note**: - Length: [2, 30] - No language restrictions, but do not use Chinese. - Do not use a name that already exists. - Do not include special fonts or emoticons. - Do not include 5 or more consecutive numbers. - The name will not be translated into multiple languages.
     */
     'name'?: string;
 

@@ -15,7 +15,7 @@ export declare class Product202502SearchProductsResponseDataProductsRecommendedC
     */
     'id'?: string;
     /**
-    * The name of the category in the country where the shop operates.
+    * The localized category name. For a shop in a region that supports multiple languages, a non-empty requested `locale` determines the language. Otherwise, the language is derived from the shop region.
     */
     'localName'?: string;
     static discriminator: string | undefined;

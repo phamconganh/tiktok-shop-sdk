@@ -11,7 +11,7 @@
  */
 export declare class Fulfillment202309MarkPackageAsShippedResponseDataWarning {
     /**
-    * Specific warning information.
+    * Human-readable warning that explains the idempotency or tracking-number/provider verification condition and any applicable next step.
     */
     'message'?: string;
     static discriminator: string | undefined;

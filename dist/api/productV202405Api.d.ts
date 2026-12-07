@@ -11,9 +11,9 @@
  */
 /// <reference types="node" />
 import http from 'http';
+import { Product202405GetProductDiagnosesResponse } from '../model/product/V202405/GetProductDiagnosesResponse';
 import { Product202405GetProductsSEOWordsResponse } from '../model/product/V202405/GetProductsSEOWordsResponse';
 import { Product202405GetRecommendedProductTitleAndDescriptionResponse } from '../model/product/V202405/GetRecommendedProductTitleAndDescriptionResponse';
-import { Product202405ProductInformationIssueDiagnosisResponse } from '../model/product/V202405/ProductInformationIssueDiagnosisResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum ProductV202405ApiApiKeys {
 }
@@ -37,7 +37,7 @@ export declare class ProductV202405Api {
     addInterceptor(interceptor: Interceptor): void;
     /**
      * Diagnose multiple existing live (status: `ACTIVATE`) products to obtain information that helps you to improve the product content, enhancing product visibility and customer trust. The returned information includes: - Listing quality information (available only for the US market). - Issues with the current product details and the overall recommendations - Auto-generated optimization suggestions targeted for specific product fields, including the title, description, and image. **Note**: This API focuses solely on optimizing product visibility and does not evaluate whether your product meets listing requirements. Quality issues identified by this API do not block your product from being listed. To verify listing requirements, use the [Check Product Listing API](650a0ee8f1fd3102b91c6493).
-     * @summary ProductInformationIssueDiagnosis
+     * @summary GetProductDiagnoses
      * @param productIds The list of product IDs that you want to diagnose.  **Note**: - Max number of IDs: 200 - The product must be live (status: &#x60;ACTIVATE&#x60;)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -49,7 +49,7 @@ export declare class ProductV202405Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Product202405ProductInformationIssueDiagnosisResponse;
+        body: Product202405GetProductDiagnosesResponse;
     }>;
     /**
      * Obtain SEO suggestions for product titles of live products (status: `ACTIVATE`) to enhance product visibility. Applicable only for the US, UK, and SEA markets.

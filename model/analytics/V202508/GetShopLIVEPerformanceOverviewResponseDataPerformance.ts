@@ -16,7 +16,7 @@ import { Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceInt
 
 export class Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformance {
     /**
-    * Same structure as \"intervals.\" It contains data for the previous time range with the same range length and granularity of the current time range. For example, if the current time range (represented in start_time_ge and end_time_lt) is from 2024-09-01 to 2024-09-08, with granularity \"ALL\", the comparison_intervals will contain data from 2024-08-25 to 2024-09-01 with granularity \"ALL\"
+    * When `with_comparison` is true, contains data for the previous period with the same structure as `intervals`, range length, and granularity as the current period. When `with_comparison` is false or omitted, this field is returned as an empty array. For example, if `start_date_ge` is 2024-09-01, `end_date_lt` is 2024-09-08, and `granularity` is `ALL`, `comparison_intervals` covers 2024-08-25 (inclusive) to 2024-09-01 (exclusive) with `ALL` granularity.
     */
     'comparisonIntervals'?: Array<Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceComparisonIntervals>;
     /**

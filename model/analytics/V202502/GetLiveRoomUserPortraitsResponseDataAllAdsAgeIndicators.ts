@@ -18,7 +18,7 @@ export class Analytics202502GetLiveRoomUserPortraitsResponseDataAllAdsAgeIndicat
     */
     'type'?: string;
     /**
-    * The value for the corresponding age indicator.
+    * The count for the corresponding age indicator.
     */
     'value'?: string;
 

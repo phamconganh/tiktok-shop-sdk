@@ -12,11 +12,11 @@
 import { Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos } from './UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos';
 export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscount {
     /**
-    * Configurations regarding Gift With Purchase (GWP) promotions.  A maximum of two `tier`s are permitted in SEA and UK. Only one `tier` is permitted in US.  And `threshold_type` must be the same across all `tier`s.
+    * Gift With Purchase (GWP) tier configurations. Provide at least one tier. A maximum of two tiers is permitted in SEA and the UK; only one tier is permitted in the US. `threshold_type` must be the same across all tiers.
     */
     'giftInfos'?: Array<Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos>;
     /**
-    * The receiving type of gift. Currently only supports one type: `ALL_RECEIVE` -`ALL_RECEIVE`: All gifts configured in the promotion can be collected.
+    * The receiving type of gift. Currently only one type is supported: - `ALL_RECEIVE`: All gifts configured in the promotion can be collected.
     */
     'giftReceivingType'?: string;
     static discriminator: string | undefined;

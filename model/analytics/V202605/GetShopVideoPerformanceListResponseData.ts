@@ -19,11 +19,11 @@ export class Analytics202605GetShopVideoPerformanceListResponseData {
     */
     'latestAvailableDate'?: string;
     /**
-    * Page token for the next page request.
+    * Page token for the next page request. Pass a nonempty returned token as `page_token` in the next request and reuse the same `start_date_ge`, `end_date_lt`, `sort_field`, `sort_order`, `currency`, `account_type`, and `page_size` values. An empty value means there are no more pages.
     */
     'nextPageToken'?: string;
     /**
-    * Total number of videos.
+    * Total number of videos matching the request filters across all pages.
     */
     'totalCount'?: number;
     /**

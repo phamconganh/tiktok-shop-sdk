@@ -11,6 +11,9 @@
  */
 import { Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv } from './GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv';
 export declare class Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance {
+    /**
+    * Gross merchandise value: Total amount paid for orders during the selected period, including canceled and refunded orders.
+    */
     'gmv'?: Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformanceGmv;
     /**
     * Number of items sold.

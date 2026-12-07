@@ -15,7 +15,7 @@ export declare class Analytics202502GetLiveRoomTrafficPerformanceResponseDataTra
     */
     'name'?: string;
     /**
-    * Watch page value, e.g. Watch count
+    * The live room watch count attributed to the traffic sub-source.
     */
     'watchPv'?: number;
     static discriminator: string | undefined;

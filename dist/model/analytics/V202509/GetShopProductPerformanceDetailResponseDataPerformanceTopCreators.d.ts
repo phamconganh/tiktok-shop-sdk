@@ -23,6 +23,9 @@ export declare class Analytics202509GetShopProductPerformanceDetailResponseDataP
     * The URL to the creator\'s profile picture.
     */
     'creatorProfile'?: string;
+    /**
+    * The GMV created by this creator.
+    */
     'gmv'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreatorsGmv;
     /**
     * Number of items sold by this creator.

@@ -14,7 +14,7 @@ import { Product202309SearchProductsResponseDataProductsScheduledSale } from './
 import { Product202309SearchProductsResponseDataProductsSkus } from './SearchProductsResponseDataProductsSkus';
 export declare class Product202309SearchProductsResponseDataProducts {
     /**
-    * The time when the product is created. Unix timestamp.
+    * The time when the product was created. Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -26,6 +26,10 @@ export declare class Product202309SearchProductsResponseDataProducts {
     */
     'productSyncFailReasons'?: Array<string>;
     /**
+    * Product tag to identity special type product Possible values: AUCTION、LIVE_QUICK
+    */
+    'productTags'?: Array<string>;
+    /**
     * Recommended categories for the product based on the product title, description, and images.
     */
     'recommendedCategories'?: Array<Product202309SearchProductsResponseDataProductsRecommendedCategories>;
@@ -33,6 +37,9 @@ export declare class Product202309SearchProductsResponseDataProducts {
     * The regions where the product is sold. Possible values: - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IE: Ireland - IT: Italy - JP: Japan - MX: Mexico - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam
     */
     'salesRegions'?: Array<string>;
+    /**
+    * Scheduled listing configuration for the product, including whether scheduled listing is enabled and the scheduled listing time.
+    */
     'scheduledSale'?: Product202309SearchProductsResponseDataProductsScheduledSale;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.
@@ -47,7 +54,7 @@ export declare class Product202309SearchProductsResponseDataProducts {
     */
     'title'?: string;
     /**
-    * The time when the product is last updated. Unix timestamp.
+    * The time when the product was last updated. Unix timestamp in seconds.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

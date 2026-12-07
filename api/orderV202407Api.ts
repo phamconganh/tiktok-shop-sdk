@@ -15,7 +15,7 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Order202407GetPriceDetailResponse } from '../model/order/V202407/GetPriceDetailResponse';
+import { Order202407GetOrderPriceDetailsResponse } from '../model/order/V202407/GetOrderPriceDetailsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,13 +90,13 @@ export class OrderV202407Api {
 
     /**
      * Get the detailed pricing calculation information of an order or a line item, including vouchers, tax, etc.
-     * @summary GetPriceDetail
+     * @summary GetOrderPriceDetails
      * @param orderId Order ID
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
      */
-    public async OrdersOrderIdPriceDetailGet (orderId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Order202407GetPriceDetailResponse;  }> {
+    public async OrdersOrderIdPriceDetailGet (orderId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Order202407GetOrderPriceDetailsResponse;  }> {
         const localVarPath = this.basePath + '/order/202407/orders/{order_id}/price_detail'
             .replace('{' + 'order_id' + '}', encodeURIComponent(String(orderId)));
         let localVarQueryParameters: any = {};
@@ -160,13 +160,13 @@ export class OrderV202407Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Order202407GetPriceDetailResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Order202407GetOrderPriceDetailsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Order202407GetPriceDetailResponse");
+                            body = ObjectSerializer.deserialize(body, "Order202407GetOrderPriceDetailsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

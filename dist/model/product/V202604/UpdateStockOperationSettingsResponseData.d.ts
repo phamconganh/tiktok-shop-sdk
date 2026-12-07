@@ -11,6 +11,9 @@
  */
 import { Product202604UpdateStockOperationSettingsResponseDataStockOperation } from './UpdateStockOperationSettingsResponseDataStockOperation';
 export declare class Product202604UpdateStockOperationSettingsResponseData {
+    /**
+    * The update result of stock operation
+    */
     'stockOperation'?: Product202604UpdateStockOperationSettingsResponseDataStockOperation;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202604GetOpportunityDetailResponseDataOpportunityContentData {
     /**
-    * Search PV count of all short videos with shopping intent associated with product opportunity.
+    * The search page-view count for shoppable short videos associated with this product opportunity over the previous 30 days, returned as an approximate bucket: `<100`, a rounded-down hundreds value such as `300+`, a rounded-down thousands value such as `12k+`, a rounded-down millions value such as `1M+`, or `100M+`.
     */
     'shoppableVideoSearchPv'?: string;
     /**

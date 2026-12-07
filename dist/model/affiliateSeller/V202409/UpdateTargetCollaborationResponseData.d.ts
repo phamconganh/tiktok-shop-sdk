@@ -16,6 +16,9 @@ export declare class AffiliateSeller202409UpdateTargetCollaborationResponseData 
     * A list of creators and products with target collaboration conflicts that caused target collaboration update failure.
     */
     'targetCollaborationConflicts'?: Array<AffiliateSeller202409UpdateTargetCollaborationResponseDataTargetCollaborationConflicts>;
+    /**
+    * Describe which fields were not updated successfully.
+    */
     'updateFailed'?: AffiliateSeller202409UpdateTargetCollaborationResponseDataUpdateFailed;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

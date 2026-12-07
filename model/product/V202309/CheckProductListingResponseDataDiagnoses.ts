@@ -23,6 +23,9 @@ export class Product202309CheckProductListingResponseDataDiagnoses {
     * The product field being diagnosed.  Possible values:  - TITLE: Product title - DESCRIPTION: Product description - IMAGE: Product image displayed in the image gallery  - ATTRIBUTE: Product attribute - SIZE_CHART: Product size chart
     */
     'field'?: string;
+    /**
+    * Improvement suggestions.
+    */
     'suggestions'?: Product202309CheckProductListingResponseDataDiagnosesSuggestions;
 
     static discriminator: string | undefined = undefined;

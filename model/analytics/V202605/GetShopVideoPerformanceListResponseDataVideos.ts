@@ -11,29 +11,56 @@
  */
 
 import { RequestFile } from '../../models';
+import { Analytics202605GetShopVideoPerformanceListResponseDataVideosAttributedGmv } from './GetShopVideoPerformanceListResponseDataVideosAttributedGmv';
 import { Analytics202605GetShopVideoPerformanceListResponseDataVideosCreator } from './GetShopVideoPerformanceListResponseDataVideosCreator';
 import { Analytics202605GetShopVideoPerformanceListResponseDataVideosGmv } from './GetShopVideoPerformanceListResponseDataVideosGmv';
 import { Analytics202605GetShopVideoPerformanceListResponseDataVideosGpm } from './GetShopVideoPerformanceListResponseDataVideosGpm';
+import { Analytics202605GetShopVideoPerformanceListResponseDataVideosIndirectGmv } from './GetShopVideoPerformanceListResponseDataVideosIndirectGmv';
 import { Analytics202605GetShopVideoPerformanceListResponseDataVideosProducts } from './GetShopVideoPerformanceListResponseDataVideosProducts';
 
 export class Analytics202605GetShopVideoPerformanceListResponseDataVideos {
     /**
-    * Daily average customers
+    * Whether the video can be used for advertising.
+    */
+    'advertisable'?: boolean;
+    /**
+    * Total GMV attributed to the video.
+    */
+    'attributedGmv'?: Analytics202605GetShopVideoPerformanceListResponseDataVideosAttributedGmv;
+    /**
+    * Daily average customers.
     */
     'avgCustomers'?: number;
     /**
-    * Ratio of the number of product clicks compared to number of video views in raw decimal format. To calculate the percentage, multiple it by 100%. Example: 0.0528 <=> 5.28%
+    * Ratio of product clicks to video views in raw decimal format.
     */
     'clickThroughRate'?: string;
+    /**
+    * Number of comments received by the video.
+    */
+    'comments'?: number;
+    /**
+    * Creator information for the video.
+    */
     'creator'?: Analytics202605GetShopVideoPerformanceListResponseDataVideosCreator;
     /**
-    * Video duration in seconds
+    * Click-to-order rate in raw decimal format.
+    */
+    'ctor'?: string;
+    /**
+    * Video duration in seconds.
     */
     'duration'?: number;
+    /**
+    * GMV directly attributed to the video.
+    */
     'gmv'?: Analytics202605GetShopVideoPerformanceListResponseDataVideosGmv;
+    /**
+    * Average GMV generated from 1,000 video views.
+    */
     'gpm'?: Analytics202605GetShopVideoPerformanceListResponseDataVideosGpm;
     /**
-    * The hash tags of the video
+    * Hash tags of the video.
     */
     'hashTags'?: Array<string>;
     /**
@@ -41,13 +68,41 @@ export class Analytics202605GetShopVideoPerformanceListResponseDataVideos {
     */
     'id'?: string;
     /**
-    * Number of units sold from the current video.
+    * Indirect GMV attributed to the video.
+    */
+    'indirectGmv'?: Analytics202605GetShopVideoPerformanceListResponseDataVideosIndirectGmv;
+    /**
+    * Number of units sold from the video.
     */
     'itemsSold'?: number;
     /**
-    * List of products promoted in the video.
+    * Number of likes received by the video.
+    */
+    'likes'?: number;
+    /**
+    * Number of new followers attributed to the video.
+    */
+    'newFollowers'?: number;
+    /**
+    * Number of product clicks from the video.
+    */
+    'productClicks'?: number;
+    /**
+    * Number of product impressions from the video.
+    */
+    'productImpressions'?: number;
+    /**
+    * Products promoted in the video.
     */
     'products'?: Array<Analytics202605GetShopVideoPerformanceListResponseDataVideosProducts>;
+    /**
+    * Review classification of the video.
+    */
+    'reviewType'?: string;
+    /**
+    * Number of times the video was shared.
+    */
+    'shares'?: number;
     /**
     * The total number of paid SKU orders placed directly from the current video.
     */
@@ -61,7 +116,19 @@ export class Analytics202605GetShopVideoPerformanceListResponseDataVideos {
     */
     'username'?: string;
     /**
-    * Date and time video was posted (ISO 8601 format)
+    * Number of clicks from the video to a LIVE session.
+    */
+    'vToLClicks'?: number;
+    /**
+    * Rate of clicks from the video to a LIVE session in raw decimal format.
+    */
+    'vToLRate'?: string;
+    /**
+    * Video completion rate in raw decimal format.
+    */
+    'videoFinishRate'?: string;
+    /**
+    * Date and time when the video was posted.
     */
     'videoPostTime'?: string;
     /**
@@ -73,6 +140,16 @@ export class Analytics202605GetShopVideoPerformanceListResponseDataVideos {
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
         {
+            "name": "advertisable",
+            "baseName": "advertisable",
+            "type": "boolean"
+        },
+        {
+            "name": "attributedGmv",
+            "baseName": "attributed_gmv",
+            "type": "Analytics202605GetShopVideoPerformanceListResponseDataVideosAttributedGmv"
+        },
+        {
             "name": "avgCustomers",
             "baseName": "avg_customers",
             "type": "number"
@@ -83,9 +160,19 @@ export class Analytics202605GetShopVideoPerformanceListResponseDataVideos {
             "type": "string"
         },
         {
+            "name": "comments",
+            "baseName": "comments",
+            "type": "number"
+        },
+        {
             "name": "creator",
             "baseName": "creator",
             "type": "Analytics202605GetShopVideoPerformanceListResponseDataVideosCreator"
+        },
+        {
+            "name": "ctor",
+            "baseName": "ctor",
+            "type": "string"
         },
         {
             "name": "duration",
@@ -113,14 +200,49 @@ export class Analytics202605GetShopVideoPerformanceListResponseDataVideos {
             "type": "string"
         },
         {
+            "name": "indirectGmv",
+            "baseName": "indirect_gmv",
+            "type": "Analytics202605GetShopVideoPerformanceListResponseDataVideosIndirectGmv"
+        },
+        {
             "name": "itemsSold",
             "baseName": "items_sold",
+            "type": "number"
+        },
+        {
+            "name": "likes",
+            "baseName": "likes",
+            "type": "number"
+        },
+        {
+            "name": "newFollowers",
+            "baseName": "new_followers",
+            "type": "number"
+        },
+        {
+            "name": "productClicks",
+            "baseName": "product_clicks",
+            "type": "number"
+        },
+        {
+            "name": "productImpressions",
+            "baseName": "product_impressions",
             "type": "number"
         },
         {
             "name": "products",
             "baseName": "products",
             "type": "Array<Analytics202605GetShopVideoPerformanceListResponseDataVideosProducts>"
+        },
+        {
+            "name": "reviewType",
+            "baseName": "review_type",
+            "type": "string"
+        },
+        {
+            "name": "shares",
+            "baseName": "shares",
+            "type": "number"
         },
         {
             "name": "skuOrders",
@@ -135,6 +257,21 @@ export class Analytics202605GetShopVideoPerformanceListResponseDataVideos {
         {
             "name": "username",
             "baseName": "username",
+            "type": "string"
+        },
+        {
+            "name": "vToLClicks",
+            "baseName": "v_to_l_clicks",
+            "type": "number"
+        },
+        {
+            "name": "vToLRate",
+            "baseName": "v_to_l_rate",
+            "type": "string"
+        },
+        {
+            "name": "videoFinishRate",
+            "baseName": "video_finish_rate",
             "type": "string"
         },
         {

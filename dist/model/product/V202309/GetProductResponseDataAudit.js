@@ -21,6 +21,11 @@ exports.Product202309GetProductResponseDataAudit = Product202309GetProductRespon
 Product202309GetProductResponseDataAudit.discriminator = undefined;
 Product202309GetProductResponseDataAudit.attributeTypeMap = [
     {
+        "name": "notSubmittedReasons",
+        "baseName": "not_submitted_reasons",
+        "type": "Array<string>"
+    },
+    {
         "name": "preApprovedReasons",
         "baseName": "pre_approved_reasons",
         "type": "Array<string>"

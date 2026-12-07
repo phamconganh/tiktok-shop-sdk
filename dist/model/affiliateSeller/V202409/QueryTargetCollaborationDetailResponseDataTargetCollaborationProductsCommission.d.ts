@@ -15,7 +15,7 @@ export declare class AffiliateSeller202409QueryTargetCollaborationDetailResponse
     */
     'currency'?: string;
     /**
-    * Commission effective time. It is a timestamp.
+    * The commission effective time as a string containing a Unix timestamp in seconds (UTC).
     */
     'effectiveTime'?: string;
     /**

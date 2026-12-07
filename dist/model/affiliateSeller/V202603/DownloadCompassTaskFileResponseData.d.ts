@@ -11,6 +11,9 @@
  */
 import { AffiliateSeller202603DownloadCompassTaskFileResponseDataFile } from './DownloadCompassTaskFileResponseDataFile';
 export declare class AffiliateSeller202603DownloadCompassTaskFileResponseData {
+    /**
+    * The downloadable file
+    */
     'file'?: AffiliateSeller202603DownloadCompassTaskFileResponseDataFile;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

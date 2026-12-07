@@ -22,7 +22,7 @@ export class ReturnRefund202309CalculateRefundResponseDataOrderRefundAmount {
     */
     'refundShippingFee'?: string;
     /**
-    * Total price of item be returned.
+    * Subtotal amount included in the calculated refund.
     */
     'refundSubtotal'?: string;
     /**

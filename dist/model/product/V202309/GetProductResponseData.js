@@ -86,6 +86,11 @@ Product202309GetProductResponseData.attributeTypeMap = [
         "type": "Array<Product202309GetProductResponseDataIntegratedPlatformStatuses>"
     },
     {
+        "name": "isBlindBox",
+        "baseName": "is_blind_box",
+        "type": "boolean"
+    },
+    {
         "name": "isCodAllowed",
         "baseName": "is_cod_allowed",
         "type": "boolean"
@@ -141,6 +146,11 @@ Product202309GetProductResponseData.attributeTypeMap = [
         "type": "Product202309GetProductResponseDataPackageWeight"
     },
     {
+        "name": "podInfo",
+        "baseName": "pod_info",
+        "type": "Product202309GetProductResponseDataPodInfo"
+    },
+    {
         "name": "prescriptionRequirement",
         "baseName": "prescription_requirement",
         "type": "Product202309GetProductResponseDataPrescriptionRequirement"
@@ -154,6 +164,11 @@ Product202309GetProductResponseData.attributeTypeMap = [
         "name": "productAttributes",
         "baseName": "product_attributes",
         "type": "Array<Product202309GetProductResponseDataProductAttributes>"
+    },
+    {
+        "name": "productDetailUrl",
+        "baseName": "product_detail_url",
+        "type": "string"
     },
     {
         "name": "productFamilies",
@@ -194,6 +209,11 @@ Product202309GetProductResponseData.attributeTypeMap = [
         "name": "searchTerms",
         "baseName": "search_terms",
         "type": "Array<string>"
+    },
+    {
+        "name": "sellingFormat",
+        "baseName": "selling_format",
+        "type": "string"
     },
     {
         "name": "shippingInsuranceRequirement",

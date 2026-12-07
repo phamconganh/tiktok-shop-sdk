@@ -12,9 +12,12 @@
 import { AffiliateCreator202405GetShowcaseProductsResponseDataProductsCollaborationPartner } from './GetShowcaseProductsResponseDataProductsCollaborationPartner';
 export declare class AffiliateCreator202405GetShowcaseProductsResponseDataProductsCollaboration {
     /**
-    * The open or target collaboration identifier.
+    * The collaboration identifier.
     */
     'id'?: string;
+    /**
+    * The partner information.
+    */
     'partner'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsCollaborationPartner;
     /**
     * The collaboration type. This an enumerated type with values: 1 - Open Collaboration 2 - Target Collaboration 5 - Partner Campaign 11 - Flat Fee 12 - Collaboration Plus 13 - Affiliate Promotion

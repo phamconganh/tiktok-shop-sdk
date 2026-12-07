@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202604UpdateStockOperationSettingsRequestBodyStockOperationSetting {
     /**
-    * Controls whether  canceled order quantities are auto-restock. Only applies to seller-fulfilled (FBM) orders.
+    * Controls automatic restocking after a seller-fulfilled (FBM) order is canceled. For an otherwise valid request, omitting `stock_operation_setting` or `enable_auto_restock` is treated as `false`. - `true`: Enable automatic restocking. - `false`: Disable automatic restocking.
     */
     'enableAutoRestock'?: boolean;
 

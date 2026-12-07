@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission = void 0;
-class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission {
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission = void 0;
+class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission {
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission = AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission.discriminator = undefined;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission.attributeTypeMap = [
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission = AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission.discriminator = undefined;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartner
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission.js.map

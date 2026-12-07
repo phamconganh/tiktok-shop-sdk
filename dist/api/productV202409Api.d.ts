@@ -45,7 +45,7 @@ export declare class ProductV202409Api {
     setApiKey(key: ProductV202409ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Edit the details of a manufacturer in the EU languages supported by TikTok Shop. Include the locale code to edit the responsible person\'s information in a particular language. Target seller: Local sellers operating in EU countries **Note**: - Updates are handled per top-level property, so all non-empty fields within an updated object must be supplied to prevent overwriting with blanks. - For top-level properties (e.g. `name`, `email`) that are not nested in an object, you can update them individually. Omitting these properties in the request will leave them unchanged. - If you need to edit any nested property within an object, you must provide values for all nested properties of that object. Any omitted nested properties will be overwritten with blanks. For example, if you want to update `phone_number.local_number`, you must also include the `country_code` property to avoid data loss for that property.
+     * Edit the details of a manufacturer in the EU languages supported by TikTok Shop. Include the locale code to edit the manufacturer\'s information in a particular language. Target seller: Local sellers operating in EU countries **Note**: - The manufacturer name, registered trade name, email address, local phone number, and the address field must not contain Chinese characters. - Updates are handled per top-level property, so all non-empty fields within an updated object must be supplied to prevent overwriting with blanks. - For top-level properties (e.g. `name`, `email`) that are not nested in an object, you can update them individually. Omitting these properties in the request will leave them unchanged. - If you need to edit any nested property within an object, you must provide values for all nested properties of that object. Any omitted nested properties will be overwritten with blanks. For an available phone number, provide `availability=AVAILABLE`, `country_code`, and `local_number` together. If `availability=UNAVAILABLE` is supported for the seller, provide `availability=UNAVAILABLE` and omit `country_code` and `local_number`; otherwise, a valid phone number is still required.
      * @summary PartialEditManufacturer
      * @param manufacturerId The manufacturer ID in TikTok Shop.
      * @param xTtsAccessToken
@@ -76,7 +76,7 @@ export declare class ProductV202409Api {
         body: Product202409CreateManufacturerResponse;
     }>;
     /**
-     * Retrieve a list of manufacturers based on their ID or keywords. When creating a product, pass the returned `manufacturer_id` to associate the product with the manufacturer. Target seller: Local sellers operating in EU countries
+     * Retrieve a list of manufacturers based on their ID or keywords. When creating a product with the [Create Product API](https://partner.tiktokshop.com/docv2/page/6502fc8da57708028b42b18a), pass a returned manufacturer\'s `id` as an element of `manufacturer_ids`. Target seller: Local sellers operating in EU countries
      * @summary SearchManufacturers
      * @param pageSize The number of results to be returned per page.  Valid range: [1-100]
      * @param xTtsAccessToken
@@ -124,7 +124,7 @@ export declare class ProductV202409Api {
         body: Product202409PartialEditResponsiblePersonResponse;
     }>;
     /**
-     * Retrieve a list of responsible persons based on their ID or keywords. When creating a product, pass the returned `responsible_person_id` to associate the product with the responsible person. Target seller: Local sellers operating in EU countries
+     * Retrieve a list of responsible persons based on their ID or keywords. When creating a product with the [Create Product API](https://partner.tiktokshop.com/docv2/page/6502fc8da57708028b42b18a), pass a returned responsible person\'s `id` as an element of `responsible_person_ids`. Target seller: Local sellers operating in EU countries
      * @summary SearchResponsiblePersons
      * @param pageSize The number of results to be returned per page.  Valid range: [1-100]
      * @param xTtsAccessToken

@@ -30,9 +30,12 @@ export class AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTarg
     */
     'creators'?: Array<AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTargetCollaborationCreators>;
     /**
-    * The end time of the target collaboration.
+    * The end time of the target collaboration, as a Unix timestamp in seconds.
     */
     'endTime'?: number;
+    /**
+    * The free sample rules set by the seller in the target collaboration.
+    */
     'freeSampleRule'?: AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTargetCollaborationFreeSampleRule;
     /**
     * Target collaboration ID.
@@ -54,13 +57,16 @@ export class AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTarg
     * The information of products in the target collaboration.
     */
     'products'?: Array<AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTargetCollaborationProducts>;
+    /**
+    * Contact information for the seller in the target collaboration.
+    */
     'sellerContactInfo'?: AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTargetCollaborationSellerContactInfo;
     /**
     * This field indicates the number of creators who added the product to the showcase from target collaboration. The count will only include the NORMAL state.
     */
     'showcaseCreatorCount'?: number;
     /**
-    * The start time of the target collaboration.
+    * The start time of the target collaboration, as a Unix timestamp in seconds.
     */
     'startTime'?: number;
     /**
@@ -68,7 +74,7 @@ export class AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTarg
     */
     'type'?: string;
     /**
-    * The update time of the target collaboration.
+    * The time when the target collaboration was last updated, as a Unix timestamp in seconds.
     */
     'updateTime'?: number;
 

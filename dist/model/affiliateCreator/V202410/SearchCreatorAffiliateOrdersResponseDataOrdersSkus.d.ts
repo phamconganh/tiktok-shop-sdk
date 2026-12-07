@@ -28,26 +28,44 @@ import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSku
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner';
 import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo } from './SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo';
 export declare class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus {
+    /**
+    * An object representing the actual bonus commission, calculated by multiplying the actual commission base by the commission bonus rate.
+    */
     'actualBonusCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualBonusCommission;
+    /**
+    * Represents the final earnings of this sku, calculated by multiplying the actual commission base by the total commission rate, and then deducting the taxes or revenue sharing with the agency amount.
+    */
     'actualCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommission;
+    /**
+    * An object representing the actual commission base, calculated by multiplying the product sale price by the number of products sold, subtracting returned and refunded orders.
+    */
     'actualCommissionBase'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCommissionBase;
+    /**
+    * Actual creator commission reward fee.
+    */
     'actualCreatorCommissionRewardFee'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee;
+    /**
+    * An object representing the actual shop ads commission, calculated by multiplying the commission base by the shop_ads_commission_rate.
+    */
     'actualShopAdsCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualShopAdsCommission;
+    /**
+    * An object representing the actual standard affiliate commission, calculated by multiplying the commission base by the standard_commission_rate.
+    */
     'actualStandardCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusActualStandardCommission;
     /**
     * The campaign identifier associated with the order.
     */
     'campaignId'?: string;
     /**
-    * The commission bonus rate associated with the collaboration. Expressed in units of hundredths of a percent formatted as a string. The percent sign % is not included in the string. For example, 3000 represents a 30% commission.
+    * The commission bonus rate associated with the collaboration. It is expressed in hundredths of a percent; the percent sign (`%`) is not included. For example, `3000` represents a 30% commission.
     */
     'commissionBonusRate'?: number;
     /**
-    * Determine order commission be calculated based on fixed commission model or tiering model
+    * The commission model used for the order. Possible values: - Fixed commission - Tiered commission
     */
     'commissionModel'?: string;
     /**
-    * The total commission rate of this SKU, equal to the sum of standard commission rate + shop ads commission rate + bonus rate + reward rate. Expressed in units of hundredths of a percent formatted as a string. The percent sign % is not included in the string. For example, 3000 represents a 30% commission.
+    * The total commission rate for this SKU, equal to the sum of the standard commission rate, shop ads commission rate, bonus rate, and reward rate. It is expressed in hundredths of a percent; the percent sign (`%`) is not included. For example, `3000` represents a 30% commission.
     */
     'commissionRate'?: number;
     /**
@@ -63,30 +81,64 @@ export declare class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseD
     */
     'contentType'?: string;
     /**
-    * The commission reward rate affiliate partners allocate to creators
+    * The commission reward rate that an affiliate partner allocates to the creator. It is expressed in hundredths of a percent; the percent sign (`%`) is not included. For example, `1000` represents 10%.
     */
     'creatorCommissionRewardRate'?: number;
+    /**
+    * An object representing the estimated bonus commission, calculated by multiplying the estimated commission base by the commission bonus rate.
+    */
     'estimatedBonusCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedBonusCommission;
+    /**
+    * The creator\'s total estimated commission earnings for this SKU after applicable additions and deductions.
+    */
     'estimatedCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommission;
+    /**
+    * An object representing the estimated base commission at the time of order creation.
+    */
     'estimatedCommissionBase'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase;
+    /**
+    * Estimated creator commission reward fee.
+    */
     'estimatedCreatorCommissionRewardFee'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee;
+    /**
+    * An object representing the estimated shop ads commission, calculated by multiplying the estimated commission base by the shop_ads_commission_rate
+    */
     'estimatedShopAdsCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedShopAdsCommission;
+    /**
+    * An object representing the estimated standard affiliate commission, calculated by multiplying the estimated commission base by the `standard_commission_rate`.
+    */
     'estimatedStandardCommission'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusEstimatedStandardCommission;
     /**
     * The SKU identifier.
     */
     'id'?: string;
+    /**
+    * Carousel content may involve a commission rate discount. Returns true when the order is attributed to carousel content.
+    */
+    'isCarousel'?: boolean;
+    /**
+    * Only for Mexico creator, platform collected related revenue taxes on behalf of government based on regulation.
+    */
     'isr'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr;
+    /**
+    * Only for Mexico creator, platform collected related revenue taxes on behalf of government based on regulation.
+    */
     'iva'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIva;
     /**
-    * The time when the record was last updated.
+    * The time when the record was last updated, as a Unix timestamp in seconds (UTC).
     */
     'lastUpdateTime'?: number;
     /**
     * The open collaboration identifier associated with the order.
     */
     'openCollaborationId'?: string;
+    /**
+    * Only for VN/TH/PH/ID creators, sellers collect related withholding taxes based on regulation.
+    */
     'pit'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPit;
+    /**
+    * An object representing the localized price of the product.
+    */
     'price'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusPrice;
     /**
     * The product identifier.
@@ -97,20 +149,23 @@ export declare class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseD
     */
     'productName'?: string;
     /**
-    * The total number of SKUs per order, calculated by aggregating the number of ordered product SKUs associated with the order.
+    * The quantity of this SKU in the order, including refunded units.
     */
     'quantity'?: number;
     /**
-    * The total number of refunded SKUs associated with the order.
+    * The refunded quantity for this SKU in the order.
     */
     'refundedQuantity'?: number;
     /**
-    * The total number of returned SKUs associated with the order.
+    * The returned quantity for this SKU in the order.
     */
     'returnedQuantity'?: number;
+    /**
+    * The amount of the creator\'s after-tax revenue shared with the affiliated institution under the applicable fee agreement.
+    */
     'sharedWithPartner'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusSharedWithPartner;
     /**
-    * The commission rate received by a creator for a sale associated with a specific piece of content. Expressed in units of hundredths of a percent formatted as a string. The percent sign % is not included in the string. For example, 3000 represents a 30% commission.
+    * The commission rate received by a creator for a sale associated with a specific piece of content. It is expressed in hundredths of a percent; the percent sign (`%`) is not included. For example, `3000` represents a 30% commission.
     */
     'shopAdsCommissionRate'?: number;
     /**
@@ -118,7 +173,7 @@ export declare class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseD
     */
     'shopName'?: string;
     /**
-    * The standard affiliate commission rate associated with the collaboration. Expressed in units of hundredths of a percent formatted as a string. The percent sign % is not included in the string. For example, 3000 represents a 30% commission.
+    * The standard affiliate commission rate associated with the collaboration. It is expressed in hundredths of a percent; the percent sign (`%`) is not included. For example, `3000` represents a 30% commission.
     */
     'standardCommissionRate'?: number;
     /**
@@ -129,6 +184,9 @@ export declare class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseD
     * The target collaboration identifier associated with the order.
     */
     'targetCollaborationId'?: string;
+    /**
+    * Extra information for tracing purposes.
+    */
     'traceInfo'?: AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

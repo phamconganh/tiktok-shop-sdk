@@ -15,7 +15,7 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliateCreator202412GetCreatorApplicableSampleLabelResponse } from '../model/affiliateCreator/V202412/GetCreatorApplicableSampleLabelResponse';
+import { AffiliateCreator202412CheckCreatorSampleEligibilityResponse } from '../model/affiliateCreator/V202412/CheckCreatorSampleEligibilityResponse';
 import { AffiliateCreator202412GetCreatorSampleApplicationDetailRequestBody } from '../model/affiliateCreator/V202412/GetCreatorSampleApplicationDetailRequestBody';
 import { AffiliateCreator202412GetCreatorSampleApplicationDetailResponse } from '../model/affiliateCreator/V202412/GetCreatorSampleApplicationDetailResponse';
 import { AffiliateCreator202412SearchCreatorSampleApplicationsRequestBody } from '../model/affiliateCreator/V202412/SearchCreatorSampleApplicationsRequestBody';
@@ -93,11 +93,11 @@ export class AffiliateCreatorV202412Api {
     }
 
     /**
-     * Get sample application list of creator.
+     * Search sample applications for the authenticated creator.
      * @summary SearchCreatorSampleApplications
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken The page token returned in &#x60;next_page_token&#x60; by the previous response. Omit this parameter for the first request. For subsequent pages, pass the returned token and reuse the same &#x60;application_statuses&#x60; value.
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 50. Default 20
      * @param SearchCreatorSampleApplicationsRequestBody 
      */
@@ -260,12 +260,12 @@ export class AffiliateCreatorV202412Api {
     }
     /**
      * Check if a creator can apply for a sample of a specific product.
-     * @summary GetCreatorApplicableSampleLabel
+     * @summary CheckCreatorSampleEligibility
      * @param productId The TikTok Shop product identifier.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      */
-    public async SamplesLabelsGet (productId: string, xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202412GetCreatorApplicableSampleLabelResponse;  }> {
+    public async SamplesLabelsGet (productId: string, xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202412CheckCreatorSampleEligibilityResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_creator/202412/samples/labels';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -328,13 +328,13 @@ export class AffiliateCreatorV202412Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202412GetCreatorApplicableSampleLabelResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202412CheckCreatorSampleEligibilityResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202412GetCreatorApplicableSampleLabelResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202412CheckCreatorSampleEligibilityResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

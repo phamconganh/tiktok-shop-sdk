@@ -17,24 +17,31 @@ export declare class Promotion202309SearchPromotionActivitiesResponseDataActivit
     */
     'activityCommands'?: Array<string>;
     /**
-    * The type of activities. Possible values: - `FIXED_PRICE`: product discount activity with fixed price. - `DIRECT_DISCOUNT`: product discount activities with percentage off. - `FLASHSALE`: flash sale activity. - `SHIPPING_DISCOUNT`: shipping fee discount.
+    * The type of promotion activity. Possible values: - `FIXED_PRICE`: Product discount activity with a fixed price. - `DIRECT_DISCOUNT`: Product discount activity with a percentage off. - `FLASHSALE`: Flash sale activity. - `SHIPPING_DISCOUNT`: Shipping fee discount activity. - `BUY_MORE_SAVE_MORE`: Buy More Save More activity. - `GIFT_WITH_PURCHASE`: Gift With Purchase activity. - `BUY_X_GET_Y`: Buy X Get Y activity.
     */
     'activityType'?: string;
     /**
-    * Activity start time. UNIX timestamp. The value must be greater than the value of the current time.
+    * Whether a `SHIPPING_DISCOUNT` activity supports auction products. This field is omitted for other activity types and can be omitted when auction-support data is unavailable. Possible values: - `ALL`: The activity supports both normal products and auction products. - `EXCLUDE_AUCTION`: The activity does not support auction products.
+    */
+    'auctionSupportType'?: string;
+    /**
+    * Activity start time, as a Unix timestamp in seconds.
     */
     'beginTime'?: number;
     /**
-    * The time when the activity was created.
+    * The time when the activity was created, as a Unix timestamp in milliseconds.
     */
     'createTime'?: number;
+    /**
+    * Discount information. This field is omitted for `FIXED_PRICE`, `DIRECT_DISCOUNT`, and `FLASHSALE` activities.
+    */
     'discount'?: Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscount;
     /**
     * The effective time type of the current activity - NORMAL:  `begin_time` and `end_time` must be filled - INDEFINITE: `begin_time` and `end_time` aren\'t required, and the promotion will be a long-term activity which runs indefinitely.  1.  `INDEFINITE` is only valid when `activity_type` is `SHIPPING_DISCOUNT`, 2. If `duration_type` is `INDEFINITE`, `start_time` and `end_time` should be 0 Default: NORMAL
     */
     'durationType'?: string;
     /**
-    * Activity end time. UNIX timestamp.
+    * Activity end time, as a Unix timestamp in seconds.
     */
     'endTime'?: number;
     /**
@@ -58,7 +65,7 @@ export declare class Promotion202309SearchPromotionActivitiesResponseDataActivit
     */
     'title'?: string;
     /**
-    * The time when the activity was last updated.
+    * The time when the activity was last updated, as a Unix timestamp in milliseconds.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

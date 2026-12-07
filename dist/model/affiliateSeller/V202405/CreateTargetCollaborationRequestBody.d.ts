@@ -21,6 +21,9 @@ export declare class AffiliateSeller202405CreateTargetCollaborationRequestBody {
     * The date at which the target collaboration ends, in Unix epoch time.
     */
     'endTime'?: string;
+    /**
+    * A set of properties that control the free sample behavior for the product.
+    */
     'freeSampleRule'?: AffiliateSeller202405CreateTargetCollaborationRequestBodyFreeSampleRule;
     /**
     * The message sent to creators associated with the target collaboration.
@@ -34,6 +37,9 @@ export declare class AffiliateSeller202405CreateTargetCollaborationRequestBody {
     * A list of metadata and data for the products provided by the seller for target collaboration. Maximum length of the list is `100` products.
     */
     'products'?: Array<AffiliateSeller202405CreateTargetCollaborationRequestBodyProducts>;
+    /**
+    * Metadata and data associated with the seller contact information.
+    */
     'sellerContactInfo'?: AffiliateSeller202405CreateTargetCollaborationRequestBodySellerContactInfo;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -17,7 +17,13 @@ export declare class Analytics202509GetShopPerformanceResponseDataPerformanceInt
     * Daily average number of unique users who paid for orders during the selected period.
     */
     'avgCustomersCount'?: number;
+    /**
+    * Gross merchandise value: Total amount paid for orders during the selected period, including canceled and refunded orders.
+    */
     'gmv'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmv;
+    /**
+    * Gross revenue includes customer payments and platform product subsidies, minus any applicable taxes. Formula: Gross revenue = (Customer payment + Platform product subsidies) − Taxes
+    */
     'grossRevenue'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenue;
     /**
     * The total number of individual items sold. Example: If a customer buys 3 units of SKU A and 2 units of SKU B, the items sold would be 5.
@@ -27,6 +33,9 @@ export declare class Analytics202509GetShopPerformanceResponseDataPerformanceInt
     * The number of paid orders during the selected period.
     */
     'ordersCount'?: number;
+    /**
+    * The amount of order refunds generated.
+    */
     'refunds'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesRefunds;
     /**
     * A total count of distinct SKUs sold.

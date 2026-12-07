@@ -34,7 +34,7 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'combinedListingSkus'?: Array<Order202507GetOrderDetailResponseDataOrdersLineItemsCombinedListingSkus>;
     /**
-    * Currency for payment.
+    * The ISO 4217 currency code for monetary amounts in this line item.
     */
     'currency'?: string;
     /**
@@ -86,11 +86,11 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'needsPrescription'?: boolean;
     /**
-    * Item original price, please refer to the currency of `payment_info`.
+    * The line item\'s original price in the currency specified by `currency`.
     */
     'originalPrice'?: string;
     /**
-    * An order can contain one or more packages based on how the seller chooses to ship. Each package has a unique `package_id` (and also a `tracking_id`, which is used to track the progress of the package as it is shipped). For local sellers in the US and UK markets, the `package_id` and `package_status` property will not be returned before the package is shipped
+    * An order can contain one or more packages based on how the seller chooses to ship, and each package has a unique `package_id`. This field matches the `id` of the package in `orders[].packages[]` that contains this line item. Read the package-specific tracking value from this line item\'s `tracking_number`. For local sellers in the US and UK markets, `package_id` and `package_status` are not returned before the package is shipped.
     */
     'packageId'?: string;
     /**
@@ -102,7 +102,7 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'pfandFee'?: string;
     /**
-    * Platform discount amount, please refer to the currency of `payment_info`.
+    * The platform discount amount for the line item, in the currency specified by `currency`.
     */
     'platformDiscount'?: string;
     /**
@@ -110,9 +110,13 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'podInfoId'?: string;
     /**
-    * Product ID.
+    * The product ID for the line item. For a gift line item with gift information, the original product ID is returned when available.
     */
     'productId'?: string;
+    /**
+    * This describes the product listing type of the SKU.  Possible values: - `TEMPORARY_LISTING`
+    */
+    'productListingType'?: string;
     /**
     * Product name.
     */
@@ -126,7 +130,7 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'roomId'?: string;
     /**
-    * The time seller shipped line order (call Ship Order endpoint successfully). Unix timestamp.
+    * The Unix timestamp, in seconds, when the seller successfully submitted this line item for shipment through the Ship Order API.
     */
     'rtsTime'?: number;
     /**
@@ -134,7 +138,7 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'salePrice'?: string;
     /**
-    * Seller discount amount. Please refer to the currency of `payment_info`.
+    * The seller discount amount for the line item, in the currency specified by `currency`.
     */
     'sellerDiscount'?: string;
     /**
@@ -158,7 +162,7 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
     */
     'shippingVatRate'?: string;
     /**
-    * SKU ID.
+    * The SKU ID for the line item. For a gift line item with gift information, the original SKU ID is returned when available.
     */
     'skuId'?: string;
     /**
@@ -315,6 +319,11 @@ export class Order202507GetOrderDetailResponseDataOrdersLineItems {
         {
             "name": "productId",
             "baseName": "product_id",
+            "type": "string"
+        },
+        {
+            "name": "productListingType",
+            "baseName": "product_listing_type",
             "type": "string"
         },
         {

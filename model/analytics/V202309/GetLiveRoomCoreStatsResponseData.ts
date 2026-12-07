@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { Analytics202309GetLiveRoomCoreStatsResponseDataStats } from './GetLiveRoomCoreStatsResponseDataStats';
 
 export class Analytics202309GetLiveRoomCoreStatsResponseData {
+    /**
+    * The stats of the live room
+    */
     'stats'?: Analytics202309GetLiveRoomCoreStatsResponseDataStats;
 
     static discriminator: string | undefined = undefined;

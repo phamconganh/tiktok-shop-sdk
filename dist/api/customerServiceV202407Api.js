@@ -70,7 +70,7 @@ class CustomerServiceV202407Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Get the average customer service performance of a shop for a selected time period
+     * Retrieves customer service performance metrics for a shop over a selected time period.
      * @summary GetCustomerServicePerformance
      * @param supportDateGe The start date (YYYY-MM-DD) of the period for selecting chat support sessions to be included in the performance evaluation.
      * @param supportDateLt The end date (YYYY-MM-DD) of the period for selecting chat support sessions to be included in the performance evaluation.

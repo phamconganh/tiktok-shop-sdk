@@ -11,6 +11,9 @@
  */
 import { AffiliateCreator202412GetCreatorSampleApplicationDetailResponseDataSampleApplication } from './GetCreatorSampleApplicationDetailResponseDataSampleApplication';
 export declare class AffiliateCreator202412GetCreatorSampleApplicationDetailResponseData {
+    /**
+    * The sample application information.
+    */
     'sampleApplication'?: AffiliateCreator202412GetCreatorSampleApplicationDetailResponseDataSampleApplication;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

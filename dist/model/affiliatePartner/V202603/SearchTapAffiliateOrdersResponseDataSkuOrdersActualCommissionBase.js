@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase = void 0;
-class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase {
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase = void 0;
+class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase {
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase = AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase.discriminator = undefined;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase.attributeTypeMap = [
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase = AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase.discriminator = undefined;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommiss
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase.js.map

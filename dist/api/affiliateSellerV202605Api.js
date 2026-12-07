@@ -149,13 +149,13 @@ class AffiliateSellerV202605Api {
     }
     /**
      * Execute resolution actions on resolvable conflict items within the scope of seller authorization.
-     * @summary CancelTargetCollaborationConflicts
+     * @summary ResolveTargetCollaborationConflicts
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param CancelTargetCollaborationConflictsRequestBody
+     * @param ResolveTargetCollaborationConflictsRequestBody
      */
-    async TargetCollaborationsConflictsResolvePost(xTtsAccessToken, contentType, shopCipher, CancelTargetCollaborationConflictsRequestBody, options = { headers: {} }) {
+    async TargetCollaborationsConflictsResolvePost(xTtsAccessToken, contentType, shopCipher, ResolveTargetCollaborationConflictsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202605/target_collaborations/conflicts/resolve';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -190,7 +190,7 @@ class AffiliateSellerV202605Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(CancelTargetCollaborationConflictsRequestBody, "AffiliateSeller202605CancelTargetCollaborationConflictsRequestBody")
+            body: models_1.ObjectSerializer.serialize(ResolveTargetCollaborationConflictsRequestBody, "AffiliateSeller202605ResolveTargetCollaborationConflictsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -214,7 +214,7 @@ class AffiliateSellerV202605Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202605CancelTargetCollaborationConflictsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202605ResolveTargetCollaborationConflictsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

@@ -150,7 +150,7 @@ class AffiliateSellerV202603Api {
     /**
      * Retrieve the list of export tasks created via Open API for the authorized seller (last 7 days). Supports pagination and returns task status, file_name and timestamps.
      * @summary GetCompassTaskList
-     * @param docType Allowed values: CREATOR, BASE.
+     * @param docType Export-task category to retrieve. - CREATOR: Selects creator-list export tasks. - BASE: Selects core-performance export tasks.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher

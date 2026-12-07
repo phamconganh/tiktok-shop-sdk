@@ -141,6 +141,11 @@ Order202309GetOrderListResponseDataOrdersLineItems.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "productListingType",
+        "baseName": "product_listing_type",
+        "type": "string"
+    },
+    {
         "name": "productName",
         "baseName": "product_name",
         "type": "string"

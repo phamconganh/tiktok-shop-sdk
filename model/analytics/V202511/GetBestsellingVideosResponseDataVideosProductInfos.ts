@@ -18,7 +18,7 @@ export class Analytics202511GetBestsellingVideosResponseDataVideosProductInfos {
     */
     'productId'?: string;
     /**
-    * Product name list of product anchors. Exclude deactivated and soldout products.
+    * Product name in the product anchor. Deactivated and sold-out products are excluded.
     */
     'productName'?: string;
 

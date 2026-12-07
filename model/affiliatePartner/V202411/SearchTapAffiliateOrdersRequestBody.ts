@@ -12,7 +12,7 @@
 
 import { RequestFile } from '../../models';
 
-export class AffiliatePartner202411SearchTapAffiliateOrdersRequestBody {
+export class AffiliatePartner202411SearchTAPAffiliateOrdersRequestBody {
     /**
     * Filter orders by a TAP campaign using its identifier.  
     */
@@ -22,7 +22,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersRequestBody {
     */
     'createTimeGe'?: number;
     /**
-    * Filter orders to show only those that are created before the specified date and time. Unix timestamp. Refer to notes in `create_time_ge` for more usage information.
+    * Filter orders to those created before this Unix timestamp, in seconds (UTC). See `create_time_ge` for the creation-time range defaults.
     */
     'createTimeLt'?: number;
 
@@ -46,7 +46,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersRequestBody {
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersRequestBody.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersRequestBody.attributeTypeMap;
     }
 }
 

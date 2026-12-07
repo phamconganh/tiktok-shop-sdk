@@ -18,6 +18,9 @@ export class AffiliateCreator202501GenerateAffiliateSharingLinkResponseDataError
     * Failed status code--only for partial fail
     */
     'code'?: number;
+    /**
+    * detail failed message for each failed tag
+    */
     'detail'?: AffiliateCreator202501GenerateAffiliateSharingLinkResponseDataErrorsDetail;
     /**
     * Failed status msg--only for partial fail

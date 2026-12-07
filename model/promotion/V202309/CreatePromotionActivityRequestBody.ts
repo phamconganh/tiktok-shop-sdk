@@ -17,33 +17,43 @@ import { Promotion202309CreatePromotionActivityRequestBodyTargetUserInfo } from 
 
 export class Promotion202309CreatePromotionActivityRequestBody {
     /**
-    * The type of activities. Possible enumerations: - `FIXED_PRICE`: product discount activity with fixed price. - `DIRECT_DISCOUNT`: product discount activities with percentage off. - `FLASHSALE`: flash sale activity. - `SHIPPING_DISCOUNT`: shipping fee discount. - `BUY_MORE_SAVE_MORE`: Buy more save more discount. - `BUY_X_GET_Y`: Buy X get Y.
+    * The type of promotion activity. Possible values: - `FIXED_PRICE`: A product discount activity with a fixed price. - `DIRECT_DISCOUNT`: A product discount activity with a percentage discount. - `FLASHSALE`: A flash sale activity. - `SHIPPING_DISCOUNT`: A shipping fee discount activity. - `BUY_MORE_SAVE_MORE`: A Buy More Save More promotion. - `GIFT_WITH_PURCHASE`: A Gift With Purchase promotion. - `BUY_X_GET_Y`: A Buy X Get Y promotion.
     */
     'activityType'?: string;
+    /**
+    * For `SHIPPING_DISCOUNT` activities, determines whether auction products are supported. Possible values: - `ALL`: Support both regular and auction products. - `EXCLUDE_AUCTION`: Exclude auction products. Default: `ALL`.
+    */
+    'auctionSupportType'?: string;
     /**
     * Activity start time. UNIX timestamp. The value must be greater than the value of the current time.
     */
     'beginTime'?: number;
+    /**
+    * Discount configuration. For `SHIPPING_DISCOUNT`, provide `shipping_discount`; for `BUY_MORE_SAVE_MORE`, provide `bmsm_discount`; for `GIFT_WITH_PURCHASE`, provide `gift_discount`; and for `BUY_X_GET_Y`, provide `bxgy_discount`. This field is not used for `FIXED_PRICE`, `DIRECT_DISCOUNT`, or `FLASHSALE`.
+    */
     'discount'?: Promotion202309CreatePromotionActivityRequestBodyDiscount;
     /**
     * The effective time type of the current activity - NORMAL:  `begin_time` and `end_time` must be filled - INDEFINITE: `begin_time` and `end_time` aren\'t required, and the promotion will be a long-term activity which runs indefinitely.  1.  `INDEFINITE` is only valid when `activity_type` is `SHIPPING_DISCOUNT`, 2. If `duration_type` is `INDEFINITE`, `start_time` and `end_time` should be 0 Default: NORMAL
     */
     'durationType'?: string;
     /**
-    * Activity end time. UNIX timestamp.
+    * Activity end time as a Unix timestamp in seconds. For `NORMAL` `FIXED_PRICE`, `DIRECT_DISCOUNT`, `FLASHSALE`, `BUY_MORE_SAVE_MORE`, `BUY_X_GET_Y`, and `GIFT_WITH_PURCHASE` activities, it must be at least 600 seconds after `begin_time`. For a `NORMAL` shipping-discount activity, provide a positive value.
     */
     'endTime'?: number;
     /**
-    * The number of times a buyer can participate in the promotion.
+    * Buyer participation-limit settings. For `BUY_MORE_SAVE_MORE`, `BUY_X_GET_Y`, and `GIFT_WITH_PURCHASE`, provide exactly one entry.
     */
     'participationLimit'?: Array<Promotion202309CreatePromotionActivityRequestBodyParticipationLimit>;
     /**
-    * Activity product dimension, values are: ​- PRODUCT: Promotion activity applies at the product (SPU) level. Any and all SKUs that are part of this product will be subject to the promotion. ​- VARIATION: Promotion activity only applies to specified SKUs. ​- SHOP: Promotion activity applies to all products in the shop. When `activity_type` is `SHIPPING_DISCOUNT`, the `product_level` can not be `VARIATION`. To set the products or SKUs covered by the activity, use [Update Activity Product](https://partner.tiktokshop.com/docv2/page/650d32c42aaa3602b86ccb5c).
+    * The product scope of the activity. Possible values: - `PRODUCT`: Apply the promotion at the product (SPU) level to all SKUs in each selected product. - `VARIATION`: Apply the promotion only to selected SKUs. - `SHOP`: Apply the promotion to all products in the shop.  Activity-specific constraints: - `FIXED_PRICE`, `DIRECT_DISCOUNT`, and `FLASHSALE` support `PRODUCT` or `VARIATION`. - `SHIPPING_DISCOUNT` does not support `VARIATION`. - `BUY_MORE_SAVE_MORE` and `BUY_X_GET_Y` support `PRODUCT` or `SHOP`. - `GIFT_WITH_PURCHASE` requires `PRODUCT`.  To set the products or SKUs covered by the activity, use [Update Activity Product](https://partner.tiktokshop.com/docv2/page/650d32c42aaa3602b86ccb5c).
     */
     'productLevel'?: string;
+    /**
+    * Target-audience configuration for `BUY_MORE_SAVE_MORE`, `BUY_X_GET_Y`, and `GIFT_WITH_PURCHASE` activities. If omitted, the activity targets `ALL_USER`.
+    */
     'targetUserInfo'?: Promotion202309CreatePromotionActivityRequestBodyTargetUserInfo;
     /**
-    * Unique name across all your activities. The length must not exceed 50 characters.
+    * Unique name across all your activities. Maximum length: 50 characters for `FLASHSALE` and `SHIPPING_DISCOUNT`; 100 characters for `FIXED_PRICE`, `DIRECT_DISCOUNT`, `BUY_MORE_SAVE_MORE`, `BUY_X_GET_Y`, and `GIFT_WITH_PURCHASE`.
     */
     'title'?: string;
 
@@ -53,6 +63,11 @@ export class Promotion202309CreatePromotionActivityRequestBody {
         {
             "name": "activityType",
             "baseName": "activity_type",
+            "type": "string"
+        },
+        {
+            "name": "auctionSupportType",
+            "baseName": "auction_support_type",
             "type": "string"
         },
         {

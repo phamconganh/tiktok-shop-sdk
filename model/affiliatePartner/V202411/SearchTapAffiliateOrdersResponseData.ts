@@ -11,19 +11,19 @@
  */
 
 import { RequestFile } from '../../models';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders } from './SearchTapAffiliateOrdersResponseDataOrders';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders } from './SearchTAPAffiliateOrdersResponseDataOrders';
 
-export class AffiliatePartner202411SearchTapAffiliateOrdersResponseData {
+export class AffiliatePartner202411SearchTAPAffiliateOrdersResponseData {
     /**
-    * Cursor used for searching for more information
+    * A token for retrieving the next page. Pass this value as `page_token` in the next request. An empty value means there are no more results.
     */
     'nextPageToken'?: string;
     /**
     * Order list
     */
-    'orders'?: Array<AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders>;
+    'orders'?: Array<AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders>;
     /**
-    * The total number of orders
+    * The total number of SKU order entries matching the request filters across all pages.
     */
     'totalCount'?: number;
 
@@ -38,7 +38,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponseData {
         {
             "name": "orders",
             "baseName": "orders",
-            "type": "Array<AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders>"
+            "type": "Array<AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders>"
         },
         {
             "name": "totalCount",
@@ -47,7 +47,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponseData {
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseData.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseData.attributeTypeMap;
     }
 }
 

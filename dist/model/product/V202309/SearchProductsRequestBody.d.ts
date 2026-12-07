@@ -11,13 +11,17 @@
  */
 export declare class Product202309SearchProductsRequestBody {
     /**
-    * Filter products to show only those that are created on or after the specified date and time. Unix timestamp. Note: The \"create_time_ge\" and \"create_time_le\" together constitute the creation time filter condition. - If \"create_time_ge\" is filled but \"create_time_le\" is empty, \"create_time_le\" will default to the current time. - If \"create_time_le\" is filled but \"create_time_ge\" is empty, \"create_time_ge\" will default to the earliest shop time.
+    * Filter products to show only those that are created on or after the specified date and time. Unix timestamp in seconds. Note: The \"create_time_ge\" and \"create_time_le\" together constitute the creation time filter condition. - If \"create_time_ge\" is filled but \"create_time_le\" is empty, \"create_time_le\" will default to the current time. - If \"create_time_le\" is filled but \"create_time_ge\" is empty, \"create_time_ge\" will default to the earliest shop time.
     */
     'createTimeGe'?: number;
     /**
-    * Filter products to show only those that are created on or before the specified date and time. Unix timestamp. Refer to notes in \"create_time_ge\" for more usage information.
+    * Filter products to show only those that are created on or before the specified date and time. Unix timestamp in seconds. Refer to notes in \"create_time_ge\" for more usage information.
     */
     'createTimeLe'?: number;
+    /**
+    * Whether to include LIVE_QUICK products in the query results. true — Returns LIVE_QUICK products and normal product. false —only return normal product.  Default: false
+    */
+    'includeLiveQuickProducts'?: boolean;
     /**
     * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - `de-DE` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `pt-BR` - `th-TH` - `vi-VN` - `zh-CN`
     */
@@ -31,11 +35,11 @@ export declare class Product202309SearchProductsRequestBody {
     */
     'status'?: string;
     /**
-    * Filter products to show only those that are updated on or after the specified date and time. Unix timestamp. Note: The fields \"update_time_ge\" and \"update_time_le\" together define the update time filter condition. - If \"update_time_ge\" is filled but \"update_time_le\" is empty, \"update_time_le\" will default to the current time. - If \"update_time_le\" is filled but \"update_time_ge\" is empty, \"update_time_ge\" will default to the earliest shop time.
+    * Filter products to show only those that are updated on or after the specified date and time. Unix timestamp in seconds. Note: The fields \"update_time_ge\" and \"update_time_le\" together define the update time filter condition. - If \"update_time_ge\" is filled but \"update_time_le\" is empty, \"update_time_le\" will default to the current time. - If \"update_time_le\" is filled but \"update_time_ge\" is empty, \"update_time_ge\" will default to the earliest shop time.
     */
     'updateTimeGe'?: number;
     /**
-    * Filter products to show only those that are updated on or before the specified date and time. Unix timestamp. Refer to notes in `update_time_ge` for more usage information.
+    * Filter products to show only those that are updated on or before the specified date and time. Unix timestamp in seconds. Refer to notes in `update_time_ge` for more usage information.
     */
     'updateTimeLe'?: number;
     static discriminator: string | undefined;

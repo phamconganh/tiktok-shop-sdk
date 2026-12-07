@@ -152,7 +152,7 @@ class PromotionV202309Api {
         });
     }
     /**
-     * Get the details of a product discount or flash deal promotion activity. Product information for `FIXED_PRICE`, `DIRECT_DISCOUNT` and `FLASHSALE` activity that ended more than 180 days will not be returned.For coupon activities, use [Get Coupon](6699dce0de15e502ed219e37).
+     * Get the details of a promotion activity. Product information for `FIXED_PRICE`, `DIRECT_DISCOUNT`, and `FLASHSALE` activities that ended more than 180 days ago will not be returned. For coupon activities, use [Get Coupon](6699dce0de15e502ed219e37).
      * @summary GetActivity
      * @param activityId Activity ID
      * @param xTtsAccessToken
@@ -234,7 +234,7 @@ class PromotionV202309Api {
         });
     }
     /**
-     * Use this API to remove products or SKUs from the existing product discount or flash sale promotion activity.
+     * Use this API for `FIXED_PRICE`, `DIRECT_DISCOUNT`, `FLASHSALE`, `BUY_MORE_SAVE_MORE`, `BUY_X_GET_Y`, `GIFT_WITH_PURCHASE`, and `SHIPPING_DISCOUNT` activities. Provide at least one non-empty removal list; omitting the body, sending an empty object, or sending only empty lists does not request an item removal. - When removing ordinary activity products from a PRODUCT-scoped activity, use `product_ids` and do not provide `sku_ids`. - When removing ordinary activity products or SKUs from a VARIATION-scoped activity, use `product_ids`, `sku_ids`, or both. - For `GIFT_WITH_PURCHASE`, provide a non-empty `product_ids` list; the other removal lists are not processed by its branch. - For `BUY_MORE_SAVE_MORE` or `BUY_X_GET_Y`, `benefit_product_ids` removes benefit-product relations without requiring `product_ids`. - For a SHOP-scoped `BUY_MORE_SAVE_MORE`, `BUY_X_GET_Y`, or `SHIPPING_DISCOUNT` activity, `exclude_product_ids` removes excluded-product relations. You can provide multiple applicable non-empty lists in one ordinary non-GWP request. You cannot remove items from a `DEACTIVATED` or `EXPIRED` activity.
      * @summary RemovePromotionActivityProducts
      * @param activityId The unique identifier of the promotion activity.
      * @param xTtsAccessToken
@@ -318,7 +318,7 @@ class PromotionV202309Api {
         });
     }
     /**
-     * Use this API to add the products or SKUs to the list of a product discount activity or a flash deal activity. You can also change the discounts on existing products or SKUs. To remove the products or SKUs from the list, use [Remove Activity Product](https://partner.tiktokshop.com/docv2/page/650acfd84a0bb702c072b4eb).
+     * Use this API as follows: - For a `FIXED_PRICE`, `DIRECT_DISCOUNT`, or `FLASHSALE` activity with PRODUCT or VARIATION scope, provide a non-empty `products` array. For VARIATION scope, add or update SKUs in each product\'s `skus` array. - For a PRODUCT-scoped `SHIPPING_DISCOUNT` or `GIFT_WITH_PURCHASE` activity, provide a non-empty `products` array. A SHOP-scoped shipping-discount activity is not supported by this operation, and this operation does not document nested-SKU updates for shipping-discount or Gift With Purchase. - For a PRODUCT-scoped `BUY_MORE_SAVE_MORE` or `BUY_X_GET_Y` activity, `products` can be omitted or empty when the request updates only benefit-product relations. - For a SHOP-scoped `BUY_MORE_SAVE_MORE` or `BUY_X_GET_Y` activity, omit `products` or pass an empty array; use `benefit_product_ids` or `exclude_product_ids` for the applicable relation update. For an ongoing flash deal, you can add products or SKUs, but you cannot change the price or purchase limits of products or SKUs already in the activity. To remove products or SKUs, use [Remove Activity Product](https://partner.tiktokshop.com/docv2/page/650acfd84a0bb702c072b4eb).
      * @summary UpdatePromotionActivityProducts
      * @param activityId The unique identifier of the promotion activity.
      * @param xTtsAccessToken
@@ -402,7 +402,7 @@ class PromotionV202309Api {
         });
     }
     /**
-     * Change the title and the beginning and end time of the existing product discount or flash sale promotion activity.
+     * Update an existing promotion activity. The stored activity type determines which request fields are processed: - For fixed-price, direct-discount, and flash-sale activities, update title, begin_time, and end_time; the other type-specific fields are not processed by this update path. - For a shipping-discount activity, provide discount.shipping_discount; use duration_type to choose a scheduled or indefinite activity. - For a Buy More Save More (BMSM) or Buy X Get Y (BXGY) activity, set duration_type to NORMAL, set product_level to PRODUCT or SHOP, provide exactly one participation_limit entry, and provide the matching discount object. - For a Gift With Purchase (GWP) activity, set duration_type to NORMAL, set product_level to PRODUCT, provide exactly one participation_limit entry, and provide discount.gift_discount. Fixed-price, direct-discount, flash-sale, BMSM, BXGY, and GWP activities cannot be updated after they are deactivated or expired. For those activity types, an upcoming activity with a normal schedule requires a future begin_time, while an ongoing activity must keep its existing begin_time. An ongoing BMSM or BXGY activity must also keep its existing first-tier threshold value, threshold type, discount type, product scope, participation limit, and target-user setting.
      * @summary UpdatePromotionActivity
      * @param activityId The unique identifier of the promotion activity.
      * @param xTtsAccessToken
@@ -486,7 +486,7 @@ class PromotionV202309Api {
         });
     }
     /**
-     * Use this API to create a product discount activity or a flash deal activity. You cannot create a coupon activity with this API. To do that, you\'ll need to go to the seller center or the seller app. To update the products or SKUs included in the activity, use [Update Activity Product](https://partner.tiktokshop.com/docv2/page/650d32c42aaa3602b86ccb5c).
+     * Create a fixed-price, percentage-off, flash sale, shipping-discount, Buy More Save More, Gift With Purchase, or Buy X Get Y promotion activity. Coupons cannot be created with this API; create them in Seller Center or the seller app. To update the products or SKUs included in the activity, use [Update Activity Product](https://partner.tiktokshop.com/docv2/page/650d32c42aaa3602b86ccb5c).
      * @summary CreatePromotionActivity
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -564,7 +564,7 @@ class PromotionV202309Api {
         });
     }
     /**
-     * Get a list of product discount or flash deal promotion activities. For coupon activities, use [Search Coupons](https://partner.tiktokshop.com/docv2/page/6699dcdf115ebe02f841e4cd).
+     * Search product discount, flash sale, shipping discount, Buy More Save More, Gift With Purchase, and Buy X Get Y promotion activities. For coupon activities, use [Search Coupons](https://partner.tiktokshop.com/docv2/page/6699dcdf115ebe02f841e4cd).
      * @summary SearchPromotionActivities
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

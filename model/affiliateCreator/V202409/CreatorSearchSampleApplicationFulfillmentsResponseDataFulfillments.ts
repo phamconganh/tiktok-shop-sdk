@@ -18,7 +18,7 @@ export class AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsRes
     */
     'applicationId'?: string;
     /**
-    * The marketing status of the product associated with the fulfillment order. This is an enumerated type with values: - UNKNOWN: The marketing status of the product is unknown. - LIVE: The product is available for fulfillment. - OUT_OF_STOCK: The product is out of stock and cannot be fulfilled. - SELLER_DEACTIVATE: The product has been deactivated by the seller. - PLATFORM_DEACTIVATE: The product has been deactivated by the platform. - NO_PLAN: There is no valid plan available for the creator to market the product. - PERMANENT_DELETED: The product has been permanently deleted and is no longer available.
+    * The promotion status of the product associated with the fulfillment. Possible values: - UNKNOWN: The product\'s promotion status is unknown. - LIVE: The product is available for promotion. - OUT_OF_STOCK: The product is out of stock. - SELLER_DEACTIVATE: The product has been deactivated by the seller. - PLATFORM_DEACTIVATE: The product has been deactivated by the platform. - NO_PLAN: There is no valid plan available for the creator to promote the product. - PERMANENT_DELETED: The product has been permanently deleted and is no longer available.
     */
     'boundProductStatus'?: string;
     /**
@@ -34,7 +34,7 @@ export class AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsRes
     */
     'productId'?: string;
     /**
-    * The type of the sample application. This is an enumerated type with values: - FREE_SAMPLE - SAMPLE_COUPON - SAMPLE_CAMPAIGN - PLATFORM_FREE_SAMPLE
+    * The type of the sample application. Possible values: - FREE_SAMPLE - SAMPLE_COUPON - SAMPLE_CAMPAIGN - PLATFORM_FREE_SAMPLE - REFUNDABLE_SAMPLE - UNSPECIFIED
     */
     'sampleApplicationType'?: string;
     /**

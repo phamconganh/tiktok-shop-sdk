@@ -17,7 +17,13 @@ export declare class Product202309PublishGlobalProductRequestBodyPublishTargetSk
     * The fees required for this product based on TikTok Shop policies. Fees are required only for certain product categories, retrieve the requirements from the [Get Category Rules API](https://partner.tiktokshop.com/docv2/page/6509c0febace3e02b74594a9).
     */
     'fees'?: Array<Product202309PublishGlobalProductRequestBodyPublishTargetSkusFees>;
+    /**
+    * SKU inventory information per warehouse. Required for sellers without multiple warehouses, optional for others.  **Note**: If inventory details are not provided, the global SKU quantity will be evenly split among all markets, and any surplus will be added to the last published product SKU.
+    */
     'inventory'?: Product202309PublishGlobalProductRequestBodyPublishTargetSkusInventory;
+    /**
+    * The SKU\'s local pricing information in the specified market.  **Note**: - Provide this only if you want to manually override the default local prices, which are automatically calculated from the global uniform price.  - Specify either `amount` or `sale_price`, the other will be auto-filled. If both are provided, `sale_price` takes precedence. - JP and US shops using China warehouses must provide `price.sale_price`.
+    */
     'price'?: Product202309PublishGlobalProductRequestBodyPublishTargetSkusPrice;
     /**
     * The global SKU ID to be published. After publishing, a corresponding local product SKU will be created and linked to the global SKU.

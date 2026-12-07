@@ -22,7 +22,7 @@ export class AffiliatePartner202501GetAffiliateCampaignCreatorProductContentStat
     */
     'contentEndDate'?: string;
     /**
-    * Content type.Identify content as video or live. - 1: VIDEO - 2: LIVE_ROOM
+    * Content type represented by this statistics item. Canonical values: - `VIDEO`: Video content. - `LIVE_ROOM`: LIVE room content.
     */
     'contentType'?: string;
     /**

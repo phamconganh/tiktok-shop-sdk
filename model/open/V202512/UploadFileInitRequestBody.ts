@@ -30,7 +30,7 @@ export class Open202512UploadFileInitRequestBody {
     */
     'targetPath'?: string;
     /**
-    * The total number of chunks.
+    * The total number of upload chunks. Must be greater than 0. For files of 5 MiB (5,242,880 bytes) or less, set this value to 1.
     */
     'totalChunkCount'?: number;
 

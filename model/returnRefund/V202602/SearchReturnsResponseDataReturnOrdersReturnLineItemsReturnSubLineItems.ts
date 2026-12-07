@@ -19,11 +19,17 @@ export class ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineIt
     * Order line ID.
     */
     'orderLineItemId'?: string;
+    /**
+    * Product image information.
+    */
     'productImage'?: ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsProductImage;
     /**
     * Product name.
     */
     'productName'?: string;
+    /**
+    * Refund amount details.
+    */
     'refundAmount'?: ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItemsRefundAmount;
     /**
     * Return order line ID.

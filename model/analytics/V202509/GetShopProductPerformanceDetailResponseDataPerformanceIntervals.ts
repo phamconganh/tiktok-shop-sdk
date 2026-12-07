@@ -16,16 +16,25 @@ import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIn
 import { Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTraffic } from './GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTraffic';
 
 export class Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervals {
+    /**
+    * cancel and refunds data
+    */
     'cancelAndRefunds'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsCancelAndRefunds;
     /**
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Sales performance within the interval.
+    */
     'sales'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSales;
     /**
     * Start date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.
     */
     'startDate'?: string;
+    /**
+    * Traffic performance.
+    */
     'traffic'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsTraffic;
 
     static discriminator: string | undefined = undefined;

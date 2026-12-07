@@ -36,7 +36,7 @@ export declare class PromotionV202406Api {
     setApiKey(key: PromotionV202406ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Use this API to get the full details of a coupon matching the {coupon_id}.
+     * Get the details of a coupon or promo code belonging to the authorized shop. Optional configuration fields depend on the coupon type and the available detail data. Configuration versions are not returned by this public interface. This 202406 interface is extended additively; callers should tolerate new display-type and creation-source values.
      * @summary GetCoupon
      * @param couponId The unique identifier of the coupon.
      * @param xTtsAccessToken
@@ -52,7 +52,7 @@ export declare class PromotionV202406Api {
         body: Promotion202406GetCouponResponse;
     }>;
     /**
-     * Use this API to get a list of coupons, narrowed down further based on search parameters.  The coupons are created in Seller Center or Seller App. For further details of the specific coupon, use `GET Coupon`.
+     * Search coupons and promo codes for the authorized shop, including coupons created through Seller Center, the Seller App, TikTok Shop CRM, or Open API integrations. Different supplied filters are combined with AND. Within status or display_type, multiple values are combined with OR. title_keyword performs phrase-prefix matching against the coupon title. Results are sorted by coupon creation time in descending order (newest first); custom sorting is not supported. Use the returned next_page_token unchanged to continue pagination with the same filters. Use Get Coupon for full details, review requirements, renewal settings, creator bindings and LIVE eligibility. Configuration versions are not returned by either public query interface. This 202406 interface is extended additively; callers should tolerate new display-type and creation-source values.
      * @summary SearchCouponList
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

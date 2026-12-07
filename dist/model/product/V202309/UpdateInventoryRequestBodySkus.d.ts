@@ -16,9 +16,13 @@ export declare class Product202309UpdateInventoryRequestBodySkus {
     */
     'id'?: string;
     /**
-    * SKU inventory information. **Note**: You must include all warehouse IDs assigned to this SKU, along with the respective quantity. Do not omit any or add unrelated warehouses.
+    * SKU inventory information, including warehouse IDs and their corresponding quantities.    Note:    • If sku_warehouse_stock_update_mode is omitted, this list is required and must not be empty. It must include at least one warehouse already associated with the SKU. Existing warehouse associations omitted from the list are retained.    • INCREMENTAL (1): Updates inventory only for the specified warehouses, creating warehouse associations if needed. This list can be omitted or empty when a non-empty unlink_warehouse_ids list is provided. At least one of inventory or     unlink_warehouse_ids must contain an item. Warehouses not specified in either list remain unchanged.    • FULL (2): This list is required and must not be empty. It specifies the complete set of warehouse associations to retain and their inventory quantities. Existing warehouse associations omitted from the list are removed, subject to     warehouse unlinking restrictions. Providing unlink_warehouse_ids in this mode returns an error.
     */
     'inventory'?: Array<Product202309UpdateInventoryRequestBodySkusInventory>;
+    /**
+    * The IDs of the warehouses to unlink from the SKU.  Note:  - This field can only be used in INCREMENTAL (1) mode. - Unlinking warehouses and updating warehouse inventory in the same request is not recommended. Send separate requests to prevent warehouse unlinking restrictions from blocking inventory updates.
+    */
+    'unlinkWarehouseIds'?: Array<string>;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

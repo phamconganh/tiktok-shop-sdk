@@ -9,7 +9,7 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee {
+export declare class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee {
     /**
     * The actual fee affiliate partners earn from commission rewards
     */

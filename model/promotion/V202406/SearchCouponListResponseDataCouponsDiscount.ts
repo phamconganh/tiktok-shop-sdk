@@ -15,11 +15,17 @@ import { Promotion202406SearchCouponListResponseDataCouponsDiscountMaxDiscount }
 import { Promotion202406SearchCouponListResponseDataCouponsDiscountReductionAmount } from './SearchCouponListResponseDataCouponsDiscountReductionAmount';
 
 export class Promotion202406SearchCouponListResponseDataCouponsDiscount {
+    /**
+    * Optional monetary upper limit of the total discount amount when `type == \"PERCENT_OFF\"`.
+    */
     'maxDiscount'?: Promotion202406SearchCouponListResponseDataCouponsDiscountMaxDiscount;
     /**
     * The discount offered by the coupon, in percentage points. Will appear when `type == \'PERCENT_OFF\'`.
     */
     'percentage'?: string;
+    /**
+    * Will appear when `type == \'AMOUNT_OFF\'`.
+    */
     'reductionAmount'?: Promotion202406SearchCouponListResponseDataCouponsDiscountReductionAmount;
     /**
     * The type of discount offered by the coupon. Possible enumerations are: - `AMOUNT_OFF`: Reduces the final price of the item by the specified `reduction_amount` - `PERCENT_OFF`: Reduces the final price by the specified `percentage`.

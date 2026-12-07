@@ -11,6 +11,7 @@
  */
 
 import { RequestFile } from '../../models';
+import { AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRulesRefundableSampleRule } from './GetOpenCollaborationSampleRulesResponseDataSampleRulesRefundableSampleRule';
 import { AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRulesThresholds } from './GetOpenCollaborationSampleRulesResponseDataSampleRulesThresholds';
 
 export class AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRules {
@@ -19,7 +20,7 @@ export class AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSam
     */
     'availableQuantity'?: number;
     /**
-    * The end time of the period during which a creator can apply for samples.
+    * When present, the end of the sample application period, expressed as a Unix timestamp in seconds (UTC).
     */
     'endTime'?: number;
     /**
@@ -31,17 +32,24 @@ export class AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSam
     */
     'productId'?: string;
     /**
+    * Refundable sample rule information for the open collaboration product.
+    */
+    'refundableSampleRule'?: AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRulesRefundableSampleRule;
+    /**
     * The sample total quantity provided by seller which creators can apply for.
     */
     'sampleQuota'?: number;
     /**
-    * The start time of the period during which a creator can apply for samples. You must specify `start_time` and `end_time` together.
+    * When present, the start of the sample application period, expressed as a Unix timestamp in seconds (UTC).
     */
     'startTime'?: number;
     /**
     * Free sample rule status: - NOT_STARTED. Not yet reached the specified `begin_time`. - ONGOING. The sample rule is effective and the collaboration is ongoing. - `NO_LEFT_COUNT`. `sample_quantity_available` is `0`. - PLAN_EXCEPTION. The product commission collaboration status is abnormal - EXPIRED. Exceeded the `end_time`.
     */
     'status'?: string;
+    /**
+    * The threshold criteria that a creator must meet to be eligible to apply for the sample.
+    */
     'thresholds'?: AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRulesThresholds;
 
     static discriminator: string | undefined = undefined;
@@ -66,6 +74,11 @@ export class AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSam
             "name": "productId",
             "baseName": "product_id",
             "type": "string"
+        },
+        {
+            "name": "refundableSampleRule",
+            "baseName": "refundable_sample_rule",
+            "type": "AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRulesRefundableSampleRule"
         },
         {
             "name": "sampleQuota",

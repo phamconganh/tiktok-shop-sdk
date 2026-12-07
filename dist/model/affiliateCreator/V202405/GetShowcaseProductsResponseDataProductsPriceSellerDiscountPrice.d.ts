@@ -11,7 +11,7 @@
  */
 export declare class AffiliateCreator202405GetShowcaseProductsResponseDataProductsPriceSellerDiscountPrice {
     /**
-    * The currency code.
+    * The ISO 4217 currency code.
     */
     'currency'?: string;
     /**

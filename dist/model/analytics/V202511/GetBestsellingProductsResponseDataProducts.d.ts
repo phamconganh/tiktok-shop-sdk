@@ -12,7 +12,7 @@
 import { Analytics202511GetBestsellingProductsResponseDataProductsProductImage } from './GetBestsellingProductsResponseDataProductsProductImage';
 export declare class Analytics202511GetBestsellingProductsResponseDataProducts {
     /**
-    * GMV range of the product.
+    * GMV range of the product, in the currency specified by currency.
     */
     'gmvRange'?: string;
     /**
@@ -23,6 +23,9 @@ export declare class Analytics202511GetBestsellingProductsResponseDataProducts {
     * Product name
     */
     'name'?: string;
+    /**
+    * Product image information, including URI, URLs, thumbnail URLs, height, and width.
+    */
     'productImage'?: Analytics202511GetBestsellingProductsResponseDataProductsProductImage;
     /**
     * GMV rank of the product.

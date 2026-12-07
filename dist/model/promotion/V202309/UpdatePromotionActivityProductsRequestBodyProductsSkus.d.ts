@@ -11,11 +11,11 @@
  */
 export declare class Promotion202309UpdatePromotionActivityProductsRequestBodyProductsSkus {
     /**
-    * Deal price.  You must specify the value when `product_level==VARIATION` and `activity_type==FIXED_PRICE / FLASHSALE`. The currency of activity price is the same as that of SKU price.
+    * Deal price in the SKU\'s currency. Specify this field when `product_level==VARIATION` and `activity_type` is `FIXED_PRICE` or `FLASHSALE`. Do not specify it when `activity_type==DIRECT_DISCOUNT`.
     */
     'activityPriceAmount'?: string;
     /**
-    * Discount value. If the SKU is 10% off, the value is `10`. You must specify the value when `product_level==VARIATION` and `activity_type==DIRECT_DISCOUNT`.
+    * Discount value. If the SKU is 10% off, the value is `10`. You must specify this value when `product_level==VARIATION` and `activity_type==DIRECT_DISCOUNT`. Do not specify it when `activity_type` is `FIXED_PRICE` or `FLASHSALE`.
     */
     'discount'?: string;
     /**

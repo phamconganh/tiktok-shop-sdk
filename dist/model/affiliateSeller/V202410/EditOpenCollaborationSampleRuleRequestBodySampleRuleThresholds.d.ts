@@ -11,7 +11,7 @@
  */
 export declare class AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodySampleRuleThresholds {
     /**
-    * The creator must have the average views of e-commerce videos in the past 30 days greater than this value to be eligible to request the sample.
+    * The creator must have an average number of e-commerce video views in the past 30 days greater than or equal to this value to be eligible to request the sample.
     */
     'avgEcVideoViews'?: number;
     /**
@@ -19,7 +19,7 @@ export declare class AffiliateSeller202410EditOpenCollaborationSampleRuleRequest
     */
     'categoryIds'?: Array<string>;
     /**
-    * The creator must have a follower count greater than this value to be eligible to request the sample.
+    * The creator must have a follower count greater than or equal to this value to be eligible to request the sample.
     */
     'minimumFollowerCount'?: number;
     /**

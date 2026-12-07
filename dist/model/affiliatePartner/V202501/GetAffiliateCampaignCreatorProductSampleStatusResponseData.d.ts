@@ -11,6 +11,9 @@
  */
 import { AffiliatePartner202501GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus } from './GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus';
 export declare class AffiliatePartner202501GetAffiliateCampaignCreatorProductSampleStatusResponseData {
+    /**
+    * The creator\'s sample status
+    */
     'sampleStatus'?: AffiliatePartner202501GetAffiliateCampaignCreatorProductSampleStatusResponseDataSampleStatus;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

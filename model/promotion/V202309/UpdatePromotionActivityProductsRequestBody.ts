@@ -19,11 +19,11 @@ export class Promotion202309UpdatePromotionActivityProductsRequestBody {
     */
     'activityId'?: string;
     /**
-    * TikTokShop product ID list.
+    * IDs of benefit products to add to or update in a Buy More Save More (BMSM) or Buy X Get Y (BXGY) activity. Omitting this field or passing an empty array leaves the activity\'s existing benefit products unchanged; it does not remove them. After the update, the activity can contain at most 100 benefit products.
     */
     'benefitProductIds'?: Array<string>;
     /**
-    * IDs of the BXGY exclude products to remove. Max count: 100.
+    * For a SHOP-level Buy More Save More (BMSM) or Buy X Get Y (BXGY) activity, these are the IDs of products to add to or update in the exclusion list. Omitting this field or passing an empty array leaves existing excluded products unchanged; it does not remove them. Maximum: 100 IDs per request.
     */
     'excludeProductIds'?: Array<string>;
     /**

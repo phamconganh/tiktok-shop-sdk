@@ -14,11 +14,17 @@ import { AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDat
 import { AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsLowestPrice } from './GetAffiliatePartnerCampaignProductListResponseDataProductsLowestPrice';
 import { AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationList } from './GetAffiliatePartnerCampaignProductListResponseDataProductsSkuInformationList';
 export declare class AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProducts {
+    /**
+    * The leaf category to which this product is associated.
+    */
     'category'?: AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsCategory;
     /**
     * The creator commission rate in hundredths of a percent (0.01%) units.
     */
     'creatorCommissionRate'?: number;
+    /**
+    * The highest original price of all SKUs of this product.
+    */
     'highestPrice'?: AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsHighestPrice;
     /**
     * The product identifier.
@@ -32,6 +38,9 @@ export declare class AffiliatePartner202405GetAffiliatePartnerCampaignProductLis
     * Set to `true` if a product URL is available. Set to `false` if no product URL is available.
     */
     'isAvailable'?: boolean;
+    /**
+    * The lowest original price of all SKUs of this product.
+    */
     'lowestPrice'?: AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDataProductsLowestPrice;
     /**
     * The product image URL.

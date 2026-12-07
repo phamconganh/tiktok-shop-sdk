@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class ReturnRefund202309CalculateRefundRequestBodySkus {
     /**
-    * Sku id seller wants to create a return request.
+    * Quantity of this SKU to include in the refund calculation.
     */
     'quantity'?: number;
     /**
-    * Quantity seller wants to create a return request.
+    * The TikTok Shop SKU ID to include in the refund calculation.
     */
     'skuId'?: string;
 

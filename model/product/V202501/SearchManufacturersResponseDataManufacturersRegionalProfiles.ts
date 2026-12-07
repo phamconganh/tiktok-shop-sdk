@@ -30,6 +30,9 @@ export class Product202501SearchManufacturersResponseDataManufacturersRegionalPr
     * The manufacturer name. Max length: 255 characters
     */
     'name'?: string;
+    /**
+    * The phone number of the manufacturer.
+    */
     'phoneNumber'?: Product202501SearchManufacturersResponseDataManufacturersRegionalProfilesPhoneNumber;
     /**
     * The registered trade name of the manufacturer. Max length: 200 characters

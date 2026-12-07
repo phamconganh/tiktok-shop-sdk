@@ -71,13 +71,13 @@ class AffiliateCreatorV202504Api {
     }
     /**
      * You can use this API to generate material sharing links for a specific publisher. After that, you can share the link with the publisher. Right now, the material type must be `PRODUCT`. Please ensure that the material is included in the campaign by using [Generate Multi Affiliate Partner Campaign Product Links](generate-multi-affiliate-partner-campaign-product-links).
-     * @summary CreatorGeneratePublisherLink
+     * @summary GeneratePublisherSharingLinksinBatch
      * @param publisherId The publisher id in partner\&#39;s system
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param CreatorGeneratePublisherLinkRequestBody
+     * @param GeneratePublisherSharingLinksinBatchRequestBody
      */
-    async AffiliateSharingLinksPublisherPublisherIdGenerateBatchPost(publisherId, xTtsAccessToken, contentType, CreatorGeneratePublisherLinkRequestBody, options = { headers: {} }) {
+    async AffiliateSharingLinksPublisherPublisherIdGenerateBatchPost(publisherId, xTtsAccessToken, contentType, GeneratePublisherSharingLinksinBatchRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_creator/202504/affiliate_sharing_links/publisher/{publisher_id}/generate_batch'
             .replace('{' + 'publisher_id' + '}', encodeURIComponent(String(publisherId)));
         let localVarQueryParameters = {};
@@ -114,7 +114,7 @@ class AffiliateCreatorV202504Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(CreatorGeneratePublisherLinkRequestBody, "AffiliateCreator202504CreatorGeneratePublisherLinkRequestBody")
+            body: models_1.ObjectSerializer.serialize(GeneratePublisherSharingLinksinBatchRequestBody, "AffiliateCreator202504GeneratePublisherSharingLinksinBatchRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -138,7 +138,7 @@ class AffiliateCreatorV202504Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateCreator202504CreatorGeneratePublisherLinkResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateCreator202504GeneratePublisherSharingLinksinBatchResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

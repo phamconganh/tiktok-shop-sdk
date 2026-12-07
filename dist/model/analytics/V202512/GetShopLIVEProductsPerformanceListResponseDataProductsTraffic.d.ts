@@ -16,11 +16,17 @@ export declare class Analytics202512GetShopLIVEProductsPerformanceListResponseDa
     * The number of times viewers add the product to their cart.
     */
     'addToCartCount'?: number;
+    /**
+    * Click-to-order rate metrics for main orders and SKU orders for this product.
+    */
     'clickToOrderRate'?: Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTrafficClickToOrderRate;
     /**
     * Click-through rate: The number of product clicks for this product from the LIVE video, divided by the number of product impressions for this product from the LIVE video, including product clicks and product impressions for product lists and product cards
     */
     'ctr'?: string;
+    /**
+    * GPM data for product traffic, including watch GPM.
+    */
     'gpm'?: Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTrafficGpm;
     /**
     * Number of product impressions for this product during the LIVE video, including for product lists and product cards

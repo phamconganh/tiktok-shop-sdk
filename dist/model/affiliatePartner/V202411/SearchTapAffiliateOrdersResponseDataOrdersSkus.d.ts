@@ -9,25 +9,40 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase } from './SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission } from './SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee } from './SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee } from './SearchTapAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualTapCommission } from './SearchTapAffiliateOrdersResponseDataOrdersSkusActualTapCommission';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase } from './SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommission } from './SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommission';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee } from './SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee } from './SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedTapCommission } from './SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedTapCommission';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusPrice } from './SearchTapAffiliateOrdersResponseDataOrdersSkusPrice';
-export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus {
-    'actualCommissionBase'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase;
-    'actualCreatorCommission'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission;
-    'actualCreatorCommissionRewardFee'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee;
-    'actualPartnerCommissionRewardFee'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee;
-    'actualTapCommission'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualTapCommission;
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualTapCommission } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusActualTapCommission';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommission } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommission';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedTapCommission } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedTapCommission';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusPrice } from './SearchTAPAffiliateOrdersResponseDataOrdersSkusPrice';
+export declare class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus {
     /**
-    * New seller campaign
+    * The actual commission base is the item price multiplied by the number of items ordered minus returns at the time the order is completed.
+    */
+    'actualCommissionBase'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase;
+    /**
+    * Actual TAP commission x creator commission rate
+    */
+    'actualCreatorCommission'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission;
+    /**
+    * Actual creator commission reward fee
+    */
+    'actualCreatorCommissionRewardFee'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee;
+    /**
+    * Actual partner commission reward fee
+    */
+    'actualPartnerCommissionRewardFee'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee;
+    /**
+    * Actual commission base x TAP commission rate
+    */
+    'actualTapCommission'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualTapCommission;
+    /**
+    * The identifier of the TAP campaign associated with this SKU.
     */
     'campaignId'?: string;
     /**
@@ -50,11 +65,26 @@ export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataO
     * Creator username
     */
     'creatorUsername'?: string;
-    'estimatedCommissionBase'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase;
-    'estimatedCreatorCommission'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommission;
-    'estimatedCreatorCommissionRewardFee'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee;
-    'estimatedPartnerCommissionRewardFee'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee;
-    'estimatedTapCommission'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedTapCommission;
+    /**
+    * The estimated commission base is the item price multiplied by the number of items ordered at the time the order is created.
+    */
+    'estimatedCommissionBase'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase;
+    /**
+    * Estimated TAP commission x creator commission rate
+    */
+    'estimatedCreatorCommission'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommission;
+    /**
+    * Estimated creator commission reward fee
+    */
+    'estimatedCreatorCommissionRewardFee'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee;
+    /**
+    * Estimated partner commission reward fee
+    */
+    'estimatedPartnerCommissionRewardFee'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee;
+    /**
+    * Estimated commission base x TAP commission rate
+    */
+    'estimatedTapCommission'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedTapCommission;
     /**
     * sku ID
     */
@@ -63,13 +93,16 @@ export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataO
     * The additional commission rate TikTok Shop offers to affiliate partners for driving product sales in specific campaigns
     */
     'partnerCommissionRewardRate'?: number;
-    'price'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusPrice;
+    /**
+    * Price
+    */
+    'price'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusPrice;
     /**
     * Unique identifier for Product
     */
     'productId'?: string;
     /**
-    * Product name / description
+    * The product name.
     */
     'productName'?: string;
     /**

@@ -18,7 +18,7 @@ export class Product202312SearchProductsResponseDataProductsRecommendedCategorie
     */
     'id'?: string;
     /**
-    * The name of the category in the country where the shop operates.
+    * The category name localized according to the requested `locale`.
     */
     'localName'?: string;
 

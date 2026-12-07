@@ -19,7 +19,7 @@ export declare class Promotion202309CreatePromotionActivityRequestBodyDiscountGi
     */
     'skuId'?: string;
     /**
-    * The quantity limit of the gift sku which is involved in the activity. The range is [1, 99999].  If you are updating the value of an existing sku, the value cannot be decreased.
+    * The total claim limit for the gift SKU in this activity. Enter an integer from `1` to `99999`.
     */
     'totalClaimLimit'?: string;
     static discriminator: string | undefined;

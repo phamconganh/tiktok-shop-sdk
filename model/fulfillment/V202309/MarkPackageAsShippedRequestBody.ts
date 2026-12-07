@@ -15,11 +15,11 @@ import { Fulfillment202309MarkPackageAsShippedRequestBodyOrderLineList } from '.
 
 export class Fulfillment202309MarkPackageAsShippedRequestBody {
     /**
-    * List of order line item IDs.
+    * Order line item IDs to include in the package. This field selects order lines without identifying individual bundle sub-items; use `order_line_list` when a bundle sub-item must be specified.
     */
     'orderLineItemIds'?: Array<string>;
     /**
-    * This new parameter is completely backward compatible with the previous oder_line_items_ids field and in addition this supports bundle order splitting, use the sub items accordingly
+    * Order lines to include in the package. Each entry identifies an `order_line_id`; for a bundle product, it also identifies the selected `sub_item_id`. Use this field when package selection must distinguish bundle sub-items. When this field contains entries, it takes precedence over `order_line_item_ids`.
     */
     'orderLineList'?: Array<Fulfillment202309MarkPackageAsShippedRequestBodyOrderLineList>;
     /**

@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Product202309CreateProductRequestBodySkusInventory {
     /**
-    * The `backorder_quantity` will automatically be converted to `quantity` once in-stock inventory is sold out. The fulfillment of this inventory follows the `handling_time` specified below. Note: Made-to-order (MTO), pre-order, and custom products cannot be backordered, and thus are incompatible with backorder_quantity.
+    * The `backorder_quantity` will automatically be converted to `quantity` once in-stock inventory is sold out. The fulfillment of this inventory follows the `handling_time` specified below. For non-virtual categories, provide `backorder_quantity` and `handling_time` together. Note: Made-to-order (MTO), pre-order, and custom products cannot be backordered, and thus are incompatible with backorder_quantity.
     */
     'backorderQuantity'?: number;
     /**
-    * The estimated number of working days needed for a backorder to be shipped. Currently, different warehouses for the same SKU are not allowed to have different `handling_time`
+    * The estimated number of working days needed for a backorder to be shipped. For non-virtual categories, provide `handling_time` and `backorder_quantity` together. Currently, different warehouses for the same SKU are not allowed to have different `handling_time`.
     */
     'handlingTime'?: number;
     /**

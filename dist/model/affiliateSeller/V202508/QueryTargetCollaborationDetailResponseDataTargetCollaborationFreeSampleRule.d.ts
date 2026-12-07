@@ -18,6 +18,10 @@ export declare class AffiliateSeller202508QueryTargetCollaborationDetailResponse
     * If true, creators invited to the target collaboration are exempt from seller review and will automatically be approved for a free sample. Note that if has_free_sample=false, this field will not take effect.
     */
     'isSampleApprovalExempt'?: boolean;
+    /**
+    * If true, creators invited to the target collaboration will apply the product-level sample rules. Note that if has_free_sample=false, this field will not take effect.
+    */
+    'useProductSampleSetting'?: boolean;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

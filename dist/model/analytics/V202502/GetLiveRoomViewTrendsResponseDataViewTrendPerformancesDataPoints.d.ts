@@ -11,7 +11,7 @@
  */
 export declare class Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints {
     /**
-    * Unix timestamp GMT (UTC+00:00). This timestamp is used across all API requests. Developers can use this convert to local time.
+    * The Unix timestamp of the viewer count data point, in seconds, in UTC.
     */
     'timestamp'?: number;
     /**

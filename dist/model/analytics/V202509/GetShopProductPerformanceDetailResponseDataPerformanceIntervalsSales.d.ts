@@ -16,6 +16,9 @@ export declare class Analytics202509GetShopProductPerformanceDetailResponseDataP
     * Sales breakdowns.
     */
     'breakdowns'?: Array<Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdowns>;
+    /**
+    * Gross merchandise value: Total amount paid for orders during the selected period, including canceled and refunded orders.
+    */
     'gmv'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesGmv;
     /**
     * Number of items sold for the product.

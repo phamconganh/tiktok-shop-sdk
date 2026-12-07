@@ -18,7 +18,7 @@ export class Promotion202406SearchCouponListResponseDataCouponsDiscountMaxDiscou
     */
     'amount'?: string;
     /**
-    * Currency of the `max_discount`.
+    * Currency display value for max_discount. This 202406 response may return a symbol such as $, Rp or £ instead of an ISO 4217 code. For Create Coupon and Update Coupon, use the authorized shop currency in ISO 4217 format.
     */
     'currency'?: string;
 

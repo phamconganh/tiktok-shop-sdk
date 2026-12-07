@@ -15,7 +15,7 @@ export declare class Analytics202502GetLiveRoomInteractiveTrendsResponseDataInte
     */
     'timestamp'?: number;
     /**
-    * The value of the interaction information within the livestream room
+    * The value of the metric identified by `stats_type` at this data point.
     */
     'value'?: string;
     static discriminator: string | undefined;

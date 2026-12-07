@@ -9,9 +9,9 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-export declare class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr {
+export declare class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr {
     /**
-    * Tax amount, such as Rp 1000
+    * The actual ISR tax amount without a currency symbol. Use `currency` to identify the currency.
     */
     'amount'?: string;
     /**

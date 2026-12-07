@@ -15,7 +15,7 @@ import { Product202507GetGlobalReplicatedProductsResponseDataReplicatedProducts 
 
 export class Product202507GetGlobalReplicatedProductsResponseData {
     /**
-    * The globally associated replicas in other markets if the product has been replicated through local replication.
+    * The product replicas associated with the requested product in other markets. The requested source product is excluded. Returns an empty array when no other associated replica is found.
     */
     'replicatedProducts'?: Array<Product202507GetGlobalReplicatedProductsResponseDataReplicatedProducts>;
 

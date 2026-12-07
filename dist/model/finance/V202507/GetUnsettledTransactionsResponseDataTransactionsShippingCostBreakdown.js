@@ -51,8 +51,33 @@ Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdo
         "type": "string"
     },
     {
+        "name": "hazmatHandlingFee",
+        "baseName": "hazmat_handling_fee",
+        "type": "string"
+    },
+    {
+        "name": "hazmatNoncomplianceFee",
+        "baseName": "hazmat_noncompliance_fee",
+        "type": "string"
+    },
+    {
+        "name": "internationalLegLogisticsAmount",
+        "baseName": "international_leg_logistics_amount",
+        "type": "string"
+    },
+    {
         "name": "logisticsServiceFee",
         "baseName": "logistics_service_fee",
+        "type": "string"
+    },
+    {
+        "name": "nonStandardDimensionFee",
+        "baseName": "non_standard_dimension_fee",
+        "type": "string"
+    },
+    {
+        "name": "nonStandardWeightFee",
+        "baseName": "non_standard_weight_fee",
         "type": "string"
     },
     {

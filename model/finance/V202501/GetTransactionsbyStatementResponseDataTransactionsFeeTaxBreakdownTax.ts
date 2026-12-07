@@ -18,6 +18,14 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     */
     'antiDumpingDutyAmount'?: string;
     /**
+    * Article 22 Income Tax withheld by the platform under PMK 37/2025
+    */
+    'article22IncomeTaxWithheld'?: string;
+    /**
+    * The sales tax applied to the auto-post shoppable video commission fee.
+    */
+    'autoPostShoppableVideoSalesTax'?: string;
+    /**
     * The Mexican Guanajuato cedular tax
     */
     'cedularTax'?: string;
@@ -50,6 +58,10 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     */
     'localVatAmount'?: string;
     /**
+    * The sales tax applied to the New Customer Growth Package fee.
+    */
+    'newCustomerGrowthPackageFeeTax'?: string;
+    /**
     * The personal income tax (PIT) paid by the platform on the seller\'s behalf.
     */
     'pitAmount'?: string;
@@ -66,6 +78,14 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
     */
     'sstAmount'?: string;
     /**
+    * The sales tax applied to the Shop GMV Growth Package fee.
+    */
+    'storeGmvGrowthPackageFeeSalesTax'?: string;
+    /**
+    * The sales tax applied to the Product GMV Growth Package fee.
+    */
+    'targetProductGmvGrowthPackageTax'?: string;
+    /**
     * The VAT paid by the platform on the seller\'s behalf.   Applicable only for cross-border shop orders.
     */
     'vatAmount'?: string;
@@ -76,6 +96,16 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "antiDumpingDutyAmount",
             "baseName": "anti_dumping_duty_amount",
+            "type": "string"
+        },
+        {
+            "name": "article22IncomeTaxWithheld",
+            "baseName": "article_22_income_tax_withheld",
+            "type": "string"
+        },
+        {
+            "name": "autoPostShoppableVideoSalesTax",
+            "baseName": "auto_post_shoppable_video_sales_tax",
             "type": "string"
         },
         {
@@ -119,6 +149,11 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
             "type": "string"
         },
         {
+            "name": "newCustomerGrowthPackageFeeTax",
+            "baseName": "new_customer_growth_package_fee_tax",
+            "type": "string"
+        },
+        {
             "name": "pitAmount",
             "baseName": "pit_amount",
             "type": "string"
@@ -136,6 +171,16 @@ export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeT
         {
             "name": "sstAmount",
             "baseName": "sst_amount",
+            "type": "string"
+        },
+        {
+            "name": "storeGmvGrowthPackageFeeSalesTax",
+            "baseName": "store_gmv_growth_package_fee_sales_tax",
+            "type": "string"
+        },
+        {
+            "name": "targetProductGmvGrowthPackageTax",
+            "baseName": "target_product_gmv_growth_package_tax",
             "type": "string"
         },
         {

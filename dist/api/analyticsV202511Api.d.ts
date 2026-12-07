@@ -37,14 +37,14 @@ export declare class AnalyticsV202511Api {
     setApiKey(key: AnalyticsV202511ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get the top 100 performing creators of the target date range
+     * Returns up to 100 creators, filtered by `author_type`, ranked by GMV in the selected `currency` for the reporting period ending on `date` and defined by `time_slot`.
      * @summary GetBestsellingCreators
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
-     * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 30 days This field determines the maximum range that can be queried using the date field.
-     * @param authorType The creator\&#39;s user type. This is an enumerated type with values: OFFICIAL, CHANNEL, AFFILIATE If not provided, it will default to all.
+     * @param date The inclusive end date of the reporting period, in ISO 8601 YYYY-MM-DD format and the shop\&#39;s registered timezone. The period extends backward from this date according to &#x60;time_slot&#x60; (for example, &#x60;7D&#x60; covers the seven days ending on this date). The date must not be later than the latest available date; when a later date is submitted, the error message identifies the latest available date.
+     * @param timeSlot The length of the query period ending on &#x60;date&#x60;. Supported values are: - 1D — 1 day - 7D — 7 days - 30D — 30 days
+     * @param authorType The creator type to include. Supported values are: - ALL — include all creator types - OFFICIAL — include official creators - CHANNEL — include channel creators - AFFILIATE — include affiliate creators
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
+     * @param currency Currency for monetary values. Supported values are: - USD — US dollars - LOCAL — the local currency where the shop is registered If omitted, defaults to LOCAL.
      * @param shopCipher
      */
     CreatorsBestsellingGet(date: string, timeSlot: string, authorType: string, xTtsAccessToken: string, contentType: string, currency?: string, shopCipher?: string, options?: {
@@ -56,13 +56,13 @@ export declare class AnalyticsV202511Api {
         body: Analytics202511GetBestsellingCreatorsResponse;
     }>;
     /**
-     * Get the top 100 performing lives of the target date range
+     * Get up to 100 LIVE sessions ranked by GMV for the period defined by `date` and `time_slot`.
      * @summary GetBestsellingLIVESessions
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
+     * @param date The reference date, in ISO 8601 YYYY-MM-DD format and the shop\&#39;s registered timezone. The period ends on this date, inclusive, and extends backward according to &#x60;time_slot&#x60; (for example, &#x60;7D&#x60; covers the seven days ending on this date). The date must be on or before the latest available data date. If a later date is submitted, the error response states the latest available data date; retry the request with that date or an earlier one.
      * @param timeSlot Specifies the query time range. Supported values are:  - 1D: query data for 1 day  - 7D: query data for 7 days  - 30D: query data for 30 days  This field determines the maximum range that can be queried using the date field.
-     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered. If omitted, this parameter defaults to LOCAL.
      * @param shopCipher
      */
     LivesBestsellingGet(xTtsAccessToken: string, contentType: string, date?: string, timeSlot?: string, currency?: string, shopCipher?: string, options?: {
@@ -74,14 +74,14 @@ export declare class AnalyticsV202511Api {
         body: Analytics202511GetBestsellingLIVESessionsResponse;
     }>;
     /**
-     * Get the top 100 performing products of the target date range
+     * Returns up to 100 products ranked by GMV for the target date range.
      * @summary GetBestsellingProducts
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
-     * @param timeSlot Specifies the query time range. Supported values are: - 1D — query data for 1 day - 7D — query data for 7 days - 30D — query data for 30 days This field determines the maximum range that can be queried using the date field.
+     * @param date The inclusive end date of the query period, in ISO 8601 YYYY-MM-DD format and the shop\&#39;s registered time zone. The period spans the selected time_slot and ends on this date (for example, 7D queries the seven days ending on this date). The date must be on or before the latest available date. If a request uses a later date, the error response identifies the latest available date; retry with that date or an earlier date.
+     * @param timeSlot The length of the query period ending on date. Supported values are: - 1D — 1 day - 7D — 7 days - 30D — 30 days
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param categoryId Only accept L1 categories
-     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
+     * @param categoryId Filter products by a Level 1 category ID.
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered. Default: LOCAL.
      * @param shopCipher
      */
     ProductsBestsellingGet(date: string, timeSlot: string, xTtsAccessToken: string, contentType: string, categoryId?: string, currency?: string, shopCipher?: string, options?: {
@@ -93,13 +93,13 @@ export declare class AnalyticsV202511Api {
         body: Analytics202511GetBestsellingProductsResponse;
     }>;
     /**
-     * Get the top 100 performing videos of the target date range
+     * Returns up to 100 videos ranked by gross merchandise value (GMV) in descending order for the date range selected by `date` and `time_slot`.
      * @summary GetBestsellingVideos
-     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query will calculate data backwards from this specified date based on the time_slot parameter (e.g., if time_slot is 7D, it returns data for the 7 days ending on this date). This date is inclusive. The maximum query range depends on the time_slot parameter.
-     * @param timeSlot Specifies the query time range. Supported values are:  - 1D: query data for 1 day  - 7D: query data for 7 days  - 30D: query data for 30 days  This field determines the maximum range that can be queried using the date field.
+     * @param date The reference date (ISO 8601 YYYY-MM-DD format) in the shop\&#39;s registered timezone. The query calculates data backwards from this date based on &#x60;time_slot&#x60; (for example, &#x60;7D&#x60; returns data for the 7 days ending on this date). This date is inclusive and must be on or before the latest available data date.
+     * @param timeSlot The length of the query period ending on &#x60;date&#x60;. Supported values are:  - 1D: 1 day  - 7D: 7 days  - 30D: 30 days
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
+     * @param currency Currency for monetary values. Use &#x60;USD&#x60; for US dollars or &#x60;LOCAL&#x60; for the local currency where the shop is registered. If omitted, the default is &#x60;LOCAL&#x60;.
      * @param shopCipher
      */
     VideosBestsellingGet(date: string, timeSlot: string, xTtsAccessToken: string, contentType: string, currency?: string, shopCipher?: string, options?: {

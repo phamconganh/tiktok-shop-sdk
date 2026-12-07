@@ -13,7 +13,7 @@ import { Order202507GetOrderDetailResponseDataOrdersRecipientAddressDeliveryPref
 import { Order202507GetOrderDetailResponseDataOrdersRecipientAddressDistrictInfo } from './GetOrderDetailResponseDataOrdersRecipientAddressDistrictInfo';
 export declare class Order202507GetOrderDetailResponseDataOrdersRecipientAddress {
     /**
-    * Full buyer detail address.
+    * Detailed street address of the recipient.
     */
     'addressDetail'?: string;
     /**
@@ -25,13 +25,16 @@ export declare class Order202507GetOrderDetailResponseDataOrdersRecipientAddress
     */
     'addressLine2'?: string;
     /**
-    * The third line of the street address.  Applicable only for the BR market.
+    * The third line of the street address.
     */
     'addressLine3'?: string;
     /**
-    * The fourth line of the street address. Applicable only for the BR market.
+    * The fourth line of the street address.
     */
     'addressLine4'?: string;
+    /**
+    * Contains all of the delivery instructions provided by the buyer for the shipping address. Currently, only available in the US market.
+    */
     'deliveryPreferences'?: Order202507GetOrderDetailResponseDataOrdersRecipientAddressDeliveryPreferences;
     /**
     * District information list.
@@ -46,7 +49,7 @@ export declare class Order202507GetOrderDetailResponseDataOrdersRecipientAddress
     */
     'firstNameLocalScript'?: string;
     /**
-    * The complete recipient addresses information.
+    * The complete recipient address composed from the administrative-area names and detailed address lines.
     */
     'fullAddress'?: string;
     /**

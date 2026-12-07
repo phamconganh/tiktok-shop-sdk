@@ -36,6 +36,11 @@ Promotion202309GetActivityResponseData.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "auctionSupportType",
+        "baseName": "auction_support_type",
+        "type": "string"
+    },
+    {
         "name": "beginTime",
         "baseName": "begin_time",
         "type": "number"

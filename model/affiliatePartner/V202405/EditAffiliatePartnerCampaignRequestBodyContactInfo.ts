@@ -18,23 +18,23 @@ export class AffiliatePartner202405EditAffiliatePartnerCampaignRequestBodyContac
     */
     'email'?: string;
     /**
-    * The partner\'s phone number registered in LINE. Applicable if the target market is TH.
+    * The partner\'s phone number registered in LINE, in E.164 international format. Applicable if the target market is TH.
     */
     'line'?: string;
     /**
-    * The partner\'s phone number.
+    * The partner\'s phone number in E.164 international format.
     */
     'phone'?: string;
     /**
-    * The partner\'s phone number registered in Viber. Applicable if the target market is PH.
+    * The partner\'s phone number registered in Viber, in E.164 international format. Applicable if the target market is PH.
     */
     'viber'?: string;
     /**
-    * The partner\'s phone number registered in WhatsApp. Applicable if the target market is MY, SG, GB, ID, or US.
+    * The partner\'s phone number registered in WhatsApp, in E.164 international format. Applicable if the target market is MY, SG, GB, ID, or US.
     */
     'whatsapp'?: string;
     /**
-    * The partner\'s phone number registered in Zalo. Applicable if the target market is VN.
+    * The partner\'s phone number registered in Zalo, in E.164 international format. Applicable if the target market is VN.
     */
     'zalo'?: string;
 

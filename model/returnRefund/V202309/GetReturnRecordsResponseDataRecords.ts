@@ -16,11 +16,11 @@ import { ReturnRefund202309GetReturnRecordsResponseDataRecordsVideos } from './G
 
 export class ReturnRefund202309GetReturnRecordsResponseDataRecords {
     /**
-    * The Unix timestamp for when this record entry was created.
+    * The Unix timestamp, in seconds, when this record entry was created.
     */
     'createTime'?: number;
     /**
-    * Description of the return record.
+    * A human-readable description of this lifecycle event.
     */
     'description'?: string;
     /**
@@ -32,7 +32,7 @@ export class ReturnRefund202309GetReturnRecordsResponseDataRecords {
     */
     'images'?: Array<ReturnRefund202309GetReturnRecordsResponseDataRecordsImages>;
     /**
-    * A note provided by the seller or buyer. You can use the role field to differentiate whether the note is from the seller or buyer.
+    * A note associated with the return record. Use role to identify the actor for the event.
     */
     'note'?: string;
     /**

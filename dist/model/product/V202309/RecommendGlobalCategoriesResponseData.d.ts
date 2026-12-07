@@ -12,7 +12,7 @@
 import { Product202309RecommendGlobalCategoriesResponseDataCategories } from './RecommendGlobalCategoriesResponseDataCategories';
 export declare class Product202309RecommendGlobalCategoriesResponseData {
     /**
-    * Recommended category information.
+    * The category hierarchy for the recommended leaf category, ordered from the top-level category to the leaf category.
     */
     'categories'?: Array<Product202309RecommendGlobalCategoriesResponseDataCategories>;
     /**

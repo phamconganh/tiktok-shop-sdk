@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { Product202606GetShopSKPPSummaryResponseDataShopSummary } from './GetShopSKPPSummaryResponseDataShopSummary';
 
 export class Product202606GetShopSKPPSummaryResponseData {
+    /**
+    * The shop-level SKPP summary of qualified and eligible product counts, earned ad credit, and incremental visibility in the last 30 days.
+    */
     'shopSummary'?: Product202606GetShopSKPPSummaryResponseDataShopSummary;
 
     static discriminator: string | undefined = undefined;

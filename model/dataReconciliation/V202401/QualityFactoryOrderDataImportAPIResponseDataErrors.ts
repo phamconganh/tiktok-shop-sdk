@@ -18,6 +18,9 @@ export class DataReconciliation202401QualityFactoryOrderDataImportAPIResponseDat
     * Integartion err code 
     */
     'code'?: string;
+    /**
+    * List of orders that failed to update
+    */
     'detail'?: DataReconciliation202401QualityFactoryOrderDataImportAPIResponseDataErrorsDetail;
     /**
     * Integartion err message 

@@ -18,6 +18,9 @@ export class AffiliateCreator202405AddShowcaseProductsResponseDataErrors {
     * The error code.
     */
     'code'?: number;
+    /**
+    * Additional detail about the product showcase addition error.
+    */
     'detail'?: AffiliateCreator202405AddShowcaseProductsResponseDataErrorsDetail;
     /**
     * A human-readable error message.

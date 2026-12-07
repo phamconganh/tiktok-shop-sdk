@@ -29,7 +29,7 @@ export declare class Product202309EditProductResponseDataSkus {
     */
     'salesAttributes'?: Array<Product202309EditProductResponseDataSkusSalesAttributes>;
     /**
-    * An internal code/name for managing SKUs, not visible to buyers.
+    * An internal code/name for managing SKUs, not visible to buyers.   Valid length:  - DE, ES, FR, IT, PL, NL, BE, CZ, AT, GR, PT, HU: 6-50 characters - Other regions: 1-50 characters Format:  - DE, ES, FR, IT, PL, NL, BE, CZ, AT, GR, PT, HU: Use alphabets, numbers, hyphens (-), or underscores (_) only - Other regions: Text without spaces
     */
     'sellerSku'?: string;
     static discriminator: string | undefined;

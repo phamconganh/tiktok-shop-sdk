@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class ReturnRefund202602SearchCancellationsResponseDataCancellationsSellerNextActionResponse {
     /**
-    * **Optional.** For buyer-initiated cancellation requests that still require seller handling, the action value is `SELLER_RESPOND_CANCEL`
+    * **Optional.** For buyer-initiated cancellation requests that still require seller handling, the action value is `SELLER_RESPOND_BUYER_CANCEL`.
     */
     'action'?: string;
     /**
-    * Unix timestamp indicating the deadline for when the seller must perform the next action.
+    * Unix timestamp in seconds indicating the deadline for the seller to perform the next action.
     */
     'deadline'?: number;
 

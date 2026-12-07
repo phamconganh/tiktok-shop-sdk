@@ -18,18 +18,24 @@ import { Promotion202406SearchCouponListResponseDataCouponsThreshold } from './S
 import { Promotion202406SearchCouponListResponseDataCouponsUsageLimits } from './SearchCouponListResponseDataCouponsUsageLimits';
 
 export class Promotion202406SearchCouponListResponseDataCoupons {
+    /**
+    * Claimable period of the coupon
+    */
     'claimDuration'?: Promotion202406SearchCouponListResponseDataCouponsClaimDuration;
     /**
-    * The UNIX timestamp of when the coupon was created.
+    * The Unix timestamp, in milliseconds, when the coupon was created.
     */
     'createTime'?: number;
     /**
-    * The system where the coupon is created: - `SELLER_CENTER`: Created via the Promotions section of TikTok Seller Center. - `SELLER_APP`: Created via the TikTok Seller Mobile App. - `TTS_CRM`: Created via the TikTok Shop CRM.
+    * The system where the coupon is created: - `SELLER_CENTER`: Created via the Promotions section of TikTok Seller Center. - `SELLER_APP`: Created via the TikTok Seller Mobile App. - `TTS_CRM`: Created via the TikTok Shop CRM. - `OPENAPI`: Created through an Open API integration.
     */
     'creationSource'?: string;
+    /**
+    * The coupon discount configuration, including type, reduction_amount, percentage, and max_discount.
+    */
     'discount'?: Promotion202406SearchCouponListResponseDataCouponsDiscount;
     /**
-    * The display type of coupons. Values: - `REGULAR`: Regular coupons which are displayed to TikTok users across all display locations available in TTS, including PLPs, PDPs, TikTok Videos, LIVE Rooms, Creator Showcases, and may be shared via TTS Customer Support instant messages. Includes coupons which target select customer segments. - `LIVE`: Coupons which are only displayed to TikTok users in LIVE Rooms. - `CREATOR_EXCLUSIVE`: Coupons that can be claimed through the display channels of the specified creator, such as their LIVE Rooms, and their Creator Showcase. - `CHAT`: Exclusive coupons that may be sent to customers via TTS customer support chat messages, but are not displayed in other display locations. - `PROMO_CODE`: Promo codes do not have dedicated display locations on TikTok, but may be shared with customers in LIVEs, in TikTok videos, or other social media platforms. They can be claimed by customers entering a claim code at checkout or by customers that use a custom promo code landing page URL.   
+    * The display type of coupons. Values: - `REGULAR`: Regular coupons which are displayed to TikTok users across all display locations available in TTS, including PLPs, PDPs, TikTok Videos, LIVE Rooms, Creator Showcases, and may be shared via TTS Customer Support instant messages. Includes coupons which target select customer segments. - `LIVE`: Coupons which are only displayed to TikTok users in LIVE Rooms. - `CREATOR_EXCLUSIVE`: Coupons that can be claimed through the display channels of the specified creator, such as their LIVE Rooms, and their Creator Showcase. - `CHAT`: Exclusive coupons that may be sent to customers via TTS customer support chat messages, but are not displayed in other display locations. - `PROMO_CODE`: Promo codes do not have dedicated display locations on TikTok, but may be shared with customers in LIVEs, in TikTok videos, or other social media platforms. They can be claimed by customers entering a claim code at checkout or by customers that use a custom promo code landing page URL. - `FOLLOWER`: Coupons whose claim eligibility requires following the shop. - `REVIEW`: Coupons awarded for meeting the configured product-review requirement.
     */
     'displayType'?: string;
     /**
@@ -41,27 +47,36 @@ export class Promotion202406SearchCouponListResponseDataCoupons {
     */
     'productScope'?: string;
     /**
-    * Promotion code. The string contains only Unicode letters or digits. The length of the string is in the range of `[6, 12]`.
+    * Promotion code. Returned only when `display_type == \'PROMO_CODE\'`. The string contains only Unicode letters or digits. The length of the string is in the range of `[6, 12]`.
     */
     'promoCode'?: string;
+    /**
+    * Period during which the coupon can be redeemed (i.e. applied to an order).
+    */
     'redemptionDuration'?: Promotion202406SearchCouponListResponseDataCouponsRedemptionDuration;
     /**
     * Coupon\'s promotion status. Values: - `NOT_START`: Not available to TikTok users until the coupon\'s configured start time. - `ONGOING`: Available to TikTok users. - `EXPIRED`: Not available to TikTok users because it has expired. - `DEACTIVATED`: Deactivated by the seller and is not available to TikTok users.
     */
     'status'?: string;
     /**
-    * The target buyer segment of the coupon. Possible enumerations are: - `ALL`: May be discovered and claimed by all TTS buyers. - `NEW`:Customers who have never purchased from your shop. - `REPEAT_CUSTOMERS`: People who have previously placed orders in your shop and made another purchase within certain days(30 days for non-US and 90 days for US). - `RECENT_CUSTOMERS`: People who have made their first purchase in your shop in the past certain days(30 days for non-US and 90 days for US). - `FREQUENT_CUSTOMERS`: Customers with more than 1 purchase within the last 90 days. - `LAPSED_CUSTOMERS`: Customers with at least 1 purchase in the past 365 days but no purchases within the last certain days(90 days for non-US and 30 days for US). - `NEW_FOLLOWERS`: People who started following the TikTok account of your shop in the past 30 days. - `EXISTING_ACTIVE_FOLLOWERS`: People who followed the TikTok account of your shop and engaged with your shop through LIVE, short videos or product cards in the past 30 days. 
+    * The target buyer segment of the coupon. Possible enumerations are: - `ALL`: May be discovered and claimed by all TTS buyers. - `NEW`:Customers who have never purchased from your shop. - `PURCHASE_CUSTOMERS`: Customers who have previously purchased from the shop, using the existing coupon audience qualification for the shop market. - `REPEAT_CUSTOMERS`: People who have previously placed orders in your shop and made another purchase within certain days(30 days for non-US and 90 days for US). - `RECENT_CUSTOMERS`: People who have made their first purchase in your shop in the past certain days(30 days for non-US and 90 days for US). - `FREQUENT_CUSTOMERS`: Customers with more than 1 purchase within the last 90 days. - `LAPSED_CUSTOMERS`: Customers with at least 1 purchase in the past 365 days but no purchases within the last certain days(90 days for non-US and 30 days for US). - `NEW_FOLLOWERS`: People who started following the TikTok account of your shop in the past 30 days. - `EXISTING_ACTIVE_FOLLOWERS`: People who followed the TikTok account of your shop and engaged with your shop through LIVE, short videos or product cards in the past 30 days.
     */
     'targetBuyerSegment'?: string;
+    /**
+    * Optional minimum purchase criteria that must be met in order to receive the coupon\'s discount.
+    */
     'threshold'?: Promotion202406SearchCouponListResponseDataCouponsThreshold;
     /**
     * Seller-specified title of the coupon.
     */
     'title'?: string;
     /**
-    * The UNIX timestamp of when the coupon was updated.
+    * The Unix timestamp, in milliseconds, when the coupon was last updated.
     */
     'updateTime'?: number;
+    /**
+    * Claim and redemption limits projected according to the shop market and coupon template. The two quantities keep distinct meanings; a system-managed or unavailable quantity is omitted. Use the matching merchant-exposed quantity when creating or updating a coupon.
+    */
     'usageLimits'?: Promotion202406SearchCouponListResponseDataCouponsUsageLimits;
 
     static discriminator: string | undefined = undefined;

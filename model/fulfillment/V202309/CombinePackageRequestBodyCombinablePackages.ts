@@ -18,7 +18,7 @@ export class Fulfillment202309CombinePackageRequestBodyCombinablePackages {
     */
     'id'?: string;
     /**
-    * The list of order IDs corresponding to a package ID.
+    * The order IDs to include when combining the package identified by `id`.
     */
     'orderIds'?: Array<string>;
 

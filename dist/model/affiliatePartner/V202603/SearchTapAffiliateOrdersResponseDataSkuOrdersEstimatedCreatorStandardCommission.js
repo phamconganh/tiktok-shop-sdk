@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission = void 0;
-class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission {
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission = void 0;
+class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission {
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission = AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission.discriminator = undefined;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission.attributeTypeMap = [
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission = AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission.discriminator = undefined;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCrea
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission.js.map

@@ -14,15 +14,15 @@ import { RequestFile } from '../../models';
 
 export class Product202312SearchGlobalProductsRequestBody {
     /**
-    * Filter global products to show only those that are created on or after the specified date and time. Unix timestamp.  **Note**: The \"create_time_ge\" and \"create_time_le\" together constitute the creation time filter condition. - If \"create_time_ge\" is filled but \"create_time_le\" is empty, \"create_time_le\" will default to the current time. - If \"create_time_le\" is filled but \"create_time_ge\" is empty, \"create_time_ge\" will default to the earliest shop time.
+    * Filter global products to show only those that are created on or after the specified date and time. Unix timestamp in seconds.  **Note**: The \"create_time_ge\" and \"create_time_le\" together constitute the creation time filter condition. - If \"create_time_ge\" is filled but \"create_time_le\" is empty, \"create_time_le\" will default to the current time. - If \"create_time_le\" is filled but \"create_time_ge\" is empty, \"create_time_ge\" will default to the earliest shop time.
     */
     'createTimeGe'?: number;
     /**
-    * Filter global products to show only those that are created on or before the specified date and time. Unix timestamp. Refer to notes in \"create_time_ge\" for more usage information.
+    * Filter global products to show only those that are created on or before the specified date and time. Unix timestamp in seconds. Refer to notes in \"create_time_ge\" for more usage information.
     */
     'createTimeLe'?: number;
     /**
-    * Filter global products by these seller SKU codes.
+    * A Seller SKU used to filter global products. Provide no more than one Seller SKU. The API returns global products that include the specified Seller SKU.
     */
     'sellerSkus'?: Array<string>;
     /**
@@ -30,11 +30,11 @@ export class Product202312SearchGlobalProductsRequestBody {
     */
     'status'?: string;
     /**
-    * Filter global products to show only those that are updated on or after the specified date and time. Unix timestamp.  **Note**: The fields \"update_time_ge\" and \"update_time_le\" together define the update time filter condition. - If \"update_time_ge\" is filled but \"update_time_le\" is empty, \"update_time_le\" will default to the current time. - If \"update_time_le\" is filled but \"update_time_ge\" is empty, \"update_time_ge\" will default to the earliest shop time.
+    * Filter global products to show only those that are updated on or after the specified date and time. Unix timestamp in seconds.  **Note**: The fields \"update_time_ge\" and \"update_time_le\" together define the update time filter condition. - If \"update_time_ge\" is filled but \"update_time_le\" is empty, \"update_time_le\" will default to the current time. - If \"update_time_le\" is filled but \"update_time_ge\" is empty, \"update_time_ge\" will default to the earliest shop time.
     */
     'updateTimeGe'?: number;
     /**
-    * Filter global products to show only those that are updated on or before the specified date and time. Unix timestamp. Refer to notes in `update_time_ge` for more usage information.
+    * Filter global products to show only those that are updated on or before the specified date and time. Unix timestamp in seconds. Refer to notes in `update_time_ge` for more usage information.
     */
     'updateTimeLe'?: number;
 

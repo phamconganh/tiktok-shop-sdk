@@ -38,6 +38,14 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     */
     'affiliatePartnerCommissionAmount'?: string;
     /**
+    * The marketing cost charged for using AI Business Autopilot.
+    */
+    'aiBusinessAutopilotMarketingCost'?: string;
+    /**
+    * The commission fee charged to the seller for orders attributed to the AI-generated, auto-post shoppable videos.
+    */
+    'autoPostShoppableVideoCommissionFee'?: string;
+    /**
     * The service fee charged for participation in the bonus cashback program.
     */
     'bonusCashbackServiceFeeAmount'?: string;
@@ -146,6 +154,10 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     */
     'installationServiceFee'?: string;
     /**
+    * Amount deducted to correct an overpaid insurance claim.
+    */
+    'insuranceClaimAdjustment'?: string;
+    /**
     * Premium charged per order for insurance coverage
     */
     'insuranceFee'?: string;
@@ -157,6 +169,10 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     * The service fee charged for using TikTok Shop Mall.
     */
     'mallServiceFeeAmount'?: string;
+    /**
+    * Fee for using the New Customer Growth Package to offer discounts that attract new customers to your shop.
+    */
+    'newCustomerGrowthPackageFee'?: string;
     /**
     * The commission amount charged by TikTok Shop.
     */
@@ -186,6 +202,10 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     */
     'refundAdministrationFeeAmount'?: string;
     /**
+    * Service fee charged for seller-funded user S-Points issued to shoppers. Calculated based on the order\'s actual payment amount and refunded if the order is later returned.
+    */
+    'sellerFundedUserSpointServiceFee'?: string;
+    /**
     * A fee charged on each successful order to provide Bonus Cashback and other growth benefits.
     */
     'sellerGrowthFeeAmount'?: string;
@@ -202,7 +222,7 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     */
     'shippingFeeGuaranteeServiceFee'?: string;
     /**
-    * finance_statement_item_shipping_insurance_fee_tax_tooltip
+    * The tax amount charged on the shipping insurance fee.
     */
     'shippingInsuranceFeeTaxAmount'?: string;
     /**
@@ -210,9 +230,21 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
     */
     'smartPromotionFeeAmount'?: string;
     /**
+    * The service fee for participating in the Smart Shipping program.
+    */
+    'smartShippingFeeAmount'?: string;
+    /**
+    * Fee for using the Shop GMV Growth Package to offer store-wide discounts and grow your overall sales.
+    */
+    'storeGmvGrowthPackageFee'?: string;
+    /**
     * The advertising commission cost a merchant pays to TikTok Shop Affiliate Partner (TAP).
     */
     'tapShopAdsCommission'?: string;
+    /**
+    * Fee for using the Product GMV Growth Package to offer discounts on selected products and increase their sales.
+    */
+    'targetProductGmvGrowthPackageFee'?: string;
     /**
     * The transaction fee charged for processing successful orders.
     */
@@ -261,6 +293,16 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
         {
             "name": "affiliatePartnerCommissionAmount",
             "baseName": "affiliate_partner_commission_amount",
+            "type": "string"
+        },
+        {
+            "name": "aiBusinessAutopilotMarketingCost",
+            "baseName": "ai_business_autopilot_marketing_cost",
+            "type": "string"
+        },
+        {
+            "name": "autoPostShoppableVideoCommissionFee",
+            "baseName": "auto_post_shoppable_video_commission_fee",
             "type": "string"
         },
         {
@@ -399,6 +441,11 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
             "type": "string"
         },
         {
+            "name": "insuranceClaimAdjustment",
+            "baseName": "insurance_claim_adjustment",
+            "type": "string"
+        },
+        {
             "name": "insuranceFee",
             "baseName": "insurance_fee",
             "type": "string"
@@ -411,6 +458,11 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
         {
             "name": "mallServiceFeeAmount",
             "baseName": "mall_service_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "newCustomerGrowthPackageFee",
+            "baseName": "new_customer_growth_package_fee",
             "type": "string"
         },
         {
@@ -449,6 +501,11 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
             "type": "string"
         },
         {
+            "name": "sellerFundedUserSpointServiceFee",
+            "baseName": "seller_funded_user_spoint_service_fee",
+            "type": "string"
+        },
+        {
             "name": "sellerGrowthFeeAmount",
             "baseName": "seller_growth_fee_amount",
             "type": "string"
@@ -479,8 +536,23 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTa
             "type": "string"
         },
         {
+            "name": "smartShippingFeeAmount",
+            "baseName": "smart_shipping_fee_amount",
+            "type": "string"
+        },
+        {
+            "name": "storeGmvGrowthPackageFee",
+            "baseName": "store_gmv_growth_package_fee",
+            "type": "string"
+        },
+        {
             "name": "tapShopAdsCommission",
             "baseName": "tap_shop_ads_commission",
+            "type": "string"
+        },
+        {
+            "name": "targetProductGmvGrowthPackageFee",
+            "baseName": "target_product_gmv_growth_package_fee",
             "type": "string"
         },
         {

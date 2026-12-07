@@ -12,6 +12,9 @@
 import { AffiliateSeller202405CreateTargetCollaborationResponseDataTargetCollaboration } from './CreateTargetCollaborationResponseDataTargetCollaboration';
 import { AffiliateSeller202405CreateTargetCollaborationResponseDataTargetCollaborationConflicts } from './CreateTargetCollaborationResponseDataTargetCollaborationConflicts';
 export declare class AffiliateSeller202405CreateTargetCollaborationResponseData {
+    /**
+    * The target collaboration.
+    */
     'targetCollaboration'?: AffiliateSeller202405CreateTargetCollaborationResponseDataTargetCollaboration;
     /**
     * A list of user and product identifiers with target collaboration conflicts that caused target collaboration failure.

@@ -12,7 +12,7 @@
 import { Analytics202502GetLiveRoomProductStatsResponseDataProductStats } from './GetLiveRoomProductStatsResponseDataProductStats';
 export declare class Analytics202502GetLiveRoomProductStatsResponseData {
     /**
-    * The stats of the live streaming room, e.g. GMV
+    * Statistics for each product in the specified live room.
     */
     'productStats'?: Array<Analytics202502GetLiveRoomProductStatsResponseDataProductStats>;
     static discriminator: string | undefined;

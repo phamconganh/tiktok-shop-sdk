@@ -15,12 +15,15 @@ import { Fulfillment202407CreateFirstMileBundleResponseDataErrorsDetail } from '
 
 export class Fulfillment202407CreateFirstMileBundleResponseDataErrors {
     /**
-    * The success or failure status code returned in API response.
+    * The code for the error associated with the requested order identified by `detail.order_id`.
     */
     'code'?: number;
+    /**
+    * Error detail
+    */
     'detail'?: Fulfillment202407CreateFirstMileBundleResponseDataErrorsDetail;
     /**
-    * The success or failure messages returned in API response. Reasons of failure will be described in the message.
+    * The message that explains the error associated with the requested order identified by `detail.order_id`.
     */
     'message'?: string;
 

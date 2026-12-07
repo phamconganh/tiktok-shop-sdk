@@ -12,7 +12,7 @@
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus } from './SearchSellerAffiliateOrdersResponseDataOrdersSkus';
 export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrders {
     /**
-    * The date and time when the order was created. Unix timestamp.
+    * The Unix timestamp, in seconds, when the order was created.
     */
     'createTime'?: number;
     /**
@@ -28,7 +28,7 @@ export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDat
     */
     'skus'?: Array<AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus>;
     /**
-    * Field depreciated, we won\'t return the value. For your skus settlement status, please find below settle_status.
+    * Deprecated. This field is not returned. Use each SKU\'s `settlement_status` instead.
     */
     'status'?: string;
     static discriminator: string | undefined;

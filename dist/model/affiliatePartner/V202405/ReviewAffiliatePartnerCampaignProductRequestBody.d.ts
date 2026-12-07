@@ -11,7 +11,7 @@
  */
 export declare class AffiliatePartner202405ReviewAffiliatePartnerCampaignProductRequestBody {
     /**
-    * If the `review_result` property is set to `REJECT` or `REJECT_FOREVER`, this property is set to the enumerated reason that the TikTok Affiliate Partner rejected the product. This is an enumerated type with values: - COMMISSION_TOO_LOW - PRODUCT_HARD_TO_PROMOTE - PRODUCT_TOO_EXPENSIVE - NO_SUITABLE_CREATOR
+    * Rejection reasons for the product when `review_result` is `REJECT` or `REJECT_FOREVER`. Possible values for each item: - COMMISSION_TOO_LOW - PRODUCT_HARD_TO_PROMOTE - PRODUCT_TOO_EXPENSIVE - NO_SUITABLE_CREATOR
     */
     'rejectReasons'?: Array<string>;
     /**

@@ -11,6 +11,9 @@
  */
 import { Product202605GetShopSKPPSummaryResponseDataShopSummary } from './GetShopSKPPSummaryResponseDataShopSummary';
 export declare class Product202605GetShopSKPPSummaryResponseData {
+    /**
+    * Shop-level overview matching the Seller-Center Sales Accelerator header. 店铺级 SKPP 概要，对齐商家端顶部信息。
+    */
     'shopSummary'?: Product202605GetShopSKPPSummaryResponseDataShopSummary;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -18,7 +18,7 @@ export class Analytics202502GetLiveRoomUserPortraitsResponseDataPaidAdsAgeIndica
     */
     'type'?: string;
     /**
-    * The number of type
+    * The count for the corresponding paid-advertising age indicator.
     */
     'value'?: string;
 

@@ -19,7 +19,7 @@ export declare class Logistics202309GetWarehouseDeliveryOptionsResponseDataDeliv
     */
     'minWeight'?: number;
     /**
-    * The unit of measurement for the weight, with possible values: - GRAM - POUND
+    * The unit of measurement for the weight. Possible values: - GRAM - POUND - OUNCE - KILOGRAM
     */
     'unit'?: string;
     static discriminator: string | undefined;

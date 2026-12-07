@@ -19,6 +19,9 @@ import { Product202309GetProductResponseDataSkusCombinedSkusProductMainImage } f
 import { Product202309GetProductResponseDataSkusCombinedSkusSalesAttributes } from './GetProductResponseDataSkusCombinedSkusSalesAttributes';
 
 export class Product202309GetProductResponseDataSkusCombinedSkus {
+    /**
+    * Brand information of the source product included in the virtual bundle.
+    */
     'brand'?: Product202309GetProductResponseDataSkusCombinedSkusBrand;
     /**
     * The category tree information of the source product included in the virtual bundle.
@@ -32,11 +35,17 @@ export class Product202309GetProductResponseDataSkusCombinedSkus {
     * Source SKU inventory details.
     */
     'inventory'?: Array<Product202309GetProductResponseDataSkusCombinedSkusInventory>;
+    /**
+    * Source SKU pricing information.
+    */
     'price'?: Product202309GetProductResponseDataSkusCombinedSkusPrice;
     /**
     * The ID of the source product included in the virtual bundle.
     */
     'productId'?: string;
+    /**
+    * The main image of the source product included in the virtual bundle.
+    */
     'productMainImage'?: Product202309GetProductResponseDataSkusCombinedSkusProductMainImage;
     /**
     * A list of attributes  (e.g. size, color, length) that define the source SKU.

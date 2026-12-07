@@ -29,6 +29,11 @@ Product202309UpdateInventoryRequestBodySkus.attributeTypeMap = [
         "name": "inventory",
         "baseName": "inventory",
         "type": "Array<Product202309UpdateInventoryRequestBodySkusInventory>"
+    },
+    {
+        "name": "unlinkWarehouseIds",
+        "baseName": "unlink_warehouse_ids",
+        "type": "Array<string>"
     }
 ];
 //# sourceMappingURL=UpdateInventoryRequestBodySkus.js.map

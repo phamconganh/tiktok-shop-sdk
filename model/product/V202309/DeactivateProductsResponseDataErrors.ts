@@ -18,6 +18,9 @@ export class Product202309DeactivateProductsResponseDataErrors {
     * The main error code.
     */
     'code'?: number;
+    /**
+    * The details of the main error.
+    */
     'detail'?: Product202309DeactivateProductsResponseDataErrorsDetail;
     /**
     * The main error message. 

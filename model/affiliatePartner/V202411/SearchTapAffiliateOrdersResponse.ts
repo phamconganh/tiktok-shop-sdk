@@ -11,14 +11,17 @@
  */
 
 import { RequestFile } from '../../models';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseData } from './SearchTapAffiliateOrdersResponseData';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseData } from './SearchTAPAffiliateOrdersResponseData';
 
-export class AffiliatePartner202411SearchTapAffiliateOrdersResponse {
+export class AffiliatePartner202411SearchTAPAffiliateOrdersResponse {
     /**
     * The success or failure status code returned in API response.
     */
     'code'?: number;
-    'data'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseData;
+    /**
+    * Specific return information.
+    */
+    'data'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.
     */
@@ -39,7 +42,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponse {
         {
             "name": "data",
             "baseName": "data",
-            "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseData"
+            "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseData"
         },
         {
             "name": "message",
@@ -53,7 +56,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponse {
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponse.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponse.attributeTypeMap;
     }
 }
 

@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { CustomerService202601GetConversationResponseDataConversation } from './GetConversationResponseDataConversation';
 
 export class CustomerService202601GetConversationResponseData {
+    /**
+    * Conversation info.
+    */
     'conversation'?: CustomerService202601GetConversationResponseDataConversation;
 
     static discriminator: string | undefined = undefined;

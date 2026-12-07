@@ -18,6 +18,9 @@ export class Finance202309GetTransactionsbyStatementResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Finance202309GetTransactionsbyStatementResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

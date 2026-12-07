@@ -22,7 +22,7 @@ export class Logistics202309GetWarehouseDeliveryOptionsResponseDataDeliveryOptio
     */
     'minWeight'?: number;
     /**
-    * The unit of measurement for the weight, with possible values: - GRAM - POUND
+    * The unit of measurement for the weight. Possible values: - GRAM - POUND - OUNCE - KILOGRAM
     */
     'unit'?: string;
 

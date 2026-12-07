@@ -61,6 +61,11 @@ Product202309GetCategoryRulesResponseData.attributeTypeMap = [
         "type": "Product202309GetCategoryRulesResponseDataResponsiblePerson"
     },
     {
+        "name": "sellerSku",
+        "baseName": "seller_sku",
+        "type": "Product202309GetCategoryRulesResponseDataSellerSku"
+    },
+    {
         "name": "sizeChart",
         "baseName": "size_chart",
         "type": "Product202309GetCategoryRulesResponseDataSizeChart"

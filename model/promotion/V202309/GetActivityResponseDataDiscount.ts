@@ -17,9 +17,21 @@ import { Promotion202309GetActivityResponseDataDiscountGiftDiscount } from './Ge
 import { Promotion202309GetActivityResponseDataDiscountShippingDiscount } from './GetActivityResponseDataDiscountShippingDiscount';
 
 export class Promotion202309GetActivityResponseDataDiscount {
+    /**
+    * Configurations related to Buy More Save More (BMSM) promotions.
+    */
     'bmsmDiscount'?: Promotion202309GetActivityResponseDataDiscountBmsmDiscount;
+    /**
+    * Configurations related to Buy X Get Y (BXGY) promotions. Only needs to be configured for BXGY promotions.
+    */
     'bxgyDiscount'?: Promotion202309GetActivityResponseDataDiscountBxgyDiscount;
+    /**
+    * Configurations related to Gift With Purchase (GWP) promotions. Only needs to be configured for GWP promotions.
+    */
     'giftDiscount'?: Promotion202309GetActivityResponseDataDiscountGiftDiscount;
+    /**
+    * Shipping discount
+    */
     'shippingDiscount'?: Promotion202309GetActivityResponseDataDiscountShippingDiscount;
 
     static discriminator: string | undefined = undefined;

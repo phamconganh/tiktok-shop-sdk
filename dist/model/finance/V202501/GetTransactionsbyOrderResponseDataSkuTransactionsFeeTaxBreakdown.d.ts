@@ -12,7 +12,13 @@
 import { Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownFee } from './GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownFee';
 import { Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownTax } from './GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownTax';
 export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdown {
+    /**
+    * An object containing the fee amounts that contribute to `fee_tax_amount`.
+    */
     'fee'?: Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownFee;
+    /**
+    * An object containing the tax amounts that contribute to `fee_tax_amount`.
+    */
     'tax'?: Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownTax;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

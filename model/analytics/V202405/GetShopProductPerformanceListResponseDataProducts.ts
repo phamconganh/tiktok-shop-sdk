@@ -15,9 +15,12 @@ import { Analytics202405GetShopProductPerformanceListResponseDataProductsGmv } f
 
 export class Analytics202405GetShopProductPerformanceListResponseDataProducts {
     /**
-    * Ratio of the number of product clicks compared to number of product impressions in raw decimal format. To calculate the percentage, multiple it by 100%. Example: 0.0528 <=> 5.28%
+    * Ratio of product clicks to product impressions, expressed as a decimal. Multiply the value by 100 to express it as a percentage. Example: 0.0528 corresponds to 5.28%.
     */
     'clickThroughRate'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the product.
+    */
     'gmv'?: Analytics202405GetShopProductPerformanceListResponseDataProductsGmv;
     /**
     * The unique identifier of the product in the returned product performance list.

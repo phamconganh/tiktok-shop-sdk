@@ -14,19 +14,19 @@ import { RequestFile } from '../../models';
 
 export class Product202309CheckListingPrerequisitesResponseDataShopLogistics {
     /**
-    * Shop logistics service. If the warehouse has no logistics services available, the warehouse cannot be used to create products.  Detailed explanation of JSON return results - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met, and the detailed failure reasons will be returned through the \"fail_reasons\" field.
+    * Checks the shop\'s logistics service. If a warehouse has no logistics service available, it cannot be used to create products.
     */
     'deliveryOption'?: string;
     /**
-    * Shop pickup warehouse, shops without pickup warehouse can not create products  Detailed explanation of JSON return results - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met
+    * Checks whether the shop has a pickup warehouse. A shop without a pickup warehouse cannot create products.
     */
     'pickupWarehouse'?: string;
     /**
-    * Listing Prerequisites check if the shop\'s return warehouse meets the listing requirements  Detailed explanation of JSON return results - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met, and the detailed failure reasons will be returned through the \"fail_reasons\" field. 
+    * Checks whether the shop\'s return warehouse meets the listing requirements.
     */
     'returnWarehouse'?: string;
     /**
-    * Listing Prerequisites check if the shop\'s shipping template meets the listing requirements. If sellers set TikTok Shipping, the SHIPPING_TEMPLATE will always return \"is_failed:false\". Detailed explanation of JSON return results - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met
+    * Checks whether the shop\'s shipping template meets the listing requirements. If the seller uses TikTok Shipping, `check_result.is_failed` is always `false`.
     */
     'shippingTemplate'?: string;
 

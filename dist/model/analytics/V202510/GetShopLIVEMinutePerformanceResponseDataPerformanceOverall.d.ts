@@ -16,9 +16,12 @@ export declare class Analytics202510GetShopLIVEMinutePerformanceResponseDataPerf
     */
     'duration'?: number;
     /**
-    * End time of the LIVE, unix timestamp GMT (UTC+00:00).
+    * End time of the LIVE session as a Unix timestamp in seconds (UTC).
     */
     'endTime'?: number;
+    /**
+    * The total amount paid for orders placed directly from the LIVE, including returns and refunds.
+    */
     'gmv'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceOverallGmv;
     /**
     * The total number of times the LIVE was displayed to viewers.
@@ -33,7 +36,7 @@ export declare class Analytics202510GetShopLIVEMinutePerformanceResponseDataPerf
     */
     'liveTitle'?: string;
     /**
-    * Start time of the LIVE, unix timestamp GMT (UTC+00:00).
+    * Start time of the LIVE session as a Unix timestamp in seconds (UTC).
     */
     'startTime'?: number;
     /**

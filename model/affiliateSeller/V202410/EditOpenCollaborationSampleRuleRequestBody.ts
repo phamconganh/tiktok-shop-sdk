@@ -11,6 +11,7 @@
  */
 
 import { RequestFile } from '../../models';
+import { AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodyRefundableSampleRule } from './EditOpenCollaborationSampleRuleRequestBodyRefundableSampleRule';
 import { AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodySampleRule } from './EditOpenCollaborationSampleRuleRequestBodySampleRule';
 
 export class AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBody {
@@ -18,6 +19,13 @@ export class AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBody {
     * The product ID to which the sample rule applies. You can only assign one sample rule for one `product_id`. Only the most recent API call will take effect.
     */
     'productId'?: string;
+    /**
+    * Refundable sample rule information for the open collaboration product.
+    */
+    'refundableSampleRule'?: AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodyRefundableSampleRule;
+    /**
+    * The sample rule settings to apply to the specified product. Use `activate_status` to create, update, or deactivate the rule.
+    */
     'sampleRule'?: AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodySampleRule;
 
     static discriminator: string | undefined = undefined;
@@ -27,6 +35,11 @@ export class AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBody {
             "name": "productId",
             "baseName": "product_id",
             "type": "string"
+        },
+        {
+            "name": "refundableSampleRule",
+            "baseName": "refundable_sample_rule",
+            "type": "AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodyRefundableSampleRule"
         },
         {
             "name": "sampleRule",

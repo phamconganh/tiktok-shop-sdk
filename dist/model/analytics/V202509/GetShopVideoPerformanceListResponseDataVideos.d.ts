@@ -18,14 +18,20 @@ export declare class Analytics202509GetShopVideoPerformanceListResponseDataVideo
     */
     'avgCustomers'?: number;
     /**
-    * Ratio of the number of product clicks compared to number of video views in raw decimal format. To calculate the percentage, multiple it by 100%. Example: 0.0528 <=> 5.28%
+    * Ratio of product clicks to video views, expressed as a raw decimal string. Multiply the value by 100 to express it as a percentage. Example: 0.0528 represents 5.28%.
     */
     'clickThroughRate'?: string;
     /**
     * Video duration in seconds
     */
     'duration'?: number;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the video.
+    */
     'gmv'?: Analytics202509GetShopVideoPerformanceListResponseDataVideosGmv;
+    /**
+    * The average GMV generated from 1,000 views of the video.
+    */
     'gpm'?: Analytics202509GetShopVideoPerformanceListResponseDataVideosGpm;
     /**
     * The hash tags of the video
@@ -52,7 +58,7 @@ export declare class Analytics202509GetShopVideoPerformanceListResponseDataVideo
     */
     'title'?: string;
     /**
-    * User name.
+    * Username of the creator who posted the video.
     */
     'username'?: string;
     /**

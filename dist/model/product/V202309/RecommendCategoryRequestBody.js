@@ -41,6 +41,11 @@ Product202309RecommendCategoryRequestBody.attributeTypeMap = [
         "type": "boolean"
     },
     {
+        "name": "isLiveQuick",
+        "baseName": "is_live_quick",
+        "type": "boolean"
+    },
+    {
         "name": "listingPlatform",
         "baseName": "listing_platform",
         "type": "string"
@@ -48,6 +53,31 @@ Product202309RecommendCategoryRequestBody.attributeTypeMap = [
     {
         "name": "locale",
         "baseName": "locale",
+        "type": "string"
+    },
+    {
+        "name": "originPlatformCategory",
+        "baseName": "origin_platform_category",
+        "type": "Product202309RecommendCategoryRequestBodyOriginPlatformCategory"
+    },
+    {
+        "name": "originPlatformProductMetaData",
+        "baseName": "origin_platform_product_meta_data",
+        "type": "Product202309RecommendCategoryRequestBodyOriginPlatformProductMetaData"
+    },
+    {
+        "name": "originPlatformProductType",
+        "baseName": "origin_platform_product_type",
+        "type": "string"
+    },
+    {
+        "name": "originPlatformTags",
+        "baseName": "origin_platform_tags",
+        "type": "Array<string>"
+    },
+    {
+        "name": "originPlatformVendor",
+        "baseName": "origin_platform_vendor",
         "type": "string"
     },
     {

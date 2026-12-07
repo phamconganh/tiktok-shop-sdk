@@ -11,7 +11,7 @@
  */
 export declare class Product202604GetOpportunityDetailResponseDataOpportunityListingCriteria {
     /**
-    * Keywords listed are required to be included in title/attributes/description,etc.
+    * A comma-separated list of keywords that must be included in the product\'s title, attributes, description, or other applicable content.
     */
     'keywords'?: string;
     /**

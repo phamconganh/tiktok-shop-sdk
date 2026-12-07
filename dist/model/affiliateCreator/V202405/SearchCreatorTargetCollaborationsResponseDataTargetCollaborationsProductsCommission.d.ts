@@ -11,7 +11,7 @@
  */
 export declare class AffiliateCreator202405SearchCreatorTargetCollaborationsResponseDataTargetCollaborationsProductsCommission {
     /**
-    * The total amount paid in commission paid for this this product.
+    * The estimated commission amount calculated from the product\'s minimum price, in the currency specified by `currency`.
     */
     'amount'?: string;
     /**

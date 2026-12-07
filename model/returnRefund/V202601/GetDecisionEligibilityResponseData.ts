@@ -15,7 +15,7 @@ import { ReturnRefund202601GetDecisionEligibilityResponseDataDecisions } from '.
 
 export class ReturnRefund202601GetDecisionEligibilityResponseData {
     /**
-    * Decision list
+    * The seller-decision eligibility results for the specified aftersales request.
     */
     'decisions'?: Array<ReturnRefund202601GetDecisionEligibilityResponseDataDecisions>;
 

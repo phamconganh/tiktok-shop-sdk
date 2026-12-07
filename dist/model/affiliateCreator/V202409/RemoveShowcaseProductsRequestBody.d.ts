@@ -11,7 +11,7 @@
  */
 export declare class AffiliateCreator202409RemoveShowcaseProductsRequestBody {
     /**
-    * The product IDs to remove from the creator\'s showcase. The maximum number of products to delete at once is 200.
+    * The product IDs to remove from the creator\'s showcase. Specify at least one product ID. The maximum number of products to delete at once is 200.
     */
     'productIds'?: Array<string>;
     static discriminator: string | undefined;

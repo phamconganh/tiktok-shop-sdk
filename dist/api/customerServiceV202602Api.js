@@ -70,7 +70,7 @@ class CustomerServiceV202602Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Description of [POST]/customer_service/:version/sessions
+     * Search customer service sessions by their start-time range and, optionally, the buyer\'s nickname.
      * @summary SearchSessions
      * @param pageSize The number of results to be returned per page.  Valid range: [1-100]
      * @param xTtsAccessToken

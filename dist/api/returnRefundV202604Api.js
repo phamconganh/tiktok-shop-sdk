@@ -70,15 +70,15 @@ class ReturnRefundV202604Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Used to search for RMA request level data
-     * @summary SearchReturnMerchandiseAuthorization
+     * Searches return merchandise authorizations (RMAs) for the authorized shop. You can filter by identifiers, RMA status, and creation or update time. Use `whitelisted_data_fields` to include line items or SKU return requests for each RMA.
+     * @summary SearchReturnMerchandiseAuthorizations
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale The BCP-47 locale codes for displaying purposes. Default: &#x60;en&#x60; Refer to [Locale codes](https://partner.tiktokshop.com/docv2/page/678e3a47bae28f030a8c7523) for the list of supported locale codes.
      * @param shopCipher
-     * @param SearchReturnMerchandiseAuthorizationRequestBody
+     * @param SearchReturnMerchandiseAuthorizationsRequestBody
      */
-    async RmaSearchPost(xTtsAccessToken, contentType, locale, shopCipher, SearchReturnMerchandiseAuthorizationRequestBody, options = { headers: {} }) {
+    async RmaSearchPost(xTtsAccessToken, contentType, locale, shopCipher, SearchReturnMerchandiseAuthorizationsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/return_refund/202604/rma/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -116,7 +116,7 @@ class ReturnRefundV202604Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SearchReturnMerchandiseAuthorizationRequestBody, "ReturnRefund202604SearchReturnMerchandiseAuthorizationRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchReturnMerchandiseAuthorizationsRequestBody, "ReturnRefund202604SearchReturnMerchandiseAuthorizationsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -140,7 +140,7 @@ class ReturnRefundV202604Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "ReturnRefund202604SearchReturnMerchandiseAuthorizationResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "ReturnRefund202604SearchReturnMerchandiseAuthorizationsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

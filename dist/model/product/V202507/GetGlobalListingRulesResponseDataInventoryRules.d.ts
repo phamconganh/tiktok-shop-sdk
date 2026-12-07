@@ -16,7 +16,7 @@ export declare class Product202507GetGlobalListingRulesResponseDataInventoryRule
     */
     'allocationMode'?: string;
     /**
-    * The list of markets where inventory from this warehouse is shared or dynamically allocated. **Note**: Applicable only for `SHARED` and `DYNAMIC` management modes.
+    * A list of associated warehouses whose inventory is shared with or dynamically allocated from this warehouse. Each item identifies a warehouse and its region. **Note**: Applicable only when `allocation_mode` is `SHARED` or `DYNAMIC`.
     */
     'associatedWarehouses'?: Array<Product202507GetGlobalListingRulesResponseDataInventoryRulesAssociatedWarehouses>;
     /**

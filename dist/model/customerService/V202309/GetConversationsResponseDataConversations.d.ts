@@ -21,6 +21,9 @@ export declare class CustomerService202309GetConversationsResponseDataConversati
     * Unix timestamp when the conversation was created. In seconds.
     */
     'createTime'?: number;
+    /**
+    * Current session.
+    */
     'curSession'?: CustomerService202309GetConversationsResponseDataConversationsCurSession;
     /**
     * Current session id.
@@ -30,6 +33,9 @@ export declare class CustomerService202309GetConversationsResponseDataConversati
     * Conversation ID
     */
     'id'?: string;
+    /**
+    * The latest message in conversation.
+    */
     'latestMessage'?: CustomerService202309GetConversationsResponseDataConversationsLatestMessage;
     /**
     * Number of participants in the conversation. - If there has been no customer service agent in the conversation, the value is `2`: the shop and the buyer; - Otherwise, the value is `3`: the shop, the buyer, and the customer service agent.

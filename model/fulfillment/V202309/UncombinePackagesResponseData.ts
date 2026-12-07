@@ -15,7 +15,7 @@ import { Fulfillment202309UncombinePackagesResponseDataPackages } from './Uncomb
 
 export class Fulfillment202309UncombinePackagesResponseData {
     /**
-    * Return list of packages after being uncombined.
+    * The packages created after the specified orders are removed from the original combined package.
     */
     'packages'?: Array<Fulfillment202309UncombinePackagesResponseDataPackages>;
 

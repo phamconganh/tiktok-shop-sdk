@@ -36,9 +36,9 @@ export declare class OrderV202309Api {
     setApiKey(key: OrderV202309ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get the detailed order information of an order, including important attributes such as order status, shipping addresses, payment details, price and tax info, and package information.
+     * Get detailed information for up to 50 TikTok Shop orders, including status, payment details, price and tax information, package information, and shipping address information when available. Recipient address information is unavailable for `UNPAID` and `ON_HOLD` orders.
      * @summary GetOrderDetail
-     * @param ids A list of TikTok Shop order ID values. Max count: 50
+     * @param ids One to 50 TikTok Shop order IDs that belong to the current shop. Each ID must be a base-10 integer string. Provide multiple IDs as a comma-separated string. If any ID is invalid, cannot be found, or does not belong to the current shop, the request fails instead of returning a partial order list. For more than 50 IDs, send separate requests of up to 50 IDs each.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
@@ -52,12 +52,12 @@ export declare class OrderV202309Api {
         body: Order202309GetOrderDetailResponse;
     }>;
     /**
-     * Returns a list of orders created or updated during the timeframe indicated by the specified parameters. You can also apply a range of filtering criteria to narrow the list of orders returned, such as order status, delivery option type, and buyer user ID.
+     * Returns a list of orders created or updated during the timeframe indicated by the specified parameters. You can also apply a range of filtering criteria to narrow the list of orders returned, such as order status, delivery option type, and buyer user ID. A response is successful when `code` is `0`, including when no orders match the request.
      * @summary GetOrderList
-     * @param pageSize The number of results to be returned per page. Default: 20. Valid range: [1-100].
+     * @param pageSize The number of results to be returned per page. Valid range: [1-100].
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param sortOrder The sort order for the &#x60;sort_field&#x60; parameter. Default: DESC Possible values: - ASC: Ascending order - DESC: Descending order
+     * @param sortOrder The sort order for the &#x60;sort_field&#x60; parameter. Default: ASC Possible values: - ASC: Ascending order - DESC: Descending order
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param sortField The returned results will be sorted by the specified field.  Default: &#x60;create_time&#x60; Possible values: - &#x60;create_time&#x60; - &#x60;update_time&#x60;  Specify the order for sorting the returned results by using the &#x60;sort_order&#x60; parameter.
      * @param shopCipher

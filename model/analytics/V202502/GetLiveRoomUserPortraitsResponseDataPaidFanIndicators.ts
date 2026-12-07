@@ -18,7 +18,7 @@ export class Analytics202502GetLiveRoomUserPortraitsResponseDataPaidFanIndicator
     */
     'type'?: string;
     /**
-    * The number of type
+    * The count for the corresponding paid follower-status indicator.
     */
     'value'?: string;
 

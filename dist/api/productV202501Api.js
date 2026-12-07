@@ -70,7 +70,7 @@ class ProductV202501Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Retrieve a list of manufacturers in the EU languages supported by TikTok Shop based on their IDs or keyword. When creating a product, pass the returned `manufacturer_id` to associate the product with the manufacturer. Target seller: Local sellers operating in EU countries
+     * Retrieve a list of manufacturers in the EU languages supported by TikTok Shop based on their IDs or keyword. When creating a product with the [Create Product API](https://partner.tiktokshop.com/docv2/page/6502fc8da57708028b42b18a), pass a returned manufacturer\'s `id` as an element of `manufacturer_ids`. Target seller: Local sellers operating in EU countries
      * @summary SearchManufacturers
      * @param pageSize The number of results to be returned per page.  Valid range: [1-100]
      * @param xTtsAccessToken
@@ -156,7 +156,7 @@ class ProductV202501Api {
         });
     }
     /**
-     * Retrieve a list of responsible persons in the EU languages supported by TikTok Shop based on their ID or keywords. When creating a product, pass the returned `responsible_person_id` to associate the product with the responsible person. Target seller: Local sellers operating in EU countries
+     * Retrieve a list of responsible persons in the EU languages supported by TikTok Shop based on their ID or keywords. When creating a product with the [Create Product API](https://partner.tiktokshop.com/docv2/page/6502fc8da57708028b42b18a), pass a returned responsible person\'s `id` as an element of `responsible_person_ids`. Target seller: Local sellers operating in EU countries
      * @summary SearchResponsiblePersons
      * @param pageSize The number of results to be returned per page.  Valid range: [1-100]
      * @param xTtsAccessToken

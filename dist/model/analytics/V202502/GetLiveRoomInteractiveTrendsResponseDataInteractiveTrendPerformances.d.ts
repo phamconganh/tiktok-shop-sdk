@@ -16,7 +16,7 @@ export declare class Analytics202502GetLiveRoomInteractiveTrendsResponseDataInte
     */
     'dataPoints'?: Array<Analytics202502GetLiveRoomInteractiveTrendsResponseDataInteractiveTrendPerformancesDataPoints>;
     /**
-    * The stats_type describes the type of interactive trend value. Possible values: WATCH_PV (watch count of the live streaming room), COMMENT_PV (comment count of the live streaming room), SHARE_PV (share count of the live streaming room).
+    * The type of interactive trend metric. Possible values: - `TREND_WATCH_PV`: Watch count for the live room. - `TREND_COMMENT_PV`: Comment count for the live room. - `TREND_SHARE_PV`: Share count for the live room.
     */
     'statsType'?: string;
     static discriminator: string | undefined;

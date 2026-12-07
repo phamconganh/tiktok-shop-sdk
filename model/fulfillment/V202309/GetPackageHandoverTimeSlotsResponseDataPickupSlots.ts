@@ -18,11 +18,11 @@ export class Fulfillment202309GetPackageHandoverTimeSlotsResponseDataPickupSlots
     */
     'avaliable'?: boolean;
     /**
-    * The end date and time of the package pick up time slot. Unix timestamp.
+    * The end of the package pickup time slot, as a Unix timestamp in seconds.
     */
     'endTime'?: number;
     /**
-    * The start date and time of the package pick up time slot. Unix timestamp.
+    * The start of the package pickup time slot, as a Unix timestamp in seconds.
     */
     'startTime'?: number;
 

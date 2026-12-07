@@ -17,12 +17,21 @@ import { Product202309GetGlobalCategoryRulesResponseDataResponsiblePerson } from
 import { Product202309GetGlobalCategoryRulesResponseDataSizeChart } from './GetGlobalCategoryRulesResponseDataSizeChart';
 
 export class Product202309GetGlobalCategoryRulesResponseData {
+    /**
+    * Manufacturer rules. If this is empty, it means a manufacturer is not required for this category.  Applicable only for EU markets.
+    */
     'manufacturer'?: Product202309GetGlobalCategoryRulesResponseDataManufacturer;
     /**
     * Certification related rules. As per TikTok Shop guidelines, certifications are required for certain restricted product categories. Refer to [TikTok Shop Restricted Products Policy](https://seller-us.tiktok.com/university/essay?identity=1&role=1&knowledge_id=3238037484275457&from=policy) for information on product category restrictions.  If this is empty, it means certifications are not required for this category.
     */
     'productCertifications'?: Array<Product202309GetGlobalCategoryRulesResponseDataProductCertifications>;
+    /**
+    * Responsible person rules. If this is empty, it means a responsible person is not required for this category.  Applicable only for EU markets.
+    */
     'responsiblePerson'?: Product202309GetGlobalCategoryRulesResponseDataResponsiblePerson;
+    /**
+    * Size chart related rules.
+    */
     'sizeChart'?: Product202309GetGlobalCategoryRulesResponseDataSizeChart;
 
     static discriminator: string | undefined = undefined;

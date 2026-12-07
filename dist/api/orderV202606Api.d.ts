@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Order202606PodDetailsRequestBody } from '../model/order/V202606/PodDetailsRequestBody';
-import { Order202606PodDetailsResponse } from '../model/order/V202606/PodDetailsResponse';
+import { Order202606SearchPODCustomizationDetailsRequestBody } from '../model/order/V202606/SearchPODCustomizationDetailsRequestBody';
+import { Order202606SearchPODCustomizationDetailsResponse } from '../model/order/V202606/SearchPODCustomizationDetailsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum OrderV202606ApiApiKeys {
 }
@@ -35,20 +35,20 @@ export declare class OrderV202606Api {
     setApiKey(key: OrderV202606ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Description of [POST]/order/:version/pod_details/search
-     * @summary PodDetails
+     * Search for POD customization details for the specified order lines.
+     * @summary SearchPODCustomizationDetails
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param PodDetailsRequestBody
+     * @param SearchPODCustomizationDetailsRequestBody
      */
-    PodDetailsSearchPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, PodDetailsRequestBody?: Order202606PodDetailsRequestBody, options?: {
+    PodDetailsSearchPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, SearchPODCustomizationDetailsRequestBody?: Order202606SearchPODCustomizationDetailsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Order202606PodDetailsResponse;
+        body: Order202606SearchPODCustomizationDetailsResponse;
     }>;
 }
 export declare const OrderV202606ApiOperationNames: {

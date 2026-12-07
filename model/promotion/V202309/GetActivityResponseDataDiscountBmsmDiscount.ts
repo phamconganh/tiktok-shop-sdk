@@ -15,7 +15,7 @@ import { Promotion202309GetActivityResponseDataDiscountBmsmDiscountDetails } fro
 
 export class Promotion202309GetActivityResponseDataDiscountBmsmDiscount {
     /**
-    * Configurations regarding BMSM promotions.  A maximum of two `tier`s are permitted. `details.threshold_type` and `details.discount_type` must be the same across all `tier`s.
+    * Configurations for BMSM promotions. A maximum of two `tier`s are permitted. `details.threshold_type` and `details.type` must be the same across all `tier`s.
     */
     'details'?: Array<Promotion202309GetActivityResponseDataDiscountBmsmDiscountDetails>;
 

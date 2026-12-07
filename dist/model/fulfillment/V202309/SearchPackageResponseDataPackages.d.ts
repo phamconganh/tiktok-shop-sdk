@@ -12,7 +12,7 @@
 import { Fulfillment202309SearchPackageResponseDataPackagesOrders } from './SearchPackageResponseDataPackagesOrders';
 export declare class Fulfillment202309SearchPackageResponseDataPackages {
     /**
-    * Package creation time. Unix timestamp.
+    * Package creation time. Unix timestamp, in seconds.
     */
     'createTime'?: number;
     /**
@@ -36,7 +36,7 @@ export declare class Fulfillment202309SearchPackageResponseDataPackages {
     */
     'shippingProviderName'?: string;
     /**
-    * Possible values: - `PROCESSING`: Package has been arranged by seller. Waiting for carrier to collect the parcel. - `FULFILLING`: Package has been collected by carrier and in transit. - `COMPLETED`: Package has been delivered. - `CANCELLED`: Package has been canceled. Normally, the package is canceled due to the package being lost or damaged.
+    * Possible values: - `TO_FULFILL` - `PROCESSING`: Package has been arranged by seller. Waiting for carrier to collect the parcel. - `FULFILLING`: Package has been collected by carrier and in transit. - `COMPLETED`: Package has been delivered. - `CANCELLED`: Package has been canceled. Normally, the package is canceled due to the package being lost or damaged.
     */
     'status'?: string;
     /**
@@ -44,7 +44,7 @@ export declare class Fulfillment202309SearchPackageResponseDataPackages {
     */
     'trackingNumber'?: string;
     /**
-    * Package latest update time. Unix timestamp
+    * The time when the package was last updated. Unix timestamp, in seconds.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

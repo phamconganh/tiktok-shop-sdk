@@ -15,7 +15,7 @@ export declare class Analytics202502GetLiveRoomUserPortraitsResponseDataAllAdsAg
     */
     'type'?: string;
     /**
-    * The value for the corresponding age indicator.
+    * The count for the corresponding age indicator.
     */
     'value'?: string;
     static discriminator: string | undefined;

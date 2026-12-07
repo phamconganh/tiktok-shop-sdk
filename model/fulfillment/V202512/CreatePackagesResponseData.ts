@@ -20,12 +20,21 @@ export class Fulfillment202512CreatePackagesResponseData {
     * The time when the product was created. Unix timestamp.
     */
     'createTime'?: number;
+    /**
+    * Package dimensions.
+    */
     'dimension'?: Fulfillment202512CreatePackagesResponseDataDimension;
     /**
     * Package ID.
     */
     'packageId'?: string;
+    /**
+    * Information about the shipping service selected for the package.
+    */
     'shippingServiceInfo'?: Fulfillment202512CreatePackagesResponseDataShippingServiceInfo;
+    /**
+    * Package weight.
+    */
     'weight'?: Fulfillment202512CreatePackagesResponseDataWeight;
 
     static discriminator: string | undefined = undefined;

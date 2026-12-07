@@ -15,6 +15,9 @@ export declare class Analytics202509GetShopPerformanceResponseData {
     * Latest date in local timezone where data is ready (ISO 8601 format).
     */
     'latestAvailableDate'?: string;
+    /**
+    * Overall performance data for the shop.
+    */
     'performance'?: Analytics202509GetShopPerformanceResponseDataPerformance;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

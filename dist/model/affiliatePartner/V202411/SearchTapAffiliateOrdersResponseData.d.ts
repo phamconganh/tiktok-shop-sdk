@@ -9,18 +9,18 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders } from './SearchTapAffiliateOrdersResponseDataOrders';
-export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseData {
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders } from './SearchTAPAffiliateOrdersResponseDataOrders';
+export declare class AffiliatePartner202411SearchTAPAffiliateOrdersResponseData {
     /**
-    * Cursor used for searching for more information
+    * A token for retrieving the next page. Pass this value as `page_token` in the next request. An empty value means there are no more results.
     */
     'nextPageToken'?: string;
     /**
     * Order list
     */
-    'orders'?: Array<AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders>;
+    'orders'?: Array<AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders>;
     /**
-    * The total number of orders
+    * The total number of SKU order entries matching the request filters across all pages.
     */
     'totalCount'?: number;
     static discriminator: string | undefined;

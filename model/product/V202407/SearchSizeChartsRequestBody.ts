@@ -18,9 +18,13 @@ export class Product202407SearchSizeChartsRequestBody {
     */
     'ids'?: Array<string>;
     /**
-    * Filter size charts by size chart template name or by key words in the template name. If both `ids` and `keyword` are provided, `ids` takes priority.
+    * Filter size charts by size chart template name or by key words in the template name. Keyword searches do not return PRODUCT_SCOPED size charts because they do not have a template name. If both ids and keyword are provided, ids takes priority. 
     */
     'keyword'?: string;
+    /**
+    * Filter size charts by usage mode. Possible values: REUSABLE_TEMPLATE: A size chart template that can be reused across multiple products. PRODUCT_SCOPED: A size chart created for and used by a single product. If omitted, the existing search behavior is preserved.
+    */
+    'sizeChartMode'?: string;
 
     static discriminator: string | undefined = undefined;
 
@@ -33,6 +37,11 @@ export class Product202407SearchSizeChartsRequestBody {
         {
             "name": "keyword",
             "baseName": "keyword",
+            "type": "string"
+        },
+        {
+            "name": "sizeChartMode",
+            "baseName": "size_chart_mode",
             "type": "string"
         }    ];
 

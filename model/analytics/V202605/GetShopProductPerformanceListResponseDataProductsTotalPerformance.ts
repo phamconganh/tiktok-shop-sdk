@@ -32,6 +32,9 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsTot
     * Number of users who added to cart.
     */
     'addCartUsers'?: number;
+    /**
+    * Average order SKU value.
+    */
     'aov'?: Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformanceAov;
     /**
     * Click to order rate.
@@ -45,8 +48,17 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsTot
     * Estimated number of customers.
     */
     'estimatedCustomers'?: number;
+    /**
+    * Gross merchandise value.
+    */
     'gmv'?: Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformanceGmv;
+    /**
+    * GMV including tax. This field only returns the local currency.
+    */
     'gmvInclTax'?: Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformanceGmvInclTax;
+    /**
+    * Gross merchandise value for the product, including amount and currency.
+    */
     'grossMerchandiseValue'?: Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformanceGrossMerchandiseValue;
     /**
     * Number of items sold.
@@ -72,12 +84,21 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsTot
     * Number of items refunded.
     */
     'refundedItems'?: number;
+    /**
+    * Refund amount.
+    */
     'refunds'?: Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformanceRefunds;
+    /**
+    * Shipping fees. This field only returns the local currency.
+    */
     'shippingFees'?: Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformanceShippingFees;
     /**
     * Number of SKU orders.
     */
     'skuOrders'?: number;
+    /**
+    * Tax amount. This field only returns the local currency.
+    */
     'tax'?: Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformanceTax;
     /**
     * Unique add to cart rate.

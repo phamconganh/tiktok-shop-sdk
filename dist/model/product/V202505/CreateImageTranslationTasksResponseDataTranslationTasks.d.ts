@@ -19,7 +19,7 @@ export declare class Product202505CreateImageTranslationTasksResponseDataTransla
     */
     'imageUri'?: string;
     /**
-    * The target languages to translate the image into. You can specify multiple target languages for each image. Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT
+    * The target language for this translation task. This value corresponds to one of the `target_languages` submitted for the task\'s `image_uri`.
     */
     'targetLanguage'?: string;
     static discriminator: string | undefined;

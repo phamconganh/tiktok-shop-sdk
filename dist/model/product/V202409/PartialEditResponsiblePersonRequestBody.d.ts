@@ -12,19 +12,25 @@
 import { Product202409PartialEditResponsiblePersonRequestBodyAddress } from './PartialEditResponsiblePersonRequestBodyAddress';
 import { Product202409PartialEditResponsiblePersonRequestBodyPhoneNumber } from './PartialEditResponsiblePersonRequestBodyPhoneNumber';
 export declare class Product202409PartialEditResponsiblePersonRequestBody {
+    /**
+    * The residential address of the responsible person to update. Chinese characters are not supported in any supplied address field.
+    */
     'address'?: Product202409PartialEditResponsiblePersonRequestBodyAddress;
     /**
-    * The email address of the responsible person.
+    * The email address of the responsible person to update. Chinese characters are not supported when this field is provided.
     */
     'email'?: string;
     /**
-    * The BCP-47 locale code representing the language used for specifying the responsible person information. Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT Default: The locale of the seller\'s registered business address.  **Note**: The information provided will be automatically translated into all EU languages supported by TikTok Shop. Ensure the locale matches the language used in field values to avoid inaccurate translations.
+    * The BCP-47 locale code representing the language of the responsible person information to update. Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT Default: The locale of the seller\'s registered business address.  **Note**: Only the language version selected by this locale is updated; other language versions remain unchanged. Ensure the locale matches the language used in the supplied field values.
     */
     'locale'?: string;
     /**
-    * The responsible person name. Max length: 200 characters
+    * The responsible person name to update. Chinese characters are not supported when this field is provided. Max length: 200 characters
     */
     'name'?: string;
+    /**
+    * The phone number of the responsible person to update. Chinese characters are not supported in `local_number` when this object is provided.
+    */
     'phoneNumber'?: Product202409PartialEditResponsiblePersonRequestBodyPhoneNumber;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -15,7 +15,7 @@ import { Fulfillment202502UploadInvoiceRequestBodyInvoices } from './UploadInvoi
 
 export class Fulfillment202502UploadInvoiceRequestBody {
     /**
-    * The list of invoices to upload.
+    * The list of invoices to upload. When `invoices` is provided, include 1 to 500 items.
     */
     'invoices'?: Array<Fulfillment202502UploadInvoiceRequestBodyInvoices>;
 

@@ -12,9 +12,9 @@
 
 import { RequestFile } from '../../models';
 
-export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase {
+export class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase {
     /**
-    * Price amount for product, such as Rp 1000
+    * The actual commission base amount, in the currency specified by `currency`.
     */
     'amount'?: string;
     /**
@@ -37,7 +37,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSku
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.attributeTypeMap;
     }
 }
 

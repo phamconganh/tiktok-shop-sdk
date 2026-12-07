@@ -20,6 +20,9 @@ export declare class Product202309GetProductResponseDataSkusCombinedSkusSalesAtt
     * The sales attribute name.
     */
     'name'?: string;
+    /**
+    * The default/main image for each value (e.g. red) of the primary sales attribute (e.g. color) of the source product. This appears in the product options gallery on TikTok Shop.
+    */
     'skuImg'?: Product202309GetProductResponseDataSkusCombinedSkusSalesAttributesSkuImg;
     /**
     * A list of supplementary images for each value (e.g. red) of the primary sales attribute (e.g. color) to provide multiple views or details of the source product for that attribute value. These appear in the product options gallery on TikTok Shop.  Applicable only for the US market.

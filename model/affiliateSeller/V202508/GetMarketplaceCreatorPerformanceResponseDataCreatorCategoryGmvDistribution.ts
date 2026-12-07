@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class AffiliateSeller202508GetMarketplaceCreatorPerformanceResponseDataCreatorCategoryGmvDistribution {
     /**
-    * The top-level category identifier. 
+    * The top-level category identifier. A value of `-1` represents all remaining categories not listed separately.
     */
     'categoryId'?: string;
     /**
-    * GMV associated with the category in hundredths of a percent.
+    * The proportion of the creator\'s GMV attributed to this category, expressed as a decimal. For example, `0.3035` is 30.35%.
     */
     'value'?: string;
 

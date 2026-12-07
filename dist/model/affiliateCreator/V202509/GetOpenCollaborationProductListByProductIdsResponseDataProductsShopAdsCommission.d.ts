@@ -11,7 +11,7 @@
  */
 export declare class AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsShopAdsCommission {
     /**
-    * - The commission rate for this product is set by merchants for creators public promotion. - The range of this value is [100, 8000]. - This value equals actual commission rate multi 10000. For example: 3000 means the actual commission rate is 30.00%, and 3555 means 35.55%
+    * The Shop Ads commission rate for this product, multiplied by 10,000. The range is 100 to 8,000. For example, 3,000 represents 30.00% and 3,555 represents 35.55%.
     */
     'rate'?: number;
     static discriminator: string | undefined;

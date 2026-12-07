@@ -18,6 +18,9 @@ export class Product202309UpdateInventoryResponseDataErrors {
     * The main error code.
     */
     'code'?: number;
+    /**
+    * The details of the main error.
+    */
     'detail'?: Product202309UpdateInventoryResponseDataErrorsDetail;
     /**
     * The main error message.

@@ -11,7 +11,7 @@
  */
 export declare class AffiliateSeller202412SendIMMessageResponseData {
     /**
-    * The message ID.
+    * The message ID. The `message_id` field is not always returned upon successful message submission.
     */
     'messageId'?: string;
     static discriminator: string | undefined;

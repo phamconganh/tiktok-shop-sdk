@@ -16,11 +16,15 @@ import { Order202309GetOrderDetailResponseDataOrdersPayment } from './GetOrderDe
 import { Order202309GetOrderDetailResponseDataOrdersRecipientAddress } from './GetOrderDetailResponseDataOrdersRecipientAddress';
 export declare class Order202309GetOrderDetailResponseDataOrders {
     /**
+    * If true, order requires authentication. Use an approved in-house authentication service after an order has been placed for verification. This must be completed before shipment.
+    */
+    'authenticationRequired'?: boolean;
+    /**
     * An identifier assigned to orders from the same customer during a LIVE session to facilitate combined order shipping when \"auto-combination\" is activated in Seller Center.
     */
     'autoCombineGroupId'?: string;
     /**
-    * The avatar of the TikTok buyer, which is defined by the TikTok user. The buyer_avatar can be used in conjunction with the buyer_nickname when displaying the unboxing results within the TikTok Live Session.
+    * The TikTok buyer profile avatar. Returned only when blind-box support is enabled for the region of the order and the order contains a virtual-unboxing line item. Use it with `buyer_nickname` when displaying unboxing results in a TikTok LIVE session.
     */
     'buyerAvatar'?: string;
     /**
@@ -32,11 +36,11 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'buyerMessage'?: string;
     /**
-    * The nickname of the TikTok buyer, which is defined by the TikTok user. The buyer_nickname can be used to identify the buyer when displaying the unboxing results within the TikTok Live Session.
+    * The buyer\'s TikTok display nickname, as defined by the buyer. Use `user_id` for programmatic buyer identification. `buyer_nickname` can be displayed with `buyer_avatar` for unboxing results in a TikTok LIVE session.
     */
     'buyerNickname'?: string;
     /**
-    * The automatic cancellation time for orders specified by the platform. Unix timestamp.
+    * The automatic order-cancellation deadline specified by TikTok Shop. Unix timestamp in seconds.
     */
     'cancelOrderSlaTime'?: number;
     /**
@@ -44,7 +48,7 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'cancelReason'?: string;
     /**
-    * The timestamp of the order\'s status update to `CANCELLED`.
+    * The Unix timestamp, in seconds, when the order\'s status changed to `CANCELLED`.
     */
     'cancelTime'?: number;
     /**
@@ -56,15 +60,15 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'channelEntityNationalRegistryId'?: string;
     /**
-    * If the order hasn\'t updated its status to `IN_TRANSIT` before this time, the order will be automatically canceled by TikTok Shop
+    * The Unix timestamp, in seconds, by which the order must reach `IN_TRANSIT`; otherwise, TikTok Shop automatically cancels the order.
     */
     'collectionDueTime'?: number;
     /**
-    * The timestamp of the order\'s status update to `IN_TRANSIT`.
+    * The Unix timestamp, in seconds, when the order\'s status changed to `IN_TRANSIT`.
     */
     'collectionTime'?: number;
     /**
-    * The platform where the order was placed. Possible values: - TIKTOK_SHOP - TOKOPEDIA  **Note**: Available only in the Indonesia market.
+    * The platform where the order was placed. Possible values: - `TIKTOK_SHOP` - `TOKOPEDIA` - `TIKTOK_SHOP_APP` **Note**: `Tokopedia` and `Tiktok Shop App` available only in the SEA market.
     */
     'commercePlatform'?: string;
     /**
@@ -72,7 +76,7 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'consultationId'?: string;
     /**
-    * CPF (invoice number), used to issue an invoice. Exclusive for the Brazil market.
+    * The CPF number used to issue an invoice. Available only in the Brazil market.
     */
     'cpf'?: string;
     /**
@@ -80,11 +84,11 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'cpfName'?: string;
     /**
-    * The date and time that the order was created. Unix timestamp.
+    * The date and time that the order was created. Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
-    * If the order hasn\'t updated its status to `DELIVERED` before this time, the order will be automatically canceled by TikTok Shop.
+    * The Unix timestamp, in seconds, by which the order must reach `DELIVERED`; otherwise, TikTok Shop automatically cancels the order.
     */
     'deliveryDueTime'?: number;
     /**
@@ -96,15 +100,15 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'deliveryOptionName'?: string;
     /**
-    * Order should be delivered before this time.
+    * The Unix timestamp, in seconds, by which the order should be delivered under the selected delivery option.
     */
     'deliveryOptionRequiredDeliveryTime'?: number;
     /**
-    * Order should arrive by this date to be considered on-time and to avoid late delivery penalties.
+    * The Unix timestamp, in seconds, by which the order should arrive to be considered on time and avoid late-delivery penalties.
     */
     'deliverySlaTime'?: number;
     /**
-    * The timestamp of the order\'s status update to `DELIVERED`.
+    * The Unix timestamp, in seconds, when the order\'s status changed to `DELIVERED`.
     */
     'deliveryTime'?: number;
     /**
@@ -116,13 +120,21 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'exchangeSourceOrderId'?: string;
     /**
+    * Indicate fast fulfillment SLA for collection action. Applicable for SEA market only. Unix timestamp
+    */
+    'fastCollectionSlaTime'?: number;
+    /**
     * A badge presented on the merchandise to tell the buyer that the seller participates in the fast delivery program, such that the order should arrive in a promised time period. Possible values: - `3_DAY_DELIVERY` - `3_DAY_POTENTIAL_SHIPPING` - `3_DAY_POTENTIAL_TRANSIT` Not returned if order did not meet fast delivery program requirements. Note: Applicable only for the US market.
     */
     'fastDeliveryProgram'?: string;
     /**
-    * The latest collection time to gain incentives of NDD (Next Day Delivery) project. Unix timestamp Only available in Thailand and Philippines.
+    * The Unix timestamp, in seconds, of the latest collection time to gain incentives under the NDD (Next Day Delivery) project. Only available in Thailand and the Philippines.
     */
     'fastDispatchSlaTime'?: number;
+    /**
+    * Indicate fast fulfillment SLA for shipping action. Applicable for SEA market only. Unix timestamp
+    */
+    'fastRtsSlaTime'?: number;
     /**
     * Fulfillment priority value that can be used to prioritize shipping (only available in SEA)  100 = Instant 200 = Sameday 8 Hours  300 = Sameday  400 = Next Day Delivery 500 = Express 600 = Standard 700 = Economy 800 = Cargo
     */
@@ -131,6 +143,9 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     * Fulfillment type.  Only orders with fulfillment type can be shipped by sellers. Possible values: - `FULFILLMENT_BY_SELLER`: a method where sellers fulfill orders directly from their own inventory, without using TikTok\'s fulfillment centers. In this model, the seller is responsible for storing, packaging, and shipping the product to customers. - `FULFILLMENT_BY_TIKTOK`: a service offered by TikTok that enables sellers to send their products to TikTok\'s fulfillment centers. TikTok then takes care of storing, picking, packing, and shipping the products to customers. - `FULFILLMENT_BY_DILAYANI_TOKOPEDIA`: a method where Tokopedia GoTo Logistics provides warehousing and logistics services to sellers and charges a fee for the service.
     */
     'fulfillmentType'?: string;
+    /**
+    * The duration for the seller to process the order and hand it over to a shipping carrier after the order is placed.  Applicable only if the `order_type` is `MADE_TO_ORDER` or `BACK_ORDER`.
+    */
     'handlingDuration'?: Order202309GetOrderDetailResponseDataOrdersHandlingDuration;
     /**
     * Whether the recipient address has been updated. - `false`: no update - `true`: updated
@@ -140,6 +155,10 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     * A unique identifier for a TikTok Shop order.
     */
     'id'?: string;
+    /**
+    * The Unix timestamp, in seconds, of the latest buyer pickup time for the in-store pickup method specified by the platform. Currently applicable in Southeast Asia.
+    */
+    'instorePickupSlaTime'?: number;
     /**
     * True when the buyer has a pending cancellation request
     */
@@ -153,9 +172,13 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'isExchangeOrder'?: boolean;
     /**
-    * Indicates whether the order experienced or will be experienced `ON_HOLD` status.
+    * Indicates whether the order entered the `ON_HOLD` stage after payment. This does not mean the order is currently on hold; use `status` for the current order status.
     */
     'isOnHoldOrder'?: boolean;
+    /**
+    * This indicates if an order is a refundable sample. Refundable samples lets sellers collaborate with creators by refunding product costs only when creators meet sales thresholds.
+    */
+    'isRefundableSample'?: boolean;
     /**
     * When true, this is a replacement order.
     */
@@ -177,11 +200,15 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'needUploadInvoice'?: string;
     /**
-    * Order tag identifier if has certain rights within the order based on the program subscribed by sellers. 1 = Shipping Fee Reimbursement Program 2 = Horizon+ Program  Applicable for SEA market only
+    * Order rights granted through programs subscribed to by the seller. The array can contain both values and is omitted when neither right applies. Possible values: - `1`: Shipping Fee Reimbursement Program - `2`: Horizon+ Program  Applicable only in Southeast Asia.
     */
     'orderRights'?: Array<number>;
     /**
-    * The order type. Possible values based on region:  **All regions** - `NORMAL`: An item that is in stock and available for immediate purchase and fulfillment. - `ZERO_LOTTERY`: An order placed during a lottery event in TikTok LIVE.  **US** - `PRE_ORDER`: An advance order for items that are not yet available or released. Fulfillment starts on a specific date in the future. - `MADE_TO_ORDER`: An order for items that are produced only after the order is received. Fulfillment starts after the product is produced. - `BACK_ORDER`: An order for items that are out of stock but expected to be restocked. Fulfillment starts after the product is restocked. - `VIRTUAL_ORDER`: An order for items that are digital goods, requiring no physical delivery. Fulfillment is immediate or automated upon payment confirmation.  Returns an empty value for standard orders or other types that don\'t fall into the above categories.
+    * The order tag. Possible values based on region: **All regions** - `TEAM_BREAK`: An order tag placed for a Team Break event in a LIVE auction. The buyer purchases a slot/team spot, and the final item is determined by the break outcome; the SKU name may be assigned or updated by the seller after the break. -`SURPRISE_SET`:  An order tag placed for a Surprise Set event in a LIVE auction. The buyer purchases a surprise/mystery set, and the final items are determined by the platform\'s Surprise/Randomizer result during the LIVE session.
+    */
+    'orderTag'?: Array<string>;
+    /**
+    * The order type. Possible values based on region:  **All regions** - `NORMAL`: An item that is in stock and available for immediate purchase and fulfillment. - `ZERO_LOTTERY`: An order placed during a lottery event in TikTok LIVE. - `AUCTION`: An order placed during auction, where the price of the product is not fixed.  **US** - `PRE_ORDER`: An advance order for items that are not yet available or released. Fulfillment starts on a specific date in the future. - `MADE_TO_ORDER`: An order for items that are produced only after the order is received. Fulfillment starts after the product is produced. - `BACK_ORDER`: An order for items that are out of stock but expected to be restocked. Fulfillment starts after the product is restocked. - `VIRTUAL_ORDER`: An order for items that are digital goods, requiring no physical delivery. Fulfillment is immediate or automated upon payment confirmation.  **Other order types** - `SELLER_FUND_FREE_SAMPLE`: A sample order funded by the seller. - `PLATFORM_SUBSIDY_SAMPLE`: A sample order funded by TikTok Shop. - `REPLACEMENT`: An order generated for a replacement or exchange. Use `is_replacement_order` and `is_exchange_order` to distinguish the two cases.
     */
     'orderType'?: string;
     /**
@@ -192,13 +219,16 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     * The date and time that the order was paid. Unix timestamp.
     */
     'paidTime'?: number;
+    /**
+    * Payment info about a TikTok Shop order.
+    */
     'payment'?: Order202309GetOrderDetailResponseDataOrdersPayment;
     /**
     * Authorization code of current transaction (only for the Brazilian market). For card transactions (credit/debit card), this field will be transaction authorization code. For PIX transactions, this field will be E2E ID.
     */
     'paymentAuthCode'?: string;
     /**
-    * Code to distinguish different payment method. Only assigned when the payment method is using bank card. Possible values are: Debit, Credit, Prepaid
+    * Card type for bank card payments. This field is returned only when the payment method uses a bank card. Possible values: - `Debit` - `Credit` - `Prepaid`
     */
     'paymentCardType'?: string;
     /**
@@ -213,6 +243,9 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     * To avoid LDR, you must ensure the package is picked up by this time. Only applicable in Southeast Asia regions.
     */
     'pickUpCutOffTime'?: number;
+    /**
+    * `recipient_address` is not available under `UNPAID` and `ON_HOLD` status.
+    */
     'recipientAddress'?: Order202309GetOrderDetailResponseDataOrdersRecipientAddress;
     /**
     * Recommended time to ship based on the each LSP service type (only available in SEA)
@@ -227,15 +260,15 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'replacedOrderId'?: string;
     /**
-    * Buyer request cancel time.
+    * The Unix timestamp, in seconds, when the buyer submitted the pending cancellation request. Returned when `is_buyer_request_cancel` is `true`.
     */
     'requestCancelTime'?: number;
     /**
-    * The latest shipping time specified by the platform. Unix timestamp.
+    * The latest shipping time specified by the platform. Unix timestamp in seconds.
     */
     'rtsSlaTime'?: number;
     /**
-    * The time seller shipped the order (call Ship Order endpoint successfully). Unix timestamp.
+    * The latest Unix timestamp, in seconds, when the seller successfully submitted all line items in the order for shipment. Returned only when every line item has a ready-to-ship time; this does not mean that the carrier has collected the packages.
     */
     'rtsTime'?: number;
     /**
@@ -243,7 +276,7 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'sellerNote'?: string;
     /**
-    * If the order hasn\'t updated its status to `AWAITING_COLLECTION` before this time, the order will be automatically canceled by TikTok Shop.
+    * The Unix timestamp, in seconds, by which the order must reach `AWAITING_COLLECTION`; otherwise, TikTok Shop automatically cancels the order.
     */
     'shippingDueTime'?: number;
     /**
@@ -271,7 +304,7 @@ export declare class Order202309GetOrderDetailResponseDataOrders {
     */
     'trackingNumber'?: string;
     /**
-    * The latest collection time specified by the platform. Unix timestamp.
+    * The latest collection time specified by the platform. Unix timestamp in seconds.
     */
     'ttsSlaTime'?: number;
     /**

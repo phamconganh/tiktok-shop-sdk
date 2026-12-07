@@ -25,7 +25,7 @@ import { Product202309PartialEditProductRequestBodyVideo } from './PartialEditPr
 
 export class Product202309PartialEditProductRequestBody {
     /**
-    * The field works only if products need to list with more than one languages in determined country, otherwise it does not need to fill in.
+    * Whether to automatically translate the updated product information when listing the product in multiple languages in a supported market. Set to `true` to enable automatic translation or `false` to disable it.
     */
     'autoTranslateEnabled'?: boolean;
     /**
@@ -53,6 +53,10 @@ export class Product202309PartialEditProductRequestBody {
     */
     'inventoryMode'?: string;
     /**
+    * Whether the product is a blind box of lucky bag. For example: PopMart
+    */
+    'isBlindBox'?: boolean;
+    /**
     * A flag indicating whether to show the Cash On Delivery (COD) payment option during checkout. Use the [Get Category Rules API](https://partner.tiktokshop.com/docv2/page/6509c0febace3e02b74594a9) to check if COD is supported for your product category.  Applicable only for the following markets: - Global sellers: MY, PH, SA, TH, VN - Local sellers: ID, MY, PH, SA, TH, VN  **Note**: If COD is not supported, the listing will fail if you set this to `true`.
     */
     'isCodAllowed'?: boolean;
@@ -65,7 +69,7 @@ export class Product202309PartialEditProductRequestBody {
     */
     'listingPlatforms'?: Array<string>;
     /**
-    * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
+    * The BCP-47 locale code used when retrieving the existing product information for this edit. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
     */
     'locale'?: string;
     /**
@@ -73,42 +77,60 @@ export class Product202309PartialEditProductRequestBody {
     */
     'mainImages'?: Array<Product202309PartialEditProductRequestBodyMainImages>;
     /**
-    * A comma-delimited list of manufacturer IDs. Retrieve the IDs from the [Search Manufacturers API](67066a580dcee902fa03ccf9).  **Note**: Applicable only for the EU market in certain categories. Use the [Get Category Rules API](6509c0febace3e02b74594a9) to check the requirements.
+    * A list of manufacturer IDs. Retrieve the IDs from the [Search Manufacturers API](67066a580dcee902fa03ccf9).  **Note**: Applicable only for the EU market in certain categories. Use the [Get Category Rules API](6509c0febace3e02b74594a9) to check the requirements.
     */
     'manufacturerIds'?: Array<string>;
+    /**
+    * The dimensions of the product package.  **Note**: - Provide the dimensions measured after packing the product. - These values impact the shipping cost, so it is important to ensure that dimensions are accurate. Any discrepancies in measurements may lead to additional shipping fees. - Optional for ID, TH, VN regions.
+    */
     'packageDimensions'?: Product202309PartialEditProductRequestBodyPackageDimensions;
+    /**
+    * The weight of the product package.  **Note**: - Provide the weight measured after packing the product. - This value impacts the shipping cost, so it is important to ensure that the weight is accurate. Any discrepancies in weight may lead to additional shipping fees. - The package weight will take precedence over package dimensions in fee calculation if the fee based on weight is higher.
+    */
     'packageWeight'?: Product202309PartialEditProductRequestBodyPackageWeight;
     /**
     * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant.   **Important**: The attributes available for use are determined by the system based on the product\'s assigned category, with some being mandatory. You must provide the product attributes marked as `is_required` in the response of the [Get Attributes API](6509c5784a0bb702c0561cc8) to avoid listing failure.
     */
     'productAttributes'?: Array<Product202309PartialEditProductRequestBodyProductAttributes>;
     /**
-    * The list of local market replicas to which updates should be synced. As this is a partial edit endpoint, only updated fields will be synced. **Compulsory sync** - **Sales attribute changes** (in sales attribute id/name) must be synced to other markets. Therefore, you must provide the `seller_sku` above and complete the details in this object. The API call will fail if you don\'t provide these details. **Optional sync** - **New SKUs* (new sales attribute value id/name) are optional to sync to other markets. To sync, please provide the `seller_sku` above and complete the details in this object. - **General changes** are optional to sync to other markets. To sync, you only need to provide `replicated_products.region`.
+    * The list of local market replicas to which updates should be synced. As this is a partial edit endpoint, only updated fields will be synced. **Compulsory sync** - **Sales attribute changes** (in sales attribute id/name) must be synced to other markets. Therefore, you must provide the `seller_sku` above and complete the details in this object. The API call will fail if you don\'t provide these details. **Optional sync** - **New SKUs** (new sales attribute value id/name) are optional to sync to other markets. To sync, please provide the `seller_sku` above and complete the details in this object. - **General changes** are optional to sync to other markets. To sync, you only need to provide `replicated_products.region`.
     */
     'replicatedProducts'?: Array<Product202309PartialEditProductRequestBodyReplicatedProducts>;
     /**
-    * A comma-delimited list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1).  **Note**: Applicable only for the EU market in certain categories. Use the [Get Category Rules API](6509c0febace3e02b74594a9) to check the requirements.
+    * A list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1).  **Note**: Applicable only for the EU market in certain categories. Use the [Get Category Rules API](6509c0febace3e02b74594a9) to check the requirements.
     */
     'responsiblePersonIds'?: Array<string>;
     /**
-    * Indicates how the product should be saved. Possible values: - AS_DRAFT: Save the product as a draft for future editing. - LISTING: Immediately list the product in the shop. Default: LISTING  **Note**:  - Saving as draft is not supported in the following cases:   - The product status is `DELETED`.   - The product status is `PENDING` or `FREEZE` on any listing platform. - If you are saving a post-live draft with `save_mode=AS_DRAFT`, `inventory` and `delivery_option_ids` fields are **not supported** and will not be saved.
+    * Indicates how the product should be saved. Possible values: - AS_DRAFT: Save the product as a draft for future editing. - LISTING: Submit the edits for listing. Changes that require review are published after approval; changes to the `price` or `inventory` fields are published immediately. Default: LISTING  **Note**:  - Saving as draft is not supported in the following cases:   - The product status is `DELETED`.   - The product status is `PENDING` or `FREEZE` on any listing platform. - If you are saving a post-live draft with `save_mode=AS_DRAFT`, SKU `inventory` fields are **not supported** and will not be saved.
     */
     'saveMode'?: string;
+    /**
+    * Scheduled listing configuration for the product, including whether scheduled listing is enabled and the scheduled listing time.
+    */
     'scheduledSale'?: Product202309PartialEditProductRequestBodyScheduledSale;
     /**
     * Search terms (ST words). ST words will not be displayed to consumers; they are only used in search engines to increase your search weight and gain more traffic. Please ensure that ST words are consistent with the product description, with a maximum of 15 terms and a total of no more than 250 characters.
     */
     'searchTerms'?: Array<string>;
+    /**
+    * The measurement details of the product to help buyers find the right size.  **Note**:  - For certain product categories, size charts may be required or not supported. Use the [Get Category Rules API](https://partner.tiktokshop.com/docv2/page/6509c0febace3e02b74594a9) to check the requirements. -  If size charts are not supported, even if you provide a size chart here, the size chart will not be saved. - Provide either a TikTok Shop size chart template ID or a size chart image; if both are provided, the ID takes priority.
+    */
     'sizeChart'?: Product202309PartialEditProductRequestBodySizeChart;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.  **Note**: - Max SKUs for BR, EU, JP, MX, UK, US: 300 - Max SKUs for other regions: 100  **Recommendations**: Place the most important variant at the beginning of the array.
     */
     'skus'?: Array<Product202309PartialEditProductRequestBodySkus>;
+    /**
+    * All of the Save and Subscribe discount details.
+    */
     'subscribeInfoEdit'?: Product202309PartialEditProductRequestBodySubscribeInfoEdit;
     /**
     * The product title.  Title length: - DE, ES, FR, IE, IT, JP, UK, US: [1, 255]  - BR, MX: [1, 300]  - Other regions: [25, 255]
     */
     'title'?: string;
+    /**
+    * A product introduction or promotion video to display for your product.  **Recommendations**: - Aspect ratio: 1:1  - Resolution: HD 720p or higher - Duration: 20 - 60 seconds
+    */
     'video'?: Product202309PartialEditProductRequestBodyVideo;
 
     static discriminator: string | undefined = undefined;
@@ -148,6 +170,11 @@ export class Product202309PartialEditProductRequestBody {
             "name": "inventoryMode",
             "baseName": "inventory_mode",
             "type": "string"
+        },
+        {
+            "name": "isBlindBox",
+            "baseName": "is_blind_box",
+            "type": "boolean"
         },
         {
             "name": "isCodAllowed",

@@ -16,6 +16,9 @@ export declare class Analytics202509GetShopPerformanceResponseDataPerformanceInt
     * GMV breakdowns.
     */
     'breakdowns'?: Array<Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdowns>;
+    /**
+    * Overall gmv.
+    */
     'overall'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvOverall;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

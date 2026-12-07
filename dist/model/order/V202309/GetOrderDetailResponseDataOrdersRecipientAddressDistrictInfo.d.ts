@@ -15,11 +15,11 @@ export declare class Order202309GetOrderDetailResponseDataOrdersRecipientAddress
     */
     'addressLevel'?: string;
     /**
-    * The name of administrative division that can be used by seller for ship. e.g. state/county/city/district/town etc.
+    * The label of this administrative division level, such as `Country`, `state`, `county`, `city`, `district`, or `town`. Level labels vary by market.
     */
     'addressLevelName'?: string;
     /**
-    * Administrative area name. eg: London
+    * The name of the administrative area at this level, such as `United Kingdom` or `London`.
     */
     'addressName'?: string;
     /**

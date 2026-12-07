@@ -12,7 +12,7 @@
 import { Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails } from './UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails';
 export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscount {
     /**
-    * Configurations regarding BMSM promotions.  A maximum of two `tier`s are permitted. `details.threshold_type` and `details.discount_type` must be the same across all `tier`s.
+    * Configurations for BMSM promotions. A maximum of two tiers is permitted. `threshold_type` and `type` must be the same across all tiers. When updating an activity, each value must also match the activity\'s existing threshold type and discount type.
     */
     'details'?: Array<Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscountDetails>;
     static discriminator: string | undefined;

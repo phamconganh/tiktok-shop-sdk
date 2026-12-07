@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee = void 0;
-class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee {
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee = void 0;
+class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee {
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee = AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee.discriminator = undefined;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee.attributeTypeMap = [
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee = AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee.discriminator = undefined;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPar
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee.js.map

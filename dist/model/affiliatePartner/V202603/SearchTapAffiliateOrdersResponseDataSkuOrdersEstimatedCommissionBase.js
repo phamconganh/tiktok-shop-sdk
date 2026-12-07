@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase = void 0;
-class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase {
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase = void 0;
+class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase {
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase = AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase.discriminator = undefined;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase.attributeTypeMap = [
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase = AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase.discriminator = undefined;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedComm
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase.js.map

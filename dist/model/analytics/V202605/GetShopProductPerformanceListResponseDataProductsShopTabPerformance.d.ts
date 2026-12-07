@@ -23,6 +23,9 @@ export declare class Analytics202605GetShopProductPerformanceListResponseDataPro
     * Click-through rate from Shop Tab.
     */
     'shopTabCtr'?: string;
+    /**
+    * GMV generated from shop tab.
+    */
     'shopTabGmv'?: Analytics202605GetShopProductPerformanceListResponseDataProductsShopTabPerformanceShopTabGmv;
     /**
     * Number of product clicks from Shop Tab.

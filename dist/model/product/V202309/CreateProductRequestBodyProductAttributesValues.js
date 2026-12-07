@@ -26,6 +26,11 @@ Product202309CreateProductRequestBodyProductAttributesValues.attributeTypeMap = 
         "type": "string"
     },
     {
+        "name": "metricStandardInfo",
+        "baseName": "metric_standard_info",
+        "type": "Product202309CreateProductRequestBodyProductAttributesValuesMetricStandardInfo"
+    },
+    {
         "name": "name",
         "baseName": "name",
         "type": "string"

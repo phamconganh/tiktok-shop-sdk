@@ -17,8 +17,8 @@ import http from 'http';
 /* tslint:disable:no-unused-locals */
 import { Product202605GetProductSKPPDetailResponse } from '../model/product/V202605/GetProductSKPPDetailResponse';
 import { Product202605GetShopSKPPSummaryResponse } from '../model/product/V202605/GetShopSKPPSummaryResponse';
-import { Product202605ListProductsSKPPStatusRequestBody } from '../model/product/V202605/ListProductsSKPPStatusRequestBody';
-import { Product202605ListProductsSKPPStatusResponse } from '../model/product/V202605/ListProductsSKPPStatusResponse';
+import { Product202605ListProductSKPPStatusesRequestBody } from '../model/product/V202605/ListProductSKPPStatusesRequestBody';
+import { Product202605ListProductSKPPStatusesResponse } from '../model/product/V202605/ListProductSKPPStatusesResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -186,14 +186,14 @@ export class ProductV202605Api {
     }
     /**
      * Description of [POST]/product/:version/List_Products_SKPP_Status
-     * @summary ListProductsSKPPStatus
+     * @summary ListProductSKPPStatuses
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param locale BCP-47 locale for Starling-rendered fields (rewards.title, task_details.name, action_suggestion.*). Default en-US. Falls back to en-US when unsupported. 多语言 locale，影响 Starling 渲染字段；默认 en-US，不支持的 locale 回落英文。
      * @param shopCipher 
-     * @param ListProductsSKPPStatusRequestBody 
+     * @param ListProductSKPPStatusesRequestBody 
      */
-    public async SkppsSearchPost (xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, ListProductsSKPPStatusRequestBody?: Product202605ListProductsSKPPStatusRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202605ListProductsSKPPStatusResponse;  }> {
+    public async SkppsSearchPost (xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, ListProductSKPPStatusesRequestBody?: Product202605ListProductSKPPStatusesRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202605ListProductSKPPStatusesResponse;  }> {
         const localVarPath = this.basePath + '/product/202605/skpps/search';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -237,7 +237,7 @@ export class ProductV202605Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(ListProductsSKPPStatusRequestBody, "Product202605ListProductsSKPPStatusRequestBody")
+            body: ObjectSerializer.serialize(ListProductSKPPStatusesRequestBody, "Product202605ListProductSKPPStatusesRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -256,13 +256,13 @@ export class ProductV202605Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Product202605ListProductsSKPPStatusResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Product202605ListProductSKPPStatusesResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Product202605ListProductsSKPPStatusResponse");
+                            body = ObjectSerializer.deserialize(body, "Product202605ListProductSKPPStatusesResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

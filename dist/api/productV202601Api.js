@@ -70,17 +70,17 @@ class ProductV202601Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * For compliant vendor to rescan all of the product information so that the compliant vendor can issue a compliance testing report.
-     * @summary ProductAuditingResearch
+     * Search live products and retrieve the product information needed by a compliance vendor to prepare a compliance testing report. The selection behavior is: - If `product_ids` is non-empty, the operation retrieves those known products. This branch takes precedence; seller, product-title, category, and brand filters and pagination are not used to select products. - Otherwise, the operation performs a shop search and requires `seller_id`, `seller_name`, or both. When both shop identifiers are provided, their matching sellers are combined. You can further filter this search by product title, category IDs, and brand IDs and paginate the results.
+     * @summary SearchProductsforComplianceAuditing
      * @param pageSize The number of results to be returned per page.  Valid range: [1-50]
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken returned by the current page, and for the first page, it is an empty string.
+     * @param pageToken The opaque token used to retrieve the next page. Omit this parameter or pass an empty string for the first page. For subsequent pages, pass the &#x60;next_page_token&#x60; returned by the previous response.
      * @param categoryAssetCipher
      * @param shopCipher
-     * @param ProductAuditingResearchRequestBody
+     * @param SearchProductsforComplianceAuditingRequestBody
      */
-    async ComplianceAuditingResearchPost(pageSize, xTtsAccessToken, contentType, pageToken, categoryAssetCipher, shopCipher, ProductAuditingResearchRequestBody, options = { headers: {} }) {
+    async ComplianceAuditingResearchPost(pageSize, xTtsAccessToken, contentType, pageToken, categoryAssetCipher, shopCipher, SearchProductsforComplianceAuditingRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/product/202601/compliance/auditing/research';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -128,7 +128,7 @@ class ProductV202601Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(ProductAuditingResearchRequestBody, "Product202601ProductAuditingResearchRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchProductsforComplianceAuditingRequestBody, "Product202601SearchProductsforComplianceAuditingRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -152,7 +152,7 @@ class ProductV202601Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Product202601ProductAuditingResearchResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Product202601SearchProductsforComplianceAuditingResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

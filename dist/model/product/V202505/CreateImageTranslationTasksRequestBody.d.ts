@@ -12,7 +12,7 @@
 import { Product202505CreateImageTranslationTasksRequestBodyImages } from './CreateImageTranslationTasksRequestBodyImages';
 export declare class Product202505CreateImageTranslationTasksRequestBody {
     /**
-    * The list of images to translate. Use the [Upload Product Image API](https://partner.tiktokshop.com/docv2/page/6509df95defece02be598a22) to upload the images first and obtain the corresponding image URIs.  **Note**: The total number of image and target language combinations must not exceed 20. For example, you can submit 10 images with 2 target languages each, but you can\'t submit 10 images with 5 target languages each.
+    * The list of images to translate. Use the [Upload Product Image API](https://partner.tiktokshop.com/docv2/page/6509df95defece02be598a22) to upload the images first and obtain the corresponding image URIs.  **Note**: A request can contain at most 20 image URI and target language combinations in total. The recommendations to specify up to 5 images and up to 20 target languages are not independent limits that can be used together; the total number of combinations must remain 20 or fewer. For example, you can submit 10 images with 2 target languages each, but you can\'t submit 10 images with 5 target languages each.
     */
     'images'?: Array<Product202505CreateImageTranslationTasksRequestBodyImages>;
     static discriminator: string | undefined;

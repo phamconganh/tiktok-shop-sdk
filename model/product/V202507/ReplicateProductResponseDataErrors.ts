@@ -18,6 +18,9 @@ export class Product202507ReplicateProductResponseDataErrors {
     * The error code.
     */
     'code'?: number;
+    /**
+    * The details of the error.
+    */
     'detail'?: Product202507ReplicateProductResponseDataErrorsDetail;
     /**
     * The error message.

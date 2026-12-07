@@ -11,11 +11,11 @@
  */
 export declare class Promotion202309RemovePromotionActivityProductsRequestBody {
     /**
-    * IDs of the BXGY benefit products to remove. Max count: 100.
+    * IDs of benefit-product relations to remove from a `BUY_MORE_SAVE_MORE` or `BUY_X_GET_Y` activity. Maximum: 100 IDs.
     */
     'benefitProductIds'?: Array<string>;
     /**
-    * IDs of the BXGY exclude products to remove. Max count: 100.
+    * IDs of excluded-product relations to remove from a SHOP-scoped `BUY_MORE_SAVE_MORE`, `BUY_X_GET_Y`, or `SHIPPING_DISCOUNT` activity. Maximum: 100 IDs.
     */
     'excludeProductIds'?: Array<string>;
     /**
@@ -23,7 +23,7 @@ export declare class Promotion202309RemovePromotionActivityProductsRequestBody {
     */
     'productIds'?: Array<string>;
     /**
-    * IDs of the SKUs to remove. Max count: 300.
+    * IDs of the SKUs to remove. Do not specify this field for a product-level activity. Max count: 300.
     */
     'skuIds'?: Array<string>;
     static discriminator: string | undefined;

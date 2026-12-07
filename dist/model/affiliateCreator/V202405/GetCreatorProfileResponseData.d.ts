@@ -11,6 +11,9 @@
  */
 import { AffiliateCreator202405GetCreatorProfileResponseDataAvatar } from './GetCreatorProfileResponseDataAvatar';
 export declare class AffiliateCreator202405GetCreatorProfileResponseData {
+    /**
+    * Data associated with the TikTok creator\'s profile avatar.
+    */
     'avatar'?: AffiliateCreator202405GetCreatorProfileResponseDataAvatar;
     /**
     * The creator\'s TikTok user identifier.
@@ -25,7 +28,7 @@ export declare class AffiliateCreator202405GetCreatorProfileResponseData {
     */
     'registerRegion'?: string;
     /**
-    * The regions in which the creator is eligible to promote products in showcases, videos, and live streams.
+    * The region in which the creator is eligible to promote products in showcases, videos, and live streams.
     */
     'selectionRegion'?: string;
     /**

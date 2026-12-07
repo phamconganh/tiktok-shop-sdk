@@ -18,7 +18,7 @@ export class ReturnRefund202309SearchCancellationsResponseDataCancellationsSelle
     */
     'action'?: string;
     /**
-    * Unix timestamp indicating the deadline for when the seller must perform the next action.
+    * Unix timestamp in seconds indicating the deadline for when the seller must perform the next action.
     */
     'deadline'?: number;
 

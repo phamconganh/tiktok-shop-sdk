@@ -26,11 +26,17 @@ export declare class Product202309CreateGlobalProductRequestBodySkus {
     * The total SKU inventory quantity across all shops globally.   The inventory for each local shop is automatically calculated when a product is first published. After publishing, this global quantity cannot be manually changed. You can only modify the inventory quantity in each local shop.
     */
     'globalQuantity'?: number;
+    /**
+    * A regulated identifier code assigned to a product based on international standardized regulations (e.g. GTIN) to ensure the product is universally identifiable across various platforms and systems.  **IMPORTANT**: This object and its values can only be modified when the product is in DRAFT status. Once submitted for review, changes are not allowed. Please define the values carefully.
+    */
     'identifierCode'?: Product202309CreateGlobalProductRequestBodySkusIdentifierCode;
     /**
     * SKU inventory information per warehouse. If multi-warehouse is enabled in Seller Center, you must provide the inventory details for each warehouse.  Max count: 50  **Note**: `global_quantity` will not take effect if inventory details are provided for each warehouse.
     */
     'inventory'?: Array<Product202309CreateGlobalProductRequestBodySkusInventory>;
+    /**
+    * The SKU\'s **global uniform pre-tax** price that serves as the baseline for calculating the local prices across different markets.  **Note**:  - Upon publishing, this price will be automatically converted to the local pre-tax price and local display price based on market-specific exchange rates and applicable charges such as shipping costs, taxes, and other fees. - The auto-conversion will exclude JP and US shops using China warehouses.
+    */
     'price'?: Product202309CreateGlobalProductRequestBodySkusPrice;
     /**
     * A list of attributes  (e.g. size, color, length) that define each variant of a product.  **Note**:  - You can omit this object if there is only 1 SKU. Otherwise, this is **required**. - You can only have up to 3 types of sales attributes per product. - Each SKU must include the same number and type of sales attributes. For example, you cannot have one SKU that has only a Color attribute, while another SKU has both Color and Size attributes. - Provide either a built-in ID or a custom name; if both are provided, the ID takes priority. - The `id/name` and `value_id/value_name` pairs must be unique in each SKU. For example, you cannot repeat `\"name\": \"Color\"`, `\"value_name\": \"Red\"` in different SKUs.

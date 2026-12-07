@@ -33,11 +33,17 @@ export class Product202309GetGlobalProductResponseDataSkus {
     * The global SKU ID in TikTok Shop.
     */
     'id'?: string;
+    /**
+    * A regulated identifier code assigned to a product based on international standardized regulations (e.g. GTIN) to ensure the product is universally identifiable across various platforms and systems.
+    */
     'identifierCode'?: Product202309GetGlobalProductResponseDataSkusIdentifierCode;
     /**
     * SKU inventory information per warehouse.
     */
     'inventory'?: Array<Product202309GetGlobalProductResponseDataSkusInventory>;
+    /**
+    * The SKU\'s **global uniform pre-tax** price that serves as the baseline for calculating the local prices across different markets.  **Note**:  - Upon publishing, this price will be automatically converted to the local pre-tax price and local display price based on market-specific exchange rates and applicable charges such as shipping costs, taxes, and other fees. - The auto-conversion will exclude JP and US shops using China warehouses.
+    */
     'price'?: Product202309GetGlobalProductResponseDataSkusPrice;
     /**
     * A list of attributes  (e.g. size, color, length) that define each variant of a product.

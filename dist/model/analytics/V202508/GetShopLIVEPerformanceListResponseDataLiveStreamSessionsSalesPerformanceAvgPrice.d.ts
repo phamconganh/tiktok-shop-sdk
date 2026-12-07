@@ -11,7 +11,7 @@
  */
 export declare class Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice {
     /**
-    * The average price paid for all items divided by the number of items sold.
+    * The average price paid per item.
     */
     'amount'?: string;
     /**

@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Fulfillment202601RedeemInfoCallbackRequestBody } from '../model/fulfillment/V202601/RedeemInfoCallbackRequestBody';
-import { Fulfillment202601RedeemInfoCallbackResponse } from '../model/fulfillment/V202601/RedeemInfoCallbackResponse';
+import { Fulfillment202601SubmitRedemptionInformationRequestBody } from '../model/fulfillment/V202601/SubmitRedemptionInformationRequestBody';
+import { Fulfillment202601SubmitRedemptionInformationResponse } from '../model/fulfillment/V202601/SubmitRedemptionInformationResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,14 +90,14 @@ export class FulfillmentV202601Api {
     }
 
     /**
-     * Send the redeem info related to the order to the TTS to complete the fulfillment. 
-     * @summary RedeemInfoCallback
+     * Submit redemption information for one or more line items in a TikTok Shop order so TikTok Shop can fulfill those items.
+     * @summary SubmitRedemptionInformation
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
-     * @param RedeemInfoCallbackRequestBody 
+     * @param SubmitRedemptionInformationRequestBody 
      */
-    public async RedeemInfoCallbackPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, RedeemInfoCallbackRequestBody?: Fulfillment202601RedeemInfoCallbackRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Fulfillment202601RedeemInfoCallbackResponse;  }> {
+    public async RedeemInfoCallbackPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, SubmitRedemptionInformationRequestBody?: Fulfillment202601SubmitRedemptionInformationRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Fulfillment202601SubmitRedemptionInformationResponse;  }> {
         const localVarPath = this.basePath + '/fulfillment/202601/redeem_info/callback';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -137,7 +137,7 @@ export class FulfillmentV202601Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(RedeemInfoCallbackRequestBody, "Fulfillment202601RedeemInfoCallbackRequestBody")
+            body: ObjectSerializer.serialize(SubmitRedemptionInformationRequestBody, "Fulfillment202601SubmitRedemptionInformationRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -156,13 +156,13 @@ export class FulfillmentV202601Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Fulfillment202601RedeemInfoCallbackResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Fulfillment202601SubmitRedemptionInformationResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Fulfillment202601RedeemInfoCallbackResponse");
+                            body = ObjectSerializer.deserialize(body, "Fulfillment202601SubmitRedemptionInformationResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

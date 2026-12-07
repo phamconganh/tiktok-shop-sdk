@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Event202309DeleteShopWebhookRequestBody } from '../model/event/V202309/DeleteShopWebhookRequestBody';
-import { Event202309DeleteShopWebhookResponse } from '../model/event/V202309/DeleteShopWebhookResponse';
+import { Event202309DeleteWebhookforanEventRequestBody } from '../model/event/V202309/DeleteWebhookforanEventRequestBody';
+import { Event202309DeleteWebhookforanEventResponse } from '../model/event/V202309/DeleteWebhookforanEventResponse';
 import { Event202309GetShopWebhooksResponse } from '../model/event/V202309/GetShopWebhooksResponse';
 import { Event202309UpdateShopWebhookRequestBody } from '../model/event/V202309/UpdateShopWebhookRequestBody';
 import { Event202309UpdateShopWebhookResponse } from '../model/event/V202309/UpdateShopWebhookResponse';
@@ -38,23 +38,23 @@ export declare class EventV202309Api {
     setApiKey(key: EventV202309ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Deletes the shop\'s webhook URL for a specific event topic.  Regardless of whether webhook is configured or not, the result will return success.
-     * @summary DeleteShopWebhook
+     * Deletes the shop\'s webhook URL for the specified event topic. The request succeeds even if no webhook URL is currently configured for that topic.
+     * @summary DeleteWebhookforanEvent
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param DeleteShopWebhookRequestBody
+     * @param DeleteWebhookforanEventRequestBody
      */
-    WebhooksDelete(xTtsAccessToken: string, contentType: string, shopCipher?: string, DeleteShopWebhookRequestBody?: Event202309DeleteShopWebhookRequestBody, options?: {
+    WebhooksDelete(xTtsAccessToken: string, contentType: string, shopCipher?: string, DeleteWebhookforanEventRequestBody?: Event202309DeleteWebhookforanEventRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Event202309DeleteShopWebhookResponse;
+        body: Event202309DeleteWebhookforanEventResponse;
     }>;
     /**
-     * Retrieves a shop\'s webhooks and the corresponding webhook URLs.
+     * Retrieves the enabled webhooks configured for the shop and their corresponding webhook URLs.
      * @summary GetShopWebhooks
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

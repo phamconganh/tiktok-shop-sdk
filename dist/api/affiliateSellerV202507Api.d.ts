@@ -11,10 +11,10 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliateSeller202507SellerReviewSampleApplicationsRequestBody } from '../model/affiliateSeller/V202507/SellerReviewSampleApplicationsRequestBody';
-import { AffiliateSeller202507SellerReviewSampleApplicationsResponse } from '../model/affiliateSeller/V202507/SellerReviewSampleApplicationsResponse';
-import { AffiliateSeller202507SellerSearchSampleApplicationsRequestBody } from '../model/affiliateSeller/V202507/SellerSearchSampleApplicationsRequestBody';
-import { AffiliateSeller202507SellerSearchSampleApplicationsResponse } from '../model/affiliateSeller/V202507/SellerSearchSampleApplicationsResponse';
+import { AffiliateSeller202507ReviewaSampleApplicationRequestBody } from '../model/affiliateSeller/V202507/ReviewaSampleApplicationRequestBody';
+import { AffiliateSeller202507ReviewaSampleApplicationResponse } from '../model/affiliateSeller/V202507/ReviewaSampleApplicationResponse';
+import { AffiliateSeller202507SearchSampleApplicationsRequestBody } from '../model/affiliateSeller/V202507/SearchSampleApplicationsRequestBody';
+import { AffiliateSeller202507SearchSampleApplicationsResponse } from '../model/affiliateSeller/V202507/SearchSampleApplicationsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliateSellerV202507ApiApiKeys {
 }
@@ -37,39 +37,39 @@ export declare class AffiliateSellerV202507Api {
     setApiKey(key: AffiliateSellerV202507ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * This API allows the seller to approve or reject the creator\'s sample application in an open collaboration. When rejecting an application, the seller must provide a specific reason. This API facilitates the management of sample applications by giving sellers the ability to review and update applications according to their criteria and requirements.
-     * @summary SellerReviewSampleApplications
+     * This API allows the seller to approve or reject a creator\'s sample application in an open collaboration. Only applications in the PENDING status can be approved or rejected. When rejecting an application, the seller must provide a supported rejection reason.
+     * @summary ReviewaSampleApplication
      * @param applicationId The unique id of sample request application ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param SellerReviewSampleApplicationsRequestBody
+     * @param ReviewaSampleApplicationRequestBody
      */
-    SampleApplicationsApplicationIdReviewPost(applicationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, SellerReviewSampleApplicationsRequestBody?: AffiliateSeller202507SellerReviewSampleApplicationsRequestBody, options?: {
+    SampleApplicationsApplicationIdReviewPost(applicationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, ReviewaSampleApplicationRequestBody?: AffiliateSeller202507ReviewaSampleApplicationRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202507SellerReviewSampleApplicationsResponse;
+        body: AffiliateSeller202507ReviewaSampleApplicationResponse;
     }>;
     /**
      * This API is provided for sellers to query sample applications based on various criteria such as products, creators, or application statuses. By using this API, sellers can retrieve detailed information about sample application records, including the creator\'s information and the specifics of each application.
-     * @summary SellerSearchSampleApplications
+     * @summary SearchSampleApplications
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken The pagination token from the previous response. Omit this parameter or leave it empty when requesting the first page. For each subsequent request, keep the search filters unchanged and pass the previous response\&#39;s next_page_token as page_token. You can query only the latest 10,000 sample applications. When you reach this boundary, narrow the search criteria instead of continuing pagination.
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 50.
      * @param shopCipher
-     * @param SellerSearchSampleApplicationsRequestBody
+     * @param SearchSampleApplicationsRequestBody
      */
-    SampleApplicationsSearchPost(xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SellerSearchSampleApplicationsRequestBody?: AffiliateSeller202507SellerSearchSampleApplicationsRequestBody, options?: {
+    SampleApplicationsSearchPost(xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SearchSampleApplicationsRequestBody?: AffiliateSeller202507SearchSampleApplicationsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202507SellerSearchSampleApplicationsResponse;
+        body: AffiliateSeller202507SearchSampleApplicationsResponse;
     }>;
 }
 export declare const AffiliateSellerV202507ApiOperationNames: {

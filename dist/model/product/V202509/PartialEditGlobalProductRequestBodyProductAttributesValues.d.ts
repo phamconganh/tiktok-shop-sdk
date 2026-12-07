@@ -11,7 +11,7 @@
  */
 export declare class Product202509PartialEditGlobalProductRequestBodyProductAttributesValues {
     /**
-    * The ID of the product attribute value. This is either a built-in product attribute value ID from the [Get Global Attributes API](https://partner.tiktokshop.com/docv2/page/650a0483c16ffe02b8dfc80a) or a custom product attribute value ID returned after calling [Create Global Product API(https://partner.tiktokshop.com/docv2/page/6509de61bace3e02b7489cba).
+    * The ID of the product attribute value. This is either a built-in product attribute value ID from the [Get Global Attributes API](https://partner.tiktokshop.com/docv2/page/650a0483c16ffe02b8dfc80a) or a custom product attribute value ID returned by the [Create Global Product API](https://partner.tiktokshop.com/docv2/page/6509de61bace3e02b7489cba).
     */
     'id'?: string;
     /**

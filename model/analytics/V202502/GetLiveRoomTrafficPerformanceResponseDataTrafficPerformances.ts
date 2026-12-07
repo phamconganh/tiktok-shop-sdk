@@ -15,9 +15,12 @@ import { Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerforma
 import { Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources } from './GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources';
 
 export class Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances {
+    /**
+    * The source of traffic performances within the live room
+    */
     'source'?: Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource;
     /**
-    * The sub source of the source 
+    * Traffic sub-sources associated with the primary traffic source, when available.
     */
     'subSources'?: Array<Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources>;
 

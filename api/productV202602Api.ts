@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Product202602GetRecommendedProductPackageRequestBody } from '../model/product/V202602/GetRecommendedProductPackageRequestBody';
-import { Product202602GetRecommendedProductPackageResponse } from '../model/product/V202602/GetRecommendedProductPackageResponse';
+import { Product202602GetProductPackageRecommendationsRequestBody } from '../model/product/V202602/GetProductPackageRecommendationsRequestBody';
+import { Product202602GetProductPackageRecommendationsResponse } from '../model/product/V202602/GetProductPackageRecommendationsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,16 +90,16 @@ export class ProductV202602Api {
     }
 
     /**
-     * Retrieve a list of product recommended packages. (Only available in BR and MX) 
-     * @summary GetRecommendedProductPackage
+     * Retrieve recommended weight and dimension ranges for product packages. Only available in BR and MX.
+     * @summary GetProductPackageRecommendations
      * @param pageSize The number of results to be returned per page. Valid range: [1-100]
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param shopCipher 
-     * @param GetRecommendedProductPackageRequestBody 
+     * @param GetProductPackageRecommendationsRequestBody 
      */
-    public async PackagesRecommendPost (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, GetRecommendedProductPackageRequestBody?: Product202602GetRecommendedProductPackageRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202602GetRecommendedProductPackageResponse;  }> {
+    public async PackagesRecommendPost (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, GetProductPackageRecommendationsRequestBody?: Product202602GetProductPackageRecommendationsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202602GetProductPackageRecommendationsResponse;  }> {
         const localVarPath = this.basePath + '/product/202602/packages/recommend';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -152,7 +152,7 @@ export class ProductV202602Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(GetRecommendedProductPackageRequestBody, "Product202602GetRecommendedProductPackageRequestBody")
+            body: ObjectSerializer.serialize(GetProductPackageRecommendationsRequestBody, "Product202602GetProductPackageRecommendationsRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -171,13 +171,13 @@ export class ProductV202602Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Product202602GetRecommendedProductPackageResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Product202602GetProductPackageRecommendationsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Product202602GetRecommendedProductPackageResponse");
+                            body = ObjectSerializer.deserialize(body, "Product202602GetProductPackageRecommendationsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

@@ -15,6 +15,9 @@ export declare class Analytics202509GetShopProductPerformanceListResponseDataPro
     * The ID of the product in the returned product performance record.
     */
     'id'?: string;
+    /**
+    * Product overall sales performance
+    */
     'overallPerformance'?: Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -21,7 +21,7 @@ import { ReturnRefund202309SearchReturnsResponseDataReturnOrdersShippingFeeAmoun
 
 export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     /**
-    * List of arbitration statuses.  Available values: - `IN_PROGRESS`: The TikTok Shop platform operator is processing arbitration. Platform may request additional information from the seller.   - `SUPPORT_BUYER`: The platform operator supports buyer. - `SUPPORT_SELLER`: The platform operator supports seller. - `CLOSED`: Arbitration is closed
+    * Arbitration status. Available values: - `IN_PROGRESS`: The TikTok Shop platform operator is processing arbitration and may request additional information from the seller. - `SUPPORT_BUYER`: The platform operator supports the buyer. - `SUPPORT_SELLER`: The platform operator supports the seller. - `CLOSED`: Arbitration is closed.
     */
     'arbitrationStatus'?: string;
     /**
@@ -29,7 +29,7 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     */
     'buyerRejectedPartialRefund'?: boolean;
     /**
-    * Whether buyer can keep the item(s) in a return or replacement process.
+    * Indicates whether the buyer may keep the item(s). This field is returned as `true` for replacement requests and is omitted for other return types.
     */
     'canBuyerKeepItem'?: boolean;
     /**
@@ -37,7 +37,7 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     */
     'combinedReturnId'?: string;
     /**
-    * Return create time. Unix timestamp.
+    * The time when the return was created, as a Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -61,14 +61,20 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     */
     'nextReturnId'?: string;
     /**
-    * TikTok Shop order ID. Contains multiple order line item IDs.
+    * TikTok Shop order ID.
     */
     'orderId'?: string;
+    /**
+    * Partial refund details.
+    */
     'partialRefund'?: ReturnRefund202309SearchReturnsResponseDataReturnOrdersPartialRefund;
     /**
     * The previous return ID the current return order is edited from.
     */
     'preReturnId'?: string;
+    /**
+    * Total refund amount to buyer.
+    */
     'refundAmount'?: ReturnRefund202309SearchReturnsResponseDataReturnOrdersRefundAmount;
     /**
     * The identifier of a specific return.
@@ -91,7 +97,7 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     */
     'returnProviderName'?: string;
     /**
-    * Reason for return.
+    * Machine-readable reason code for the return. Use `return_reason_text` for localized display text.
     */
     'returnReason'?: string;
     /**
@@ -114,6 +120,9 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     * Return type. Available values: - `REFUND`: Seller will issue a refund without return. The buyer is not required to send the item(s) back to the seller. - `RETURN_AND_REFUND`: Buyer is required to send the item(s) back to the seller. The seller will need to review the condition of the returned item(s) before a refund can be issued to the buyer.  - `REPLACEMENT`: The buyer requires the seller to replace the item(s).
     */
     'returnType'?: string;
+    /**
+    * The return warehouse address details provided by the seller.
+    */
     'returnWarehouseAddress'?: ReturnRefund202309SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress;
     /**
     * Return initiation role. Available values: - `BUYER` - `SELLER` - `OPERATOR` : TikTok Shop platform operator. - `SYSTEM`:  TikTok Shop system. Please see \"API overview\" to learn more about roles. 
@@ -128,7 +137,7 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     */
     'sellerProposedReturnType'?: string;
     /**
-    * The shipment method the buyer selected to send the item(s) back to seller Available values: - `PLATFORM`: Buyer will use TikTok Shop\'s shipping service to send the items back to seller. Use the `handover_method` field to see which handover method the buyer is using, `drop_off` or `pickup`.  - `BUYER_ARRANGE`: Buyer will arrange shipment to send the item(s) back to seller. 
+    * The shipment method selected by the buyer for sending the item(s) back to the seller. Available values: - `PLATFORM`: The buyer uses TikTok Shop\'s shipping service. See `handover_method` for whether the buyer uses `DROP_OFF` or `PICKUP`. - `BUYER_ARRANGE`: The buyer arranges the return shipment.
     */
     'shipmentType'?: string;
     /**
@@ -136,7 +145,7 @@ export class ReturnRefund202309SearchReturnsResponseDataReturnOrders {
     */
     'shippingFeeAmount'?: Array<ReturnRefund202309SearchReturnsResponseDataReturnOrdersShippingFeeAmount>;
     /**
-    * Return update time. Unix timestamp.
+    * The time when the return was last updated, as a Unix timestamp in seconds.
     */
     'updateTime'?: number;
 

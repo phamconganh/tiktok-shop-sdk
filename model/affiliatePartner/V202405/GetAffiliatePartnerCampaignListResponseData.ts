@@ -19,7 +19,7 @@ export class AffiliatePartner202405GetAffiliatePartnerCampaignListResponseData {
     */
     'campaigns'?: Array<AffiliatePartner202405GetAffiliatePartnerCampaignListResponseDataCampaigns>;
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. 
+    * An opaque token used to retrieve the next page of a paginated result set. For the first request, omit `page_token` or pass an empty value. For each subsequent request, pass the previous response\'s non-empty `next_page_token` as `page_token`, and keep the same `category_asset_cipher`, `page_size`, `status`, `type`, and `query_type_filter` values, including whether each optional parameter was omitted or provided. If `next_page_token` is empty, no more pages are available.
     */
     'nextPageToken'?: string;
     /**

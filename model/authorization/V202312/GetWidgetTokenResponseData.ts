@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { Authorization202312GetWidgetTokenResponseDataWidgetToken } from './GetWidgetTokenResponseDataWidgetToken';
 
 export class Authorization202312GetWidgetTokenResponseData {
+    /**
+    * widget token related info
+    */
     'widgetToken'?: Authorization202312GetWidgetTokenResponseDataWidgetToken;
 
     static discriminator: string | undefined = undefined;

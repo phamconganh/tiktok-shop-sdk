@@ -30,6 +30,9 @@ export class Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanc
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) from the LIVEs in this interval.
+    */
     'gmv'?: Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformanceIntervalsGmv;
     /**
     * The total number of paid orders from all LIVEs during the selected period. This includes SKUs that represent unique product variations like size, colour or model. Example: If a customer orders 3 units of SKU A and 2 units of SKU B, the SKU orders would be 2.

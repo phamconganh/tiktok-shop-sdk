@@ -18,7 +18,7 @@ export class SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesWeight {
     */
     'unit'?: string;
     /**
-    * Package weight value
+    * Package weight. Must be greater than or equal to `0`.
     */
     'value'?: number;
 

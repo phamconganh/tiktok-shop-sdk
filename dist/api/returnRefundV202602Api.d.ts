@@ -80,7 +80,7 @@ export declare class ReturnRefundV202602Api {
         body: ReturnRefund202602SearchCancellationsResponse;
     }>;
     /**
-     * Use this API to check eligible aftersale solutions for an order, including whether the seller or buyer can initiate a refund, return, or cancel a specific order.
+     * Use this API to check whether a seller or buyer can initiate refund-only, return-and-refund, or cancellation requests for an order. The response groups eligibility by SKU, order line item, and aftersale request type.
      * @summary GetAftersaleEligibility
      * @param orderId The unique identifier for a TikTok Shop order.
      * @param xTtsAccessToken
@@ -98,7 +98,7 @@ export declare class ReturnRefundV202602Api {
         body: ReturnRefund202602GetAftersaleEligibilityResponse;
     }>;
     /**
-     * Use this API to estimate the refundable amount for a cancellation, refund, or return-and-refund request. The estimate depends on the selected request_type, reason_name, and targeted items. For return-and-refund scenarios, the estimate can also depend on the selected return shipping method.
+     * Use this API to estimate the refundable amount for a cancellation, refund, or return-and-refund request. The estimate depends on the selected request_type, reason_name, and targeted items. If skus, order_line_item_ids, and order_line_list are all omitted, all order lines in the order are selected as inputs to the refund calculation. For return-and-refund scenarios, the estimate can also depend on the selected return shipping method.
      * @summary CalculateRefund
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

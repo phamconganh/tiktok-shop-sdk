@@ -21,6 +21,11 @@ exports.Promotion202309UpdatePromotionActivityRequestBody = Promotion202309Updat
 Promotion202309UpdatePromotionActivityRequestBody.discriminator = undefined;
 Promotion202309UpdatePromotionActivityRequestBody.attributeTypeMap = [
     {
+        "name": "auctionSupportType",
+        "baseName": "auction_support_type",
+        "type": "string"
+    },
+    {
         "name": "beginTime",
         "baseName": "begin_time",
         "type": "number"

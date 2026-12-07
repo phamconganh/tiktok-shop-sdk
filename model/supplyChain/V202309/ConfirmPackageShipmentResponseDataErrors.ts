@@ -18,6 +18,9 @@ export class SupplyChain202309ConfirmPackageShipmentResponseDataErrors {
     * Error code
     */
     'code'?: string;
+    /**
+    * Failed package details
+    */
     'detail'?: SupplyChain202309ConfirmPackageShipmentResponseDataErrorsDetail;
     /**
     * Error message

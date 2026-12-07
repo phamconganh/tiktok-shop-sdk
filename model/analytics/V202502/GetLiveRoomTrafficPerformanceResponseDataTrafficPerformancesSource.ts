@@ -18,7 +18,7 @@ export class Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerf
     */
     'name'?: string;
     /**
-    * Watch page value, e.g. Watch count
+    * The live room watch count attributed to the primary traffic source.
     */
     'watchPv'?: number;
 

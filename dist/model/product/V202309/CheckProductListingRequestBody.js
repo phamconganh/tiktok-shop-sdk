@@ -56,6 +56,11 @@ Product202309CheckProductListingRequestBody.attributeTypeMap = [
         "type": "boolean"
     },
     {
+        "name": "isLiveQuick",
+        "baseName": "is_live_quick",
+        "type": "boolean"
+    },
+    {
         "name": "isPreOwned",
         "baseName": "is_pre_owned",
         "type": "boolean"
@@ -134,6 +139,11 @@ Product202309CheckProductListingRequestBody.attributeTypeMap = [
         "name": "searchTerms",
         "baseName": "search_terms",
         "type": "Array<string>"
+    },
+    {
+        "name": "sellingFormat",
+        "baseName": "selling_format",
+        "type": "string"
     },
     {
         "name": "shippingInsuranceRequirement",

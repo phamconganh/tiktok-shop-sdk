@@ -18,7 +18,7 @@ export class Analytics202502GetLiveRoomInteractiveTrendsResponseDataInteractiveT
     */
     'timestamp'?: number;
     /**
-    * The value of the interaction information within the livestream room
+    * The value of the metric identified by `stats_type` at this data point.
     */
     'value'?: string;
 

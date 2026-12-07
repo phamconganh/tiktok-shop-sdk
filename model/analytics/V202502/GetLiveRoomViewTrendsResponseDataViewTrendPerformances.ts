@@ -15,7 +15,7 @@ import { Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDa
 
 export class Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformances {
     /**
-    * The data point of view trend
+    * Viewer count data points for the corresponding trend category.
     */
     'dataPoints'?: Array<Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints>;
     /**

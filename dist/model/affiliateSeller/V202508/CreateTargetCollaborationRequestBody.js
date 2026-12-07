@@ -46,9 +46,19 @@ AffiliateSeller202508CreateTargetCollaborationRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "preferredContentType",
+        "baseName": "preferred_content_type",
+        "type": "string"
+    },
+    {
         "name": "products",
         "baseName": "products",
         "type": "Array<AffiliateSeller202508CreateTargetCollaborationRequestBodyProducts>"
+    },
+    {
+        "name": "sampleFulfillmentContentType",
+        "baseName": "sample_fulfillment_content_type",
+        "type": "string"
     },
     {
         "name": "sellerContactInfo",

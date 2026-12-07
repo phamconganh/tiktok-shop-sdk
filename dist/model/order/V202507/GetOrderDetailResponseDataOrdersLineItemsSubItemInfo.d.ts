@@ -20,7 +20,7 @@ export declare class Order202507GetOrderDetailResponseDataOrdersLineItemsSubItem
     */
     'cancelUser'?: string;
     /**
-    * Currency for payment.
+    * The ISO 4217 currency code for monetary amounts in this sub-item.
     */
     'currency'?: string;
     /**
@@ -40,11 +40,11 @@ export declare class Order202507GetOrderDetailResponseDataOrdersLineItemsSubItem
     */
     'itemTax'?: Array<Order202507GetOrderDetailResponseDataOrdersLineItemsSubItemInfoItemTax>;
     /**
-    * Item original price. Please refer to the currency of `payment_info`.
+    * The sub-item\'s original price in the currency specified by `currency`.
     */
     'originalPrice'?: string;
     /**
-    * An order can contain one or more packages based on how the seller chooses to ship. Each package has a unique `package_id` and `tracking_id`.
+    * An order can contain one or more packages based on how the seller chooses to ship, and each package has a unique `package_id`. This field identifies the package that contains this sub-item. Use the sub-item\'s `tracking_number` for its package-specific tracking value.
     */
     'packageId'?: string;
     /**
@@ -52,11 +52,11 @@ export declare class Order202507GetOrderDetailResponseDataOrdersLineItemsSubItem
     */
     'packageStatus'?: string;
     /**
-    * Platform discount amount. Please refer to the currency of `payment_info`.
+    * The platform discount amount for the sub-item, in the currency specified by `currency`.
     */
     'platformDiscount'?: string;
     /**
-    * Product ID.
+    * The product ID of the sub-item in the virtual bundle.
     */
     'productId'?: string;
     /**
@@ -64,19 +64,19 @@ export declare class Order202507GetOrderDetailResponseDataOrdersLineItemsSubItem
     */
     'productName'?: string;
     /**
-    * Retail delivery fee (RDF). **Note**: Only available in the US market.
+    * Retail delivery fee (RDF) for the sub-item, in the currency specified by `currency`. **Note**: Only available in the US market.
     */
     'retailDeliveryFee'?: string;
     /**
-    * The time sellers shipped the order (called [Ship Package API](https://partner.tiktokshop.com/docv2/page/650aa4f1defece02be6e7cb1) successfully). Unix timestamp.
+    * The Unix timestamp, in seconds, when the seller successfully called the [Ship Package API](https://partner.tiktokshop.com/docv2/page/650aa4f1defece02be6e7cb1) for this sub-item.
     */
     'rtsTime'?: number;
     /**
-    * Item sale price. Please refer to the currency of `payment_info`.
+    * The sub-item\'s sale price in the currency specified by `currency`.
     */
     'salePrice'?: string;
     /**
-    * Seller discount amount. Please refer to the currency of `payment_info`.
+    * The seller discount amount for the sub-item, in the currency specified by `currency`.
     */
     'sellerDiscount'?: string;
     /**
@@ -92,7 +92,7 @@ export declare class Order202507GetOrderDetailResponseDataOrdersLineItemsSubItem
     */
     'shippingProviderName'?: string;
     /**
-    * SKU ID.
+    * The SKU ID of the sub-item in the virtual bundle.
     */
     'skuId'?: string;
     /**
@@ -108,7 +108,7 @@ export declare class Order202507GetOrderDetailResponseDataOrdersLineItemsSubItem
     */
     'trackingNumber'?: string;
     /**
-    * Seller warehouse ID.
+    * The ID of the seller warehouse assigned to fulfill this sub-item.
     */
     'warehouseId'?: string;
     static discriminator: string | undefined;

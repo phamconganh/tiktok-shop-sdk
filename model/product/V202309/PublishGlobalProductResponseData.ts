@@ -16,7 +16,7 @@ import { Product202309PublishGlobalProductResponseDataPublishResult } from './Pu
 
 export class Product202309PublishGlobalProductResponseData {
     /**
-    * The local products converted from the global product.
+    * The local products converted from the global product. Match each item to its publication result in `publish_result` by `region`. A region can have a `publish_result` item without a corresponding local product when its status is `FAILED`.
     */
     'products'?: Array<Product202309PublishGlobalProductResponseDataProducts>;
     /**

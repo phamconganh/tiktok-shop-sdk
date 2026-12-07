@@ -18,6 +18,9 @@ export class Analytics202409GetShopVideoPerformanceOverviewResponseData {
     * Latest date in local timezone where data is ready (ISO 8601 format).
     */
     'latestAvailableDate'?: string;
+    /**
+    * Overall performance data for videos.
+    */
     'performance'?: Analytics202409GetShopVideoPerformanceOverviewResponseDataPerformance;
 
     static discriminator: string | undefined = undefined;

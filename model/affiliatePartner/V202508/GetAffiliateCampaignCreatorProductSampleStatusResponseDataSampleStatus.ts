@@ -23,7 +23,7 @@ export class AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatu
     */
     'estimatedEarliestDeliveryDate'?: string;
     /**
-    * The longest estimated delivery date in Unix epoch format.
+    * The latest estimated delivery date in Unix epoch format.
     */
     'estimatedLatestDeliveryDate'?: string;
     /**

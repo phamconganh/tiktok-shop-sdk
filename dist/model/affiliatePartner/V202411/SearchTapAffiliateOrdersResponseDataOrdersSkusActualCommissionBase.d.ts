@@ -9,9 +9,9 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase {
+export declare class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase {
     /**
-    * Price amount for product, such as Rp 1000
+    * The actual commission base amount, in the currency specified by `currency`.
     */
     'amount'?: string;
     /**

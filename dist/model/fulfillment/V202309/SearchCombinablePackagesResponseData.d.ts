@@ -20,7 +20,7 @@ export declare class Fulfillment202309SearchCombinablePackagesResponseData {
     */
     'nextPageToken'?: string;
     /**
-    * The number of orders that meet the query conditions.
+    * The number of combinable packages counted by this result.
     */
     'totalCount'?: number;
     static discriminator: string | undefined;

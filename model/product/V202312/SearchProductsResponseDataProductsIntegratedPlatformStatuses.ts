@@ -18,7 +18,7 @@ export class Product202312SearchProductsResponseDataProductsIntegratedPlatformSt
     */
     'platform'?: string;
     /**
-    * The product status in the integrated platform. Possible values: - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED
+    * The product status in the integrated platform. Possible values: - UNKNOWN - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED
     */
     'status'?: string;
 

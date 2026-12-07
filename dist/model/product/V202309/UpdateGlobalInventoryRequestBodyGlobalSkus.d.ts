@@ -16,7 +16,7 @@ export declare class Product202309UpdateGlobalInventoryRequestBodyGlobalSkus {
     */
     'id'?: string;
     /**
-    * Global SKU inventory information.
+    * The inventory quantities to set for this global SKU, with one entry for each global warehouse to update. Existing global warehouses omitted from this array retain their current quantities.
     */
     'inventory'?: Array<Product202309UpdateGlobalInventoryRequestBodyGlobalSkusInventory>;
     static discriminator: string | undefined;

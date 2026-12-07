@@ -11,39 +11,39 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus = void 0;
-class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus {
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus = void 0;
+class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus {
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus = AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus.discriminator = undefined;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus.attributeTypeMap = [
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus = AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus.discriminator = undefined;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus.attributeTypeMap = [
     {
         "name": "actualCommissionBase",
         "baseName": "actual_commission_base",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase"
     },
     {
         "name": "actualCreatorCommission",
         "baseName": "actual_creator_commission",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommission"
     },
     {
         "name": "actualCreatorCommissionRewardFee",
         "baseName": "actual_creator_commission_reward_fee",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCreatorCommissionRewardFee"
     },
     {
         "name": "actualPartnerCommissionRewardFee",
         "baseName": "actual_partner_commission_reward_fee",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee"
     },
     {
         "name": "actualTapCommission",
         "baseName": "actual_tap_commission",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualTapCommission"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualTapCommission"
     },
     {
         "name": "campaignId",
@@ -78,27 +78,27 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus.attributeTy
     {
         "name": "estimatedCommissionBase",
         "baseName": "estimated_commission_base",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase"
     },
     {
         "name": "estimatedCreatorCommission",
         "baseName": "estimated_creator_commission",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommission"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommission"
     },
     {
         "name": "estimatedCreatorCommissionRewardFee",
         "baseName": "estimated_creator_commission_reward_fee",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedCreatorCommissionRewardFee"
     },
     {
         "name": "estimatedPartnerCommissionRewardFee",
         "baseName": "estimated_partner_commission_reward_fee",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedPartnerCommissionRewardFee"
     },
     {
         "name": "estimatedTapCommission",
         "baseName": "estimated_tap_commission",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusEstimatedTapCommission"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusEstimatedTapCommission"
     },
     {
         "name": "id",
@@ -113,7 +113,7 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus.attributeTy
     {
         "name": "price",
         "baseName": "price",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusPrice"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusPrice"
     },
     {
         "name": "productId",
@@ -146,4 +146,4 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus.attributeTy
         "type": "number"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataOrdersSkus.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataOrdersSkus.js.map

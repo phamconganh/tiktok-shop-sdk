@@ -16,6 +16,9 @@ export declare class Fulfillment202309SchedulePackageHandoverResponseData {
     * Unix timestamp
     */
     'createTime'?: number;
+    /**
+    * The dimensions of the scheduled package. The dimensions calculated by TikTok Shop based on the product\'s dimensions.
+    */
     'dimension'?: Fulfillment202309SchedulePackageHandoverResponseDataDimension;
     /**
     * Schedule the package as a pickup or drop off. - PICKUP (A shipping provider will pickup the package(s) from the seller\'s pickup address)   - DROP_OFF (Seller will need to drop off the package(s) to a designated location)
@@ -49,6 +52,9 @@ export declare class Fulfillment202309SchedulePackageHandoverResponseData {
     * Unix timestamp
     */
     'updateTime'?: number;
+    /**
+    * The weight of the scheduled package. The weight calculated by TikTok Shop based on the product\'s weight.
+    */
     'weight'?: Fulfillment202309SchedulePackageHandoverResponseDataWeight;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

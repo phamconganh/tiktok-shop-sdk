@@ -19,7 +19,7 @@ export declare class AffiliatePartner202508GetAffiliateCampaignCreatorProductCon
     */
     'contentEndDate'?: string;
     /**
-    * Content type.Identify content as video or live. - 1: VIDEO - 2: LIVE_ROOM
+    * Content type: `VIDEO` for video content or `LIVE_ROOM` for live-room content.
     */
     'contentType'?: string;
     /**

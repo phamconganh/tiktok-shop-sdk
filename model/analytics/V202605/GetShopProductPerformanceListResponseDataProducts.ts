@@ -21,17 +21,41 @@ import { Analytics202605GetShopProductPerformanceListResponseDataProductsShopTab
 import { Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformance } from './GetShopProductPerformanceListResponseDataProductsTotalPerformance';
 
 export class Analytics202605GetShopProductPerformanceListResponseDataProducts {
+    /**
+    * Performance metrics from affiliate live streaming.
+    */
     'affiliateLivePerformance'?: Analytics202605GetShopProductPerformanceListResponseDataProductsAffiliateLivePerformance;
+    /**
+    * Total performance metrics from affiliate channel.
+    */
     'affiliateTotalPerformance'?: Analytics202605GetShopProductPerformanceListResponseDataProductsAffiliateTotalPerformance;
+    /**
+    * Performance metrics from affiliate video content.
+    */
     'affiliateVideoPerformance'?: Analytics202605GetShopProductPerformanceListResponseDataProductsAffiliateVideoPerformance;
     /**
     * Product ID.
     */
     'id'?: string;
+    /**
+    * Performance metrics from seller\'s live streaming.
+    */
     'sellerLivePerformance'?: Analytics202605GetShopProductPerformanceListResponseDataProductsSellerLivePerformance;
+    /**
+    * Performance metrics from seller\'s product card exposure.
+    */
     'sellerProductCardPerformance'?: Analytics202605GetShopProductPerformanceListResponseDataProductsSellerProductCardPerformance;
+    /**
+    * Performance metrics from seller\'s video content.
+    */
     'sellerVideoPerformance'?: Analytics202605GetShopProductPerformanceListResponseDataProductsSellerVideoPerformance;
+    /**
+    * Performance metrics from shop tab.
+    */
     'shopTabPerformance'?: Analytics202605GetShopProductPerformanceListResponseDataProductsShopTabPerformance;
+    /**
+    * Product total sales performance.
+    */
     'totalPerformance'?: Analytics202605GetShopProductPerformanceListResponseDataProductsTotalPerformance;
 
     static discriminator: string | undefined = undefined;

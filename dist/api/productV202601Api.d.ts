@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Product202601ProductAuditingResearchRequestBody } from '../model/product/V202601/ProductAuditingResearchRequestBody';
-import { Product202601ProductAuditingResearchResponse } from '../model/product/V202601/ProductAuditingResearchResponse';
+import { Product202601SearchProductsforComplianceAuditingRequestBody } from '../model/product/V202601/SearchProductsforComplianceAuditingRequestBody';
+import { Product202601SearchProductsforComplianceAuditingResponse } from '../model/product/V202601/SearchProductsforComplianceAuditingResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum ProductV202601ApiApiKeys {
 }
@@ -35,23 +35,23 @@ export declare class ProductV202601Api {
     setApiKey(key: ProductV202601ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * For compliant vendor to rescan all of the product information so that the compliant vendor can issue a compliance testing report.
-     * @summary ProductAuditingResearch
+     * Search live products and retrieve the product information needed by a compliance vendor to prepare a compliance testing report. The selection behavior is: - If `product_ids` is non-empty, the operation retrieves those known products. This branch takes precedence; seller, product-title, category, and brand filters and pagination are not used to select products. - Otherwise, the operation performs a shop search and requires `seller_id`, `seller_name`, or both. When both shop identifiers are provided, their matching sellers are combined. You can further filter this search by product title, category IDs, and brand IDs and paginate the results.
+     * @summary SearchProductsforComplianceAuditing
      * @param pageSize The number of results to be returned per page.  Valid range: [1-50]
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken returned by the current page, and for the first page, it is an empty string.
+     * @param pageToken The opaque token used to retrieve the next page. Omit this parameter or pass an empty string for the first page. For subsequent pages, pass the &#x60;next_page_token&#x60; returned by the previous response.
      * @param categoryAssetCipher
      * @param shopCipher
-     * @param ProductAuditingResearchRequestBody
+     * @param SearchProductsforComplianceAuditingRequestBody
      */
-    ComplianceAuditingResearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, categoryAssetCipher?: string, shopCipher?: string, ProductAuditingResearchRequestBody?: Product202601ProductAuditingResearchRequestBody, options?: {
+    ComplianceAuditingResearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, categoryAssetCipher?: string, shopCipher?: string, SearchProductsforComplianceAuditingRequestBody?: Product202601SearchProductsforComplianceAuditingRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Product202601ProductAuditingResearchResponse;
+        body: Product202601SearchProductsforComplianceAuditingResponse;
     }>;
 }
 export declare const ProductV202601ApiOperationNames: {

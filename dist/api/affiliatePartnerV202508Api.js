@@ -70,15 +70,15 @@ class AffiliatePartnerV202508Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Get statistics on creator\'s marketing video content
+     * Retrieves performance statistics for a creator\'s video or live-room content associated with an affiliate campaign product.
      * @summary GetAffiliateCampaignCreatorProductContentStatistics
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
      * @param creatorTempId Creator Open ID. [More details](https://partner.tiktokshop.com/docv2/page/3obfokj6)
-     * @param affiliateProductId The affiliate product identifier to be included in the response. Refer to &#x60;promotion_creators.affiliate_product_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
+     * @param affiliateProductId The affiliate product identifier used to filter the returned content statistics.
      * @param xTtsAccessToken
      * @param contentType2 Allowed type: application/json
-     * @param contentType Content type.Identify content as video or live. - 1: VIDEO - 2: LIVE_ROOM
+     * @param contentType Content type. Use &#x60;VIDEO&#x60; for video content or &#x60;LIVE_ROOM&#x60; for live-room content.
      */
     async CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet(campaignId, productId, creatorTempId, affiliateProductId, xTtsAccessToken, contentType2, contentType, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_partner/202508/campaigns/{campaign_id}/products/{product_id}/creator/{creator_temp_id}/content/statistics'
@@ -172,7 +172,7 @@ class AffiliatePartnerV202508Api {
         });
     }
     /**
-     * Get progress on creator\'s sample status
+     * Retrieves delivery and tracking details for a creator\'s product sample in an affiliate campaign. The creator must have applied for a sample of the specified product before calling this API.
      * @summary GetAffiliateCampaignCreatorProductSampleStatus
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
@@ -261,10 +261,103 @@ class AffiliatePartnerV202508Api {
             });
         });
     }
+    /**
+     * Returns a paginated list of creators associated with a product in an affiliate partner campaign, together with available collaboration and performance details such as commission, free-sample status, follower count, and video and live broadcast counts.
+     * @summary Get Creator Performance for Campaign Product
+     * @param campaignId
+     * @param productId
+     * @param xTtsAccessToken Authorization Token, provided for all eligible TikTok Shop Partner Developers.
+     * @param contentType Allowed type: application/json
+     * @param pageSize The number of results to be returned per page. Valid range: 1-50.
+     * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
+     */
+    async oasPilotI6b1271155baa8708V202508X6b1271155babc708Get(campaignId, productId, xTtsAccessToken, contentType, pageSize, pageToken, options = { headers: {} }) {
+        const localVarPath = this.basePath + '/affiliate_partner/202508/campaigns/{campaign_id}/products/{product_id}/performance'
+            .replace('{' + 'campaign_id' + '}', encodeURIComponent(String(campaignId)))
+            .replace('{' + 'product_id' + '}', encodeURIComponent(String(productId)));
+        let localVarQueryParameters = Object.create(null);
+        let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
+        const produces = ['application/json'];
+        // give precedence to 'application/json'
+        if (produces.indexOf('application/json') >= 0) {
+            localVarHeaderParams.Accept = 'application/json';
+        }
+        else {
+            localVarHeaderParams.Accept = produces.join(',');
+        }
+        let localVarFormParams = {};
+        // verify required parameter 'campaignId' is not null or undefined
+        if (campaignId === null || campaignId === undefined) {
+            throw new Error('Required parameter campaignId was null or undefined when calling oasPilotI6b1271155baa8708V202508X6b1271155babc708Get.');
+        }
+        // verify required parameter 'productId' is not null or undefined
+        if (productId === null || productId === undefined) {
+            throw new Error('Required parameter productId was null or undefined when calling oasPilotI6b1271155baa8708V202508X6b1271155babc708Get.');
+        }
+        // verify required parameter 'xTtsAccessToken' is not null or undefined
+        if (xTtsAccessToken === null || xTtsAccessToken === undefined) {
+            throw new Error('Required parameter xTtsAccessToken was null or undefined when calling oasPilotI6b1271155baa8708V202508X6b1271155babc708Get.');
+        }
+        // verify required parameter 'contentType' is not null or undefined
+        if (contentType === null || contentType === undefined) {
+            throw new Error('Required parameter contentType was null or undefined when calling oasPilotI6b1271155baa8708V202508X6b1271155babc708Get.');
+        }
+        if (pageSize !== undefined) {
+            localVarQueryParameters['page_size'] = models_1.ObjectSerializer.serialize(pageSize, "number");
+        }
+        if (pageToken !== undefined) {
+            localVarQueryParameters['page_token'] = models_1.ObjectSerializer.serialize(pageToken, "string");
+        }
+        localVarHeaderParams['x-tts-access-token'] = models_1.ObjectSerializer.serialize(xTtsAccessToken, "string");
+        localVarHeaderParams['Content-Type'] = models_1.ObjectSerializer.serialize(contentType, "string");
+        Object.assign(localVarHeaderParams, options.headers);
+        let localVarUseFormData = false;
+        let localVarRequestOptions = {
+            method: 'GET',
+            qs: localVarQueryParameters,
+            headers: localVarHeaderParams,
+            uri: localVarPath,
+            useQuerystring: this._useQuerystring,
+            json: true,
+        };
+        Object.defineProperty(localVarRequestOptions, Symbol.for("tiktokshop.open.sdk_nodejs.oasJSONBodySigning"), { value: true });
+        if (Object.keys(localVarFormParams).length) {
+            if (localVarUseFormData) {
+                localVarRequestOptions.formData = localVarFormParams;
+            }
+            else {
+                localVarRequestOptions.form = localVarFormParams;
+            }
+        }
+        let authenticationPromise = Promise.resolve();
+        authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
+        let interceptorPromise = authenticationPromise;
+        for (const interceptor of this.interceptors) {
+            interceptorPromise = interceptorPromise.then(() => interceptor(localVarRequestOptions));
+        }
+        return interceptorPromise.then(() => {
+            return new Promise((resolve, reject) => {
+                (0, request_1.default)(localVarRequestOptions, (error, response, body) => {
+                    if (error) {
+                        reject(error);
+                    }
+                    else {
+                        if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliatePartner202508GetCreatorPerformanceForCampaignProductResponse");
+                            resolve({ response: response, body: body });
+                        }
+                        else {
+                            reject(new apis_1.HttpError(response, body, response.statusCode));
+                        }
+                    }
+                });
+            });
+        });
+    }
 }
 exports.AffiliatePartnerV202508Api = AffiliatePartnerV202508Api;
 AffiliatePartnerV202508Api.apiName = 'AffiliatePartnerV202508Api';
 exports.AffiliatePartnerV202508ApiOperationNames = {
-    CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet: 'CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet', CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsSampleStatusGet: 'CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsSampleStatusGet',
+    CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet: 'CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet', CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsSampleStatusGet: 'CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsSampleStatusGet', oasPilotI6b1271155baa8708V202508X6b1271155babc708Get: 'oasPilotI6b1271155baa8708V202508X6b1271155babc708Get',
 };
 //# sourceMappingURL=affiliatePartnerV202508Api.js.map

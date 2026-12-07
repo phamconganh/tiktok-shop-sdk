@@ -27,11 +27,15 @@ export class Promotion202309GetActivityResponseData {
     */
     'activityId'?: string;
     /**
-    * The type of activities. Possible enumerations: - `FIXED_PRICE`: product discount activity with fixed price. - `DIRECT_DISCOUNT`: product discount activities with percentage off. - `FLASHSALE`: flash sale activity. - `SHIPPING_DISCOUNT`: shipping fee discount. - `BUY_MORE_SAVE_MORE`: Buy more save more discount.
+    * The activity type. Possible values: - `FIXED_PRICE`: A product discount activity with a fixed price. - `DIRECT_DISCOUNT`: A product discount activity with a percentage discount. - `FLASHSALE`: A flash sale activity. - `SHIPPING_DISCOUNT`: A shipping fee discount activity. - `BUY_MORE_SAVE_MORE`: A Buy More Save More promotion. - `GIFT_WITH_PURCHASE`: A Gift With Purchase promotion. - `BUY_X_GET_Y`: A Buy X Get Y promotion.
     */
     'activityType'?: string;
     /**
-    * Activity start time. UNIX timestamp. The value must be greater than the value of the current time.
+    * Whether a `SHIPPING_DISCOUNT` activity supports auction products. This field is omitted for other activity types and can also be omitted for a shipping-discount activity when auction-support data is unavailable. Possible values: - `ALL`: The activity supports both normal products and auction products. - `EXCLUDE_AUCTION`: The activity does not support auction products.
+    */
+    'auctionSupportType'?: string;
+    /**
+    * Activity start time as a UNIX timestamp in seconds.
     */
     'beginTime'?: number;
     /**
@@ -39,16 +43,19 @@ export class Promotion202309GetActivityResponseData {
     */
     'benefitProducts'?: Array<Promotion202309GetActivityResponseDataBenefitProducts>;
     /**
-    * Activity creation time. UNIX timestamp.
+    * Activity creation time as a UNIX timestamp in milliseconds.
     */
     'createTime'?: number;
+    /**
+    * Type-specific discount information. This field is omitted for `FIXED_PRICE`, `DIRECT_DISCOUNT`, and `FLASHSALE` activities. For other supported activity types, use the corresponding nested discount object when it is returned.
+    */
     'discount'?: Promotion202309GetActivityResponseDataDiscount;
     /**
     * The effective time type of the current activity - NORMAL:  `begin_time` and `end_time` must be filled - INDEFINITE: `begin_time` and `end_time` aren\'t required, and the promotion will be a long-term activity which runs indefinitely.  1.  `INDEFINITE` is only valid when `activity_type` is `SHIPPING_DISCOUNT`, 2. If `duration_type` is `INDEFINITE`, `start_time` and `end_time` should be 0 Default: NORMAL
     */
     'durationType'?: string;
     /**
-    * Activity end time. UNIX timestamp.
+    * Activity end time as a UNIX timestamp in seconds.
     */
     'endTime'?: number;
     /**
@@ -67,13 +74,16 @@ export class Promotion202309GetActivityResponseData {
     * Activity status. Possible values: - DRAFT: Promotion activities with this status are not available to TikTok users. - NOT_START: Promotion activities with this status are not available to TikTok users until the set activity start time. - ONGOING: Promotion activities with this status are available to TikTok users. - EXPIRED: Promotion activities with this status are not available to TikTok users because it has expired. - DEACTIVATED: The activity has been deactivated by the seller and is not available to TikTok users. - NOT_EFFECTIVE:  The activity is terminated by the platform and is not available to TikTok users.
     */
     'status'?: string;
+    /**
+    * The targeted user type of the promotion.
+    */
     'targetUserInfo'?: Promotion202309GetActivityResponseDataTargetUserInfo;
     /**
     * Activity name (50 characters max.) The name must be unique.
     */
     'title'?: string;
     /**
-    * Activity update time. UNIX timestamp.
+    * Activity update time as a UNIX timestamp in milliseconds.
     */
     'updateTime'?: number;
 
@@ -93,6 +103,11 @@ export class Promotion202309GetActivityResponseData {
         {
             "name": "activityType",
             "baseName": "activity_type",
+            "type": "string"
+        },
+        {
+            "name": "auctionSupportType",
+            "baseName": "auction_support_type",
             "type": "string"
         },
         {

@@ -70,8 +70,8 @@ class AffiliateSellerV202601Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * This API allows you to obtain the advanced filters available in Seller Search Creator Marketplace. Because we are constantly releasing new filters which are specific to each country or region, this API serves as a way for developers to retrieve the latest available search filters.
-     * @summary GetSellerSearchCreatorMarketplaceAdvancedFilters
+     * Returns the advanced filters currently available for [Seller Search Creator on Marketplace](https://partner.tiktokshop.com/docv2/page/seller-search-creator-on-marketplace-202508). Filter availability varies by country or region and may change over time.
+     * @summary GetCreatorMarketplaceAdvancedSearchFilters
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
@@ -134,7 +134,7 @@ class AffiliateSellerV202601Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202601GetCreatorMarketplaceAdvancedSearchFiltersResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

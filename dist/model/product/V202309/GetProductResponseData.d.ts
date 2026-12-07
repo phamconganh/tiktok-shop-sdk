@@ -20,6 +20,7 @@ import { Product202309GetProductResponseDataIntegratedPlatformStatuses } from '.
 import { Product202309GetProductResponseDataMainImages } from './GetProductResponseDataMainImages';
 import { Product202309GetProductResponseDataPackageDimensions } from './GetProductResponseDataPackageDimensions';
 import { Product202309GetProductResponseDataPackageWeight } from './GetProductResponseDataPackageWeight';
+import { Product202309GetProductResponseDataPodInfo } from './GetProductResponseDataPodInfo';
 import { Product202309GetProductResponseDataPrescriptionRequirement } from './GetProductResponseDataPrescriptionRequirement';
 import { Product202309GetProductResponseDataProductAttributes } from './GetProductResponseDataProductAttributes';
 import { Product202309GetProductResponseDataProductFamilies } from './GetProductResponseDataProductFamilies';
@@ -30,11 +31,17 @@ import { Product202309GetProductResponseDataSkus } from './GetProductResponseDat
 import { Product202309GetProductResponseDataSubscribeInfo } from './GetProductResponseDataSubscribeInfo';
 import { Product202309GetProductResponseDataVideo } from './GetProductResponseDataVideo';
 export declare class Product202309GetProductResponseData {
+    /**
+    * Product audit information. **Note**: Applicable only to products listed on TikTok Shop. Not applicable for products listed only on Tokopedia.
+    */
     'audit'?: Product202309GetProductResponseDataAudit;
     /**
     * TikTok Shop audit failure information.
     */
     'auditFailedReasons'?: Array<Product202309GetProductResponseDataAuditFailedReasons>;
+    /**
+    * Product brand information.
+    */
     'brand'?: Product202309GetProductResponseDataBrand;
     /**
     * Product category tree information.
@@ -45,7 +52,7 @@ export declare class Product202309GetProductResponseData {
     */
     'certifications'?: Array<Product202309GetProductResponseDataCertifications>;
     /**
-    * The time when the product is created. Unix timestamp.
+    * The time when the product was created, expressed as a Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -60,6 +67,9 @@ export declare class Product202309GetProductResponseData {
     * An external identifier used in an external ecommerce platform. This is used to associate the product between TikTok Shop and the external ecommerce platform.
     */
     'externalProductId'?: string;
+    /**
+    * The global product association established through global product publishing or manual binding.  **Note**:  - Applicable for global sellers and intra-EU sellers. - Not applicable for EU sellers who synchronized products from other markets using the Global Product Replicate (GPR) tool. Refer to `global_listing_policy` instead to find the associated source products.
+    */
     'globalProductAssociation'?: Product202309GetProductResponseDataGlobalProductAssociation;
     /**
     * A flag to indicate if the product has a draft. - true: It has a draft. - false: It does not have a draft.
@@ -73,6 +83,10 @@ export declare class Product202309GetProductResponseData {
     * The current status of the product on platforms that are natively integrated with TikTok Shop (e.g. TOKOPEDIA).  **Note**: For Indonesia sellers, if you did not set the listing platform as `TOKOPEDIA` when creating or editing a product, this will be omitted.
     */
     'integratedPlatformStatuses'?: Array<Product202309GetProductResponseDataIntegratedPlatformStatuses>;
+    /**
+    * Whether the product is a blind box of lucky bag. For example: PopMart
+    */
+    'isBlindBox'?: boolean;
     /**
     * A flag indicating whether to show the Cash On Delivery (COD) payment option during checkout. Applicable only for the following markets: - Global sellers: MY, PH, SA, TH, VN - Local sellers: ID, MY, PH, SA, TH, VN
     */
@@ -94,7 +108,7 @@ export declare class Product202309GetProductResponseData {
     */
     'keyProductFeatures'?: Array<string>;
     /**
-    * The current quality tier of this product listing. The quality tier of a product listing depends on the quality of the content in its product fields such as the title, image, attributes etc.  Possible values: - POOR - FAIR - GOOD  **Note**: Available only for the US market.
+    * The current quality tier of this product listing. The quality tier of a product listing depends on the quality of the content in its product fields such as the title, image, attributes etc.  Possible values: - POOR - FAIR - GOOD - EXCELLENT  **Note**: Available only for the US market.
     */
     'listingQualityTier'?: string;
     /**
@@ -109,8 +123,21 @@ export declare class Product202309GetProductResponseData {
     * The minimum order quantity for the product. Valid range: [1, 20]  Applicable only for the Indonesia market and selected sellers in other SEA markets. Contact your account manager for more information about gaining access to this field.
     */
     'minimumOrderQuantity'?: number;
+    /**
+    * The dimensions of the product package
+    */
     'packageDimensions'?: Product202309GetProductResponseDataPackageDimensions;
+    /**
+    * The weight of the product package.
+    */
     'packageWeight'?: Product202309GetProductResponseDataPackageWeight;
+    /**
+    * POD customization configuration for an MTO product. This object contains consumer-customizable templates, surfaces, and customization areas for Print-On-Demand products.
+    */
+    'podInfo'?: Product202309GetProductResponseDataPodInfo;
+    /**
+    * Prescription related information for the product. **Note**: Applicable only for Tokopedia. This object is returned for all pharmacy products, and omitted for non-pharmacy products.
+    */
     'prescriptionRequirement'?: Product202309GetProductResponseDataPrescriptionRequirement;
     /**
     * If the product is a virtual bundle, this value is the ID of the primary product in the bundle. The value is omitted if the product is not a virtual bundle.
@@ -120,6 +147,10 @@ export declare class Product202309GetProductResponseData {
     * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant.
     */
     'productAttributes'?: Array<Product202309GetProductResponseDataProductAttributes>;
+    /**
+    * Product detail URL supporting deep link to launch TikTok client. Need  add GET_PRODUCT_DETAIL_URL in query_options param.
+    */
+    'productDetailUrl'?: string;
     /**
     * The **live** product family that this product belongs to. A product family is a virtual group of products that share common characteristics (such as flavor, version, or size), allowing them to appear as selectable variations on the product page. **Note**:  - Applicable only for US local sellers. - Omitted if this product does not belong to any product family.
     */
@@ -144,11 +175,18 @@ export declare class Product202309GetProductResponseData {
     * The list of responsible person IDs.  Pass this value to the `responsible_person_id` field in the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1) to obtain more information about a responsible person.  **Note**: Applicable only for the EU market in certain categories
     */
     'responsiblePersonIds'?: Array<string>;
+    /**
+    * Scheduled listing configuration for the product, including whether scheduled listing is enabled and the scheduled listing time.
+    */
     'scheduledSale'?: Product202309GetProductResponseDataScheduledSale;
     /**
     * Search terms (ST words). ST words will not be displayed to consumers; they are only used in search engines to increase your search weight and gain more traffic. Please ensure that ST words are consistent with the product description, with a maximum of 15 terms and a total of no more than 250 characters.
     */
     'searchTerms'?: Array<string>;
+    /**
+    * The product\'s sale format. Possible values: FIXED_PRICE, LIVE_AUCTION, FIXED_PRICE_AND_LIVE_AUCTION.
+    */
+    'sellingFormat'?: string;
     /**
     * The shipping insurance purchase requirement imposed on buyers for the product.  Possible values: - REQUIRED: Shipping insurance is mandatory and buyers can\'t opt out. - OPTIONAL: Buyers can choose to purchase shipping insurance through the platform. - NOT_SUPPORTED: Shipping insurance is not supported for the product. Default: OPTIONAL  Applicable only if the listing platforms include TOKOPEDIA.
     */
@@ -157,6 +195,9 @@ export declare class Product202309GetProductResponseData {
     * Identifier of the shipping template that was bound to the product
     */
     'shippingTemplateId'?: string;
+    /**
+    * The measurement details of the product to help buyers find the right size.
+    */
     'sizeChart'?: Product202309GetProductResponseDataSizeChart;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.
@@ -166,15 +207,21 @@ export declare class Product202309GetProductResponseData {
     * The product status in TikTok Shop. This status incorporates both the product status and the audit status. Possible values:  - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED - SCHEDULED  **Note**: For Indonesia sellers, if you did not set the listing platform as `TIKTOK_SHOP` when creating or editing a product, this will be omitted.
     */
     'status'?: string;
+    /**
+    * All the Save and Subscribe promotion info associated with the given product.
+    */
     'subscribeInfo'?: Product202309GetProductResponseDataSubscribeInfo;
     /**
     * The product title.
     */
     'title'?: string;
     /**
-    * The time when the product is last updated. Unix timestamp.
+    * The time when the product was last updated, expressed as a Unix timestamp in seconds.
     */
     'updateTime'?: number;
+    /**
+    * Product video information.
+    */
     'video'?: Product202309GetProductResponseDataVideo;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

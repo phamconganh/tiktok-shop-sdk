@@ -30,11 +30,17 @@ export class Product202309CheckProductListingResponseData {
     * A list of failure reasons if `check_result` is FAILED.
     */
     'failReasons'?: Array<Product202309CheckProductListingResponseDataFailReasons>;
+    /**
+    * (**Deprecated**: This field is deprecated and will be removed in a future API version. Use the [Diagnose and Optimize Product](677c9523f7765c0308b3d68d) API instead to get listing quality related information.） Product listing quality information.
+    */
     'listingQuality'?: Product202309CheckProductListingResponseDataListingQuality;
     /**
-    * Product Information Verification Result.
+    * Contains any completed product information verification findings available for the supplied `gne_async_check_session_id`. The response does not expose a separate pending or completed status. If this field is missing or empty, you cannot determine from the response whether the asynchronous checks have completed or passed.
     */
     'preCheckResults'?: Array<Product202309CheckProductListingResponseDataPreCheckResults>;
+    /**
+    * Warning information that the API caller needs to pay special attention to.
+    */
     'warnings'?: Product202309CheckProductListingResponseDataWarnings;
 
     static discriminator: string | undefined = undefined;

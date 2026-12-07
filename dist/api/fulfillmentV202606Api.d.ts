@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Fulfillment202606GetPodDetailRequestBody } from '../model/fulfillment/V202606/GetPodDetailRequestBody';
-import { Fulfillment202606GetPodDetailResponse } from '../model/fulfillment/V202606/GetPodDetailResponse';
+import { Fulfillment202606GetPODCustomizationDetailsRequestBody } from '../model/fulfillment/V202606/GetPODCustomizationDetailsRequestBody';
+import { Fulfillment202606GetPODCustomizationDetailsResponse } from '../model/fulfillment/V202606/GetPODCustomizationDetailsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum FulfillmentV202606ApiApiKeys {
 }
@@ -35,20 +35,20 @@ export declare class FulfillmentV202606Api {
     setApiKey(key: FulfillmentV202606ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Description of [POST]/fulfillment/:version/Get_Pod_Detail
-     * @summary GetPodDetail
+     * Retrieves the POD customization details for specified order lines in a TikTok Shop order.
+     * @summary GetPODCustomizationDetails
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param GetPodDetailRequestBody
+     * @param GetPODCustomizationDetailsRequestBody
      */
-    PodDetailsGetPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, GetPodDetailRequestBody?: Fulfillment202606GetPodDetailRequestBody, options?: {
+    PodDetailsGetPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, GetPODCustomizationDetailsRequestBody?: Fulfillment202606GetPODCustomizationDetailsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202606GetPodDetailResponse;
+        body: Fulfillment202606GetPODCustomizationDetailsResponse;
     }>;
 }
 export declare const FulfillmentV202606ApiOperationNames: {

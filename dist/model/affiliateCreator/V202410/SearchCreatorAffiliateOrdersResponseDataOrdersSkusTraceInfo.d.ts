@@ -11,7 +11,7 @@
  */
 export declare class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusTraceInfo {
     /**
-    * When `trace.type==GENERAL`, the value is {eid} you provided in `sharing_link`; when `trace.type==SPECIFIC`, the value is the same as `publisher_id`.
+    * When `trace_info.type` is `GENERAL`, this is the `{eid}` provided in `sharing_link`; when `trace_info.type` is `SPECIFIC`, this is the `publisher_id`.
     */
     'id'?: string;
     /**

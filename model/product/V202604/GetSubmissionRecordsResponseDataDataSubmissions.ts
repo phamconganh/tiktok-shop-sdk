@@ -34,11 +34,11 @@ export class Product202604GetSubmissionRecordsResponseDataDataSubmissions {
     */
     'productName'?: string;
     /**
-    * Total units sold
+    * The total number of units sold for the product in the last 30 days.
     */
     'productOrders'?: number;
     /**
-    * The product page view count
+    * The product page view count for the last 30 days.
     */
     'productPv'?: number;
     /**
@@ -54,7 +54,7 @@ export class Product202604GetSubmissionRecordsResponseDataDataSubmissions {
     */
     'status'?: string;
     /**
-    * Submission timestamp
+    * The time when the product was submitted, expressed as a Unix timestamp in seconds.
     */
     'submitTime'?: number;
 

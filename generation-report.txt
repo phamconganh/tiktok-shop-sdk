@@ -1,0 +1,816 @@
+OAS generation report
+Visible source references are not a list of generated methods.
+
+Included new-source operations:
+- "POST /product/{version}/products/{product_id}/strikethrough_price/submit" version="202609" spec=7701453812749764359
+- "POST /product/{version}/products/package/predict" version="202609" spec=7713540474087638792
+- "POST /product/{version}/products/properties/recommend" version="202609" spec=7713540474087671560
+- "POST /product/{version}/size_charts" version="202610" spec=7713540474087769864
+- "POST /product/{version}/size_charts/edit" version="202610" spec=7698459662337148690
+- "POST /affiliate_seller/{version}/creator_outreach/eligibility/check" version="202610" spec=7713540474087278344
+- "POST /fulfillment/{version}/combinable_packages/unbundle" version="202610" spec=7701453812749977351
+- "GET /affiliate_seller/{version}/live/gameplays/creator_selection_rules" version="202610" spec=7702302394323109640
+- "GET /affiliate_seller/{version}/live/gameplays/{gameplay_id}" version="202610" spec=7712457901640779527
+- "POST /affiliate_seller/{version}/live/gameplays" version="202610" spec=7713540474087311112
+- "POST /affiliate_seller/{version}/live/gameplays/eligibility/check" version="202610" spec=7702302394323388168
+- "POST /affiliate_seller/{version}/live/gameplays/products/lowest_prices/query" version="202610" spec=7702302394323470088
+- "POST /affiliate_seller/{version}/live/gameplays/products/query" version="202610" spec=7713540474087343880
+- "POST /affiliate_seller/{version}/live/gameplays/search" version="202610" spec=7713540474087376648
+- "POST /affiliate_seller/{version}/live/gameplays/{gameplay_id}" version="202610" spec=7713540474087409416
+- "POST /affiliate_seller/{version}/live/gameplays/{gameplay_id}/deactivate" version="202610" spec=7702302394323797768
+- "GET /product/{version}/property_recommendation_tasks/{task_id}" version="202610" spec=7703164925880977204
+- "POST /product/{version}/image_listing_tasks" version="202610" spec=7703164925881059124
+- "GET /affiliate_seller/{version}/partner_campaigns/{campaign_id}" version="202611" spec=7704226782673422081
+- "GET /affiliate_seller/{version}/partner_campaigns/{campaign_id}" version="202612" spec=7714972760151115538
+- "GET /affiliate_seller/{version}/partner_campaigns/{campaign_id}/candidate_products" version="202611" spec=7704226782673504001
+- "GET /affiliate_seller/{version}/partner_campaigns/{campaign_id}/candidate_products" version="202612" spec=7714972760151181074
+- "GET /affiliate_seller/{version}/partner_campaigns/{campaign_id}/products" version="202611" spec=7704226782673585921
+- "GET /affiliate_seller/{version}/partner_campaigns/{campaign_id}/products" version="202612" spec=7714972760151246610
+- "POST /affiliate_seller/{version}/partner_campaigns/{campaign_id}/products" version="202612" spec=7714972760151312146
+- "GET /promotion/{version}/campaign_groups/{campaign_group_id}" version="202611" spec=7713540474087016200
+- "GET /promotion/{version}/livestream_campaigns/{livestream_campaign_id}" version="202611" spec=7713540474087081736
+- "GET /promotion/{version}/product_campaigns/{product_campaign_id}" version="202611" spec=7713540474087114504
+- "GET /promotion/{version}/registered_campaigns/counts" version="202611" spec=7706116845309445896
+- "GET /promotion/{version}/shop_campaigns/{shop_campaign_id}" version="202611" spec=7713540474087180040
+- "GET /promotion/{version}/short_video_campaigns/{short_video_campaign_id}" version="202611" spec=7713540474087212808
+- "GET /analytics/{version}/shop_performances/benefits" version="202610" spec=7706155448102717191
+- "GET /seller/{version}/carousel_permission" version="202611" spec=7713540474088015624
+- "POST /seller/{version}/images/upload" version="202611" spec=7713540474088113928
+- "POST /seller/{version}/materials/upload" version="202611" spec=7713540474088146696
+- "GET /product/{version}/search_videos" version="202611" spec=7713540474086819592
+- "GET /product/{version}/search_videos/{video_id}" version="202611" spec=7713540474086852360
+- "GET /product/{version}/search_videos/{video_id}/comments" version="202611" spec=7713540474086885128
+- "GET /product/{version}/search_videos/{video_id}/keywords" version="202611" spec=7713540474086917896
+- "GET /product/{version}/search_videos/{video_id}/products" version="202611" spec=7713540474086950664
+- "POST /product/{version}/search_videos/{video_id}/comments" version="202611" spec=7713540474087704328
+- "POST /product/{version}/search_videos/{video_id}/products" version="202611" spec=7713540474087737096
+- "PUT /product/{version}/search_videos/{video_id}/keywords" version="202611" spec=7713540474087835400
+- "DELETE /seller/{version}/materials" version="202611" spec=7713540474087982856
+- "GET /seller/{version}/materials" version="202611" spec=7713540474088081160
+- "GET /analytics/{version}/ai_report/campaigns" version="202611" spec=7709470805025130247
+- "GET /analytics/{version}/ai_report/catalog" version="202611" spec=7709470805025212167
+- "GET /analytics/{version}/ai_report/rules" version="202611" spec=7709470805025294087
+- "POST /analytics/{version}/ai_report/data/query" version="202611" spec=7713540474087474952
+- "POST /analytics/{version}/ai_report/dimension_options/search" version="202611" spec=7709470805025457927
+- "POST /analytics/{version}/ai_report/query_config/validate" version="202611" spec=7713540474087507720
+- "POST /affiliate_seller/{version}/refundable_sample_applications/search" version="202612" spec=7712800939468916498
+- "GET /analytics/{version}/shop_products/category_options" version="202611" spec=7714609941961033479
+- "GET /analytics/{version}/shop_products/performance_overview" version="202611" spec=7714609941961197319
+- "GET /analytics/{version}/shop_products/{product_id}/basic_details" version="202611" spec=7714609941961279239
+- "GET /analytics/{version}/shop_products/{product_id}/performance_by_channel" version="202611" spec=7714609941961361159
+- "POST /product/{version}/opportunities/events" version="202611" spec=7714613266844534535
+- "POST /product/{version}/opportunities/match" version="202611" spec=7714972693072135944
+- "GET /analytics/{version}/shop_performances/metrics/{metric_code}/diagnosis" version="202611" spec=7714975078110856978
+- "GET /analytics/{version}/shop_performances/metrics/{metric_code}/problem_details" version="202611" spec=7714975078110889746
+- "GET /analytics/{version}/shop_performances/metrics/{metric_code}/top_items" version="202611" spec=7714975078110922514
+- "GET /analytics/{version}/shop_performances/overview" version="202611" spec=7714975078110955282
+- "GET /analytics/{version}/shop_performances/metrics" version="202611" spec=7714975078110824210
+- "POST /promotion/{version}/coupons" version="202611" spec=7714609941968930578
+- "POST /promotion/{version}/coupons/{coupon_id}/deactivate" version="202611" spec=7714609941968963346
+- "PUT /promotion/{version}/coupons/{coupon_id}" version="202611" spec=7714609941968996114
+- "GET /analytics/{version}/shop_pages/performance_details" version="202611" spec=7714972769250936584
+- "GET /analytics/{version}/product_scores" version="202611" spec=7714972743520257800
+- "GET /analytics/{version}/product_scores/{product_id}" version="202611" spec=7714972743520339720
+- "GET /analytics/{version}/product_scores/{product_id}/metrics/{metric_code}/diagnosis" version="202611" spec=7714972743520421640
+- "GET /analytics/{version}/shop_pages/performance_overview" version="202611" spec=7714972769251018504
+- "GET /analytics/{version}/shop_subscriptions/performance_overview" version="202611" spec=7714972769251100424
+- "GET /analytics/{version}/shop_subscriptions/products/performance" version="202611" spec=7714972769251182344
+- "GET /analytics/{version}/shop_subscriptions/retention_analysis" version="202611" spec=7714972769251264264
+- "GET /analytics/{version}/shop_tab/overview" version="202611" spec=7714972769251346184
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}/products/{product_id}/performance" version="202508" spec=7715353448185349896
+
+New-source definitions not included in this SDK:
+- "GET /affiliate_seller/{version}/partner_campaigns" version="202611" spec=7712457901640812295 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1affiliate_seller~1202611~1partner_campaigns/get/parameters/11"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /promotion/{version}/campaign_groups" version="202611" spec=7713540474086983432 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1promotion~1202611~1campaign_groups/get/parameters/6"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /promotion/{version}/campaigns" version="202611" spec=7713540474087048968 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1promotion~1202611~1campaigns/get/parameters/5"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /promotion/{version}/registered_campaigns" version="202611" spec=7713540474087147272 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1promotion~1202611~1registered_campaigns/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /affiliate_seller/{version}/partner_campaigns/{campaign_id}/products" version="202611" spec=7713540474087442184 reason="oas_map_file_skipped" pointer="#/paths/~1affiliate_seller~1202611~1partner_campaigns~1{campaign_id}~1products/post/requestBody/content/application~1json/schema/properties/product_ads_commission_rate/additionalProperties"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /seller/{version}/material_statuses" version="202611" spec=7713540474088048392 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1seller~1202611~1material_statuses/get/parameters/6"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /analytics/{version}/shop_products/metric_performance_details" version="202611" spec=7714609941961115399 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1analytics~1202611~1shop_products~1metric_performance_details/get/parameters/13"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /finance/{version}/payments" version="202309" spec=7714609941969667858 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/account_balances" version="202609" spec=7714609941969995538 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/account_transactions" version="202609" spec=7714609941970077458 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /fulfillment/{version}/combinable_packages/search" version="202309" spec=7714609941970110226 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1fulfillment~1202309~1combinable_packages~1search/get/parameters/5"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /fulfillment/{version}/files/upload" version="202309" spec=7714609941970192146 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/images/upload" version="202309" spec=7714609941970274066 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/orders/{order_id}/packages" version="202309" spec=7714609941970355986 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/orders/{order_id}/shipping_info/update" version="202309" spec=7714609941970437906 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_products/performance" version="202405" spec=7714615695829731080 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_products/{product_id}/performance" version="202405" spec=7714615695829796616 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_skus/{sku_id}/performance" version="202406" spec=7714615695829960456 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/overview_performance" version="202409" spec=7714615695830042376 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/performance" version="202409" spec=7714615695830124296 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/{video_id}/performance" version="202409" spec=7714615695833384722 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/{video_id}/products/performance" version="202409" spec=7714615695833450258 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/core_stats" version="202502" spec=7714615695833515794 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/gmv_trend_performances" version="202502" spec=7714615695833581330 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/interactive_trend_performances" version="202502" spec=7714615695833646866 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/product_stats" version="202502" spec=7714615695833712402 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/traffic_performances" version="202502" spec=7714615695833777938 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/user_portraits" version="202502" spec=7714615695833843474 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/view_trend_performances" version="202502" spec=7714615695833909010 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_lives/overview_performance" version="202508" spec=7714615695834154770 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_lives/performance" version="202508" spec=7714615695834236690 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop/performance" version="202509" spec=7714615695834302226 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_performances/metrics/{metric_code}/diagnosis" version="202606" spec=7714615695834384146 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_performances/metrics/{metric_code}/problem_details" version="202606" spec=7714615695834466066 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_performances/metrics/{metric_code}/top_items" version="202606" spec=7714615695834547986 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_performances/overview" version="202606" spec=7714615695834629906 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop/performance" version="202609" spec=7714615695834695442 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_lives/overview_performance" version="202609" spec=7714615695834760978 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_lives/performance" version="202609" spec=7714615695834826514 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/batch_performance" version="202609" spec=7714615695834908434 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1analytics~1202609~1shop_videos~1batch_performance/get/parameters/0"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /analytics/{version}/shop_lives/overview_performance" version="202509" spec=7714618023890601736 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_lives/performance" version="202509" spec=7714618023890667272 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_products/performance" version="202509" spec=7714618023890732808 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1analytics~1202509~1shop_products~1performance/get/parameters/10"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /analytics/{version}/shop_products/{product_id}/performance" version="202509" spec=7714618023890765576 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_skus/{sku_id}/performance" version="202509" spec=7714618023890896648 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/overview_performance" version="202509" spec=7714618023890962184 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/performance" version="202509" spec=7714618023899727624 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/{video_id}/performance" version="202509" spec=7714618023899760392 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_videos/{video_id}/products/performance" version="202509" spec=7714618023899793160 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop/performance/{date}/performance_per_hour" version="202510" spec=7714618023899875080 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_lives/{live_id}/performance_per_minutes" version="202510" spec=7714618023899957000 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/creators/bestselling" version="202511" spec=7714618023900038920 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/lives/bestselling" version="202511" spec=7714618023900120840 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/products/bestselling" version="202511" spec=7714618023900202760 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/videos/bestselling" version="202511" spec=7714618023900284680 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop/{live_id}/products_performance" version="202512" spec=7714618023900366600 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_products/performance" version="202605" spec=7714618023900432136 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1analytics~1202605~1shop_products~1performance/get/parameters/10"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /analytics/{version}/shop_videos/performance" version="202605" spec=7714618023900497672 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_performances/metrics" version="202606" spec=7714618023900579592 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_creator/{version}/samples/deeplink" version="202512" spec=7714619312388114183 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_creator/{version}/toko_product_mappers" version="202606" spec=7714619312388425479 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/map_toko_product" version="202607" spec=7714619312388507399 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/sample_applications/{application_id}/fulfillments/search" version="202409" spec=7714619312388720391 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/orders/search" version="202410" spec=7714619312388802311 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/conversation/{conversation_id}/messages" version="202412" spec=7714619312388835079 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/conversations/{conversation_id}/messages" version="202412" spec=7714619312388916999 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/conversations" version="202412" spec=7714619312388998919 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/conversations/messages/list/newest" version="202412" spec=7714619312389080839 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/conversatons/read" version="202412" spec=7714619312389162759 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/conversations" version="202508" spec=7714619312389244679 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/open_collaborations/creator_content_details" version="202508" spec=7714619312389326599 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/target_collaboration/{target_collaboration_id}/link" version="202509" spec=7714619312389408519 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_performances/overview" version="202610" spec=7714619312389474055 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /authorization/{version}/widget_token" version="202312" spec=7714619312389555975 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_creator/{version}/profiles" version="202405" spec=7714697590605006599 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_creator/{version}/showcases/products" version="202405" spec=7714697590605088519 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/affiliate_sharing_links/generate_batch" version="202407" spec=7714697590605170439 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/sample_applications/fulfillments/search" version="202409" spec=7714697590605252359 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/orders/search" version="202410" spec=7714697590605334279 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/sample_applications/search" version="202412" spec=7714697590607972114 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/sample_applications/single_query" version="202412" spec=7714697590608054034 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/affiliate_sharing_links/generate_batch" version="202501" spec=7714697590608119570 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/selection/products/search" version="202501" spec=7714697590608201490 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/affiliate_sharing_links/publisher/{publisher_id}/generate_batch" version="202504" spec=7714697590608283410 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/orders/trace/search" version="202505" spec=7714697590608365330 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/images/upload" version="202511" spec=7714697590608774930 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/sample_applications/deeplink" version="202512" spec=7714697590608856850 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/compass/offline_task" version="202603" spec=7714697590608938770 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/compass/offline_tasks" version="202603" spec=7714697590609020690 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/compass/offline_tasks/{task_id}/file" version="202603" spec=7714697590609102610 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/creator_outreach/quota" version="202607" spec=7714697590609184530 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/conversations/{conversation_id}/status" version="202608" spec=7714697590609266450 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/conversations/group_counts" version="202608" spec=7714697590609348370 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/marketplace_creators/search/filter" version="202608" spec=7714697590609430290 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/media/upload" version="202608" spec=7714697590609512210 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/target_collaborations/creator_promotion_details/query" version="202608" spec=7714697590609594130 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /customer_service/{version}/images/upload" version="202309" spec=7714893303273408274 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /customer_service/{version}/performance" version="202407" spec=7714893303273490194 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /customer_service/{version}/conversations/{conversation_id}" version="202601" spec=7714893303273522962 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /customer_service/{version}/sessions/search" version="202602" spec=7714893303273604882 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /customer_service/{version}/conversations/{conversation_id}/sessions/{session_id}/end" version="202605" spec=7714893303273686802 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /customer_service/{version}/conversations/{conversation_id}/messages" version="202606" spec=7714893303273752338 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "DELETE /event/{version}/webhooks" version="202309" spec=7714893303280011015 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /event/{version}/webhooks" version="202309" spec=7714893303280092935 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/orders/{order_id}/shipping_services/query" version="202309" spec=7714924334246037254 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/{package_id}/ship" version="202309" spec=7714924334246119174 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/{package_id}/shipping_info/update" version="202309" spec=7714924334246201094 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/{package_id}/uncombine" version="202309" spec=7714924334246283014 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages" version="202309" spec=7714924334246364934 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/search" version="202309" spec=7714924334246446854 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/ship" version="202309" spec=7714924334246528774 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/last_mile_bundles" version="202408" spec=7714924334246610694 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/invoice/upload" version="202502" spec=7714924334246692614 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /fulfillment/{version}/tts_tracking_validation" version="202508" spec=7714924334246774534 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages" version="202512" spec=7714924334246840070 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/redeem_info/callback" version="202601" spec=7714924334246921990 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/pod_details/get" version="202606" spec=7714924334247003910 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/orders/customs_info/query" version="202607" spec=7714924334247085830 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/orders/customs_info/submit" version="202607" spec=7714924334247167750 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/order/sof/track/update" version="202609" spec=7714924334247249670 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/orders/{order_id}/packages" version="202610" spec=7714924334247315206 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/{package_id}/shipping_info/update" version="202610" spec=7714924334247380742 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/core_stats" version="202309" spec=7714972598320301832 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/gmv_trend_performances" version="202309" spec=7714972598320383752 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/interactive_trend_performances" version="202309" spec=7714972598320465672 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/product_stats" version="202309" spec=7714972598320547592 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/traffic_performances" version="202309" spec=7714972598320629512 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/user_portraits" version="202309" spec=7714972598320711432 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/live_rooms/{live_room_id}/view_trend_performances" version="202309" spec=7714972598320793352 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/videos/performances" version="202403" spec=7714972598320875272 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop/performance" version="202405" spec=7714972598320957192 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /authorization/{version}/widget_token" version="202401" spec=7714972613344282376 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "DELETE /authorization/{version}/shops" version="202403" spec=7714972613344364296 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /customer_service/{version}/agents/settings" version="202309" spec=7714972613345183496 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /customer_service/{version}/agents/settings" version="202309" spec=7714972613345265416 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /customer_service/{version}/conversations/{conversation_id}/messages" version="202309" spec=7714972613345298184 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /customer_service/{version}/conversations/{conversation_id}/messages" version="202309" spec=7714972613345380104 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /customer_service/{version}/conversations/{conversation_id}/messages/read" version="202309" spec=7714972613345462024 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /customer_service/{version}/conversations" version="202309" spec=7714972613345494792 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /customer_service/{version}/conversations" version="202309" spec=7714972613345576712 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/search" version="202312" spec=7714972613345609480 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/listing_schemas" version="202401" spec=7714972613345691400 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1product~1202401~1listing_schemas/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /product/{version}/images/optimize" version="202404" spec=7714972613345773320 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/products/diagnoses" version="202405" spec=7714972613345855240 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1product~1202405~1products~1diagnoses/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /analytics/{version}/shop_videos/overview_performance" version="202609" spec=7714972632820221704 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/acc/brands" version="202610" spec=7714972632820303624 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/acc/overview" version="202610" spec=7714972632820385544 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/acc/penetration" version="202610" spec=7714972632820467464 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/acc/preferences/live/factors" version="202610" spec=7714972632820631304 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/acc/preferences/product/categories" version="202610" spec=7714972632820713224 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/acc/preferences/summary" version="202610" spec=7714972632820795144 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/off_site/insights" version="202610" spec=7714972632820958984 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/off_site/overview" version="202610" spec=7714972632821040904 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/off_site/pixels" version="202610" spec=7714972632821122824 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/global_products/{global_product_id}" version="202309" spec=7714972632821204744 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/global_products/{global_product_id}/publish" version="202309" spec=7714972632821286664 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /product/{version}/global_products/{global_product_id}" version="202309" spec=7714972632821368584 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/global_products" version="202309" spec=7714972632821450504 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/global_products/search" version="202309" spec=7714972632821532424 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/images/upload" version="202309" spec=7714972632821614344 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/inventory/search" version="202309" spec=7714972632821696264 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/prerequisites" version="202309" spec=7714972632821778184 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/activate" version="202309" spec=7714972651403380488 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/deactivate" version="202309" spec=7714972651403462408 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "DELETE /product/{version}/products" version="202309" spec=7714972651403544328 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/listing_check" version="202309" spec=7714972651403626248 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products" version="202309" spec=7714972651403708168 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/products/{product_id}" version="202309" spec=7714972651403790088 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1product~1202309~1products~1{product_id}/get/parameters/7"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /product/{version}/products/{product_id}/partial_edit" version="202309" spec=7714972651403872008 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /product/{version}/products/{product_id}" version="202309" spec=7714972651403953928 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/recover" version="202309" spec=7714972651404035848 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/search" version="202309" spec=7714972651404068616 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/global_products/search" version="202312" spec=7714972651404134152 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/prerequisites" version="202312" spec=7714972651404199688 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/compliance/manufacturers/search" version="202501" spec=7714972651404347144 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/compliance/responsible_persons/search" version="202501" spec=7714972651404412680 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/search" version="202502" spec=7714972651404527368 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/images/translation_tasks" version="202505" spec=7714972651404691208 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/images/translation_tasks" version="202506" spec=7714972651404936968 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1product~1202506~1images~1translation_tasks/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /product/{version}/products/seo_words" version="202405" spec=7714972656906536710 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1product~1202405~1products~1seo_words/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /product/{version}/products/suggestions" version="202405" spec=7714972656906618630 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1product~1202405~1products~1suggestions/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /product/{version}/listing_schemas" version="202407" spec=7714972656906684166 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1product~1202407~1listing_schemas/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /product/{version}/products/category_upgrade_task" version="202407" spec=7714972656906766086 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/sizecharts/search" version="202407" spec=7714972656906848006 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1product~1202407~1sizecharts~1search/post/parameters/5"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /product/{version}/compliance/manufacturers/{manufacturer_id}/partial_edit" version="202409" spec=7714972656907175686 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/compliance/manufacturers" version="202409" spec=7714972656907257606 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/compliance/manufacturers/search" version="202409" spec=7714972656907339526 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/compliance/responsible_persons" version="202409" spec=7714972656907421446 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/compliance/responsible_persons/{responsible_person_id}/partial_edit" version="202409" spec=7714972656907503366 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/compliance/responsible_persons/search" version="202409" spec=7714972656907585286 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /promotion/{version}/activities" version="202309" spec=7714972656907831046 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /promotion/{version}/activities/search" version="202309" spec=7714972656907912966 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /promotion/{version}/coupons/{coupon_id}" version="202406" spec=7714972656907994886 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /promotion/{version}/coupons/search" version="202406" spec=7714972656908076806 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/appeals/submit" version="202604" spec=7714972666041763592 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/inventory/operation/settings" version="202604" spec=7714972666041845512 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/opportunities/{opportunity_id}" version="202604" spec=7714972666041927432 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/opportunities/{opportunity_id}/submit" version="202604" spec=7714972666042009352 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/opportunities/query" version="202604" spec=7714972666042091272 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/opportunities/submissions" version="202604" spec=7714972666042173192 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/gpa_upgrade_task" version="202604" spec=7714972666042255112 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/skpps/{product_id}" version="202605" spec=7714972666042337032 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/skpps/search" version="202605" spec=7714972666042418952 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/skpps/sum" version="202605" spec=7714972666042500872 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/skpps/{product_id}" version="202606" spec=7714972666042566408 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/skpps/search" version="202606" spec=7714972666042631944 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/skpps/sum" version="202606" spec=7714972666042697480 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /promotion/{version}/activities/{activity_id}/deactivate" version="202309" spec=7714972666042779400 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /promotion/{version}/activities/{activity_id}" version="202309" spec=7714972666042861320 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "DELETE /promotion/{version}/activities/{activity_id}/products" version="202309" spec=7714972666042943240 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /promotion/{version}/activities/{activity_id}/products" version="202309" spec=7714972666043025160 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /promotion/{version}/activities/{activity_id}" version="202309" spec=7714972666043107080 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /seller/{version}/shop_groups" version="202601" spec=7714972674522908434 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/affiliate_sharing_links/general_publishers/generate_batch" version="202505" spec=7714972674523072274 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/orders/{order_id}/split" version="202309" spec=7714972674523154194 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /fulfillment/{version}/orders/split_attributes" version="202309" spec=7714972674523186962 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1fulfillment~1202309~1orders~1split_attributes/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /fulfillment/{version}/packages/{package_id}" version="202309" spec=7714972674523268882 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/schedule" version="202309" spec=7714972674523350802 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/categories/{category_id}/global_rules" version="202309" spec=7714972674523596562 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/global_products/{global_product_id}/inventory/update" version="202309" spec=7714972674523678482 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/{product_id}/inventory/update" version="202309" spec=7714972674523760402 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/diagnose_optimize" version="202411" spec=7714972674523924242 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/aftersales/search" version="202603" spec=7714972674524006162 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/rma/search" version="202603" spec=7714972674524088082 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/rma/search" version="202604" spec=7714972674524153618 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /order/{version}/orders/{order_id}/price_detail" version="202407" spec=7714972685562070802 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /order/{version}/orders" version="202507" spec=7714972685562136338 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1order~1202507~1orders/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /order/{version}/orders/blind_box_result/callback" version="202511" spec=7714972685562218258 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /order/{version}/orders/blind_box_result/callback" version="202605" spec=7714972685562283794 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /order/{version}/pod_details/search" version="202606" spec=7714972685562365714 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/brands" version="202309" spec=7714972685562611474 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/categories/{category_id}/attributes" version="202309" spec=7714972685562775314 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/categories/{category_id}/global_attributes" version="202309" spec=7714972685562857234 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/categories/{category_id}/rules" version="202309" spec=7714972685562939154 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/categories" version="202309" spec=7714972685563021074 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/files/upload" version="202309" spec=7714972685563184914 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/global_categories" version="202309" spec=7714972685563266834 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/global_categories/recommend" version="202309" spec=7714972685563348754 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "DELETE /product/{version}/global_products" version="202309" spec=7714972693071578888 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /supply_chain/{version}/packages/sync" version="202309" spec=7714972693071660808 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/target_collaborations/conflicts/resolve" version="202605" spec=7714972693071742728 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/creator_outreach/records/query" version="202608" spec=7714972693071824648 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/brands/suggest" version="202609" spec=7714972693071906568 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /logistics/{version}/delivery_options/{delivery_option_id}/shipping_providers" version="202309" spec=7714972699555792648 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /logistics/{version}/warehouses/{warehouse_id}/delivery_options" version="202309" spec=7714972699555874568 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /logistics/{version}/orders/{order_id}/tracking" version="202604" spec=7714972699556120328 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /logistics/{version}/seller_template/template_exist" version="202606" spec=7714972699556202248 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /order/{version}/orders" version="202309" spec=7714972699556284168 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1order~1202309~1orders/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /order/{version}/orders/search" version="202309" spec=7714972699556366088 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/cancellations" version="202602" spec=7714972699556595464 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/cancellations/search" version="202602" spec=7714972699556661000 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /return_refund/{version}/orders/{order_id}/aftersale_eligibility" version="202602" spec=7714972699556726536 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1return_refund~1202602~1orders~1{order_id}~1aftersale_eligibility/get/parameters/5"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /return_refund/{version}/refunds/calculate" version="202602" spec=7714972699556792072 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/returns" version="202602" spec=7714972699556857608 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/returns/search" version="202602" spec=7714972699556923144 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/aftersales/review" version="202603" spec=7714972699557005064 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/aftersales/review" version="202606" spec=7714972699557070600 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/returns/{return_id}/reject" version="202606" spec=7714972699557136136 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /return_refund/{version}/review_decision" version="202606" spec=7714972699557218056 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1return_refund~1202606~1review_decision/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /return_refund/{version}/aftersales/review" version="202609" spec=7714972699557283592 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /seller/{version}/permissions" version="202309" spec=7714972723827705618 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /seller/{version}/shops" version="202309" spec=7714972723827787538 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/global_listing_rules" version="202507" spec=7714972743519143688 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/{product_id}/global_replicate" version="202507" spec=7714972743519225608 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/products/{product_id}/replicated_products" version="202507" spec=7714972743519258376 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /product/{version}/global_products/{global_product_id}/partial_edit" version="202509" spec=7714972743519422216 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/{product_id}/partial_edit" version="202509" spec=7714972743519487752 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /product/{version}/products/{product_id}" version="202509" spec=7714972743519553288 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/compliance/auditing/research" version="202601" spec=7714972743519635208 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/packages/recommend" version="202602" spec=7714972743519799048 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/product_scores/{product_id}/trends" version="202611" spec=7714972743520503560 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1analytics~1202611~1product_scores~1{product_id}~1trends/get/parameters/7"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /promotion/{version}/activities/{activity_id}/republish" version="202607" spec=7714972750846183176 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/cancellations/{cancel_id}/approve" version="202309" spec=7714972750846265096 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/cancellations/{cancel_id}/reject" version="202309" spec=7714972750846347016 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/cancellations" version="202309" spec=7714972750846428936 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/cancellations/search" version="202309" spec=7714972750846461704 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /return_refund/{version}/orders/{order_id}/aftersale_eligibility" version="202309" spec=7714972750846543624 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/refunds/calculate" version="202309" spec=7714972750846625544 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /return_refund/{version}/reject_reasons" version="202309" spec=7714972750846707464 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/returns" version="202309" spec=7714972750846789384 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/returns/{return_id}/approve" version="202309" spec=7714972750846871304 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /return_refund/{version}/returns/{return_id}/records" version="202309" spec=7714972750846904072 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/returns/{return_id}/reject" version="202309" spec=7714972750846985992 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/returns/search" version="202309" spec=7714972750847067912 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /return_refund/{version}/returns/shipping_documents" version="202405" spec=7714972750847149832 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1return_refund~1202405~1returns~1shipping_documents/post/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /return_refund/{version}/orders/{order_id}/aftersale_eligibility" version="202512" spec=7714972750847215368 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1return_refund~1202512~1orders~1{order_id}~1aftersale_eligibility/get/parameters/5"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /return_refund/{version}/decision_eligibility" version="202601" spec=7714972750847297288 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1return_refund~1202601~1decision_eligibility/get/parameters/4"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /affiliate_seller/{version}/partner_campaigns" version="202612" spec=7714972760151050002 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1affiliate_seller~1202612~1partner_campaigns/get/parameters/11"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /analytics/{version}/shop_skus/performance" version="202406" spec=7714991904107104018 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_skus/performance" version="202509" spec=7714991904107136786 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1analytics~1202509~1shop_skus~1performance/get/parameters/9"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /analytics/{version}/acc/preferences" version="202610" spec=7714991904107169554 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/off_site/details" version="202610" spec=7714991904107202322 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /product/{version}/brands" version="202309" spec=7714991904107235090 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/categories/recommend" version="202309" spec=7714991904107267858 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /analytics/{version}/shop_products/performance" version="202611" spec=7714991904107333394 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1analytics~1202611~1shop_products~1performance/get/parameters/11"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /analytics/{version}/shop_skus/performance" version="202611" spec=7714991904107398930 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1analytics~1202611~1shop_skus~1performance/get/parameters/10"
+  The source Spec was excluded; this new-source operation was not generated.
+- "DELETE /affiliate_creator/{version}/showcases/products" version="202409" spec=7715353448181548818 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "DELETE /affiliate_seller/{version}/open_collaborations/products/{product_id}" version="202409" spec=7715353448181630738 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "DELETE /affiliate_seller/{version}/target_collaborations/{target_collaboration_id}" version="202409" spec=7715353448181712658 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate/{version}/live_rooms" version="202309" spec=7715353448184350472 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_creator/{version}/profiles" version="202508" spec=7715353448184416008 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_creator/{version}/samples/labels" version="202412" spec=7715353448184497928 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns" version="202405" spec=7715353448184661768 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}" version="202405" spec=7715353448184743688 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}/products" version="202405" spec=7715353448184825608 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}/products/performance" version="202501" spec=7715353448184907528 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}/products/{product_id}/creator/{creator_temp_id}/content/statistics" version="202501" spec=7715353448184989448 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}/products/{product_id}/creator/{creator_temp_id}/content/statistics" version="202508" spec=7715353448185054984 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}/products/{product_id}/creator/{creator_temp_id}/content/statistics/sample/status" version="202501" spec=7715353448185136904 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}/products/{product_id}/creator/{creator_temp_id}/content/statistics/sample/status" version="202508" spec=7715353448185202440 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_partner/{version}/campaigns/{campaign_id}/products/{product_id}/performance" version="202501" spec=7715353448185284360 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/marketplace_creators/{creator_user_id}" version="202508" spec=7715353448185431816 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1affiliate_seller~1202508~1marketplace_creators~1{creator_user_id}/get/parameters/4"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /affiliate_seller/{version}/marketplace_creators/{creator_user_id}" version="202608" spec=7715353448185497352 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1affiliate_seller~1202608~1marketplace_creators~1{creator_user_id}/get/parameters/4"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /affiliate_seller/{version}/open_collaboration_settings" version="202409" spec=7715353448185579272 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /affiliate_seller/{version}/open_collaborations/sample_rules" version="202410" spec=7715353448185661192 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1affiliate_seller~1202410~1open_collaborations~1sample_rules/get/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /affiliate_seller/{version}/target_collaborations/{target_collaboration_id}" version="202508" spec=7715353448185743112 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/orders/unsettled" version="202507" spec=7716178603768678152 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/orders/{order_id}/statement_transactions" version="202309" spec=7716178603768760072 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/orders/{order_id}/statement_transactions" version="202501" spec=7716178603768825608 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/payments" version="202605" spec=7716178603768891144 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/statements" version="202309" spec=7716178603768973064 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/statements/{statement_id}/statement_transactions" version="202309" spec=7716178603769054984 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/statements/{statement_id}/statement_transactions" version="202501" spec=7716178603769120520 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /finance/{version}/withdrawals" version="202309" spec=7716178603769202440 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1finance~1202309~1withdrawals/get/parameters/2"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /fulfillment/{version}/orders/{order_id}/handover_time_slots" version="202309" spec=7716178603769284360 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1fulfillment~1202309~1orders~1{order_id}~1handover_time_slots/get/parameters/4"
+  The source Spec was excluded; this new-source operation was not generated.
+- "GET /fulfillment/{version}/orders/{order_id}/tracking" version="202309" spec=7716178603769366280 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /fulfillment/{version}/packages/{package_id}/handover_time_slots" version="202309" spec=7716178603769448200 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /fulfillment/{version}/packages/{package_id}/shipping_documents" version="202309" spec=7716178603769530120 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /logistics/{version}/global_warehouses" version="202309" spec=7716178603769612040 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /logistics/{version}/seller_templates" version="202510" spec=7716178603769693960 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "GET /logistics/{version}/warehouses" version="202309" spec=7716178603769775880 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/open_collaborations/products" version="202509" spec=7716178603770021640 reason="oas_query_array_serialization_unsupported" pointer="#/paths/~1affiliate_creator~1202509~1open_collaborations~1products/post/parameters/3"
+  The source Spec was excluded; this new-source operation was not generated.
+- "POST /affiliate_creator/{version}/open_collaborations/products/search" version="202405" spec=7716178603770103560 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/showcases/products/add" version="202405" spec=7716178603770185480 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/showcases/products/top" version="202409" spec=7716178605587465992 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_creator/{version}/target_collaborations/search" version="202405" spec=7716178605587547912 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/campaigns" version="202405" spec=7716178605587924744 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/campaigns/{campaign_id}/partial_edit" version="202405" spec=7716178605588006664 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/campaigns/{campaign_id}/products/promotion_links/generate_batch" version="202505" spec=7716178605588088584 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/campaigns/{campaign_id}/products/{product_id}/promotion_link/generate" version="202405" spec=7716178605588170504 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/campaigns/{campaign_id}/products/{product_id}/review" version="202405" spec=7716178605588252424 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/campaigns/{campaign_id}/publish" version="202405" spec=7716178605588334344 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/cap_order/search" version="202504" spec=7716178605588416264 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/cap_order/search" version="202603" spec=7716178605588481800 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/orders/search" version="202411" spec=7716178605588563720 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_partner/{version}/orders/search" version="202603" spec=7716178605588629256 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/marketplace_creators/search" version="202508" spec=7716178605588711176 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/marketplace_creators/search" version="202608" spec=7716178605588776712 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/marketplace_creators/search/filter" version="202601" spec=7716178605588842248 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/open_collaboration_settings" version="202405" spec=7716178605588924168 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/open_collaborations" version="202412" spec=7716178605589006088 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/open_collaborations/products/search" version="202405" spec=7716178605589088008 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/open_collaborations/sample_rules" version="202410" spec=7716178606728218386 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/open_collaborations/search" version="202412" spec=7716178606728300306 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/open_collaborations/{open_collaboration_id}/remove_creator" version="202508" spec=7716178606728382226 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/sample_applications/search" version="202508" spec=7716178606728464146 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/sample_applications/{application_id}/review" version="202507" spec=7716178606728546066 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/target_collaborations" version="202508" spec=7716178606728627986 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/target_collaborations/conflicts/check" version="202605" spec=7716178606728709906 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /affiliate_seller/{version}/target_collaborations/search" version="202508" spec=7716178606728791826 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/bundles" version="202407" spec=7716178606729332498 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/first_mile_bundle" version="202510" spec=7716178606729414418 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/combine" version="202309" spec=7716178606729496338 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /fulfillment/{version}/packages/deliver" version="202309" spec=7716178606729578258 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/inventory/operation/settings" version="202608" spec=7716178608024209159 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "POST /product/{version}/products/{product_id}/prices/update" version="202309" spec=7716178608024291079 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.
+- "PUT /affiliate_seller/{version}/target_collaborations/{target_collaboration_id}" version="202508" spec=7716178608024372999 reason="oas_legacy_path_retained" pointer=""
+  The legacy path was retained; the new-source definition was ignored. This does not guarantee a matching legacy method.

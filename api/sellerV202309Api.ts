@@ -16,7 +16,7 @@ import http from 'http';
 
 /* tslint:disable:no-unused-locals */
 import { Seller202309GetActiveShopsResponse } from '../model/seller/V202309/GetActiveShopsResponse';
-import { Seller202309GetSellerPermissionsResponse } from '../model/seller/V202309/GetSellerPermissionsResponse';
+import { Seller202309GetGlobalProductPermissionResponse } from '../model/seller/V202309/GetGlobalProductPermissionResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,12 +90,12 @@ export class SellerV202309Api {
     }
 
     /**
-     * Retrieves the cross-border operations that a cross-border seller is permitted to perform. You can use this API prior to listing products to check whether a seller has the ability to list global products. Target seller: Cross-border sellers
-     * @summary GetSellerPermissions
+     * Retrieves whether a cross-border seller is permitted to manage global products. You can use this API before listing global products to check this permission.
+     * @summary GetGlobalProductPermission
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      */
-    public async PermissionsGet (xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Seller202309GetSellerPermissionsResponse;  }> {
+    public async PermissionsGet (xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Seller202309GetGlobalProductPermissionResponse;  }> {
         const localVarPath = this.basePath + '/seller/202309/permissions';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -149,13 +149,13 @@ export class SellerV202309Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Seller202309GetSellerPermissionsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Seller202309GetGlobalProductPermissionResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Seller202309GetSellerPermissionsResponse");
+                            body = ObjectSerializer.deserialize(body, "Seller202309GetGlobalProductPermissionResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -166,7 +166,7 @@ export class SellerV202309Api {
         });
     }
     /**
-     * Retrieves all active shops that belong to a seller.  You can use this API to check the activation status of shops. Target seller: All
+     * Retrieves all active shops associated with the authenticated seller account. The response includes each active shop\'s ID and region.  Target seller: All
      * @summary GetActiveShops
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json

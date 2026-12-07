@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Product202309ActivateProductRequestBody } from '../model/product/V202309/ActivateProductRequestBody';
-import { Product202309ActivateProductResponse } from '../model/product/V202309/ActivateProductResponse';
+import { Product202309ActivateProductsRequestBody } from '../model/product/V202309/ActivateProductsRequestBody';
+import { Product202309ActivateProductsResponse } from '../model/product/V202309/ActivateProductsResponse';
 import { Product202309CheckListingPrerequisitesResponse } from '../model/product/V202309/CheckListingPrerequisitesResponse';
 import { Product202309CheckProductListingRequestBody } from '../model/product/V202309/CheckProductListingRequestBody';
 import { Product202309CheckProductListingResponse } from '../model/product/V202309/CheckProductListingResponse';
@@ -32,9 +32,9 @@ import { Product202309EditGlobalProductRequestBody } from '../model/product/V202
 import { Product202309EditGlobalProductResponse } from '../model/product/V202309/EditGlobalProductResponse';
 import { Product202309EditProductRequestBody } from '../model/product/V202309/EditProductRequestBody';
 import { Product202309EditProductResponse } from '../model/product/V202309/EditProductResponse';
-import { Product202309GetAttributesResponse } from '../model/product/V202309/GetAttributesResponse';
 import { Product202309GetBrandsResponse } from '../model/product/V202309/GetBrandsResponse';
 import { Product202309GetCategoriesResponse } from '../model/product/V202309/GetCategoriesResponse';
+import { Product202309GetCategoryAttributesResponse } from '../model/product/V202309/GetCategoryAttributesResponse';
 import { Product202309GetCategoryRulesResponse } from '../model/product/V202309/GetCategoryRulesResponse';
 import { Product202309GetGlobalAttributesResponse } from '../model/product/V202309/GetGlobalAttributesResponse';
 import { Product202309GetGlobalCategoriesResponse } from '../model/product/V202309/GetGlobalCategoriesResponse';
@@ -88,7 +88,7 @@ export declare class ProductV202309Api {
     setApiKey(key: ProductV202309ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Retrieve all available brands for your shop, including the built-in brands and any custom brands created using the [Create Custom Brands API](650a0926f1fd3102b91bbfb0). Pass the returned brand ID when creating or editing a product to associate the brand with the product. - To check if a brand is fully authorized for use in a specific product category, specify the **category ID**. - To obtain the full list of brands that your shop can potentially use and their authorization status, omit the category ID. We recommend that you specify the **brand name** to narrow down the list of brands returned. **Key concept** Whether you can select and display a brand depends on the brand\'s authorization status, the categories authorized for the brand, and whether the brand is classified as T1 (internationally renowned brands that require prior brand authorization). **- Brand selection rules**: You can only select the following types of brands during product creation/editing.    - Authorized brands which contain the desired category (`authorized_status=AUTHORIZED` and `brand_status=AVAILABLE`)    - Unauthorized non-T1 brands (`authorized_status=UNAUTHORIZED` and `is_t1_brand=false`)  **- Brand display rules**: Note however that brands will only appear on the product display page if the brand is authorized (`authorized_status=AUTHORIZED`) and available in the desired category (`brand_status=AVAILABLE`). This means that you need to obtain brand authorization for unauthorized non-T1 brands before they can be displayed. Obtain brand authorization or add categories to an authorized brand through TikTok Shop Seller Center > Qualification Center > Brand qualification. **For Tokopedia sellers**: You can select and display any returned brand on Tokopedia regardless of these rules.
+     * Retrieve brands for your shop, including the built-in brands and any custom brands created using the [Create Custom Brands API](650a0926f1fd3102b91bbfb0). Pass the returned brand ID when creating or editing a product to associate the brand with the product. - To check if a brand is fully authorized for use in a specific product category, specify the **category ID**. - To obtain the full list of brands that your shop can potentially use and their authorization status, omit the category ID. We recommend that you specify the **brand name** to narrow down the list of brands returned. **Key concept** Whether you can select and display a brand depends on the brand\'s authorization status, the categories authorized for the brand, and whether the brand is classified as T1 (internationally renowned brands that require prior brand authorization). **- Brand selection rules**: You can only select the following types of brands during product creation/editing.    - Authorized brands which contain the desired category (`authorized_status=AUTHORIZED` and `brand_status=AVAILABLE`)    - Unauthorized non-T1 brands (`authorized_status=UNAUTHORIEZD` and `is_t1_brand=false`)  **- Brand display rules**: Note however that brands will only appear on the product display page if the brand is authorized (`authorized_status=AUTHORIZED`) and available in the desired category (`brand_status=AVAILABLE`). This means that you need to obtain brand authorization for unauthorized non-T1 brands before they can be displayed. Obtain brand authorization or add categories to an authorized brand through TikTok Shop Seller Center > Qualification Center > Brand qualification. **For Tokopedia sellers**: You can select and display any returned brand on Tokopedia regardless of these rules.
      * @summary GetBrands
      * @param pageSize The number of results to be returned per page. Valid range: [1-100]
      * @param xTtsAccessToken
@@ -125,24 +125,25 @@ export declare class ProductV202309Api {
     }>;
     /**
      * Retrieve the standard built-in product and sales attributes for listing a product in a particular category based on your shop\'s location. Products on TikTok Shop are grouped into categories predefined by TikTok Shop, and each category is associated with a standard set of product attributes and sales attributes. - **Sales attributes** (e.g. size, color, length) define product variants and are optional if your product is straightforward and has no variants. - **Product attributes** (e.g. manufacturer, country of origin, materials used) describe the product as a whole, regardless of variant. Some product attributes are mandatory based on listing policies. Use this API to determine the mandatory and optional attributes before listing a product. **Note**: It must be a [leaf category](6509c89d0fcef602bf1acd9b) that corresponds to the category tree type specified in the `category_version` property.
-     * @summary GetAttributes
+     * @summary GetCategoryAttributes
      * @param categoryId The ID of the category of this product. It must be a leaf category.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - &#x60;cs-CZ&#x60; - &#x60;de-AT&#x60; - &#x60;de-BE&#x60; - &#x60;de-DE&#x60; - &#x60;el-GR&#x60; - &#x60;en-GB&#x60; - &#x60;en-IE&#x60; - &#x60;en-US&#x60; - &#x60;es-ES&#x60; - &#x60;es-MX&#x60; - &#x60;fr-FR&#x60; - &#x60;fr-BE&#x60; - &#x60;hu-HU&#x60; - &#x60;id-ID&#x60; - &#x60;it-IT&#x60; - &#x60;ja-JP&#x60; - &#x60;ms-MY&#x60; - &#x60;nl-NL&#x60; - &#x60;nl-BE&#x60; - &#x60;pl-PL&#x60; - &#x60;pt-BR&#x60; - &#x60;pt-PT&#x60; - &#x60;th-TH&#x60; - &#x60;vi-VN&#x60; - &#x60;zh-CN&#x60;
      * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
+     * @param isLiveQuick false — NORMAL products true — LIVE_QUICK products. Only seller with the required permissions can creat LIVE_QUICK products. Default: false
      * @param shopCipher
      */
-    CategoriesCategoryIdAttributesGet(categoryId: string, xTtsAccessToken: string, contentType: string, locale?: string, categoryVersion?: string, shopCipher?: string, options?: {
+    CategoriesCategoryIdAttributesGet(categoryId: string, xTtsAccessToken: string, contentType: string, locale?: string, categoryVersion?: string, isLiveQuick?: boolean, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Product202309GetAttributesResponse;
+        body: Product202309GetCategoryAttributesResponse;
     }>;
     /**
-     * Retrieve the standard built-in product and sales attributes for listing a global product in a particular category, regardless of market variations. Products on TikTok Shop are grouped into categories predefined by TikTok Shop, and each category is associated with a standard set of product attributes and sales attributes. - **Sales attributes** (e.g. size, color, length) define product variants and are optional if your product is straightforward and has no variants. - **Product attributes** (e.g. manufacturer, country of origin, materials used) describe the product as a whole, regardless of variant. Some product attributes are mandatory based on listing policies. Use this API to determine the mandatory and optional attributes before listing a global product. **Note**: It must be a [leaf category](650a03f8f1fd3102b91b338a) that corresponds to the category tree type specified in the `category_version` property.
+     * Retrieve the standard built-in product and sales attributes for listing a global product in a particular category across the seller\'s markets. Products on TikTok Shop are grouped into categories predefined by TikTok Shop, and each category is associated with a standard set of product attributes and sales attributes. - **Sales attributes** (e.g. size, color, length) define product variants and are optional if your product is straightforward and has no variants. - **Product attributes** (e.g. manufacturer, country of origin, materials used) describe the product as a whole, regardless of variant. Some product attributes are mandatory based on listing policies. Use this API to determine the mandatory and optional attributes, including market-specific requirements, before listing a global product. **Note**: It must be a [leaf category](650a03f8f1fd3102b91b338a) that corresponds to the category tree type specified in the `category_version` property.
      * @summary GetGlobalAttributes
      * @param categoryId The ID of the category. It must be a leaf category.
      * @param xTtsAccessToken
@@ -194,7 +195,7 @@ export declare class ProductV202309Api {
         body: Product202309GetCategoryRulesResponse;
     }>;
     /**
-     * Retrieve the list of product categories available for your shop. Product categories are updated frequently, so it\'s recommended to call the API in real time to ensure you are using the latest category data. Caching category data locally may result in using outdated information, leading to errors when creating products. **For the Indonesia market**: To list a product on both TikTok Shop and Tokopedia, you must use only categories that are available on both platforms. Please call this API twice to identify the overlapping categories.
+     * Retrieve the list of product categories available for your shop. Product categories are updated frequently, so it\'s recommended to call the API in real time to ensure you are using the latest category data. Caching category data locally may result in using outdated information, leading to errors when creating products. **For the Indonesia market**: To list a product on both TikTok Shop and Tokopedia, use only categories available on both platforms. Call this API once with `listing_platform` set to `TIKTOK_SHOP` and once with it set to `TOKOPEDIA`, then identify the categories returned by both calls.
      * @summary GetCategories
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -203,9 +204,10 @@ export declare class ProductV202309Api {
      * @param categoryVersion Filter categories by the category tree version.Possible values based on region: - US, EU and SEA: v2, represents the 7-level category tree.  Important: For US, EU and SEA shops, you must pass v2 when using this API. - Other regions: v1, represents the 3-level category tree.Default: v1
      * @param listingPlatform Filter categories by the specified platform. Possible values: - TIKTOK_SHOP - TOKOPEDIA Default: TIKTOK_SHOP  Applicable only for sellers that migrated from Tokopedia.
      * @param includeProhibitedCategories A flag to indicate whether to include categories that are prohibited on TikTok Shop. Set this to &#x60;true&#x60; to identify which are the product categories that you can\&#39;t list on TikTok Shop in any circumstances. Applicable only for BR, MX, EU and SEA markets.
+     * @param isLiveQuick false — NORMAL products true — LIVE_QUICK products. Only seller with the required permissions can creat LIVE_QUICK products. Default: false
      * @param shopCipher
      */
-    CategoriesGet(xTtsAccessToken: string, contentType: string, locale?: string, keyword?: string, categoryVersion?: string, listingPlatform?: string, includeProhibitedCategories?: boolean, shopCipher?: string, options?: {
+    CategoriesGet(xTtsAccessToken: string, contentType: string, locale?: string, keyword?: string, categoryVersion?: string, listingPlatform?: string, includeProhibitedCategories?: boolean, isLiveQuick?: boolean, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };
@@ -230,11 +232,11 @@ export declare class ProductV202309Api {
         body: Product202309RecommendCategoryResponse;
     }>;
     /**
-     * Upload non-image files, such as PDF or video to TikTok Shop.  Use this API when you need to add videos to your product to improve the shopping experience, or submit certifications or reports to meet TikTok Shop requirements for listing restricted products.  **Note**: You must store the response body to retrieve the ID or URL required to associate the file with a product during product creation or editing.
+     * Upload non-image files, such as PDF or video to TikTok Shop.  Use this API when you need to add videos to your product to improve the shopping experience, or submit certifications or reports to meet TikTok Shop requirements for listing restricted products.  **Note**: Retain the file ID from the response and pass it when creating or editing a product to associate the file with the product.
      * @summary UploadProductFile
      * @param xTtsAccessToken
      * @param contentType Allowed type: multipart/form-data
-     * @param data The local file to be uploaded.  **Note**： - Supported formats: PDF, MP4, MOV, MKV, WMV, WEBM, AVI, 3GP, FLV, MPEG - Max PDF size: 20 MB - Max video size: 100 MB - Video aspect ratio: 9:16 to 16:9  **Recommendations for product videos**: - Aspect ratio: 1:1  - Resolution: HD 720p or higher - Duration: 20 - 60 seconds
+     * @param data The local file to be uploaded.  **Note**: - Supported formats: PDF, MP4, MOV, MKV, WMV, WEBM, AVI, 3GP, FLV, MPEG - Zero-byte files are rejected. - Max PDF size: 20 MB - Max video size: 100 MB - Video aspect ratio: 9:16 to 16:9  **Recommendations for product videos**: - Aspect ratio: 1:1 - Resolution: HD 720p or higher - Duration: 20 - 60 seconds
      * @param name The name of the file, including the file extension (e.g. &#x60;certification.pdf&#x60;)  **Note**: - Do not use additional periods, except the one preceding the file extension. - Do not begin the name with symbols. - Do not include spaces.
      */
     FilesUploadPost(xTtsAccessToken: string, contentType: string, data?: RequestFile, name?: string, options?: {
@@ -263,7 +265,7 @@ export declare class ProductV202309Api {
         body: Product202309GetGlobalCategoriesResponse;
     }>;
     /**
-     * Retrieve the recommended categories for a candidate global product based on its title, description, and images. If you are syncing product catalogs from an external system to TikTok Shop, use this API to facilitate product classification. **Note**: Double-byte characters (e.g. Chinese characters) are not supported in text fields such as descriptions and titles. If you include them, the API request will fail.
+     * Retrieve a recommended leaf category and its category hierarchy for a candidate global product based on its title, description, and images. If you are syncing product catalogs from an external system to TikTok Shop, use this API to facilitate product classification. **Note**: Double-byte characters (e.g. Chinese characters) are not supported in text fields such as descriptions and titles. If you include them, the API request will fail.
      * @summary RecommendGlobalCategories
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -308,7 +310,7 @@ export declare class ProductV202309Api {
         body: Product202309GetGlobalProductResponse;
     }>;
     /**
-     * Update the inventory of unpublished global products if you have access to the Multi-Warehouse feature. The inventory of published global products will not be affected by this update operation.
+     * Update the inventory of a global product in `DRAFT`, `UNPUBLISHED`, or `PUBLISHED` status. You must have access to the Multi-Warehouse feature.
      * @summary UpdateGlobalInventory
      * @param globalProductId The global product ID to be updated.
      * @param xTtsAccessToken
@@ -371,9 +373,9 @@ export declare class ProductV202309Api {
         body: Product202309CreateGlobalProductResponse;
     }>;
     /**
-     * Search your catalog to retrieve a list of global products based on filter conditions through this API. If you need to get detailed information about a global product, use the global product ID response in the \"Get Global Product\" API.
+     * Search your catalog to retrieve a list of global products based on filter conditions through this API. Results are sorted by creation time in descending order. If you need to get detailed information about a global product, use the global product ID response in the \"Get Global Product\" API.
      * @summary SearchGlobalProducts
-     * @param pageSize \&quot;page_size\&quot; represents the return list pagination, the number of global products per page. Each page can retrieve up to 100 global product records.
+     * @param pageSize The number of global products to return per page. The value must be from 1 to 100.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken The pagination token is a cursor used for pagination. It is not needed for the first page. The token is returned in the previous pagination query to determine the current position.
@@ -388,12 +390,12 @@ export declare class ProductV202309Api {
         body: Product202309SearchGlobalProductsResponse;
     }>;
     /**
-     * Upload local images to TikTok Shop for use as product images, variant images, size charts, certification images and so on.  **Note**:  - All images used in TikTok Shop products must be uploaded through this API. You will not be able to use any image URLs that are not hosted by TikTok Shop. - You must store the response body to retrieve the ID or URL required to associate the image with a product during product creation or editing.
+     * Upload a local image to TikTok Shop for use as a product image, variant image, size chart, certification image, or another supported image use case.  **Note**: - All images used in TikTok Shop products must be uploaded through this API. You cannot use image URLs that are not hosted by TikTok Shop. - Store `data.uri` to associate the uploaded image with a product when creating or editing it. Store `data.url` when you need to display the image in a product description by using an HTML `<img>` tag.
      * @summary UploadProductImage
      * @param xTtsAccessToken
      * @param contentType Allowed type: multipart/form-data
-     * @param data The local image file to be uploaded.  **Note**: - Supported formats: JPG, JPEG, PNG, WEBP, HEIC, BMP - Max size: 10MB - Dimensions: [100x100 px, 20000x20000 px] - For &#x60;use_case&#x3D;MAIN_IMAGE&#x60;, the dimensions must be between 300x300 px and 4000x4000 px. - For &#x60;use_case&#x3D;SIZE_CHART_IMAGE&#x60;, the dimension must be at least 1024 px on the shorter side.
-     * @param useCase The usage scenario of the image. Possible values: - MAIN_IMAGE: An image displayed in the product image gallery. - ATTRIBUTE_IMAGE: An image that represents a product variant (e.g. color). - DESCRIPTION_IMAGE: An image used within the product description. - CERTIFICATION_IMAGE: An image to provide supporting information to meet TikTok Shop requirements for listing restricted products (e.g., images of certifications, product packaging, labeling). - SIZE_CHART_IMAGE: An image that displays the product\\\&#39;s measurement details.  **Note**: Images for use cases &#x60;MAIN_IMAGE&#x60; and &#x60;ATTRIBUTE_IMAGE&#x60; that do not fit within the 3:4 to 4:3 aspect ratio range will be automatically converted to 1:1.
+     * @param data The local image file to be uploaded.  **Note**: - Supported formats: JPG, JPEG, PNG, WEBP, HEIC, BMP - Zero-byte files are rejected. - Max size: 10MB - Dimensions: [100x100 px, 20000x20000 px] - For &#x60;use_case&#x3D;MAIN_IMAGE&#x60;, the dimensions must be between 300x300 px and 4000x4000 px. - For &#x60;use_case&#x3D;SIZE_CHART_IMAGE&#x60;, the dimension must be at least 1024 px on the shorter side.
+     * @param useCase The usage scenario of the image. Possible values: - MAIN_IMAGE: An image displayed in the product image gallery. - ATTRIBUTE_IMAGE: An image that represents a product variant (e.g. color). - DESCRIPTION_IMAGE: An image used within the product description. - CERTIFICATION_IMAGE: An image to provide supporting information to meet TikTok Shop requirements for listing restricted products (e.g., images of certifications, product packaging, labeling). - SIZE_CHART_IMAGE: An image that displays the product\\\&#39;s measurement details. - CUSTOMIZATION_IMAGE: Images used for POD product customization, such as background images, mask images, or default images configured for customizable areas. These images are used to render or preview consumer-customizable product content.  **Note**: Images for use cases &#x60;MAIN_IMAGE&#x60; and &#x60;ATTRIBUTE_IMAGE&#x60; that do not fit within the 3:4 to 4:3 aspect ratio range will be automatically converted to 1:1.
      */
     ImagesUploadPost(xTtsAccessToken: string, contentType: string, data?: RequestFile, useCase?: string, options?: {
         headers: {
@@ -404,7 +406,7 @@ export declare class ProductV202309Api {
         body: Product202309UploadProductImageResponse;
     }>;
     /**
-     * Retrieve inventory information for multiple products or SKUs. **Note**:  - Searches can be based on either product IDs or SKU IDs, not both at the same time. - Passing Product IDs returns the inventory information of all SKUs under the specified products. - Passing SKU IDs returns the inventory information for the specified SKUs.
+     * Retrieve inventory information for multiple products or SKUs. **Note**: - If both `sku_ids` and `product_ids` are passed, `sku_ids` takes precedence and `product_ids` is ignored. - Passing product IDs returns the inventory information of all SKUs under the specified products. - Passing SKU IDs returns the inventory information for the specified SKUs.
      * @summary InventorySearch
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -436,19 +438,19 @@ export declare class ProductV202309Api {
     }>;
     /**
      * Activate hidden products that are in the `Seller_deactivated` or `Platform_deactivated` status and display them in the TikTok Shop catalog.  After submitting the activation request, the products will be sent to TikTok Shop for auditing and their status will change to `Pending`. If a product passes the audit, its status will change back to `Activate`. You can use the [Product status change webhook](https://partner.tiktokshop.com/docv2/page/650956aff1fd3102b90b6261) to monitor the audit status.
-     * @summary ActivateProduct
+     * @summary ActivateProducts
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param ActivateProductRequestBody
+     * @param ActivateProductsRequestBody
      */
-    ProductsActivatePost(xTtsAccessToken: string, contentType: string, shopCipher?: string, ActivateProductRequestBody?: Product202309ActivateProductRequestBody, options?: {
+    ProductsActivatePost(xTtsAccessToken: string, contentType: string, shopCipher?: string, ActivateProductsRequestBody?: Product202309ActivateProductsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Product202309ActivateProductResponse;
+        body: Product202309ActivateProductsResponse;
     }>;
     /**
      * Deactivate products that are in the `Activate` status and hide them from buyers. The status changes to `Seller_deactivated` after deactivation. In the event there\'s some issue with a product (e.g. out of stock), you can deactivate the product and hide it temporarily from buyers. When the issues are resolved, you can activate the product again by using the [Activate Product API](https://partner.tiktokshop.com/docv2/page/650306ff5a12ff0294eab4a9).
@@ -516,7 +518,7 @@ export declare class ProductV202309Api {
         body: Product202309CreateProductResponse;
     }>;
     /**
-     * Retrieve all properties of a product, except those in the `FREEZE` or `DELETED` status.
+     * Retrieve product details by product ID, including products in the `FREEZE` or `DELETED` status.
      * @summary GetProduct
      * @param productId The product ID in TikTok Shop.
      * @param xTtsAccessToken
@@ -524,9 +526,10 @@ export declare class ProductV202309Api {
      * @param returnUnderReviewVersion A flag to indicate what product information to retrieve if a live product (&#x60;ACTIVATE&#x60; status) is edited and resent for TikTok Shop review. - True: Retrieves the latest version of the product information that is currently under review. - False: Retrieves a snapshot of the product information that is live and online (before the edit). Default: False
      * @param returnDraftVersion A flag to indicate what product information to retrieve if a product has a draft in TikTok Shop. - True: Retrieves the draft version of the product information. - False: Retrieves the latest product information. Default: False  **Note**:  - Applicable only if the product is in the &#x60;DRAFT&#x60;, &#x60;ACTIVATE&#x60;, &#x60;SELLER_DEACTIVATED&#x60;, or &#x60;PLATFORM_DEACTIVATED&#x60; status. - This field and &#x60;return_under_review_version&#x60; are mutually exclusive. Specify only one to receive results.
      * @param locale The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - cs-CZ - de-AT - de-BE - de-DE - el-GR - en-GB - en-IE - en-US - es-ES - es-MX - fr-FR - fr-BE - hu-HU - id-ID - it-IT - ja-JP - ms-MY - nl-NL - nl-BE - pl-PL - pt-BR - pt-PT - th-TH - vi-VN - zh-CN
+     * @param queryOptions Options for retrieving additional product information. Currently supported: - &#x60;GET_PRODUCT_DETAIL_URL&#x60; : Returns the product detail URL, which supports deep link to launch TikTok client.
      * @param shopCipher
      */
-    ProductsProductIdGet(productId: string, xTtsAccessToken: string, contentType: string, returnUnderReviewVersion?: boolean, returnDraftVersion?: boolean, locale?: string, shopCipher?: string, options?: {
+    ProductsProductIdGet(productId: string, xTtsAccessToken: string, contentType: string, returnUnderReviewVersion?: boolean, returnDraftVersion?: boolean, locale?: string, queryOptions?: Array<string>, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };
@@ -535,7 +538,7 @@ export declare class ProductV202309Api {
         body: Product202309GetProductResponse;
     }>;
     /**
-     * Update the inventory quantity of SKUs belonging to a product. The SKU ID must belong to a product that is **not** in `FREEZE` or `DELETED` status.
+     * Update the inventory quantity of SKUs belonging to a product. The product must be in`DRAFT`, `PENDING`, `FAILED`, `ACTIVATE`, or `SELLER_DEACTIVATED` status. This API also supports `INCREMENTAL` mode to update inventory and add or unlink specific warehouses, and `FULL` mode to update inventory and replace each SKU’s warehouse list. For details, including the behavior when no mode is specified, see the sku_warehouse_stock_update_mode field description. Note: FBT warehouses must not be included in the warehouse list in any update mode, including `FULL`, even if their inventory quantities remain unchanged.
      * @summary UpdateInventory
      * @param productId The product ID generated by TikTok Shop.
      * @param xTtsAccessToken

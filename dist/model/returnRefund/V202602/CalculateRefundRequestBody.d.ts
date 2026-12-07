@@ -21,15 +21,15 @@ export declare class ReturnRefund202602CalculateRefundRequestBody {
     */
     'orderId'?: string;
     /**
-    * TikTok Shop order line item ids.
+    * TikTok Shop order line item IDs to include in the refund calculation. Do not provide non-empty values in both `order_line_item_ids` and `order_line_list` in the same request.
     */
     'orderLineItemIds'?: Array<string>;
     /**
-    * This new parameter is completely backward compatible with the previous order_line_items_ids field and in addition this supports bundle order splitting, use the sub items accordingly
+    * Order lines to include in the refund calculation. Use this field when you need to identify individual sub-items in a bundle product. **Note:** This field is completely backward compatible with the previous `order_line_item_ids` field. Do not provide non-empty values in both `order_line_list` and `order_line_item_ids` in the same request.
     */
     'orderLineList'?: Array<ReturnRefund202602CalculateRefundRequestBodyOrderLineList>;
     /**
-    * Seller\'s reason to create a return. Use the [Get Aftersale Eligibility](https://partner.tiktokshop.com/docv2/page/69c3070c66dee40493fdfe2e) endpoint to retrieve the currently available reasons, and submit the returned reason name in this field.
+    * Seller\'s reason for the selected cancellation, refund, or return-and-refund request. Use the [Get Aftersale Eligibility](https://partner.tiktokshop.com/docv2/page/69c3070c66dee40493fdfe2e) endpoint to retrieve the currently available reasons, and submit the returned reason name in this field.
     */
     'reasonName'?: string;
     /**

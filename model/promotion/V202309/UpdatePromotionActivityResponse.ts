@@ -18,6 +18,9 @@ export class Promotion202309UpdatePromotionActivityResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Promotion202309UpdatePromotionActivityResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

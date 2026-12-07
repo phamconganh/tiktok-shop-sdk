@@ -12,11 +12,11 @@
 import { Product202409CreateManufacturerRequestBodyPhoneNumber } from './CreateManufacturerRequestBodyPhoneNumber';
 export declare class Product202409CreateManufacturerRequestBody {
     /**
-    * The postal address of the manufacturer. Max length: 500 characters
+    * The postal address of the manufacturer. Chinese characters are not supported. Max length: 500 characters
     */
     'address'?: string;
     /**
-    * The email address of the manufacturer.
+    * The manufacturer\'s email address. Use a valid email format such as `name@example.com`. Chinese characters are not supported.
     */
     'email'?: string;
     /**
@@ -24,12 +24,15 @@ export declare class Product202409CreateManufacturerRequestBody {
     */
     'locale'?: string;
     /**
-    * The manufacturer name. Max length: 255 characters
+    * The manufacturer name. Chinese characters are not supported. Max length: 255 characters
     */
     'name'?: string;
+    /**
+    * The phone number of the manufacturer.
+    */
     'phoneNumber'?: Product202409CreateManufacturerRequestBodyPhoneNumber;
     /**
-    * The registered trade name of the manufacturer. Max length: 200 characters
+    * The registered trade name of the manufacturer. Chinese characters are not supported. Max length: 200 characters
     */
     'registeredTradeName'?: string;
     static discriminator: string | undefined;

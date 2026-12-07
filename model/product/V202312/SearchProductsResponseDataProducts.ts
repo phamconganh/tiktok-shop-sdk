@@ -18,9 +18,12 @@ import { Product202312SearchProductsResponseDataProductsScheduledSale } from './
 import { Product202312SearchProductsResponseDataProductsSkus } from './SearchProductsResponseDataProductsSkus';
 
 export class Product202312SearchProductsResponseDataProducts {
+    /**
+    * Product audit information for TikTok Shop.
+    */
     'audit'?: Product202312SearchProductsResponseDataProductsAudit;
     /**
-    * The time when the product is created. Unix timestamp.
+    * The time when the product is created. Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -36,7 +39,7 @@ export class Product202312SearchProductsResponseDataProducts {
     */
     'isNotForSale'?: boolean;
     /**
-    * The current quality tier of this product listing. The quality tier of a product listing depends on the quality of the content in its product fields such as the title, image, attributes etc.  Possible values: - POOR - FAIR - GOOD  **Note**: Available only for the US market.
+    * The current quality tier of this product listing. The quality tier of a product listing depends on the quality of the content in its product fields such as the title, image, attributes etc.  Possible values: - POOR - FAIR - GOOD - EXCELLENT  **Note**: Available only for the US market.
     */
     'listingQualityTier'?: string;
     /**
@@ -51,13 +54,16 @@ export class Product202312SearchProductsResponseDataProducts {
     * The regions where the product is sold. Possible values: - BR: Brazil - DE: Germany - ES: Spain - FR: France - GB: United Kingdom - ID: Indonesia - IE: Ireland - IT: Italy - JP: Japan - MX: Mexico - MY: Malaysia - PH: Philippines - SG: Singapore - TH: Thailand - US: United States - VN: Vietnam
     */
     'salesRegions'?: Array<string>;
+    /**
+    * Scheduled listing configuration for the product, including whether scheduled listing is enabled and the scheduled listing time.
+    */
     'scheduledSale'?: Product202312SearchProductsResponseDataProductsScheduledSale;
     /**
     * A list of Stock Keeping Units (SKUs) used to identify distinct variants of the product.
     */
     'skus'?: Array<Product202312SearchProductsResponseDataProductsSkus>;
     /**
-    * The product status in TikTok Shop. Possible values:  - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED  **Note**: For Indonesia sellers, if you did not set the listing platform as `TIKTOK_SHOP` when creating or editing a product, this will be omitted.
+    * The product status in TikTok Shop. Possible values: - UNKNOWN - DRAFT - PENDING - FAILED - ACTIVATE - SELLER_DEACTIVATED - PLATFORM_DEACTIVATED - FREEZE - DELETED  **Note**: For Indonesia sellers, if you did not set the listing platform as `TIKTOK_SHOP` when creating or editing a product, this will be omitted.
     */
     'status'?: string;
     /**
@@ -65,7 +71,7 @@ export class Product202312SearchProductsResponseDataProducts {
     */
     'title'?: string;
     /**
-    * The time when the product is last updated. Unix timestamp.
+    * The time when the product is last updated. Unix timestamp in seconds.
     */
     'updateTime'?: number;
 

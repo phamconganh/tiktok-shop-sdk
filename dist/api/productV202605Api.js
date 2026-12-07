@@ -157,14 +157,14 @@ class ProductV202605Api {
     }
     /**
      * Description of [POST]/product/:version/List_Products_SKPP_Status
-     * @summary ListProductsSKPPStatus
+     * @summary ListProductSKPPStatuses
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale BCP-47 locale for Starling-rendered fields (rewards.title, task_details.name, action_suggestion.*). Default en-US. Falls back to en-US when unsupported. 多语言 locale，影响 Starling 渲染字段；默认 en-US，不支持的 locale 回落英文。
      * @param shopCipher
-     * @param ListProductsSKPPStatusRequestBody
+     * @param ListProductSKPPStatusesRequestBody
      */
-    async SkppsSearchPost(xTtsAccessToken, contentType, locale, shopCipher, ListProductsSKPPStatusRequestBody, options = { headers: {} }) {
+    async SkppsSearchPost(xTtsAccessToken, contentType, locale, shopCipher, ListProductSKPPStatusesRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/product/202605/skpps/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -202,7 +202,7 @@ class ProductV202605Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(ListProductsSKPPStatusRequestBody, "Product202605ListProductsSKPPStatusRequestBody")
+            body: models_1.ObjectSerializer.serialize(ListProductSKPPStatusesRequestBody, "Product202605ListProductSKPPStatusesRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -226,7 +226,7 @@ class ProductV202605Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Product202605ListProductsSKPPStatusResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Product202605ListProductSKPPStatusesResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

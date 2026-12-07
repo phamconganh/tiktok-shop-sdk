@@ -34,11 +34,17 @@ export class Product202309EditGlobalProductRequestBodySkus {
     * The global SKU ID in TikTok Shop. One product can contain multiple SKU IDs.  **Note**:  - To edit an existing SKU, include its SKU ID. - Any existing SKU IDs not listed here will result in the deletion of those SKUs. For example, if this product contains 5 SKUs and you only provide 2 SKU IDs, the remaining 3 will be deleted. - To create new SKUs, leave the SKU ID blank and complete the other fields. 
     */
     'id'?: string;
+    /**
+    * A regulated identifier code assigned to a product based on international standardized regulations (e.g. GTIN) to ensure the product is universally identifiable across various platforms and systems.  **Note**: Editable only if the product is in DRAFT state. Otherwise, changes are not allowed.
+    */
     'identifierCode'?: Product202309EditGlobalProductRequestBodySkusIdentifierCode;
     /**
     * SKU inventory information per warehouse. If multi-warehouse is enabled in Seller Center, you must provide the inventory details for each warehouse.  Max count: 50  **Note**: `global_quantity` will not take effect if inventory details are provided for each warehouse.
     */
     'inventory'?: Array<Product202309EditGlobalProductRequestBodySkusInventory>;
+    /**
+    * The SKU\'s **global uniform pre-tax** price that serves as the baseline for calculating the local prices across different markets.  **Note**:  - Upon publishing, this price will be automatically converted to the local pre-tax price and local display price based on market-specific exchange rates and applicable charges such as shipping costs, taxes, and other fees. - The auto-conversion will exclude JP and US shops using China warehouses. For these shops, please use `sale_prices` instead.
+    */
     'price'?: Product202309EditGlobalProductRequestBodySkusPrice;
     /**
     * The SKU\'s **local display price** shown on the product page before any discounts.   **Note**:  -  Required for JP and US shops using China warehouses, optional for others. - This is the definitive final price shown on the product page, all other prices will be ignored.

@@ -15,6 +15,9 @@ export declare class Analytics202509GetShopProductPerformanceDetailResponseDataP
     * Sales breakdown content type. Possible values: - VIDEO: Video content. - LIVE: Live stream content. - PRODUCT_CARD: Product card.
     */
     'contentType'?: string;
+    /**
+    * Sales of the corresponding content type.
+    */
     'sales'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSales;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

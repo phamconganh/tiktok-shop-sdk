@@ -20,6 +20,9 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactions {
     * The total fees and taxes charged by TikTok Shop at the time of order settlement. Shipping-related costs are excluded. This is equivalent to the sum of all contributory amounts in `fee_tax_breakdown`. 
     */
     'feeTaxAmount'?: string;
+    /**
+    * An object containing the fee and tax amounts that directly contribute to `fee_tax_amount`.
+    */
     'feeTaxBreakdown'?: Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdown;
     /**
     * The product title.
@@ -33,6 +36,9 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactions {
     * The revenue amount at the time of order settlement. This is equivalent to the sum of all amounts in `revenue_breakdown`.
     */
     'revenueAmount'?: string;
+    /**
+    * An object containing the amounts that directly contribute to `revenue_amount`.
+    */
     'revenueBreakdown'?: Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsRevenueBreakdown;
     /**
     * The settlement amount for the SKU.
@@ -42,6 +48,9 @@ export class Finance202501GetTransactionsbyOrderResponseDataSkuTransactions {
     * The shipping costs at the time of order settlement. This is equivalent to the sum of all contributory amounts in `shipping_cost_breakdown`.
     */
     'shippingCostAmount'?: string;
+    /**
+    * An object containing the amounts that directly contribute to `shipping_cost_amount`.
+    */
     'shippingCostBreakdown'?: Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsShippingCostBreakdown;
     /**
     * The SKU ID in TikTok Shop.

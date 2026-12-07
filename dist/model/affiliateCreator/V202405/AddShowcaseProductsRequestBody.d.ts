@@ -19,7 +19,7 @@ export declare class AffiliateCreator202405AddShowcaseProductsRequestBody {
     */
     'productIds'?: Array<string>;
     /**
-    * A list of product URLs included if `add_type` is set to `PRODUCT_LINK`. The products associated with the URLs are added to the showcase. Maximum length of the list is 20 product URLs.
+    * A product URL to use when `add_type` is set to `PRODUCT_LINK`. The product associated with the URL is added to the showcase.
     */
     'productLink'?: string;
     static discriminator: string | undefined;

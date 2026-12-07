@@ -70,11 +70,11 @@ class AffiliateCreatorV202509Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Get Product OpenCollaboration Product List By Product Ids
+     * Retrieves open collaboration product information for the specified product IDs.
      * @summary GetOpenCollaborationProductListByProductIds
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param productIds product id list
+     * @param productIds A comma-separated list of numeric product IDs. Maximum: 50 IDs per request.
      */
     async OpenCollaborationsProductsPost(xTtsAccessToken, contentType, productIds, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_creator/202509/open_collaborations/products';

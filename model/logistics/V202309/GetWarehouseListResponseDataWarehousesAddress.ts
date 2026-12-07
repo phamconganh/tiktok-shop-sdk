@@ -23,7 +23,7 @@ export class Logistics202309GetWarehouseListResponseDataWarehousesAddress {
     */
     'addressLine2'?: string;
     /**
-    * This represents the street number. If it\'s `s/n`, it means null. Note: Available only in the Brazilian market.
+    * The street number. The literal value `s/n` indicates that no street number is available. Available only in the Brazilian market.
     */
     'addressLine3'?: string;
     /**
@@ -54,6 +54,9 @@ export class Logistics202309GetWarehouseListResponseDataWarehousesAddress {
     * The combined warehouse address, including the street address and other address information such as apartment number, building, floor..etc (optional)
     */
     'fullAddress'?: string;
+    /**
+    * The geographical location of the address.
+    */
     'geolocation'?: Logistics202309GetWarehouseListResponseDataWarehousesAddressGeolocation;
     /**
     * Kanji last name Applicable only for the JP market.
@@ -72,11 +75,11 @@ export class Logistics202309GetWarehouseListResponseDataWarehousesAddress {
     */
     'postalCode'?: string;
     /**
-    * Warehouse region.
+    * The country or region of the warehouse address.
     */
     'region'?: string;
     /**
-    * Warehouse region code.
+    * The country or region code of the warehouse address.
     */
     'regionCode'?: string;
     /**

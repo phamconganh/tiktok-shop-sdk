@@ -18,6 +18,9 @@ import { Analytics202405GetShopPerformanceResponseDataPerformanceComparisonInter
 import { Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsProductPageViewBreakdowns } from './GetShopPerformanceResponseDataPerformanceComparisonIntervalsProductPageViewBreakdowns';
 import { Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsRefunds } from './GetShopPerformanceResponseDataPerformanceComparisonIntervalsRefunds';
 export declare class Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervals {
+    /**
+    * Average value of an order for the shop.
+    */
     'avgOrderValue'?: Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsAvgOrderValue;
     /**
     * Average daily product page visitor breakdowns.
@@ -43,6 +46,9 @@ export declare class Analytics202405GetShopPerformanceResponseDataPerformanceCom
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Overall GMV for the shop.
+    */
     'gmv'?: Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsGmv;
     /**
     * GMV breakdowns for the shop.
@@ -68,6 +74,9 @@ export declare class Analytics202405GetShopPerformanceResponseDataPerformanceCom
     * Total product detail page views for the shop.
     */
     'productPageViews'?: number;
+    /**
+    * Total value of refunds for the shop.
+    */
     'refunds'?: Analytics202405GetShopPerformanceResponseDataPerformanceComparisonIntervalsRefunds;
     /**
     * Number of SKUs in orders placed for the shop.

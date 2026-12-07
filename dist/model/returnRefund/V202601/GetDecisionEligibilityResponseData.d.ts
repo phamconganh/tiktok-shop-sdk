@@ -12,7 +12,7 @@
 import { ReturnRefund202601GetDecisionEligibilityResponseDataDecisions } from './GetDecisionEligibilityResponseDataDecisions';
 export declare class ReturnRefund202601GetDecisionEligibilityResponseData {
     /**
-    * Decision list
+    * The seller-decision eligibility results for the specified aftersales request.
     */
     'decisions'?: Array<ReturnRefund202601GetDecisionEligibilityResponseDataDecisions>;
     static discriminator: string | undefined;

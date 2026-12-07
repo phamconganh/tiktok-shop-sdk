@@ -12,7 +12,7 @@
 import { AffiliateSeller202605CheckTargetCollaborationConflictsResponseDataConflictItems } from './CheckTargetCollaborationConflictsResponseDataConflictItems';
 export declare class AffiliateSeller202605CheckTargetCollaborationConflictsResponseData {
     /**
-    * A list of user and product identifiers with target collaboration conflicts that caused target collaboration failure.
+    * A list of creator-product combinations whose conflicts caused the target collaboration to fail. Each item identifies the creator, product, and existing target collaboration involved.
     */
     'conflictItems'?: Array<AffiliateSeller202605CheckTargetCollaborationConflictsResponseDataConflictItems>;
     /**

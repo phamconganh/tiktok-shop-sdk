@@ -29,6 +29,11 @@ AffiliateSeller202508UpdateTargetCollaborationRequestBodyFreeSampleRule.attribut
         "name": "isSampleApprovalExempt",
         "baseName": "is_sample_approval_exempt",
         "type": "boolean"
+    },
+    {
+        "name": "useProductSampleSetting",
+        "baseName": "use_product_sample_setting",
+        "type": "boolean"
     }
 ];
 //# sourceMappingURL=UpdateTargetCollaborationRequestBodyFreeSampleRule.js.map

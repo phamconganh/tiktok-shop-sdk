@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr = void 0;
-class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr {
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr = void 0;
+class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr {
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr = AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr.discriminator = undefined;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr.attributeTypeMap = [
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr = AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr.discriminator = undefined;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartner
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr.js.map

@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202309CheckProductListingResponseDataWarnings {
     /**
-    * A warning message for any critical problems/blockers. Please respond in a timely manner.
+    * Warning information that needs attention. Review and address it when applicable. Its presence alone does not mean `check_result` is `FAILED`.
     */
     'message'?: string;
 

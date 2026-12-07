@@ -15,6 +15,9 @@ export declare class Analytics202511GetBestsellingProductsResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Analytics202511GetBestsellingProductsResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

@@ -27,9 +27,12 @@ export declare class AffiliateSeller202508QueryTargetCollaborationDetailResponse
     */
     'creators'?: Array<AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationCreators>;
     /**
-    * The end time of the target collaboration.
+    * The end time of the target collaboration, as a Unix timestamp in seconds.
     */
     'endTime'?: number;
+    /**
+    * The free sample rules set by the seller in the target collaboration.
+    */
     'freeSampleRule'?: AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationFreeSampleRule;
     /**
     * Target collaboration ID.
@@ -51,13 +54,20 @@ export declare class AffiliateSeller202508QueryTargetCollaborationDetailResponse
     * The information of products in the target collaboration.
     */
     'products'?: Array<AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationProducts>;
+    /**
+    * Sample fulfillment content type of the target collaboration. Valid values: NO_PREFERENCE, SHOPPABLE_LIVE. Target collaborations created before this change return NO_PREFERENCE.
+    */
+    'sampleFulfillmentContentType'?: string;
+    /**
+    * Contact information for the seller in the target collaboration.
+    */
     'sellerContactInfo'?: AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationSellerContactInfo;
     /**
     * This field indicates the number of creators who added the product to the showcase from target collaboration. The count will only include the NORMAL state.
     */
     'showcaseCreatorCount'?: number;
     /**
-    * The start time of the target collaboration.
+    * The start time of the target collaboration, as a Unix timestamp in seconds.
     */
     'startTime'?: number;
     /**
@@ -65,7 +75,7 @@ export declare class AffiliateSeller202508QueryTargetCollaborationDetailResponse
     */
     'type'?: string;
     /**
-    * The update time of the target collaboration.
+    * The update time of the target collaboration, as a Unix timestamp in seconds.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

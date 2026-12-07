@@ -11,38 +11,65 @@
  */
 
 import { RequestFile } from '../../models';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission } from './SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersPrice } from './SearchTapAffiliateOrdersResponseDataSkuOrdersPrice';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIva } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIva';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersPrice } from './SearchTAPAffiliateOrdersResponseDataSkuOrdersPrice';
 
-export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders {
-    'actualCommissionBase'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase;
-    'actualCreatorShopAdsCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission;
-    'actualCreatorStandardCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission;
-    'actualCreatorTapBonusCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission;
-    'actualPartnerIsr'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr;
-    'actualPartnerIva'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva;
-    'actualPartnerShopAdsCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission;
-    'actualPartnerStandardCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission;
-    'actualPartnerTapBonusCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission;
+export class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders {
     /**
-    * New seller campaign
+    * The actual commission base is the item price multiplied by the number of items ordered minus returns at the time the order is completed.
+    */
+    'actualCommissionBase'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase;
+    /**
+    * actual commission base x creator shop ads commission rate
+    */
+    'actualCreatorShopAdsCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission;
+    /**
+    * Actual TAP commission x creator commission rate
+    */
+    'actualCreatorStandardCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission;
+    /**
+    * Actual creator commission reward fee
+    */
+    'actualCreatorTapBonusCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission;
+    /**
+    * Actual ISR tax amount for Mexico partner
+    */
+    'actualPartnerIsr'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr;
+    /**
+    * actual IVA tax amount for Mexico partner
+    */
+    'actualPartnerIva'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIva;
+    /**
+    * actual commission base x partner shop ads commission rate
+    */
+    'actualPartnerShopAdsCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission;
+    /**
+    * Actual commission base x TAP commission rate
+    */
+    'actualPartnerStandardCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission;
+    /**
+    * Actual partner commission reward fee
+    */
+    'actualPartnerTapBonusCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission;
+    /**
+    * The identifier of the TAP campaign associated with the order.
     */
     'campaignId'?: string;
     /**
@@ -54,19 +81,19 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
     */
     'contentType'?: string;
     /**
-    * Time and date of order created, UTC+0 timing
+    * The order creation time as a Unix timestamp in seconds (UTC).
     */
     'createTime'?: number;
     /**
-    * Between TAP & creator percentage shop ads commission
+    * The creator Shop Ads commission rate, scaled by 10,000. For example, `3000` represents 30%.
     */
     'creatorShopAdsCommissionRate'?: number;
     /**
-    * Between TAP & creator percentage commission
+    * The creator standard commission rate, scaled by 10,000. For example, `3000` represents 30%.
     */
     'creatorStandardCommissionRate'?: number;
     /**
-    * The commission reward rate affiliate partners allocate to creators
+    * The commission reward rate allocated by the affiliate partner to the creator, scaled by 10,000. For example, `2000` represents 20%.
     */
     'creatorTapBonusCommissionRate'?: number;
     /**
@@ -74,20 +101,47 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
     */
     'creatorUsername'?: string;
     /**
-    * Time and date order delivered, UTC+0 timing
+    * The order delivery time as a Unix timestamp in seconds (UTC).
     */
     'deliveryTime'?: number;
-    'estimatedCommissionBase'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase;
-    'estimatedCreatorShopAdsCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission;
-    'estimatedCreatorStandardCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission;
-    'estimatedCreatorTapBonusCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission;
-    'estimatedPartnerIsr'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr;
-    'estimatedPartnerIva'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva;
-    'estimatedPartnerShopAdsCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission;
-    'estimatedPartnerStandardCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission;
-    'estimatedPartnerTapBonusCommission'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission;
     /**
-    * Return “Yes” when this sku is fully returned/refunded. No commission given when full return/refund
+    * The estimated commission base is the item price multiplied by the number of items ordered at the time the order is created.
+    */
+    'estimatedCommissionBase'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase;
+    /**
+    * Estimated commission base x creator shop ads commission rate
+    */
+    'estimatedCreatorShopAdsCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission;
+    /**
+    * Estimated TAP commission x creator commission rate
+    */
+    'estimatedCreatorStandardCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission;
+    /**
+    * Estimated creator commission reward fee
+    */
+    'estimatedCreatorTapBonusCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission;
+    /**
+    * Estimated ISR tax amount for Mexico partner
+    */
+    'estimatedPartnerIsr'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr;
+    /**
+    * Estimated IVA tax amount for Mexico partner
+    */
+    'estimatedPartnerIva'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva;
+    /**
+    * Estimated commission base x partner shop ads commission rate
+    */
+    'estimatedPartnerShopAdsCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission;
+    /**
+    * Estimated commission base x TAP commission rate
+    */
+    'estimatedPartnerStandardCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission;
+    /**
+    * Estimated partner commission reward fee
+    */
+    'estimatedPartnerTapBonusCommission'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission;
+    /**
+    * Whether the SKU was fully returned or refunded. Possible values: - `Yes`: The SKU was fully returned or refunded, and no commission is paid. - `No`: The SKU was not fully returned or refunded.
     */
     'fullyReturn'?: string;
     /**
@@ -95,32 +149,39 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
     */
     'id'?: string;
     /**
-    * The time when the record was last updated.
+    * Carousel content may involve a commission rate discount. Returns true when the order is attributed to carousel content.
+    */
+    'isCarousel'?: boolean;
+    /**
+    * The time when the record was last updated, as a Unix timestamp in seconds (UTC).
     */
     'lastUpdateTime'?: number;
     /**
-    * Between TAP & seller percentage shop ads commission
+    * The affiliate partner\'s Shop Ads commission rate, scaled by 10,000. For example, `4000` represents 40%.
     */
     'partnerShopAdsCommissionRate'?: number;
     /**
-    * Between seller & TAP percentage commission
+    * The affiliate partner\'s standard commission rate, scaled by 10,000. For example, `4000` represents 40%.
     */
     'partnerStandardCommissionRate'?: number;
     /**
-    * The additional commission rate TikTok Shop offers to affiliate partners for driving product sales in specific campaigns
+    * The additional commission rate TikTok Shop offers to affiliate partners for driving product sales in specific campaigns, scaled by 10,000. For example, `1000` represents 10%.
     */
     'partnerTapBonusCommissionRate'?: number;
-    'price'?: AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersPrice;
+    /**
+    * Price
+    */
+    'price'?: AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersPrice;
     /**
     * Unique identifier for Product
     */
     'productId'?: string;
     /**
-    * Product name / description
+    * The product name.
     */
     'productName'?: string;
     /**
-    * Total sku quantity per order
+    * Number of SKU items in the order, including refunded items.
     */
     'quantity'?: number;
     /**
@@ -128,7 +189,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
     */
     'settleStatus'?: string;
     /**
-    * Time and date of order commission settled. UTC+0 Timing
+    * The time when the order commission was settled, as a Unix timestamp in seconds (UTC).
     */
     'settlementTime'?: number;
     /**
@@ -142,47 +203,47 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
         {
             "name": "actualCommissionBase",
             "baseName": "actual_commission_base",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase"
         },
         {
             "name": "actualCreatorShopAdsCommission",
             "baseName": "actual_creator_shop_ads_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission"
         },
         {
             "name": "actualCreatorStandardCommission",
             "baseName": "actual_creator_standard_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission"
         },
         {
             "name": "actualCreatorTapBonusCommission",
             "baseName": "actual_creator_tap_bonus_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission"
         },
         {
             "name": "actualPartnerIsr",
             "baseName": "actual_partner_isr",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr"
         },
         {
             "name": "actualPartnerIva",
             "baseName": "actual_partner_iva",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIva"
         },
         {
             "name": "actualPartnerShopAdsCommission",
             "baseName": "actual_partner_shop_ads_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission"
         },
         {
             "name": "actualPartnerStandardCommission",
             "baseName": "actual_partner_standard_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission"
         },
         {
             "name": "actualPartnerTapBonusCommission",
             "baseName": "actual_partner_tap_bonus_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission"
         },
         {
             "name": "campaignId",
@@ -232,47 +293,47 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
         {
             "name": "estimatedCommissionBase",
             "baseName": "estimated_commission_base",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase"
         },
         {
             "name": "estimatedCreatorShopAdsCommission",
             "baseName": "estimated_creator_shop_ads_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission"
         },
         {
             "name": "estimatedCreatorStandardCommission",
             "baseName": "estimated_creator_standard_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission"
         },
         {
             "name": "estimatedCreatorTapBonusCommission",
             "baseName": "estimated_creator_tap_bonus_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission"
         },
         {
             "name": "estimatedPartnerIsr",
             "baseName": "estimated_partner_isr",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr"
         },
         {
             "name": "estimatedPartnerIva",
             "baseName": "estimated_partner_iva",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva"
         },
         {
             "name": "estimatedPartnerShopAdsCommission",
             "baseName": "estimated_partner_shop_ads_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission"
         },
         {
             "name": "estimatedPartnerStandardCommission",
             "baseName": "estimated_partner_standard_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission"
         },
         {
             "name": "estimatedPartnerTapBonusCommission",
             "baseName": "estimated_partner_tap_bonus_commission",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission"
         },
         {
             "name": "fullyReturn",
@@ -283,6 +344,11 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
             "name": "id",
             "baseName": "id",
             "type": "string"
+        },
+        {
+            "name": "isCarousel",
+            "baseName": "is_carousel",
+            "type": "boolean"
         },
         {
             "name": "lastUpdateTime",
@@ -307,7 +373,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
         {
             "name": "price",
             "baseName": "price",
-            "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersPrice"
+            "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersPrice"
         },
         {
             "name": "productId",
@@ -341,7 +407,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders.attributeTypeMap;
     }
 }
 

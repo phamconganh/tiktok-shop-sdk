@@ -12,7 +12,7 @@
 import { Fulfillment202309GetOrderSplitAttributesResponseDataSplitAttributes } from './GetOrderSplitAttributesResponseDataSplitAttributes';
 export declare class Fulfillment202309GetOrderSplitAttributesResponseData {
     /**
-    * Specific return information (can return multiple TikTok Shop order IDs).
+    * Split-eligibility results for the evaluated TikTok Shop orders. Each result identifies an order and indicates whether it can be split; it may also include a reason when splitting is not allowed and mandatory package-splitting limits when applicable.
     */
     'splitAttributes'?: Array<Fulfillment202309GetOrderSplitAttributesResponseDataSplitAttributes>;
     static discriminator: string | undefined;

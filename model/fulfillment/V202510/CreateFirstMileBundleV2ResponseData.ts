@@ -15,7 +15,7 @@ import { Fulfillment202510CreateFirstMileBundleV2ResponseDataErrors } from './Cr
 
 export class Fulfillment202510CreateFirstMileBundleV2ResponseData {
     /**
-    * Specific return information (returns multiple errors and reasons)
+    * Errors associated with requested orders. An entry can indicate that the requested order could not be resolved, or that a package associated with the order could not be included in the bundle. Multiple errors may be returned, including when the top-level `code` is `0`.
     */
     'errors'?: Array<Fulfillment202510CreateFirstMileBundleV2ResponseDataErrors>;
     /**

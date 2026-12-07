@@ -89,9 +89,9 @@ export class OrderV202507Api {
     }
 
     /**
-     * Get the detailed order information of an order, including important attributes such as order status, shipping addresses, payment details, price and tax info, and package information.
+     * Get detailed information for up to 50 TikTok Shop orders specified by their IDs, including order status, payment details, price and tax information, package information, and shipping address information when available.
      * @summary GetOrderDetail
-     * @param ids A list of TikTok Shop order ID values. Max count: 50
+     * @param ids TikTok Shop order IDs to retrieve. Specify 1 to 50 IDs as a comma-separated list.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 

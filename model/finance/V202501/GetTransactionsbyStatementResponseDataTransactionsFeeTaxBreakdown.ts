@@ -15,7 +15,13 @@ import { Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBr
 import { Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownTax } from './GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownTax';
 
 export class Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdown {
+    /**
+    * An object containing the fee amounts that contribute to `fee_tax_amount`.
+    */
     'fee'?: Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFee;
+    /**
+    * An object containing the tax amounts that contribute to `fee_tax_amount`.
+    */
     'tax'?: Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownTax;
 
     static discriminator: string | undefined = undefined;

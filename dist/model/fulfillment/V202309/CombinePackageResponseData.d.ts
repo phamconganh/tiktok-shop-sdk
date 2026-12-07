@@ -13,7 +13,7 @@ import { Fulfillment202309CombinePackageResponseDataErrors } from './CombinePack
 import { Fulfillment202309CombinePackageResponseDataPackages } from './CombinePackageResponseDataPackages';
 export declare class Fulfillment202309CombinePackageResponseData {
     /**
-    * Return list of possible errors.
+    * The errors returned for packages that could not be combined.
     */
     'errors'?: Array<Fulfillment202309CombinePackageResponseDataErrors>;
     /**

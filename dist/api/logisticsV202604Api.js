@@ -70,7 +70,7 @@ class LogisticsV202604Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * This API can use the order number to obtain the corresponding logistics tracking information, it can obtain more comprehensive logistics tracking information, which is more detailed than the Get tracking API, but only for CBT orders now. Refer: action_code/action_code_name mapping details https://partner.tiktokshop.com/docv2/page/37tihrdq
+     * Use this API to retrieve detailed logistics tracking information for an order. This API currently supports only cross-border trade (CBT) orders. Compared with Get Tracking, this API groups information by parcel and can include each parcel\'s carrier, latest tracking number, and tracking-event history.  For the mapping between `action_code` and `action_code_name`, see https://partner.tiktokshop.com/docv2/page/37tihrdq.
      * @summary GetLogisticsTracking
      * @param orderId TikTok Shop order ID.
      * @param xTtsAccessToken

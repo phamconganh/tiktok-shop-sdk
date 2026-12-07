@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody } from '../model/affiliatePartner/V202505/PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody';
-import { AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkResponse } from '../model/affiliatePartner/V202505/PartnerGenerateMultiAffiliateCampaignProductLinkResponse';
+import { AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchRequestBody } from '../model/affiliatePartner/V202505/GenerateCampaignProductPromotionLinksinBatchRequestBody';
+import { AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchResponse } from '../model/affiliatePartner/V202505/GenerateCampaignProductPromotionLinksinBatchResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,15 +90,15 @@ export class AffiliatePartnerV202505Api {
     }
 
     /**
-     * This API offers the ability to generate promotion links for multiple products in a campaign.
-     * @summary PartnerGenerateMultiAffiliateCampaignProductLink
+     * Generate promotion links for multiple products in an online campaign. For OPS or seller-initiated campaigns, use the joined campaign ID created after the partner joins the campaign, not the original campaign ID.
+     * @summary GenerateCampaignProductPromotionLinksinBatch
      * @param campaignId The ID of the campaign
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
-     * @param PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody 
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param GenerateCampaignProductPromotionLinksinBatchRequestBody 
      */
-    public async CampaignsCampaignIdProductsPromotionLinksGenerateBatchPost (campaignId: string, xTtsAccessToken: string, contentType: string, categoryAssetCipher?: string, PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody?: AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkResponse;  }> {
+    public async CampaignsCampaignIdProductsPromotionLinksGenerateBatchPost (campaignId: string, xTtsAccessToken: string, contentType: string, categoryAssetCipher?: string, GenerateCampaignProductPromotionLinksinBatchRequestBody?: AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_partner/202505/campaigns/{campaign_id}/products/promotion_links/generate_batch'
             .replace('{' + 'campaign_id' + '}', encodeURIComponent(String(campaignId)));
         let localVarQueryParameters: any = {};
@@ -144,7 +144,7 @@ export class AffiliatePartnerV202505Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody, "AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody")
+            body: ObjectSerializer.serialize(GenerateCampaignProductPromotionLinksinBatchRequestBody, "AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -163,13 +163,13 @@ export class AffiliatePartnerV202505Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

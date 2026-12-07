@@ -47,8 +47,8 @@ export declare class AffiliatePartnerV202405Api {
     /**
      * This API offers the ability to get affiliate campaign details.
      * @summary GetAffiliatePartnerCampaignDetail
-     * @param campaignId The ID of the campaign.
-     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param campaignId The campaign ID in decimal integer format.
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -61,10 +61,10 @@ export declare class AffiliatePartnerV202405Api {
         body: AffiliatePartner202405GetAffiliatePartnerCampaignDetailResponse;
     }>;
     /**
-     *  This API offers the ability to edit an Affiliate Partner campaign. No editing after the campaign is closed.
+     * Partially updates an Affiliate Partner campaign. Fields omitted from the request retain their current values, including omitted fields within `contact_info`. `target_seller_types` and `target_shop_codes` are mutually exclusive. To switch targeting modes, send the previously used field as an empty array and the new field with its values. Campaigns cannot be edited after they are closed.
      * @summary EditAffiliatePartnerCampaign
-     * @param campaignId The ID of the campaign.
-     * @param categoryAssetCipher The partner identifier used in API requests.  Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param campaignId The campaign ID in decimal integer format.
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param EditAffiliatePartnerCampaignRequestBody
@@ -80,15 +80,15 @@ export declare class AffiliatePartnerV202405Api {
     /**
      * This API offers the ability to list products submitted by sellers in an Affiliate Partner campaign.
      * @summary GetAffiliatePartnerCampaignProductList
-     * @param campaignId The ID of the campaign.
+     * @param campaignId The numeric ID of an existing Affiliate Partner campaign.
      * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
-     * @param pageSize The number of results to be returned per page.
+     * @param pageSize The number of results to return per page. The value must be between 1 and 100.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param reviewStatus The product review status. This an enumerated type with values: - PENDING - APPROVED - REJECTED - PENDING_CLOSED - CLOSED
      * @param productName Filter the product list by product name. If value of &#x60;product_name&#x60; is contained in &#x60;product.name&#x60;, the product will be included in the response.
-     * @param productId Filter the product list by product ID. If value of &#x60;product_id&#x60; matches &#x60;product.id&#x60;, the product will be included in the response.
+     * @param productId Filter the product list by product ID. The value must be a numeric string. A product is included when this value matches &#x60;product.id&#x60;.
      * @param shopName Filter the product list by shop name. If value of &#x60;shop_name&#x60; is contained in &#x60;product.shop_name&#x60;, the product will be included in the response.
      * @param categoryId Filter the product list by category ID. If value of &#x60;category_id&#x60; matches &#x60;product.category.id&#x60;, or the product falls into the leaf category of the specified category, the product will be included in the response.
      */
@@ -101,11 +101,11 @@ export declare class AffiliatePartnerV202405Api {
         body: AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponse;
     }>;
     /**
-     * This API offers the ability to generate campaign product promotion links.
+     * Generates a promotion link for a product in an existing online campaign. The product must be associated with the campaign and appear in the response from Get Affiliate Partner Campaign Product List with `review_status` set to `APPROVED` or `PENDING_CLOSED`.
      * @summary GenerateAffiliatePartnerCampaignProductLink
      * @param campaignId The ID of the campaign.
      * @param productId The ID of the product.
-     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param GenerateAffiliatePartnerCampaignProductLinkRequestBody
@@ -119,7 +119,7 @@ export declare class AffiliatePartnerV202405Api {
         body: AffiliatePartner202405GenerateAffiliatePartnerCampaignProductLinkResponse;
     }>;
     /**
-     * This API offers the ability for the TikTok Affiliate Partner to review the products submitted by the sellers. This API offers the ability for the TikTok Affiliate Partner to review the products submitted by the sellers.
+     * Use this API as a TikTok Affiliate Partner to approve or reject a product submitted by a seller to a campaign. The product must be in a pending state.
      * @summary ReviewAffiliatePartnerCampaignProduct
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
@@ -140,7 +140,7 @@ export declare class AffiliatePartnerV202405Api {
      * This API offers the ability to publish an Affiliate Partner campaign. The campaign will be displayed to sellers after publishing.
      * @summary PublishAffiliatePartnerCampaign
      * @param campaignId The campaign identifier.
-     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -153,16 +153,16 @@ export declare class AffiliatePartnerV202405Api {
         body: AffiliatePartner202405PublishAffiliatePartnerCampaignResponse;
     }>;
     /**
-     * This API offers the ability to list campaigns created by the Affiliate Partner.
+     * Lists campaigns for an affiliate partner, filtered by campaign category, participation state, and campaign status.
      * @summary GetAffiliatePartnerCampaignList
      * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
-     * @param pageSize The number of results to be returned per page. Default: 10. Valid range: [1-100].
+     * @param pageSize The number of campaigns to return per page. Valid range: 1-100.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page. Maximum page size is &#x60;100&#x60; items.
-     * @param status The campaign status. The status is an enumerated type with values: - &#x60;READY&#x60; - &#x60;UPCOMING&#x60; - &#x60;ONGOING&#x60; - &#x60;CLOSED&#x60; - &#x60;UNSPECIFIED&#x60;
+     * @param status This parameter is required. The campaign status. The status is an enumerated type with values: - &#x60;READY&#x60; - &#x60;UPCOMING&#x60; - &#x60;ONGOING&#x60; - &#x60;CLOSED&#x60; - &#x60;UNSPECIFIED&#x60;
      * @param type The campaign type. This is an enumerated type with values:  - MY_CAMPAIGNS - GS_SELLING_CAMPAIGNS  - SELLER_CAMPAIGNS - EXCLUSIVE_TIKTOK_SHOP   Default value is MY_CAMPAIGNS.
-     * @param queryTypeFilter An extended filter to be used when the campaign type property type is set to SELLER_CAMPAIGNS or EXCLUSIVE_TIKTOK_SHOP.  If the type property is set to SELLER_CAMPAIGNS, the valid values for this property are:  - MARKETPLACE: the response includes campaigns that the partner did not join. - JOINED :  the response includes campaigns the partner has joined only. If the type property is set to EXCLUSIVE_TIKTOK_SHOP, the valid values for this property are: - AVAILABLE: the response includes campaigns the partner is permitted to join. - JOINED: the response includes campaigns the partner has joined only. Other types can either not pass a value or pass in Default.
+     * @param queryTypeFilter An additional filter whose valid values depend on &#x60;type&#x60;: - &#x60;SELLER_CAMPAIGNS&#x60;: &#x60;query_type_filter&#x60; is required. Set it to &#x60;MARKETPLACE&#x60; to include campaigns that the partner has not joined, or &#x60;JOINED&#x60; to include only campaigns that the partner has joined. When using &#x60;MARKETPLACE&#x60;, set &#x60;status&#x60; to &#x60;UNSPECIFIED&#x60;. - &#x60;EXCLUSIVE_TIKTOK_SHOP&#x60;: &#x60;query_type_filter&#x60; is required. Set it to &#x60;AVAILABLE&#x60; to include campaigns that the partner is permitted to join, or &#x60;JOINED&#x60; to include only campaigns that the partner has joined. For either value, set &#x60;status&#x60; to &#x60;UNSPECIFIED&#x60;. - &#x60;MY_CAMPAIGNS&#x60; or &#x60;GS_SELLING_CAMPAIGNS&#x60;: omit &#x60;query_type_filter&#x60; or set it to &#x60;DEFAULT&#x60;.
      */
     CampaignsGet(categoryAssetCipher: string, pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, status?: string, type?: string, queryTypeFilter?: string, options?: {
         headers: {
@@ -173,9 +173,9 @@ export declare class AffiliatePartnerV202405Api {
         body: AffiliatePartner202405GetAffiliatePartnerCampaignListResponse;
     }>;
     /**
-     * This API offers the ability to create a campaign for targeted sellers/public sellers, including campaign period, campaign registration period and commission requirements. Note: The campaign will not be displayed to sellers after creation
+     * Creates an affiliate partner campaign for either specific sellers identified by shop code or eligible seller types. Configure the campaign period, seller registration period, commission rate, and contact information. When the campaign is created successfully, the operation returns the new `campaign_id` synchronously. The campaign is not displayed to sellers after creation. To publish a successfully created campaign, call `POST /affiliate_partner/202405/campaigns/{campaign_id}/publish` with the returned campaign ID.
      * @summary CreateAffiliatePartnerCampaign
-     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param CreateAffiliatePartnerCampaignRequestBody

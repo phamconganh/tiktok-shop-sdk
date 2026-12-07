@@ -12,17 +12,17 @@
 
 import { RequestFile } from '../../models';
 
-export class AffiliatePartner202603SearchTapAffiliateOrdersRequestBody {
+export class AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody {
     /**
     * Filter orders by a TAP campaign using its identifier.
     */
     'campaignId'?: string;
     /**
-    * Filter orders to show only those that are created on or after the specified date and time. Unix timestamp. Please note that we only support 3 months\' data at maximum for each single request. Note: `create_time_ge` and `create_time_lt` together constitute the creation time filter condition. `create_time_ge` and `create_time_lt` must be provided together. If both are not specified, data from the last three months will be queried by default.
+    * Filter orders created at or after this time, specified as a Unix timestamp in seconds (UTC).  `create_time_ge` and `create_time_lt` must be provided together, and the interval must not exceed three months. If both fields are omitted, the API queries orders from the last three months.
     */
     'createTimeGe'?: number;
     /**
-    * Filter orders to show only those that are created before the specified date and time. Unix timestamp. Refer to notes in `create_time_ge` for more usage information.
+    * Filter orders created before this time, specified as a Unix timestamp in seconds (UTC). See `create_time_ge` for the pairing, interval, and default behavior.
     */
     'createTimeLt'?: number;
 
@@ -46,7 +46,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersRequestBody {
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersRequestBody.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody.attributeTypeMap;
     }
 }
 

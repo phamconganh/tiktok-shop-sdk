@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class AffiliateSeller202412CreateOpenCollaborationResponseDataOpenCollaboration {
     /**
-    * The effective time of the open collaboration in Unix epoch time format.
+    * The time from which the open collaboration commission is effective, expressed as a Unix timestamp in seconds.
     */
     'effectiveTime'?: number;
     /**

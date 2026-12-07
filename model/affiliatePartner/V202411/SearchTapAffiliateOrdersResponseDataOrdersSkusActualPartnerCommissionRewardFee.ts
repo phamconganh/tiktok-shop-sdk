@@ -12,7 +12,7 @@
 
 import { RequestFile } from '../../models';
 
-export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee {
+export class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee {
     /**
     * The actual fee affiliate partners earn from commission rewards
     */
@@ -37,7 +37,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSku
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualPartnerCommissionRewardFee.attributeTypeMap;
     }
 }
 

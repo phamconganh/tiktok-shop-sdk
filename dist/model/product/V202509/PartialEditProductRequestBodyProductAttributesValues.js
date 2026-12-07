@@ -26,6 +26,11 @@ Product202509PartialEditProductRequestBodyProductAttributesValues.attributeTypeM
         "type": "string"
     },
     {
+        "name": "metricStandardInfo",
+        "baseName": "metric_standard_info",
+        "type": "Product202509PartialEditProductRequestBodyProductAttributesValuesMetricStandardInfo"
+    },
+    {
         "name": "name",
         "baseName": "name",
         "type": "string"

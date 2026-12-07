@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponse = void 0;
-class AffiliatePartner202411SearchTapAffiliateOrdersResponse {
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponse = void 0;
+class AffiliatePartner202411SearchTAPAffiliateOrdersResponse {
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponse.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponse.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponse = AffiliatePartner202411SearchTapAffiliateOrdersResponse;
-AffiliatePartner202411SearchTapAffiliateOrdersResponse.discriminator = undefined;
-AffiliatePartner202411SearchTapAffiliateOrdersResponse.attributeTypeMap = [
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponse = AffiliatePartner202411SearchTAPAffiliateOrdersResponse;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponse.discriminator = undefined;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponse.attributeTypeMap = [
     {
         "name": "code",
         "baseName": "code",
@@ -28,7 +28,7 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponse.attributeTypeMap = [
     {
         "name": "data",
         "baseName": "data",
-        "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseData"
+        "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseData"
     },
     {
         "name": "message",
@@ -41,4 +41,4 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponse.attributeTypeMap = [
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponse.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponse.js.map

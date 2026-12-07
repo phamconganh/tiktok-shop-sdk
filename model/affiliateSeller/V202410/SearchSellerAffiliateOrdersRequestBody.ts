@@ -18,11 +18,11 @@ export class AffiliateSeller202410SearchSellerAffiliateOrdersRequestBody {
     */
     'createTimeGe'?: number;
     /**
-    * Filter orders to show only those that are created before the specified date and time. Unix timestamp.Refer to notes in `create_time_ge` for more usage information. Please note that we only support 3 montns\' data at maximum for each single request
+    * Filter orders created before this time, specified as a Unix timestamp in seconds. Use it with `create_time_ge`; the interval in a single request must not exceed three months. See `create_time_ge` for omitted-bound behavior.
     */
     'createTimeLt'?: number;
     /**
-    * Filter orders by the associated affiliate program which refer to your agency partner\'s campaign ID.
+    * Filter orders by the associated affiliate partner campaign ID.
     */
     'programId'?: string;
 

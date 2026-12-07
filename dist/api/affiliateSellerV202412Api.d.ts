@@ -11,20 +11,20 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliateSeller202412CreateConversationwithcreatorRequestBody } from '../model/affiliateSeller/V202412/CreateConversationwithcreatorRequestBody';
-import { AffiliateSeller202412CreateConversationwithcreatorResponse } from '../model/affiliateSeller/V202412/CreateConversationwithcreatorResponse';
 import { AffiliateSeller202412CreateOpenCollaborationRequestBody } from '../model/affiliateSeller/V202412/CreateOpenCollaborationRequestBody';
 import { AffiliateSeller202412CreateOpenCollaborationResponse } from '../model/affiliateSeller/V202412/CreateOpenCollaborationResponse';
 import { AffiliateSeller202412GetConversationListRequestBody } from '../model/affiliateSeller/V202412/GetConversationListRequestBody';
 import { AffiliateSeller202412GetConversationListResponse } from '../model/affiliateSeller/V202412/GetConversationListResponse';
+import { AffiliateSeller202412GetCreatorConversationMessagesResponse } from '../model/affiliateSeller/V202412/GetCreatorConversationMessagesResponse';
 import { AffiliateSeller202412GetLatestUnreadMessagesResponse } from '../model/affiliateSeller/V202412/GetLatestUnreadMessagesResponse';
-import { AffiliateSeller202412GetMessageintheConversationResponse } from '../model/affiliateSeller/V202412/GetMessageintheConversationResponse';
-import { AffiliateSeller202412GetOpenCollaborationCreatorContentDetailResponse } from '../model/affiliateSeller/V202412/GetOpenCollaborationCreatorContentDetailResponse';
-import { AffiliateSeller202412MarkConversationReadRequestBody } from '../model/affiliateSeller/V202412/MarkConversationReadRequestBody';
-import { AffiliateSeller202412MarkConversationReadResponse } from '../model/affiliateSeller/V202412/MarkConversationReadResponse';
+import { AffiliateSeller202412GetOpenCollaborationCreatorContentDetailsResponse } from '../model/affiliateSeller/V202412/GetOpenCollaborationCreatorContentDetailsResponse';
+import { AffiliateSeller202412GetorCreateCreatorConversationRequestBody } from '../model/affiliateSeller/V202412/GetorCreateCreatorConversationRequestBody';
+import { AffiliateSeller202412GetorCreateCreatorConversationResponse } from '../model/affiliateSeller/V202412/GetorCreateCreatorConversationResponse';
+import { AffiliateSeller202412MarkConversationsasReadRequestBody } from '../model/affiliateSeller/V202412/MarkConversationsasReadRequestBody';
+import { AffiliateSeller202412MarkConversationsasReadResponse } from '../model/affiliateSeller/V202412/MarkConversationsasReadResponse';
 import { AffiliateSeller202412QueryTargetCollaborationDetailResponse } from '../model/affiliateSeller/V202412/QueryTargetCollaborationDetailResponse';
-import { AffiliateSeller202412SearchOpenCollaborationRequestBody } from '../model/affiliateSeller/V202412/SearchOpenCollaborationRequestBody';
-import { AffiliateSeller202412SearchOpenCollaborationResponse } from '../model/affiliateSeller/V202412/SearchOpenCollaborationResponse';
+import { AffiliateSeller202412SearchOpenCollaborationsRequestBody } from '../model/affiliateSeller/V202412/SearchOpenCollaborationsRequestBody';
+import { AffiliateSeller202412SearchOpenCollaborationsResponse } from '../model/affiliateSeller/V202412/SearchOpenCollaborationsResponse';
 import { AffiliateSeller202412SendIMMessageRequestBody } from '../model/affiliateSeller/V202412/SendIMMessageRequestBody';
 import { AffiliateSeller202412SendIMMessageResponse } from '../model/affiliateSeller/V202412/SendIMMessageResponse';
 import { Authentication, Interceptor } from '../model/models';
@@ -49,13 +49,13 @@ export declare class AffiliateSellerV202412Api {
     setApiKey(key: AffiliateSellerV202412ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get chat history in one conversation.
-     * @summary GetMessageintheConversation
-     * @param conversationId The conversation identifier.
-     * @param pageSize The maximum number of queries. The maximum number is 20.
+     * Retrieves a page of messages from a conversation.
+     * @summary GetCreatorConversationMessages
+     * @param conversationId The identifier of a conversation that belongs to the current seller.
+     * @param pageSize The maximum number of messages to return. Must be between 1 and 20.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to query. It\&#39;s empty when you raise your first request.
+     * @param pageToken The pagination cursor. Omit this parameter for the first request. When &#x60;has_more&#x60; is &#x60;true&#x60;, pass the previous response\&#39;s &#x60;next_page_token&#x60; to retrieve the next page.
      * @param shopCipher
      */
     ConversationConversationIdMessagesGet(conversationId: string, pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, options?: {
@@ -64,10 +64,10 @@ export declare class AffiliateSellerV202412Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202412GetMessageintheConversationResponse;
+        body: AffiliateSeller202412GetCreatorConversationMessagesResponse;
     }>;
     /**
-     * The API for sending IM messages.
+     * Sends a message of the selected type in the specified conversation.
      * @summary SendIMMessage
      * @param conversationId conversation_id
      * @param xTtsAccessToken
@@ -84,15 +84,15 @@ export declare class AffiliateSellerV202412Api {
         body: AffiliateSeller202412SendIMMessageResponse;
     }>;
     /**
-     * Get User\'s Conversation list.
+     * Retrieve the seller\'s IM conversations.
      * @summary GetConversationList
-     * @param pageSize The maximum number of queries. The maximum number is 50.
+     * @param pageSize Number of conversations to return per page. Range: 1–50.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to query. It\&#39;s empty when you raise your first request.
+     * @param pageToken Pagination cursor. Omit this parameter for the first request. For subsequent pages, use the &#x60;next_page_token&#x60; returned by the previous response.
      * @param onlyNeedConversationId - If &#x60;true&#x60;, only &#x60;conversation_id&#x60; in &#x60;conversation&#x60; is returned.  - If &#x60;false&#x60;, all fields in conversation&#x60; are returned. &#x60;true&#x60; by default.
-     * @param conversationStatus Filter the list of IM conversations returned based on the status. Possible values:  - ALL: Retrieve all conversations regardless of the status. - UNREAD: Retrieve all conversations with messages that the seller has not read yet. The messages stay unread until explicitly marked as read by calling [Mark Conversation Read](6791db761882810314a991a8). Replying to a message does not change the read / unread status. - UNREPLIED: Retrieve all conversations in which the seller is not the last message sender. This filter helps you to efficiently manage and prioritize conversations.
-     * @param shopCipher Use this property to pass shop information in requesting the API. Failure in passing the correct value when requesting the API for cross-border shops will return incorrect response. Get by API [Get Authorization Shop](https://partner.tiktokshop.com/docv2/page/6507ead7b99d5302be949ba9?external_id&#x3D;6507ead7b99d5302be949ba9)
+     * @param conversationStatus Filter the returned IM conversations by status. If omitted, the API returns conversations from all statuses.  Possible values: - &#x60;ALL&#x60;: Retrieve all conversations regardless of status. - &#x60;UNREAD&#x60;: Retrieve conversations with messages the seller has not read. Messages remain unread until explicitly marked as read by calling [Mark Conversation Read](6791db761882810314a991a8); replying does not change the read status. - &#x60;UNREPLIED&#x60;: Retrieve conversations in which the seller is not the last message sender. - &#x60;STARRED&#x60;: Retrieve conversations the seller starred. - &#x60;ARCHIVED&#x60;: Retrieve conversations the seller archived.
+     * @param shopCipher
      * @param GetConversationListRequestBody
      */
     ConversationsGet(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, onlyNeedConversationId?: boolean, conversationStatus?: string, shopCipher?: string, GetConversationListRequestBody?: AffiliateSeller202412GetConversationListRequestBody, options?: {
@@ -119,45 +119,45 @@ export declare class AffiliateSellerV202412Api {
         body: AffiliateSeller202412GetLatestUnreadMessagesResponse;
     }>;
     /**
-     * Get the existing conversation or create a new conversation with the specified TikTok creator for later communication.
-     * @summary CreateConversationwithcreator
+     * Get the existing conversation or create a new conversation with the specified TikTok creator. To send a message in the conversation, pass the returned `data.conversation_id` as the `conversation_id` path parameter of `POST /affiliate_seller/202412/conversations/{conversation_id}/messages` (Send IM Message).
+     * @summary GetorCreateCreatorConversation
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param CreateConversationwithcreatorRequestBody
+     * @param GetorCreateCreatorConversationRequestBody
      */
-    ConversationsPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, CreateConversationwithcreatorRequestBody?: AffiliateSeller202412CreateConversationwithcreatorRequestBody, options?: {
+    ConversationsPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, GetorCreateCreatorConversationRequestBody?: AffiliateSeller202412GetorCreateCreatorConversationRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202412CreateConversationwithcreatorResponse;
+        body: AffiliateSeller202412GetorCreateCreatorConversationResponse;
     }>;
     /**
      * Mark the messages in the specified conversations to be read.
-     * @summary MarkConversationRead
+     * @summary MarkConversationsasRead
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param MarkConversationReadRequestBody
+     * @param MarkConversationsasReadRequestBody
      */
-    ConversatonsReadPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, MarkConversationReadRequestBody?: AffiliateSeller202412MarkConversationReadRequestBody, options?: {
+    ConversatonsReadPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, MarkConversationsasReadRequestBody?: AffiliateSeller202412MarkConversationsasReadRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202412MarkConversationReadResponse;
+        body: AffiliateSeller202412MarkConversationsasReadResponse;
     }>;
     /**
-     * This API allows the seller to get the creator content details of specified open collaboration.
-     * @summary GetOpenCollaborationCreatorContentDetail
+     * Retrieves product information and content details for creators promoting the specified product through open collaboration.
+     * @summary GetOpenCollaborationCreatorContentDetails
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 100.
      * @param productId The product ID that needs to be queried.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when you raise your first request.
+     * @param pageToken Pagination token. Leave this parameter empty for the first request. For subsequent requests, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same &#x60;product_id&#x60; and &#x60;page_size&#x60;.
      * @param shopCipher
      */
     OpenCollaborationsCreatorContentDetailsGet(pageSize: number, productId: string, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, options?: {
@@ -166,7 +166,7 @@ export declare class AffiliateSellerV202412Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202412GetOpenCollaborationCreatorContentDetailResponse;
+        body: AffiliateSeller202412GetOpenCollaborationCreatorContentDetailsResponse;
     }>;
     /**
      * This API allows the seller to create an open collaboration. You create an open collaboration by selecting products and setting a commission rate.
@@ -185,24 +185,24 @@ export declare class AffiliateSellerV202412Api {
         body: AffiliateSeller202412CreateOpenCollaborationResponse;
     }>;
     /**
-     * Retrieve all open collaboration information from merchants, including commission rate, add to showcase and post content creator count.
-     * @summary SearchOpenCollaboration
+     * Search the merchant\'s open collaborations. The response includes product details, current commission information, the number of creators who added each product to their showcase, and the number of creators who posted LIVE or video content.
+     * @summary SearchOpenCollaborations
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 100.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when you raise your first request.
+     * @param pageToken Pagination token that determines where the search starts. Leave this parameter empty for the first request. For subsequent requests, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same request-body filters, &#x60;sort_field&#x60;, &#x60;sort_order&#x60;, and &#x60;page_size&#x60;.
      * @param sortOrder Default value of \&quot;sort_order\&quot; is DESC. Enum: - ASC：means to sort data in ascending order - DESC：means to sort data in descending order
      * @param sortField Some sorting fields are as follows: - product_original_price: sort by products\&#39; original price. By default, the open collaborations are sorted in descending order by creation time.
      * @param shopCipher
-     * @param SearchOpenCollaborationRequestBody
+     * @param SearchOpenCollaborationsRequestBody
      */
-    OpenCollaborationsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, sortOrder?: string, sortField?: string, shopCipher?: string, SearchOpenCollaborationRequestBody?: AffiliateSeller202412SearchOpenCollaborationRequestBody, options?: {
+    OpenCollaborationsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, sortOrder?: string, sortField?: string, shopCipher?: string, SearchOpenCollaborationsRequestBody?: AffiliateSeller202412SearchOpenCollaborationsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202412SearchOpenCollaborationResponse;
+        body: AffiliateSeller202412SearchOpenCollaborationsResponse;
     }>;
     /**
      * This API is used by Sellers to get target collaboration information.

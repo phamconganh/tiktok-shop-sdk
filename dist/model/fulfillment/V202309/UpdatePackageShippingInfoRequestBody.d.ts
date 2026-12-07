@@ -15,7 +15,7 @@ export declare class Fulfillment202309UpdatePackageShippingInfoRequestBody {
     */
     'shippingProviderId'?: string;
     /**
-    * The shipment tracking number provided by the carrier.
+    * The shipment tracking number provided by the carrier. It must be between 4 and 50 characters long, inclusive, and may contain only letters, digits, hyphens (`-`), underscores (`_`), periods (`.`), and slashes (`/`).
     */
     'trackingNumber'?: string;
     static discriminator: string | undefined;

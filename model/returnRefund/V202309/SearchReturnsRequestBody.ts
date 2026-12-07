@@ -18,7 +18,7 @@ export class ReturnRefund202309SearchReturnsRequestBody {
     */
     'arbitrationStatus'?: Array<string>;
     /**
-    * List of TikTok Shop buyer user IDs.
+    * List of TikTok Shop buyer user IDs. Each ID must be a base-10 integer string that fits in a signed 64-bit integer.
     */
     'buyerUserIds'?: Array<string>;
     /**
@@ -26,7 +26,7 @@ export class ReturnRefund202309SearchReturnsRequestBody {
     */
     'createTimeGe'?: number;
     /**
-    * Filter returns to show only those that are created before the specified date and time. Unix timestamp. Refer to notes in `create_time_ge` for more usage information.
+    * Filter returns to those created before the specified time. Provide a Unix timestamp in seconds.
     */
     'createTimeLt'?: number;
     /**
@@ -34,11 +34,11 @@ export class ReturnRefund202309SearchReturnsRequestBody {
     */
     'locale'?: string;
     /**
-    * List of TikTok Shop order IDs.
+    * List of TikTok Shop order IDs. Each ID must be a base-10 integer string that fits in a signed 64-bit integer.
     */
     'orderIds'?: Array<string>;
     /**
-    * List of return IDs.
+    * List of return IDs. Each ID must be a base-10 integer string that fits in a signed 64-bit integer.
     */
     'returnIds'?: Array<string>;
     /**
@@ -58,7 +58,7 @@ export class ReturnRefund202309SearchReturnsRequestBody {
     */
     'updateTimeGe'?: number;
     /**
-    * Filter returns to show only those that are created before the specified date and time. Unix timestamp. Refer to notes in `create_time_ge` for more usage information.
+    * Filter returns to those updated before the specified time. Provide a Unix timestamp in seconds.
     */
     'updateTimeLt'?: number;
 

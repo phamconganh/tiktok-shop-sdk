@@ -18,6 +18,9 @@ export class Fulfillment202309UpdatePackageDeliveryStatusResponseDataErrors {
     * The failure reason code.
     */
     'code'?: number;
+    /**
+    * Error detail.
+    */
     'detail'?: Fulfillment202309UpdatePackageDeliveryStatusResponseDataErrorsDetail;
     /**
     * Fulfillment failure reason.

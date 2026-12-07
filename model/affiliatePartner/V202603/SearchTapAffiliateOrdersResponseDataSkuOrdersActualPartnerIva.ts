@@ -12,9 +12,9 @@
 
 import { RequestFile } from '../../models';
 
-export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva {
+export class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIva {
     /**
-    * Tax amount, such as Rp 1000
+    * The actual IVA tax amount without a currency symbol. Use `currency` to identify the currency.
     */
     'amount'?: string;
     /**
@@ -37,7 +37,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIva.attributeTypeMap;
     }
 }
 

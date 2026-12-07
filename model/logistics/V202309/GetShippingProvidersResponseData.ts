@@ -15,7 +15,7 @@ import { Logistics202309GetShippingProvidersResponseDataShippingProviders } from
 
 export class Logistics202309GetShippingProvidersResponseData {
     /**
-    * shipping provider list
+    * The shipping providers available for the specified delivery option.
     */
     'shippingProviders'?: Array<Logistics202309GetShippingProvidersResponseDataShippingProviders>;
 

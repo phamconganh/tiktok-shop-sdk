@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesDimension {
     /**
-    * Package height value
+    * Package height. Must be greater than or equal to `0`.
     */
     'height'?: number;
     /**
-    * Package length value
+    * Package length. Must be greater than or equal to `0`.
     */
     'length'?: number;
     /**
@@ -26,7 +26,7 @@ export class SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesDimension
     */
     'unit'?: string;
     /**
-    * Package width value
+    * Package width. Must be greater than or equal to `0`.
     */
     'width'?: number;
 

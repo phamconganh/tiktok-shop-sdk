@@ -12,11 +12,11 @@
 import { ReturnRefund202309SearchReturnsResponseDataReturnOrders } from './SearchReturnsResponseDataReturnOrders';
 export declare class ReturnRefund202309SearchReturnsResponseData {
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the `page_token` parameter of your request if the current response does not return all the results.
+    * An opaque token used to retrieve the next page of a paginated result set. If `next_page_token` is non-empty, provide it in the `page_token` parameter of the next request. If `next_page_token` is empty, stop pagination.
     */
     'nextPageToken'?: string;
     /**
-    * List of returns.
+    * List of returns in the current page. This field is omitted when the current page contains no return records.
     */
     'returnOrders'?: Array<ReturnRefund202309SearchReturnsResponseDataReturnOrders>;
     /**

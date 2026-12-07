@@ -70,14 +70,14 @@ class ReturnRefundV202603Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * API used to review (approve, reject, or offer alternatives to) a buyer\'s return request.
-     * @summary ReviewAftersales
+     * Reviews buyer aftersales requests by approving or rejecting them, or by offering alternative resolutions.
+     * @summary ReviewAftersalesRequests
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param ReviewAftersalesRequestBody
+     * @param ReviewAftersalesRequestsRequestBody
      */
-    async AftersalesReviewPost(xTtsAccessToken, contentType, shopCipher, ReviewAftersalesRequestBody, options = { headers: {} }) {
+    async AftersalesReviewPost(xTtsAccessToken, contentType, shopCipher, ReviewAftersalesRequestsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/return_refund/202603/aftersales/review';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -112,7 +112,7 @@ class ReturnRefundV202603Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(ReviewAftersalesRequestBody, "ReturnRefund202603ReviewAftersalesRequestBody")
+            body: models_1.ObjectSerializer.serialize(ReviewAftersalesRequestsRequestBody, "ReturnRefund202603ReviewAftersalesRequestsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -136,7 +136,7 @@ class ReturnRefundV202603Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "ReturnRefund202603ReviewAftersalesResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "ReturnRefund202603ReviewAftersalesRequestsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -148,15 +148,15 @@ class ReturnRefundV202603Api {
         });
     }
     /**
-     * Used to search for aftersales request level data.
-     * @summary SearchAftersalesRequest
+     * Searches aftersales requests for the authorized shop. You can filter by aftersales request, buyer, or main order IDs, aftersales request status, return type, and creation or update time. Use `whitelisted_data_fields` to include line items, SKU return requests, or return merchandise authorizations in each result.
+     * @summary SearchAftersalesRequests
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale The BCP-47 locale codes for displaying purposes. Default: &#x60;en&#x60; Refer to [Locale codes](https://partner.tiktokshop.com/docv2/page/678e3a47bae28f030a8c7523) for the list of supported locale codes.
      * @param shopCipher
-     * @param SearchAftersalesRequestRequestBody
+     * @param SearchAftersalesRequestsRequestBody
      */
-    async AftersalesSearchPost(xTtsAccessToken, contentType, locale, shopCipher, SearchAftersalesRequestRequestBody, options = { headers: {} }) {
+    async AftersalesSearchPost(xTtsAccessToken, contentType, locale, shopCipher, SearchAftersalesRequestsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/return_refund/202603/aftersales/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -194,7 +194,7 @@ class ReturnRefundV202603Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SearchAftersalesRequestRequestBody, "ReturnRefund202603SearchAftersalesRequestRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchAftersalesRequestsRequestBody, "ReturnRefund202603SearchAftersalesRequestsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -218,7 +218,7 @@ class ReturnRefundV202603Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "ReturnRefund202603SearchAftersalesRequestResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "ReturnRefund202603SearchAftersalesRequestsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -231,14 +231,14 @@ class ReturnRefundV202603Api {
     }
     /**
      * Used to search for RMA request level data
-     * @summary SearchReturnMerchandiseAuthorization
+     * @summary SearchReturnMerchandiseAuthorizations
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale The BCP-47 locale codes for displaying purposes. Default: &#x60;en&#x60; Refer to [Locale codes](678e3a47bae28f030a8c7523) for the list of supported locale codes.
      * @param shopCipher
-     * @param SearchReturnMerchandiseAuthorizationRequestBody
+     * @param SearchReturnMerchandiseAuthorizationsRequestBody
      */
-    async RmaSearchPost(xTtsAccessToken, contentType, locale, shopCipher, SearchReturnMerchandiseAuthorizationRequestBody, options = { headers: {} }) {
+    async RmaSearchPost(xTtsAccessToken, contentType, locale, shopCipher, SearchReturnMerchandiseAuthorizationsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/return_refund/202603/rma/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -276,7 +276,7 @@ class ReturnRefundV202603Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SearchReturnMerchandiseAuthorizationRequestBody, "ReturnRefund202603SearchReturnMerchandiseAuthorizationRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchReturnMerchandiseAuthorizationsRequestBody, "ReturnRefund202603SearchReturnMerchandiseAuthorizationsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -300,7 +300,7 @@ class ReturnRefundV202603Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "ReturnRefund202603SearchReturnMerchandiseAuthorizationResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "ReturnRefund202603SearchReturnMerchandiseAuthorizationsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

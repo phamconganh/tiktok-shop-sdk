@@ -23,7 +23,7 @@ export class AffiliateCreator202405SearchCreatorTargetCollaborationsResponseData
     */
     'targetCollaborations'?: Array<AffiliateCreator202405SearchCreatorTargetCollaborationsResponseDataTargetCollaborations>;
     /**
-    * The total number of target collaboration groups in the response.
+    * The total number of target collaborations that match the search criteria.
     */
     'totalCount'?: number;
 

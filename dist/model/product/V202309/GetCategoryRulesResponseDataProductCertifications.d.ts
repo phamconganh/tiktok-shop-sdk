@@ -16,6 +16,9 @@ export declare class Product202309GetCategoryRulesResponseDataProductCertificati
     * Details about the certification documents that you must submit, including the content, format, and any other guidelines.
     */
     'documentDetails'?: string;
+    /**
+    * Certification expiration date related rules.
+    */
     'expirationDate'?: Product202309GetCategoryRulesResponseDataProductCertificationsExpirationDate;
     /**
     * The ID to identify the type of certification required.

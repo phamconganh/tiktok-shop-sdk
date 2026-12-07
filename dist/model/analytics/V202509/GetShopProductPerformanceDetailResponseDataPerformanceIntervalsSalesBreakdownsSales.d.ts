@@ -15,6 +15,9 @@ export declare class Analytics202509GetShopProductPerformanceDetailResponseDataP
     * Daily average count of customers.
     */
     'avgCustomers'?: number;
+    /**
+    * Gross merchandise value.
+    */
     'gmv'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceIntervalsSalesBreakdownsSalesGmv;
     /**
     * Number of items sold in the corresponding content type.

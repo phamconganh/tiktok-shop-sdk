@@ -15,7 +15,7 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse } from '../model/affiliateSeller/V202601/GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse';
+import { AffiliateSeller202601GetCreatorMarketplaceAdvancedSearchFiltersResponse } from '../model/affiliateSeller/V202601/GetCreatorMarketplaceAdvancedSearchFiltersResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -89,13 +89,13 @@ export class AffiliateSellerV202601Api {
     }
 
     /**
-     * This API allows you to obtain the advanced filters available in Seller Search Creator Marketplace. Because we are constantly releasing new filters which are specific to each country or region, this API serves as a way for developers to retrieve the latest available search filters. 
-     * @summary GetSellerSearchCreatorMarketplaceAdvancedFilters
+     * Returns the advanced filters currently available for [Seller Search Creator on Marketplace](https://partner.tiktokshop.com/docv2/page/seller-search-creator-on-marketplace-202508). Filter availability varies by country or region and may change over time.
+     * @summary GetCreatorMarketplaceAdvancedSearchFilters
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
      */
-    public async MarketplaceCreatorsSearchFilterPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse;  }> {
+    public async MarketplaceCreatorsSearchFilterPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202601GetCreatorMarketplaceAdvancedSearchFiltersResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_seller/202601/marketplace_creators/search/filter';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -153,13 +153,13 @@ export class AffiliateSellerV202601Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202601GetCreatorMarketplaceAdvancedSearchFiltersResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202601GetSellerSearchCreatorMarketplaceAdvancedFiltersResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202601GetCreatorMarketplaceAdvancedSearchFiltersResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

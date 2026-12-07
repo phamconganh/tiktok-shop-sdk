@@ -22,7 +22,7 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'adjustmentOrderId'?: string;
     /**
-    * The three-digit currency code in ISO 4217 format.
+    * The three-letter currency code in ISO 4217 format.
     */
     'currency'?: string;
     /**
@@ -46,27 +46,36 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'estShippingCostAmount'?: string;
     /**
-    * Estimated settlement time for this transaction.  Possible return value: - x days after delivery: when order hasn\'t been delivered and only rough settlement policy been provided - Unix timestamp: when order has been delivered and detailed settlement time been calculated out
+    * Estimated settlement time for the transaction. Possible return values: - A relative settlement schedule, such as `Delivered + N days`, when the order has not been delivered and only an approximate settlement policy is available. - A Unix timestamp in seconds when the order has been delivered and the estimated settlement time is available.
     */
     'estimatedSettlement'?: string;
+    /**
+    * The fee and tax amounts that directly contribute to `est_fee_tax_amount`.
+    */
     'feeTaxBreakdown'?: Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdown;
     /**
     * The transaction ID.
     */
     'id'?: string;
     /**
-    * The creation time of the order. Unix timestamp.
+    * The time when the order was created, as a Unix timestamp in seconds.
     */
     'orderCreateTime'?: number;
     /**
-    * The delivery time of the order. Unix timestamp. if order hasn\'t been delivered, no data will be return
+    * The time when the order was delivered, as a Unix timestamp in seconds. No delivery time is available if the order has not been delivered.
     */
     'orderDeliveryTime'?: number;
     /**
     * The order ID. Each transaction can only be associated with an order ID or an adjustment ID.
     */
     'orderId'?: string;
+    /**
+    * The revenue amounts that directly contribute to `est_revenue_amount`.
+    */
     'revenueBreakdown'?: Finance202507GetUnsettledTransactionsResponseDataTransactionsRevenueBreakdown;
+    /**
+    * The shipping cost amounts that directly contribute to `est_shipping_cost_amount`.
+    */
     'shippingCostBreakdown'?: Finance202507GetUnsettledTransactionsResponseDataTransactionsShippingCostBreakdown;
     /**
     * The transaction status. Only supports `UNSETTLED`.

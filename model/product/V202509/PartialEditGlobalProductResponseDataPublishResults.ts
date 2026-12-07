@@ -23,7 +23,7 @@ export class Product202509PartialEditGlobalProductResponseDataPublishResults {
     */
     'region'?: string;
     /**
-    * The status of syncing the product to the market. Possible values: - SUCCESS: The global product was successfully synchronized to the local shop, submitted for listing, and is now under review. - FAILED: Synchronization of the global product to the local shop was unsuccessful.
+    * The status of syncing the product to the market. Possible values: - SUCCESS: The global product was successfully synchronized to the local shop, submitted for listing, and is now under review. Use the [Product status change](650956aff1fd3102b90b6261) webhook to track subsequent audit status changes and completion. - FAILED: Synchronization of the global product to the local shop was unsuccessful.
     */
     'status'?: string;
 

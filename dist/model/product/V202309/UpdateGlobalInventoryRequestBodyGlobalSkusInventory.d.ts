@@ -11,11 +11,11 @@
  */
 export declare class Product202309UpdateGlobalInventoryRequestBodyGlobalSkusInventory {
     /**
-    * The ID of the global warehouse where the SKU is stored. Retrieve this value from [Get Global Product](6509e2b0bace3e02b7490c96) or [Get Global Seller Warehouse](650aa3f0defece02be6e5ffb).
+    * The ID of the global warehouse where the SKU is stored. The warehouse must be enabled and belong to this shop or seller. Retrieve this value from [Get Global Product](6509e2b0bace3e02b7490c96) or [Get Global Seller Warehouse](650aa3f0defece02be6e5ffb).
     */
     'globalWarehouseId'?: string;
     /**
-    * The updated SKU quantity.
+    * The number of inventory units to set for this global SKU in the specified global warehouse. Must be 0 or greater.
     */
     'quantity'?: number;
     static discriminator: string | undefined;

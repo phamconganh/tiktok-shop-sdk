@@ -12,6 +12,9 @@
 import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesAvgPrice } from './GetShopLIVEProductsPerformanceListResponseDataProductsSalesAvgPrice';
 import { Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv } from './GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv';
 export declare class Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSales {
+    /**
+    * Average direct GMV per main order. Also known as AOV (main order)
+    */
     'avgPrice'?: Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesAvgPrice;
     /**
     * The total number of SKU orders created directly from the LIVE for this product.
@@ -21,6 +24,9 @@ export declare class Analytics202512GetShopLIVEProductsPerformanceListResponseDa
     * The total numbers of customers who ordered this product directly from the LIVE, including customers who made returns or refunds.
     */
     'customers'?: number;
+    /**
+    * The total amount paid for orders of this product directly from the LIVE, including returns and refunds.
+    */
     'directGmv'?: Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSalesDirectGmv;
     /**
     * The number of product items sold

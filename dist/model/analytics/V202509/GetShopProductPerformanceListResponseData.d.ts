@@ -16,7 +16,7 @@ export declare class Analytics202509GetShopProductPerformanceListResponseData {
     */
     'latestAvailableDate'?: string;
     /**
-    * Page token for the next page request.
+    * Page token for the next page. Pass this value as `page_token` in the next request and reuse the same `start_date_ge`, `end_date_lt`, `sort_field`, `sort_order`, `currency`, `category_filter`, `product_status_filter`, and `page_size` values. An empty value indicates that there are no more pages.
     */
     'nextPageToken'?: string;
     /**
@@ -24,7 +24,7 @@ export declare class Analytics202509GetShopProductPerformanceListResponseData {
     */
     'products'?: Array<Analytics202509GetShopProductPerformanceListResponseDataProducts>;
     /**
-    * Total number of products.
+    * Total number of matching products across all pages.
     */
     'totalCount'?: number;
     static discriminator: string | undefined;

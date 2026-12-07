@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { AffiliateSeller202412CreateOpenCollaborationResponseDataOpenCollaboration } from './CreateOpenCollaborationResponseDataOpenCollaboration';
 
 export class AffiliateSeller202412CreateOpenCollaborationResponseData {
+    /**
+    * The open collaboration.
+    */
     'openCollaboration'?: AffiliateSeller202412CreateOpenCollaborationResponseDataOpenCollaboration;
 
     static discriminator: string | undefined = undefined;

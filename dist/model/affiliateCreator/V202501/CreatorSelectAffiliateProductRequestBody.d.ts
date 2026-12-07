@@ -12,7 +12,13 @@
 import { AffiliateCreator202501CreatorSelectAffiliateProductRequestBodyFilterParams } from './CreatorSelectAffiliateProductRequestBodyFilterParams';
 import { AffiliateCreator202501CreatorSelectAffiliateProductRequestBodySortParams } from './CreatorSelectAffiliateProductRequestBodySortParams';
 export declare class AffiliateCreator202501CreatorSelectAffiliateProductRequestBody {
+    /**
+    * The parameters for filtering the products searched
+    */
     'filterParams'?: AffiliateCreator202501CreatorSelectAffiliateProductRequestBodyFilterParams;
+    /**
+    * The params for sorting the products searched
+    */
     'sortParams'?: AffiliateCreator202501CreatorSelectAffiliateProductRequestBodySortParams;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -16,9 +16,12 @@ import { Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceOvera
 
 export class Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformance {
     /**
-    * Minute-level interval data for the LIVE session, including traffic, interactions, conversion, and sales fields.
+    * Minute-level interval data for the LIVE session, including traffic, interactions, conversion, and sales fields. Each page contains up to 100 intervals.
     */
     'intervals'?: Array<Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervals>;
+    /**
+    * Overall LIVE performance totals, including duration, time range, GMV, impressions, items sold, title, and unique viewers.
+    */
     'overall'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceOverall;
 
     static discriminator: string | undefined = undefined;

@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { Product202309CheckListingPrerequisitesResponseDataShop } from './CheckListingPrerequisitesResponseDataShop';
 
 export class Product202309CheckListingPrerequisitesResponseData {
+    /**
+    * Listing prerequisites for the shop. When returned, each prerequisite result under `shop`, including results nested under `gne` and `logistics`, is a JSON-encoded string. Decode the string as JSON, then read `check_result.is_failed`: `false` means the prerequisite is met, and `true` means it is not met. For `bank_account`, `contact_info`, `gne.epr`, `gne.product_quantity_limit`, `logistics.delivery_option`, `logistics.return_warehouse`, and `tax_info`, when `check_result.is_failed` is `true`, detailed failure reasons are returned in `check_result.fail_reasons`.
+    */
     'shop'?: Product202309CheckListingPrerequisitesResponseDataShop;
 
     static discriminator: string | undefined = undefined;

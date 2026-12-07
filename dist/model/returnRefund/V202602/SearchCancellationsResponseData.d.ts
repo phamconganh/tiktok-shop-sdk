@@ -16,7 +16,7 @@ export declare class ReturnRefund202602SearchCancellationsResponseData {
     */
     'cancellations'?: Array<ReturnRefund202602SearchCancellationsResponseDataCancellations>;
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the page_token parameter of your request if the current response does not return all the results.
+    * An opaque token used to retrieve the next page of results. If this value is non-empty, provide it in the `page_token` parameter of the next request. An empty value indicates that there are no more results.
     */
     'nextPageToken'?: string;
     /**

@@ -10,12 +10,29 @@
  * Do not edit the class manually.
  */
 import { Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv } from './GetShopVideoProductPerformanceListResponseDataProductsGmv';
+import { Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGpm } from './GetShopVideoProductPerformanceListResponseDataProductsGpm';
+import { Analytics202509GetShopVideoProductPerformanceListResponseDataProductsProductImage } from './GetShopVideoProductPerformanceListResponseDataProductsProductImage';
 export declare class Analytics202509GetShopVideoProductPerformanceListResponseDataProducts {
+    /**
+    * Ratio of product clicks to product impressions in raw decimal format.
+    */
+    'ctr'?: string;
+    /**
+    * Number of customers who purchased the product.
+    */
+    'customers'?: number;
     /**
     * Average number of buyers per day for the current product.
     */
     'dailyAvgBuyers'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the product.
+    */
     'gmv'?: Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv;
+    /**
+    * Average GMV generated per 1,000 product impressions.
+    */
+    'gpm'?: Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGpm;
     /**
     * The ID of the product promoted in the video.
     */
@@ -24,6 +41,22 @@ export declare class Analytics202509GetShopVideoProductPerformanceListResponseDa
     * The name of the product promoted in the video.
     */
     'name'?: string;
+    /**
+    * Number of product clicks.
+    */
+    'productClicks'?: number;
+    /**
+    * URL of the product detail page.
+    */
+    'productDetailUrl'?: string;
+    /**
+    * Product image information.
+    */
+    'productImage'?: Analytics202509GetShopVideoProductPerformanceListResponseDataProductsProductImage;
+    /**
+    * Number of product impressions.
+    */
+    'productImpressions'?: number;
     /**
     * Number of units sold for the current product.
     */

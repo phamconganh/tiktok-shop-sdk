@@ -44,16 +44,16 @@ export declare class AnalyticsV202509Api {
     setApiKey(key: AnalyticsV202509ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Returns overall performance metrics for all LIVE stream sessions under a certain shop.
+     * Returns overall performance metrics for LIVE stream sessions under a shop.
      * @summary GetShopLIVEPerformanceOverview
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. It must be later than start_date_ge. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param today If \&quot;today\&quot; is set to true, start_date_ge and end_date_lt will be overwritten. The response will contain real-time metrics of today (local time)
      * @param granularity Granularity of the data. Available values: - ALL: Aggregate data for the full requested time range. - 1D: Daily data. Default value: ALL
      * @param currency Currency. Available values: - USD: US dollars. - LOCAL: Local currency where the shop is located. Default value: LOCAL
-     * @param accountType Types of the accounts under which videos were created. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
+     * @param accountType Types of accounts that hosted the LIVEs included in the metrics. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
      * @param shopCipher
      */
     ShopLivesOverviewPerformanceGet(startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, today?: boolean, granularity?: string, currency?: string, accountType?: string, shopCipher?: string, options?: {
@@ -65,18 +65,18 @@ export declare class AnalyticsV202509Api {
         body: Analytics202509GetShopLIVEPerformanceOverviewResponse;
     }>;
     /**
-     * Returns a list of LIVE stream sessions and associated metrics for a shop. Sellers can only query room ID data for their own official creator accounts.
+     * Returns a paginated list of LIVE stream sessions and associated performance metrics for the shop\'s official, marketing, and affiliate creator accounts. Use account_type to include all account types or filter the results by one account type.
      * @summary GetShopLIVEPerformanceList
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageSize Number of products per page. Max value: 100 Default value: 10
+     * @param pageSize Number of LIVE stream sessions per page. Maximum value: 100 Default value: 10
      * @param sortField Field to sort on. Default: gmv Available values: - gmv - products_added - different_products_sold - sku_orders - items_sold - customers - 24h_live_gmv
      * @param sortOrder Sort direction. Available values: - ASC: Ascending order. - DESC: Descending order. Default value: DESC
      * @param currency Currency. Available values: - USD: US dollars. - LOCAL: Local currency where the shop is located. Default value: LOCAL
      * @param pageToken Page token, indicating the current position. Used for requesting next page data. Leave this field empty for first time queries.
-     * @param accountType Types of the accounts under which videos were created. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
+     * @param accountType Creator account type for the LIVE stream sessions to return. Available values: - ALL: All creator account types. - OFFICIAL_ACCOUNTS: Official creator accounts. - MARKETING_ACCOUNTS: Marketing creator accounts. - AFFILIATE_ACCOUNTS: Affiliate creator accounts. Default value: ALL
      * @param shopCipher
      */
     ShopLivesPerformanceGet(startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, pageSize?: number, sortField?: string, sortOrder?: string, currency?: string, pageToken?: string, accountType?: string, shopCipher?: string, options?: {
@@ -88,10 +88,10 @@ export declare class AnalyticsV202509Api {
         body: Analytics202509GetShopLIVEPerformanceListResponse;
     }>;
     /**
-     * Returns performance metrics at shop/seller level.
+     * Returns sales and traffic performance metrics for the authorized shop over the specified date range. Use `granularity` to aggregate the full range or return daily intervals, and use `currency` to return monetary amounts in USD or the shop\'s local currency.
      * @summary GetShopPerformance
-     * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param startDateGe Start date of the requested range in the shop\&#39;s registered timezone, in ISO 8601 &#x60;YYYY-MM-DD&#x60; format. This date is inclusive and must be earlier than &#x60;end_date_lt&#x60;.
+     * @param endDateLt End date of the requested range in the shop\&#39;s registered timezone, in ISO 8601 &#x60;YYYY-MM-DD&#x60; format. This date is exclusive and must be later than &#x60;start_date_ge&#x60;.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
@@ -110,7 +110,7 @@ export declare class AnalyticsV202509Api {
      * Returns a list of product performance overview metrics.
      * @summary GetShopProductPerformanceList
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. It must be later than start_date_ge. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageSize Number of products per page. Max value: 100 Default value: 10
@@ -135,7 +135,7 @@ export declare class AnalyticsV202509Api {
      * @summary GetShopProductPerformanceDetail
      * @param productId The ID of the product whose performance metrics are requested.
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date of the requested range in the shop\&#39;s registered timezone, in ISO 8601 &#x60;YYYY-MM-DD&#x60; format. This date is exclusive and must be later than &#x60;start_date_ge&#x60;.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
@@ -151,20 +151,20 @@ export declare class AnalyticsV202509Api {
         body: Analytics202509GetShopProductPerformanceDetailResponse;
     }>;
     /**
-     * Returns a list of SKU performance metrics.
+     * Returns a paginated list of performance metrics for the shop\'s SKUs over the requested date range.
      * @summary GetShopSKUPerformanceList
      * @param startDateGe Start time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.
-     * @param endDateLt End time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
+     * @param endDateLt End date of the performance period, exclusive, in the shop\&#39;s registered time zone. Use YYYY-MM-DD format. It must be later than start_date_ge.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageSize Number of records per page. The maximum page_size value is 100
-     * @param pageToken Page token, indicating the current position. The page_token is empty by default, indicating first position.
+     * @param pageSize Number of records per page. If omitted, defaults to 10. Maximum: 100.
+     * @param pageToken Token that identifies the page to retrieve. Omit it for the first page. For later pages, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same &#x60;start_date_ge&#x60;, &#x60;end_date_lt&#x60;, &#x60;sort_field&#x60;, &#x60;sort_order&#x60;, &#x60;category_filter&#x60;, &#x60;product_status_filter&#x60;, &#x60;product_ids&#x60;, &#x60;currency&#x60;, and &#x60;page_size&#x60; values.
      * @param sortField Sort field, possible values: -  gmv (default) - sku_orders - units_sold
      * @param sortOrder Sort direction, possible values: - DESC (default) - ASC
      * @param categoryFilter List of category IDs used to filter returned SKU performance records.
-     * @param productStatusFilter LIVE INACTIVE ALL (default)
+     * @param productStatusFilter Filter SKUs by product status. Possible values: - LIVE - INACTIVE - ALL (default)
      * @param productIds Filter SKUs by product IDs. If product_ids are provided, the API will only return SKUs for the given product IDs, otherwise it will return all SKUs for the shop
-     * @param currency Currency: - USD: US dollars - LOCAL (default): Local currency where the shop is located
+     * @param currency Currency used to report GMV: - USD: U.S. dollars - LOCAL (default): Local currency where the shop is located
      * @param shopCipher
      */
     ShopSkusPerformanceGet(startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, pageSize?: number, pageToken?: string, sortField?: string, sortOrder?: string, categoryFilter?: Array<string>, productStatusFilter?: string, productIds?: Array<string>, currency?: string, shopCipher?: string, options?: {
@@ -180,7 +180,7 @@ export declare class AnalyticsV202509Api {
      * @summary GetShopSKUPerformanceDetail
      * @param skuId The ID of the SKU whose performance metrics are requested.
      * @param startDateGe Start time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.
-     * @param endDateLt End time (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
+     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive. It must be later than start_date_ge.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
@@ -199,13 +199,13 @@ export declare class AnalyticsV202509Api {
      * Returns overall performance metrics for all videos under a shop.
      * @summary GetShopVideoPerformanceOverview
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. It must be later than start_date_ge. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param today If \&quot;today\&quot; is set to true, start_date_ge and end_date_lt will be overwritten. The response will contain real-time metrics of today (local time)
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
-     * @param accountType Types of the accounts under which videos were created. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
+     * @param accountType Types of accounts whose videos are included in the returned performance metrics. The selected account type filters all performance metrics in the response. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
      * @param shopCipher
      */
     ShopVideosOverviewPerformanceGet(startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, today?: boolean, granularity?: string, currency?: string, accountType?: string, shopCipher?: string, options?: {
@@ -220,10 +220,10 @@ export declare class AnalyticsV202509Api {
      * Returns a list of videos and associated metrics for a shop.
      * @summary GetShopVideoPerformanceList
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date in the shop\&#39;s registered timezone, in ISO 8601 YYYY-MM-DD format. It is exclusive (\&quot;lt\&quot; means \&quot;less than\&quot;), start_date_ge must be earlier than end_date_lt, and the date range from start_date_ge to end_date_lt must not exceed 60 days.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageSize Number of products per page. Max value: 100 Default value: 10
+     * @param pageSize Number of videos per page. Range: 1 to 100 Default value: 10
      * @param sortField Sort on. Default value: gmv Available values:  - gmv - gpm - avg_customers - sku_orders - items_sold - views - click_through_rate
      * @param sortOrder Sort direction. Available values: ASC, DESC Default value: DESC * ASC: ascending * DESC: descending
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
@@ -243,12 +243,12 @@ export declare class AnalyticsV202509Api {
      * Returns detailed performance metrics for a (requested) video.
      * @summary GetShopVideoPerformanceDetails
      * @param videoId The ID of the shop video whose performance details are requested.
-     * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)  The time range between start and end must not exceed 60 days.
+     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)  The time range between start and end must not exceed 60 days.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
-     * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
+     * @param currency Currently, only local currency is supported in the response.  Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
      * @param shopCipher
      */
     ShopVideosVideoIdPerformanceGet(videoId: string, startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, granularity?: string, currency?: string, shopCipher?: string, options?: {
@@ -263,11 +263,11 @@ export declare class AnalyticsV202509Api {
      * Returns performance metrics for a list of products promoted in a given video.
      * @summary GetShopVideoProductPerformanceList
      * @param videoId The ID of the shop video whose promoted product performance list is requested.
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. It must be later than start_date_ge. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageSize Number of products per page. Max value: 100 Default value: 10
+     * @param pageSize Number of products per page. Min value: 1 Max value: 100 Default value: 10
      * @param sortField Sort on. Available values: gmv, units_sold, daily_avg_buyers Default value: gmv
      * @param sortOrder Sort direction. Available values: ASC, DESC Default value: DESC * ASC: ascending * DESC: descending
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located

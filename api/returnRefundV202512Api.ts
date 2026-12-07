@@ -89,7 +89,7 @@ export class ReturnRefundV202512Api {
     }
 
     /**
-     * Use this API to check eligible aftersale solutions for an order, including whether the seller or buyer can initiate a refund, return, or cancel a specific order.
+     * Use this API to check aftersale eligibility for an order, including whether the selected seller or buyer can initiate a refund, return, or cancellation. The response returns eligibility per SKU and order line item for the selected user and request types.
      * @summary GetAftersaleEligibility
      * @param orderId The unique identifier for a TikTok Shop order.
      * @param xTtsAccessToken 

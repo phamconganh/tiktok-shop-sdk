@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202604GetOpportunityDetailResponseDataOpportunityMarketData {
     /**
-    * Number of competing products currently listed.
+    * Approximate number of competing products listed in the last 30 days, returned as one of `< 10`, `< 50`, `< 100`, or `100+`.
     */
     'competitorProductCount'?: string;
     /**
@@ -22,11 +22,11 @@ export class Product202604GetOpportunityDetailResponseDataOpportunityMarketData 
     */
     'competitorSellerCount'?: string;
     /**
-    * Estimated overall market sales GMV in USD.
+    * Estimated market sales GMV in USD for the last 30 days, returned as an approximate bucket: `<100`, a value rounded down to a hundreds bucket ending in `00+`, a `k+` or `M+` value, or `100M+`.
     */
     'estMarketGmv'?: string;
     /**
-    * Estimated overall market sales volume.
+    * Estimated market sales volume for the last 30 days, returned as an approximate bucket: `<100`, a value rounded down to a hundreds bucket ending in `00+`, a `k+` or `M+` value, or `100M+`.
     */
     'estMarketSalesVolume'?: string;
     /**
@@ -34,11 +34,11 @@ export class Product202604GetOpportunityDetailResponseDataOpportunityMarketData 
     */
     'marketBuzz'?: string;
     /**
-    * TikTok Shop in-site user search keyword.
+    * Comma-separated TikTok Shop in-site search keywords associated with the opportunity.
     */
     'searchKeyword'?: string;
     /**
-    * TikTok Shop in-site user search volume.
+    * TikTok Shop in-site search volume, rounded to the nearest whole number and returned as a decimal string.
     */
     'searchVolume'?: string;
 

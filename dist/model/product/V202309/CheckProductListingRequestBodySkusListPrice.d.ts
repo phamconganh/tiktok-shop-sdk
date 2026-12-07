@@ -11,7 +11,7 @@
  */
 export declare class Product202309CheckProductListingRequestBodySkusListPrice {
     /**
-    * The price amount. Valid range: [0.01, 7600]   **Note**:  - The value must be equal to or greater than `skus.price.amount`. Otherwise, it will be discarded. - If the value is verified to be legitimate by the audit team, it will be stored and returned in the [Get Product API](6509d85b4a0bb702c057fdda).
+    * The price amount. Valid range: [0.01, 7600]  **Note**: The value must be equal to or greater than `skus.price.amount`. Otherwise, it will be discarded.
     */
     'amount'?: string;
     /**

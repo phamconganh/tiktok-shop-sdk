@@ -15,7 +15,7 @@ import { ReturnRefund202309CreateReturnRequestBodySkus } from './CreateReturnReq
 
 export class ReturnRefund202309CreateReturnRequestBody {
     /**
-    * Currency for refund which should be same as currency in TikTok Ship Order.
+    * Currency of the refund. It should match the order currency and is required when refund_total is provided.
     */
     'currency'?: string;
     /**
@@ -27,7 +27,7 @@ export class ReturnRefund202309CreateReturnRequestBody {
     */
     'orderId'?: string;
     /**
-    * Order line ids seller wants to create return request, should use order line ids to create return request if had split parcel to multiple packages, default value is all order line ids in the order if not input order_line_ids and skus
+    * Order line item IDs to include in the return request. Use this field when an order was split into multiple packages. If both order_line_item_ids and skus are omitted, all order line items in the order are included.
     */
     'orderLineItemIds'?: Array<string>;
     /**
@@ -43,7 +43,7 @@ export class ReturnRefund202309CreateReturnRequestBody {
     */
     'returnType'?: string;
     /**
-    * How buyer ships items to seller when in a return request, could be: - PLATFORM - BUYER_ARRANGE
+    * How the buyer ships items back for a RETURN_AND_REFUND request. Possible values: - PLATFORM. Provide handover_method. - BUYER_ARRANGE.
     */
     'shipmentType'?: string;
     /**

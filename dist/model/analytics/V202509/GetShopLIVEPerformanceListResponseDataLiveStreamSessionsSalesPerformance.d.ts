@@ -13,7 +13,13 @@ import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessions
 import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice } from './GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice';
 import { Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceGmv } from './GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceGmv';
 export declare class Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance {
+    /**
+    * The total amount paid for orders within 24 hours of viewing this LIVE, including returns and refunds.
+    */
     '_24hLiveGmv'?: Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance24hLiveGmv;
+    /**
+    * The total price paid for all items divided by the number of items sold.
+    */
     'avgPrice'?: Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceAvgPrice;
     /**
     * The percentage of customers who clicked product links from this LIVE and purchased those products. Number of purchases divided by the number of product clicks, multiplied by 100.
@@ -31,9 +37,12 @@ export declare class Analytics202509GetShopLIVEPerformanceListResponseDataLiveSt
     * The number of products for which sales were generated from the livestream
     */
     'differentProductsSold'?: number;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the live.
+    */
     'gmv'?: Analytics202509GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformanceGmv;
     /**
-    * The total number of individual items sold from all LIVEs. Example: If a customer buys 3 units of SKU A and 2 units of SKU B, the items sold would be 5.
+    * The total number of individual items sold from this LIVE. Example: If a customer buys 3 units of SKU A and 2 units of SKU B, the items sold value is 5.
     */
     'itemsSold'?: number;
     /**

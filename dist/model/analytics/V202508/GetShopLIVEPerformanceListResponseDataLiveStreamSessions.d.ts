@@ -13,17 +13,23 @@ import { Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessions
 import { Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance } from './GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance';
 export declare class Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessions {
     /**
-    * End time of the LIVE, unix timestamp GMT (UTC+00:00).
+    * End time of the LIVE as a Unix timestamp in seconds, in GMT (UTC+00:00).
     */
     'endTime'?: string;
     /**
     * ID of the LIVE
     */
     'id'?: string;
+    /**
+    * Interaction performance metrics. This object is omitted for LIVE stream sessions hosted by affiliate accounts.
+    */
     'interactionPerformance'?: Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessionsInteractionPerformance;
+    /**
+    * Sale performance data of the LIVE related to the shop
+    */
     'salesPerformance'?: Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessionsSalesPerformance;
     /**
-    * Start time of the LIVE, unix timestamp GMT (UTC+00:00).
+    * Start time of the LIVE as a Unix timestamp in seconds, in GMT (UTC+00:00).
     */
     'startTime'?: string;
     /**

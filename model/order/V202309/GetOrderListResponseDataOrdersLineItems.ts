@@ -34,7 +34,7 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
     */
     'combinedListingSkus'?: Array<Order202309GetOrderListResponseDataOrdersLineItemsCombinedListingSkus>;
     /**
-    * Currency for payment.
+    * The ISO 4217 currency code for monetary amounts in this line item.
     */
     'currency'?: string;
     /**
@@ -86,11 +86,11 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
     */
     'needsPrescription'?: boolean;
     /**
-    * Item original price. Please refer to the currency of `payment_info`.
+    * Original price of the line item, in the currency specified by `currency`.
     */
     'originalPrice'?: string;
     /**
-    * An order can contain one or more packages based on how the seller chooses to ship. Each package has a unique `package_id` and `tracking_id`.
+    * The ID of the package that contains this line item. Match this value to `packages[].id` when package information is available.
     */
     'packageId'?: string;
     /**
@@ -102,7 +102,7 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
     */
     'pfandFee'?: string;
     /**
-    * Platform discount amount. Please refer to the currency of `payment_info`.
+    * Platform-funded discount amount for the line item, in the currency specified by `currency`.
     */
     'platformDiscount'?: string;
     /**
@@ -113,6 +113,10 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
     * Product ID.
     */
     'productId'?: string;
+    /**
+    * The product listing type of the SKU. This field is returned only for a temporary listing. Possible values: - `TEMPORARY_LISTING`: The SKU is a temporary listing.
+    */
+    'productListingType'?: string;
     /**
     * Product name.
     */
@@ -126,15 +130,15 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
     */
     'roomId'?: string;
     /**
-    * The time sellers shipped the order (called [Ship Package API](https://partner.tiktokshop.com/docv2/page/650aa4f1defece02be6e7cb1) successfully). Unix timestamp.
+    * The time the package containing this line item was shipped by a successful call to the [Ship Package API](https://partner.tiktokshop.com/docv2/page/650aa4f1defece02be6e7cb1). Unix timestamp in seconds.
     */
     'rtsTime'?: number;
     /**
-    * Item sale price. Please refer to the currency of `payment_info`.
+    * Sale price of the line item, in the currency specified by `currency`.
     */
     'salePrice'?: string;
     /**
-    * Seller discount amount. Please refer to the currency of `payment_info`.
+    * Seller-funded discount amount for the line item, in the currency specified by `currency`.
     */
     'sellerDiscount'?: string;
     /**
@@ -182,7 +186,7 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
     */
     'subItemInfo'?: Array<Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfo>;
     /**
-    * Tracking number. Available after package has been shipped.
+    * The tracking number for the package containing this line item. Available after the package has been shipped.
     */
     'trackingNumber'?: string;
     /**
@@ -315,6 +319,11 @@ export class Order202309GetOrderListResponseDataOrdersLineItems {
         {
             "name": "productId",
             "baseName": "product_id",
+            "type": "string"
+        },
+        {
+            "name": "productListingType",
+            "baseName": "product_listing_type",
             "type": "string"
         },
         {

@@ -11,15 +11,15 @@
  */
 export declare class CustomerService202602SearchSessionsRequestBody {
     /**
-    * Return sessions whose begin_time is greater than or equal to the specified time. Only data from the last 90 days is supported.
+    * Return sessions whose begin_time is greater than or equal to this Unix timestamp, in seconds. Only data from the last 90 days is supported.
     */
     'beginTimeGe'?: number;
     /**
-    * Return sessions whose begin_time is less than the specified timestamp.
+    * Return sessions whose begin_time is less than this Unix timestamp, in seconds. The value must be greater than or equal to begin_time_ge.
     */
     'beginTimeLt'?: number;
     /**
-    * Buyer\'s nickname.
+    * Filter sessions by the buyer\'s nickname.
     */
     'buyerNickname'?: string;
     static discriminator: string | undefined;

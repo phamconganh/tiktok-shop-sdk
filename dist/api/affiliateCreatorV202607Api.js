@@ -70,13 +70,13 @@ class AffiliateCreatorV202607Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * This API for provide TikTok Shop format product id information by using Tokopedia format product id
-     * @summary TokoProductMapperV2
+     * Returns mappings from the specified Tokopedia product IDs to the corresponding TikTok Shop product IDs.
+     * @summary GetTokopediaandTikTokShopProductIDMappings
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param TokoProductMapperV2RequestBody
+     * @param GetTokopediaandTikTokShopProductIDMappingsRequestBody
      */
-    async MapTokoProductPost(xTtsAccessToken, contentType, TokoProductMapperV2RequestBody, options = { headers: {} }) {
+    async MapTokoProductPost(xTtsAccessToken, contentType, GetTokopediaandTikTokShopProductIDMappingsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_creator/202607/map_toko_product';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -108,7 +108,7 @@ class AffiliateCreatorV202607Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(TokoProductMapperV2RequestBody, "AffiliateCreator202607TokoProductMapperV2RequestBody")
+            body: models_1.ObjectSerializer.serialize(GetTokopediaandTikTokShopProductIDMappingsRequestBody, "AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -132,7 +132,7 @@ class AffiliateCreatorV202607Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateCreator202607TokoProductMapperV2Response");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

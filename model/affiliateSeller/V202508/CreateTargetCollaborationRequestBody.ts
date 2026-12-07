@@ -24,6 +24,9 @@ export class AffiliateSeller202508CreateTargetCollaborationRequestBody {
     * The date at which the target collaboration ends, in Unix epoch time.
     */
     'endTime'?: string;
+    /**
+    * A set of properties that control the free sample behavior for the product.
+    */
     'freeSampleRule'?: AffiliateSeller202508CreateTargetCollaborationRequestBodyFreeSampleRule;
     /**
     * The message sent to creators associated with the target collaboration.
@@ -34,9 +37,20 @@ export class AffiliateSeller202508CreateTargetCollaborationRequestBody {
     */
     'name'?: string;
     /**
+    * Deprecated. Previously used to specify the preferred creator content type (LIVE or VIDEO). The value is still accepted without error, but it no longer takes effect. Use sample_fulfillment_content_type instead.
+    */
+    'preferredContentType'?: string;
+    /**
     * A list of metadata and data for the products provided by the seller for target collaboration. Maximum length of the list is `100` products. 
     */
     'products'?: Array<AffiliateSeller202508CreateTargetCollaborationRequestBodyProducts>;
+    /**
+    * Sample fulfillment content type required for the target collaboration. Valid values: NO_PREFERENCE, SHOPPABLE_LIVE. Defaults to NO_PREFERENCE when not provided.
+    */
+    'sampleFulfillmentContentType'?: string;
+    /**
+    * Metadata and data associated with the seller contact information.
+    */
     'sellerContactInfo'?: AffiliateSeller202508CreateTargetCollaborationRequestBodySellerContactInfo;
 
     static discriminator: string | undefined = undefined;
@@ -68,9 +82,19 @@ export class AffiliateSeller202508CreateTargetCollaborationRequestBody {
             "type": "string"
         },
         {
+            "name": "preferredContentType",
+            "baseName": "preferred_content_type",
+            "type": "string"
+        },
+        {
             "name": "products",
             "baseName": "products",
             "type": "Array<AffiliateSeller202508CreateTargetCollaborationRequestBodyProducts>"
+        },
+        {
+            "name": "sampleFulfillmentContentType",
+            "baseName": "sample_fulfillment_content_type",
+            "type": "string"
         },
         {
             "name": "sellerContactInfo",

@@ -11,6 +11,10 @@
  */
 export declare class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax {
     /**
+    * The sales tax applied to the auto-post shoppable video commission fee.
+    */
+    'autoPostShoppableVideoSalesTax'?: string;
+    /**
     * The Mexican Guanajuato cedular tax
     */
     'cedularTax'?: string;
@@ -31,6 +35,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'importVatAmount'?: string;
     /**
+    * The sales tax applied to the New Customer Growth Package fee.
+    */
+    'newCustomerGrowthPackageFeeTax'?: string;
+    /**
     * The final sales tax to be paid by the customer for the product and delivery.  Formula: sales_tax_payment_amount - sales_tax_refund_amount
     */
     'salesTaxAmount'?: string;
@@ -47,13 +55,21 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'salesTaxRefundAmount'?: string;
     /**
-    * smart_promotion_fee_tax_amount
+    * The sales tax applied to the Smart Promotion fee.
     */
     'smartPromotionFeeTaxAmount'?: string;
     /**
     * The sales and service tax (SST) collected and remitted to the tax authority by the platform for low-value goods imported into Malaysia, effective January 1, 2024.
     */
     'sstAmount'?: string;
+    /**
+    * The sales tax applied to the Shop GMV Growth Package fee.
+    */
+    'storeGmvGrowthPackageFeeSalesTax'?: string;
+    /**
+    * The sales tax applied to the Product GMV Growth Package fee.
+    */
+    'targetProductGmvGrowthPackageTax'?: string;
     /**
     * The VAT paid by the platform on the seller\'s behalf.  Applicable only for cross-border shop orders.
     */

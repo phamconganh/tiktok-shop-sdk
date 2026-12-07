@@ -15,7 +15,7 @@ import { Fulfillment202309BatchShipPackagesResponseDataErrors } from './BatchShi
 
 export class Fulfillment202309BatchShipPackagesResponseData {
     /**
-    * Return list of possible errors during package batch shipment attempt.
+    * Package-specific errors for packages that could not be shipped. Check this list even when the top-level response `code` is `0`.
     */
     'errors'?: Array<Fulfillment202309BatchShipPackagesResponseDataErrors>;
 

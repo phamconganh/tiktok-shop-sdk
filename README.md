@@ -24,10 +24,12 @@ Refer to the following steps to integrate the SDK into your project.
 ```JSON
 {
   "dependencies": {
-    "request":"2.88.2"
+    "request":"2.88.2",
+    "qs":"6.5.5"
   },
   "devDependencies": {
     "@types/request":"2.48.12",
+    "@types/qs":"6.9.18",
     "@types/node": "16",
     "tslib":"2.6.2",
     "typescript": "^4.9.5",

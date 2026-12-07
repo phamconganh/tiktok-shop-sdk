@@ -15,7 +15,7 @@ export declare class Analytics202502GetLiveRoomUserPortraitsResponseDataRegionIn
     */
     'type'?: string;
     /**
-    * The share rate of region, times 10,000
+    * The share for the corresponding indicator, scaled by 10,000. Divide by 10,000 to obtain the underlying proportion.
     */
     'value'?: string;
     static discriminator: string | undefined;

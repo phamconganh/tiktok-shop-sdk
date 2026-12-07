@@ -13,8 +13,8 @@
 import http from 'http';
 import { Product202605GetProductSKPPDetailResponse } from '../model/product/V202605/GetProductSKPPDetailResponse';
 import { Product202605GetShopSKPPSummaryResponse } from '../model/product/V202605/GetShopSKPPSummaryResponse';
-import { Product202605ListProductsSKPPStatusRequestBody } from '../model/product/V202605/ListProductsSKPPStatusRequestBody';
-import { Product202605ListProductsSKPPStatusResponse } from '../model/product/V202605/ListProductsSKPPStatusResponse';
+import { Product202605ListProductSKPPStatusesRequestBody } from '../model/product/V202605/ListProductSKPPStatusesRequestBody';
+import { Product202605ListProductSKPPStatusesResponse } from '../model/product/V202605/ListProductSKPPStatusesResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum ProductV202605ApiApiKeys {
 }
@@ -55,20 +55,20 @@ export declare class ProductV202605Api {
     }>;
     /**
      * Description of [POST]/product/:version/List_Products_SKPP_Status
-     * @summary ListProductsSKPPStatus
+     * @summary ListProductSKPPStatuses
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale BCP-47 locale for Starling-rendered fields (rewards.title, task_details.name, action_suggestion.*). Default en-US. Falls back to en-US when unsupported. 多语言 locale，影响 Starling 渲染字段；默认 en-US，不支持的 locale 回落英文。
      * @param shopCipher
-     * @param ListProductsSKPPStatusRequestBody
+     * @param ListProductSKPPStatusesRequestBody
      */
-    SkppsSearchPost(xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, ListProductsSKPPStatusRequestBody?: Product202605ListProductsSKPPStatusRequestBody, options?: {
+    SkppsSearchPost(xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, ListProductSKPPStatusesRequestBody?: Product202605ListProductSKPPStatusesRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Product202605ListProductsSKPPStatusResponse;
+        body: Product202605ListProductSKPPStatusesResponse;
     }>;
     /**
      * Return shop-level SKPP roll-up (qualified count, eligible pool size, ad-credit total earned, increased visibility in last 30 days).

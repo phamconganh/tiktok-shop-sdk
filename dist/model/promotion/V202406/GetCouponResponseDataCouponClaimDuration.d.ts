@@ -11,11 +11,11 @@
  */
 export declare class Promotion202406GetCouponResponseDataCouponClaimDuration {
     /**
-    * The UNIX timestamp after which a shopper can no longer claim the coupon.
+    * The UNIX timestamp, in seconds, after which a shopper can no longer claim the coupon.
     */
     'endTime'?: number;
     /**
-    * The UNIX timestamp from which a shopper can claim the coupon.
+    * The UNIX timestamp, in seconds, from which a shopper can claim the coupon.
     */
     'startTime'?: number;
     static discriminator: string | undefined;

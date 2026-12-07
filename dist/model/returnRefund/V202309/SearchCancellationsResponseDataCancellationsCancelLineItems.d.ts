@@ -20,11 +20,17 @@ export declare class ReturnRefund202309SearchCancellationsResponseDataCancellati
     * Order line item ID.
     */
     'orderLineItemId'?: string;
+    /**
+    * Product image object. Contains product image information.
+    */
     'productImage'?: ReturnRefund202309SearchCancellationsResponseDataCancellationsCancelLineItemsProductImage;
     /**
     * Product name.
     */
     'productName'?: string;
+    /**
+    * Refund amount information.
+    */
     'refundAmount'?: ReturnRefund202309SearchCancellationsResponseDataCancellationsCancelLineItemsRefundAmount;
     /**
     * SKU name defined by the seller.

@@ -35,6 +35,14 @@ export declare class Finance202501GetTransactionsbyStatementResponseDataTransact
     */
     'affiliatePartnerCommissionAmount'?: string;
     /**
+    * The marketing cost charged for using AI Business Autopilot.
+    */
+    'aiBusinessAutopilotMarketingCost'?: string;
+    /**
+    * The commission fee charged to the seller for orders attributed to the AI-generated, auto-post shoppable videos.
+    */
+    'autoPostShoppableVideoCommissionFee'?: string;
+    /**
     * The service fee charged for participation in the bonus cashback program.
     */
     'bonusCashbackServiceFeeAmount'?: string;
@@ -143,6 +151,10 @@ export declare class Finance202501GetTransactionsbyStatementResponseDataTransact
     */
     'installationServiceFee'?: string;
     /**
+    * Amount deducted to correct an overpaid insurance claim.
+    */
+    'insuranceClaimAdjustmentAmount'?: string;
+    /**
     * Premium charged per order for insurance coverage
     */
     'insuranceFee'?: string;
@@ -154,6 +166,10 @@ export declare class Finance202501GetTransactionsbyStatementResponseDataTransact
     * The service fee charged for using TikTok Shop Mall.
     */
     'mallServiceFeeAmount'?: string;
+    /**
+    * Fee for using the New Customer Growth Package to offer discounts that attract new customers to your shop.
+    */
+    'newCustomerGrowthPackageFee'?: string;
     /**
     * The commission amount charged by the platform.
     */
@@ -183,6 +199,10 @@ export declare class Finance202501GetTransactionsbyStatementResponseDataTransact
     */
     'refundAdministrationFeeAmount'?: string;
     /**
+    * Service fee charged for seller-funded user S-Points issued to shoppers. Calculated based on the order\'s actual payment amount and refunded if the order is later returned.
+    */
+    'sellerFundedUserSpointServiceFee'?: string;
+    /**
     * A fee charged on each successful order to provide Bonus Cashback and other growth benefits.
     */
     'sellerGrowthFeeAmount'?: string;
@@ -199,7 +219,7 @@ export declare class Finance202501GetTransactionsbyStatementResponseDataTransact
     */
     'shippingFeeGuaranteeServiceFee'?: string;
     /**
-    * finance_statement_item_shipping_insurance_fee_tax_tooltip
+    * The tax amount charged on the shipping insurance fee.
     */
     'shippingInsuranceFeeTaxAmount'?: string;
     /**
@@ -207,9 +227,21 @@ export declare class Finance202501GetTransactionsbyStatementResponseDataTransact
     */
     'smartPromotionFeeAmount'?: string;
     /**
+    * The service fee for participating in the Smart Shipping program.
+    */
+    'smartShippingFeeAmount'?: string;
+    /**
+    * Fee for using the Shop GMV Growth Package to offer store-wide discounts and grow your overall sales.
+    */
+    'storeGmvGrowthPackageFee'?: string;
+    /**
     * The advertising commission cost a merchant pays to TikTok Shop Affiliate Partner (TAP).
     */
     'tapShopAdsCommission'?: string;
+    /**
+    * Fee for using the Product GMV Growth Package to offer discounts on selected products and increase their sales.
+    */
+    'targetProductGmvGrowthPackageFee'?: string;
     /**
     * The transaction fee charged for processing successful orders.
     */

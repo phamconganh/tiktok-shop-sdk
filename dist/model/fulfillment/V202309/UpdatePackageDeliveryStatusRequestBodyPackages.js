@@ -44,6 +44,11 @@ Fulfillment202309UpdatePackageDeliveryStatusRequestBodyPackages.attributeTypeMap
         "name": "id",
         "baseName": "id",
         "type": "string"
+    },
+    {
+        "name": "verificationCode",
+        "baseName": "verification_code",
+        "type": "string"
     }
 ];
 //# sourceMappingURL=UpdatePackageDeliveryStatusRequestBodyPackages.js.map

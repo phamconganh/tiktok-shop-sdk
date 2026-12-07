@@ -12,7 +12,7 @@
 import { Promotion202309CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails } from './CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails';
 export declare class Promotion202309CreatePromotionActivityRequestBodyDiscountBmsmDiscount {
     /**
-    * Configurations regarding BMSM promotions.  A maximum of two `tier`s are permitted. `details.threshold_type` and `details.discount_type` must be the same across all `tier`s.
+    * Configurations for Buy More Save More tiers. Provide one or two tiers. `threshold_type` and `type` must be the same across all tiers.
     */
     'details'?: Array<Promotion202309CreatePromotionActivityRequestBodyDiscountBmsmDiscountDetails>;
     static discriminator: string | undefined;

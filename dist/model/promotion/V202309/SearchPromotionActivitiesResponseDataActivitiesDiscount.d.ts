@@ -14,9 +14,21 @@ import { Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountB
 import { Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount } from './SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount';
 import { Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount } from './SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount';
 export declare class Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscount {
+    /**
+    * Configurations related to Buy More Save More (BMSM) promotions
+    */
     'bmsmDiscount'?: Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountBmsmDiscount;
+    /**
+    * Configurations related to Buy X Get Y (BXGY) promotions. Only needs to be configured for BXGY promotions.
+    */
     'bxgyDiscount'?: Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountBxgyDiscount;
+    /**
+    * Configurations related to Gift With Purchase (GWP) promotions. Only needs to be configured for GWP promotions.
+    */
     'giftDiscount'?: Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscount;
+    /**
+    * Configurations for the shipping discount, including purchase criteria, discount value, shipping method, inventory type, and area scope.
+    */
     'shippingDiscount'?: Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountShippingDiscount;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

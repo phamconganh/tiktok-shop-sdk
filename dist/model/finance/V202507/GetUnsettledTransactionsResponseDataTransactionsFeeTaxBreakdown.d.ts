@@ -12,7 +12,13 @@
 import { Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee } from './GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee';
 import { Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax } from './GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax';
 export declare class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdown {
+    /**
+    * The fee amounts that contribute to `est_fee_tax_amount`.
+    */
     'fee'?: Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownFee;
+    /**
+    * The tax amounts that contribute to `est_fee_tax_amount`.
+    */
     'tax'?: Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

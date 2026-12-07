@@ -14,6 +14,10 @@ import { RequestFile } from '../../models';
 
 export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTaxBreakdownTax {
     /**
+    * The sales tax applied to the auto-post shoppable video commission fee.
+    */
+    'autoPostShoppableVideoSalesTax'?: string;
+    /**
     * The Mexican Guanajuato cedular tax
     */
     'cedularTax'?: string;
@@ -34,6 +38,10 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     */
     'importVatAmount'?: string;
     /**
+    * The sales tax applied to the New Customer Growth Package fee.
+    */
+    'newCustomerGrowthPackageFeeTax'?: string;
+    /**
     * The final sales tax to be paid by the customer for the product and delivery.  Formula: sales_tax_payment_amount - sales_tax_refund_amount
     */
     'salesTaxAmount'?: string;
@@ -50,13 +58,21 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     */
     'salesTaxRefundAmount'?: string;
     /**
-    * smart_promotion_fee_tax_amount
+    * The sales tax applied to the Smart Promotion fee.
     */
     'smartPromotionFeeTaxAmount'?: string;
     /**
     * The sales and service tax (SST) collected and remitted to the tax authority by the platform for low-value goods imported into Malaysia, effective January 1, 2024.
     */
     'sstAmount'?: string;
+    /**
+    * The sales tax applied to the Shop GMV Growth Package fee.
+    */
+    'storeGmvGrowthPackageFeeSalesTax'?: string;
+    /**
+    * The sales tax applied to the Product GMV Growth Package fee.
+    */
+    'targetProductGmvGrowthPackageTax'?: string;
     /**
     * The VAT paid by the platform on the seller\'s behalf.  Applicable only for cross-border shop orders.
     */
@@ -65,6 +81,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "autoPostShoppableVideoSalesTax",
+            "baseName": "auto_post_shoppable_video_sales_tax",
+            "type": "string"
+        },
         {
             "name": "cedularTax",
             "baseName": "cedular_tax",
@@ -88,6 +109,11 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
         {
             "name": "importVatAmount",
             "baseName": "import_vat_amount",
+            "type": "string"
+        },
+        {
+            "name": "newCustomerGrowthPackageFeeTax",
+            "baseName": "new_customer_growth_package_fee_tax",
             "type": "string"
         },
         {
@@ -118,6 +144,16 @@ export class Finance202507GetUnsettledTransactionsResponseDataTransactionsFeeTax
         {
             "name": "sstAmount",
             "baseName": "sst_amount",
+            "type": "string"
+        },
+        {
+            "name": "storeGmvGrowthPackageFeeSalesTax",
+            "baseName": "store_gmv_growth_package_fee_sales_tax",
+            "type": "string"
+        },
+        {
+            "name": "targetProductGmvGrowthPackageTax",
+            "baseName": "target_product_gmv_growth_package_tax",
             "type": "string"
         },
         {

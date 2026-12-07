@@ -11,15 +11,15 @@
  */
 export declare class AffiliateSeller202405CreateOpenCollaborationRequestBody {
     /**
-    * The desired commission rate for the open collaboration. The desired commission rate is expressed in hundredths of a pecent. For example, `3587` is a commission rate of `35.87%`. This value must a minimum of `100`.
+    * The desired commission rate for the open collaboration, expressed in hundredths of a percent. For example, `3587` represents `35.87%`. The value must be from `100` to `8000`, inclusive.
     */
     'commissionRate'?: number;
     /**
-    * The product ID for adding to the affiliate open collaboration.
+    * The product ID to add to the affiliate open collaboration. Submit one product per request.
     */
     'productId'?: string;
     /**
-    * Set to `true` if the open collaboration plan requires approval for additional creator product applications. Set to `false` if the open collaboration plan does not require additional creator product applications. Default: `false`.
+    * Set to `true` if additional creator product applications require seller approval. Set to `false` if additional creator product applications do not require seller approval. For a new open collaboration, the default is `false`.
     */
     'requireSellerApproveCreator'?: boolean;
     static discriminator: string | undefined;

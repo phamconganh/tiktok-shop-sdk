@@ -11,15 +11,15 @@
  */
 export declare class AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRulesThresholds {
     /**
-    * The creator must have the average views of e-commerce videos in the past 30 days greater than this value to be eligible to request the sample.
+    * The creator must have an average number of e-commerce video views over the past 30 days greater than or equal to this value to be eligible to request the sample.
     */
     'avgEcVideoViews'?: number;
     /**
-    * A list of product first-level category IDs. Use this to limit participating creators: for each creator, sort their GMV over the past 30 days by first-level product category. If the GMV of one of the categories is among the top three, the creator is eligible to participate in the event. No restriction by default. For example, if a creator\'s top three categories are [{Cellphone_ID}, {Furniture_ID}, {Food_ID}], and the value of tehis parameter is `[{Food_ID}]`, the creator is qualified for open collaboration.
+    * A list of first-level product category IDs used to determine creator eligibility. For each creator, first-level product categories are ranked by GMV over the past 30 days. A creator is eligible if at least one category in this list is among the creator\'s top three categories. By default, no category restriction applies. For example, if a creator\'s top three categories are [{Cellphone_ID}, {Furniture_ID}, {Food_ID}] and this field is `[{Food_ID}]`, the creator is eligible for open collaboration.
     */
     'categoryIds'?: Array<string>;
     /**
-    * The creator must have a follower count greater than this value to be eligible to request the sample.
+    * The creator must have a follower count greater than or equal to this value to be eligible to request the sample.
     */
     'minimumFollowerCount'?: number;
     /**

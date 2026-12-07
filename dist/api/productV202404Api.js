@@ -70,14 +70,14 @@ class ProductV202404Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Optimize images used in your TikTok Shop by changing the background to white. This is especially useful for images displayed in the product image gallery as it enhances product visibility.  **Note**:  - The images to be optimized must first be uploaded to TikTok Shop through the [Upload Product Image API](https://partner.tiktokshop.com/docv2/page/6509df95defece02be598a22). You will not be able to optimize any images that are not hosted by TikTok Shop. - Images that were previously optimized will not be processed again. - The optimization is processed asynchronously and typically completes within a few seconds. Therefore, the `optimize_status` returned in the first API request for an image is always `PROCESSING`, indicating that optimization is underway. Please call the API again after a few seconds to get the final optimization status.
-     * @summary OptimizedImages
+     * Optimize images used in your TikTok Shop by changing the background to white. This is especially useful for images displayed in the product image gallery as it enhances product visibility.  **Note**:  - The images to be optimized must first be uploaded to TikTok Shop through the [Upload Product Image API](https://partner.tiktokshop.com/docv2/page/6509df95defece02be598a22). You will not be able to optimize any images that are not hosted by TikTok Shop. - Images that were previously optimized will not be processed again. - The optimization is processed asynchronously and typically completes within a few seconds. If no stored optimization result exists, `optimize_status` is `PROCESSING`, indicating that optimization is underway. If a stored final result already exists, the API may return it immediately. When `optimize_status` is `PROCESSING`, call the API again after a few seconds to get the final optimization status.
+     * @summary OptimizeImages
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param OptimizedImagesRequestBody
+     * @param OptimizeImagesRequestBody
      */
-    async ImagesOptimizePost(xTtsAccessToken, contentType, shopCipher, OptimizedImagesRequestBody, options = { headers: {} }) {
+    async ImagesOptimizePost(xTtsAccessToken, contentType, shopCipher, OptimizeImagesRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/product/202404/images/optimize';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -112,7 +112,7 @@ class ProductV202404Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(OptimizedImagesRequestBody, "Product202404OptimizedImagesRequestBody")
+            body: models_1.ObjectSerializer.serialize(OptimizeImagesRequestBody, "Product202404OptimizeImagesRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -136,7 +136,7 @@ class ProductV202404Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Product202404OptimizedImagesResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Product202404OptimizeImagesResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

@@ -21,6 +21,11 @@ exports.AffiliateSeller202508CreateTargetCollaborationResponseData = AffiliateSe
 AffiliateSeller202508CreateTargetCollaborationResponseData.discriminator = undefined;
 AffiliateSeller202508CreateTargetCollaborationResponseData.attributeTypeMap = [
     {
+        "name": "createTime",
+        "baseName": "create_time",
+        "type": "number"
+    },
+    {
         "name": "invalidOpenIdList",
         "baseName": "invalid_open_id_list",
         "type": "Array<string>"

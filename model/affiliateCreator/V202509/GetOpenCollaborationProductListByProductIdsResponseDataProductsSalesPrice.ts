@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsSalesPrice {
     /**
-    * Currency symbol for sales area
+    * Currency code for the promotional price.
     */
     'currency'?: string;
     /**

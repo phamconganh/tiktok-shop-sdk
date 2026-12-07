@@ -38,13 +38,16 @@ export declare class ReturnRefund202309SearchCancellationsResponseDataCancellati
     */
     'cancelType'?: string;
     /**
-    * Order cancellation create time. Unix timestamp.
+    * Order cancellation create time. Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
-    * TikTok Shop order ID. Contains multiple order line item IDs.
+    * TikTok Shop order ID.
     */
     'orderId'?: string;
+    /**
+    * Refund amount information.
+    */
     'refundAmount'?: ReturnRefund202309SearchCancellationsResponseDataCancellationsRefundAmount;
     /**
     * Order cancellation initiator. Possible values: - BUYER - SELLER - SYSTEM
@@ -59,7 +62,7 @@ export declare class ReturnRefund202309SearchCancellationsResponseDataCancellati
     */
     'shouldReplenishStock'?: boolean;
     /**
-    * Order cancellation update time. Unix timestamp.
+    * Order cancellation update time. Unix timestamp in seconds.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

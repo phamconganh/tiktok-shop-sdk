@@ -18,6 +18,9 @@ export class Product202401ListingSchemasResponseDataErrors {
     * Listing schema failed status code
     */
     'code'?: number;
+    /**
+    *   Detailed error reasons
+    */
     'detail'?: Product202401ListingSchemasResponseDataErrorsDetail;
     /**
     * Listing schema failed status message

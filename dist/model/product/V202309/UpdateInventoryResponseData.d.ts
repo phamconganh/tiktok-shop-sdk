@@ -12,7 +12,7 @@
 import { Product202309UpdateInventoryResponseDataErrors } from './UpdateInventoryResponseDataErrors';
 export declare class Product202309UpdateInventoryResponseData {
     /**
-    * The list of errors that occurred.
+    * Inventory update errors for individual SKU and warehouse combinations. A successful top-level response can still include this list when individual updates fail, so inspect it before treating all updates as successful.
     */
     'errors'?: Array<Product202309UpdateInventoryResponseDataErrors>;
     static discriminator: string | undefined;

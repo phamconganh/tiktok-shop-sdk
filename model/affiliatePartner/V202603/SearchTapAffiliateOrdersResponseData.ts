@@ -11,19 +11,19 @@
  */
 
 import { RequestFile } from '../../models';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders } from './SearchTapAffiliateOrdersResponseDataSkuOrders';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders } from './SearchTAPAffiliateOrdersResponseDataSkuOrders';
 
-export class AffiliatePartner202603SearchTapAffiliateOrdersResponseData {
+export class AffiliatePartner202603SearchTAPAffiliateOrdersResponseData {
     /**
-    * Cursor used for searching for more information
+    * Pass this pagination token as `page_token` in the next request. Reuse the same `campaign_id` (if specified), `create_time_ge`, and `create_time_lt` values for every page; specify both time bounds in the first request to keep the search window fixed. Stop paginating when this field is omitted.
     */
     'nextPageToken'?: string;
     /**
-    * Order list
+    * SKU-level affiliate order records. Estimated commission amount fields are populated when the corresponding estimated component is available. Actual commission amount fields are populated only for `SETTLED` or `INELIGIBLE` orders and are omitted before those states; an individual actual amount can still be omitted when its underlying component is unavailable.
     */
-    'skuOrders'?: Array<AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders>;
+    'skuOrders'?: Array<AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders>;
     /**
-    * The total number of sku orders
+    * The total number of SKU orders matching the request filters across all pages.
     */
     'totalCount'?: number;
 
@@ -38,7 +38,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseData {
         {
             "name": "skuOrders",
             "baseName": "sku_orders",
-            "type": "Array<AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders>"
+            "type": "Array<AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders>"
         },
         {
             "name": "totalCount",
@@ -47,7 +47,7 @@ export class AffiliatePartner202603SearchTapAffiliateOrdersResponseData {
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseData.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseData.attributeTypeMap;
     }
 }
 

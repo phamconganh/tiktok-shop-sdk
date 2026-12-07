@@ -22,6 +22,9 @@ export class Product202604UpdateStockOperationSettingsRequestBody {
     * List of specific SKU IDs. Up to 500 SKUs in a batch. 
     */
     'skuIds'?: Array<string>;
+    /**
+    * Configuration for returning reserved inventory to available stock after an FBM order is canceled.
+    */
     'stockOperationSetting'?: Product202604UpdateStockOperationSettingsRequestBodyStockOperationSetting;
 
     static discriminator: string | undefined = undefined;

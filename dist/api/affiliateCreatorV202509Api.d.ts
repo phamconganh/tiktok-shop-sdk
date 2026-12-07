@@ -34,11 +34,11 @@ export declare class AffiliateCreatorV202509Api {
     setApiKey(key: AffiliateCreatorV202509ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get Product OpenCollaboration Product List By Product Ids
+     * Retrieves open collaboration product information for the specified product IDs.
      * @summary GetOpenCollaborationProductListByProductIds
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param productIds product id list
+     * @param productIds A comma-separated list of numeric product IDs. Maximum: 50 IDs per request.
      */
     OpenCollaborationsProductsPost(xTtsAccessToken: string, contentType: string, productIds?: Array<string>, options?: {
         headers: {

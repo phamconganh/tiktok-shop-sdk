@@ -35,16 +35,16 @@ export declare class AnalyticsV202508Api {
     setApiKey(key: AnalyticsV202508ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Returns overall performance metrics for all LIVE stream sessions under a certain shop.
+     * Returns overall performance metrics for LIVE stream sessions under a shop.
      * @summary GetShopLIVEPerformanceOverview
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive) The date must be later than start_date_ge.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param withComparison Whether previous period data is returned for comparison. Available values: true, false Default value: false The previous period has the same length and granularity as the current period with end time being the same as the start time of the current period. Example: If start_time_ge &#x3D; 2024-04-01 and end_time_lt &#x3D; 2024-04-08, the previous period data will be from 2024-03-25 to 2024-04-01.
+     * @param withComparison Whether to return data for the previous period for comparison. Available values: true, false Default value: false The previous period has the same length and granularity as the current period, and its end date is the same as the current period\&#39;s start date. Example: If start_date_ge &#x3D; 2024-04-01 and end_date_lt &#x3D; 2024-04-08, the previous period is from 2024-03-25 (inclusive) to 2024-04-01 (exclusive).
      * @param granularity Granularity of the data. Available values: - ALL: Aggregate data for the full requested time range. - 1D: Daily data. Default value: ALL
      * @param currency Currency. Available values: - USD: US dollars. - LOCAL: Local currency where the shop is located. Default value: LOCAL
-     * @param accountType Types of the accounts under which videos were created. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
+     * @param accountType Type of account under which the LIVEs were hosted. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
      * @param shopCipher
      */
     ShopLivesOverviewPerformanceGet(startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, withComparison?: boolean, granularity?: string, currency?: string, accountType?: string, shopCipher?: string, options?: {
@@ -62,12 +62,12 @@ export declare class AnalyticsV202508Api {
      * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageSize Number of products per page. Max value: 100 Default value: 10
+     * @param pageSize Number of LIVE stream sessions per page. Max value: 100 Default value: 10
      * @param sortField Field to sort on. Default: gmv Available values: - gmv - products_added - different_products_sold - sku_orders - unit_sold - customers - 24h_live_gmv
      * @param sortOrder Sort direction. Available values: - ASC: Ascending order. - DESC: Descending order. Default value: DESC
      * @param currency Currency. Available values: - USD: US dollars. - LOCAL: Local currency where the shop is located. Default value: LOCAL
      * @param pageToken Page token, indicating the current position. Used for requesting next page data. Leave this field empty for first time queries.
-     * @param accountType Types of the accounts under which videos were created. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
+     * @param accountType Types of accounts that hosted the LIVE stream sessions. Available values: - ALL: All account types. - OFFICIAL_ACCOUNTS: Official accounts. - MARKETING_ACCOUNTS: Marketing accounts. - AFFILIATE_ACCOUNTS: Affiliate accounts. Default value: ALL
      * @param shopCipher
      */
     ShopLivesPerformanceGet(startDateGe: string, endDateLt: string, xTtsAccessToken: string, contentType: string, pageSize?: number, sortField?: string, sortOrder?: string, currency?: string, pageToken?: string, accountType?: string, shopCipher?: string, options?: {

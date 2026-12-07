@@ -23,11 +23,11 @@ export class Analytics202508GetShopLIVEPerformanceListResponseData {
     */
     'liveStreamSessions'?: Array<Analytics202508GetShopLIVEPerformanceListResponseDataLiveStreamSessions>;
     /**
-    * Page token for the next page request.
+    * Page token for the next page request. If this value is nonempty, pass it as `page_token` in the next request and reuse the same `start_date_ge`, `end_date_lt`, `sort_field`, `sort_order`, `currency`, `account_type`, and `page_size` values. An empty string means that there are no more pages.
     */
     'nextPageToken'?: string;
     /**
-    * Total number of LIVE stream sessions.
+    * Total number of LIVE stream sessions matching the request across all pages.
     */
     'totalCount'?: number;
 

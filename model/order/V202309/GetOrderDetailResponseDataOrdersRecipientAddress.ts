@@ -16,7 +16,7 @@ import { Order202309GetOrderDetailResponseDataOrdersRecipientAddressDistrictInfo
 
 export class Order202309GetOrderDetailResponseDataOrdersRecipientAddress {
     /**
-    * Full buyer detail address.
+    * Additional address details for the recipient, such as the unit or building.
     */
     'addressDetail'?: string;
     /**
@@ -28,13 +28,16 @@ export class Order202309GetOrderDetailResponseDataOrdersRecipientAddress {
     */
     'addressLine2'?: string;
     /**
-    * The third line of the street address.  Applicable only for the BR market.
+    * The third line of the street address.
     */
     'addressLine3'?: string;
     /**
-    * The fourth line of the street address. Applicable only for the BR market.
+    * The fourth line of the street address.
     */
     'addressLine4'?: string;
+    /**
+    * Contains all of the delivery instructions provided by the buyer for the shipping address. Currently, only available in the US market.
+    */
     'deliveryPreferences'?: Order202309GetOrderDetailResponseDataOrdersRecipientAddressDeliveryPreferences;
     /**
     * District information list.

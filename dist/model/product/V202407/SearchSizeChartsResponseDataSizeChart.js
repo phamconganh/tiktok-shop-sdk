@@ -26,6 +26,26 @@ Product202407SearchSizeChartsResponseDataSizeChart.attributeTypeMap = [
         "type": "Array<Product202407SearchSizeChartsResponseDataSizeChartImages>"
     },
     {
+        "name": "relatedCategoryIds",
+        "baseName": "related_category_ids",
+        "type": "Array<string>"
+    },
+    {
+        "name": "sizeChartDatas",
+        "baseName": "size_chart_datas",
+        "type": "Array<Product202407SearchSizeChartsResponseDataSizeChartSizeChartDatas>"
+    },
+    {
+        "name": "sizeChartMode",
+        "baseName": "size_chart_mode",
+        "type": "string"
+    },
+    {
+        "name": "targetRegions",
+        "baseName": "target_regions",
+        "type": "Array<string>"
+    },
+    {
         "name": "templateId",
         "baseName": "template_id",
         "type": "string"

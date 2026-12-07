@@ -12,7 +12,7 @@
 import { Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails } from './UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails';
 export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfos {
     /**
-    * Gift configurations related to Gift With Purchase (GWP) promotions.
+    * The gift SKUs for this tier. Across all tiers, provide at least one gift SKU in total, and do not repeat a sku_id anywhere in the activity. For a MINIMAL_ITEM_QUANTITY tier, this list must not be empty.
     */
     'giftDetails'?: Array<Promotion202309UpdatePromotionActivityRequestBodyDiscountGiftDiscountGiftInfosGiftDetails>;
     /**
@@ -20,7 +20,7 @@ export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscountGi
     */
     'thresholdType'?: string;
     /**
-    * The purchase threshold value of the gift, based on the `threshold_type`. Determined by user. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, buyer must purchase at least the specified number of eligible products (e.g. must purchase 3 or more eligible products to receive the benefit). If it represents a quantity, it must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, the eligible product subtotal for the buyer\'s order must meet or exceed the specified order value in local currency (e.g. buyer\'s order subtotal must be at least $3 to receive the benefit). If it represents an order value, it must be limited to two decimal places.
+    * The positive purchase threshold for receiving the gift, interpreted according to `threshold_type`. - When `threshold_type` is `MINIMAL_ITEM_QUANTITY`, enter the minimum number of eligible products the buyer must purchase. The value must be a positive integer. - When `threshold_type` is `MINIMAL_ORDER_AMOUNT`, enter the minimum eligible-product subtotal in the shop\'s local currency, for example, 3 units of local currency. The value must be positive and have no more than two decimal places.
     */
     'thresholdValue'?: string;
     /**

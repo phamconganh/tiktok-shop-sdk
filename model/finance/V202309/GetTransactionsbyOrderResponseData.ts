@@ -15,7 +15,7 @@ import { Finance202309GetTransactionsbyOrderResponseDataStatementTransactions } 
 
 export class Finance202309GetTransactionsbyOrderResponseData {
     /**
-    * The creation time of the order. Unix timestamp.
+    * The time when the order was created, expressed as a Unix timestamp in seconds. Returns `0` when no order-level statement transaction is available.
     */
     'orderCreateTime'?: number;
     /**

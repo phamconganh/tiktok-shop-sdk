@@ -27,7 +27,7 @@ export declare class Analytics202509GetShopVideoPerformanceDetailsResponseDataPe
     */
     'shares'?: number;
     /**
-    * The number of times your videos have been watched (if the same user watches a video multiple times, each time is counted)
+    * Number of times the requested video was watched during the interval. Repeat views by the same user are counted separately.
     */
     'views'?: number;
     static discriminator: string | undefined;

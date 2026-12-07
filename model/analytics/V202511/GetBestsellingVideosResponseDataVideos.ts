@@ -19,7 +19,7 @@ export class Analytics202511GetBestsellingVideosResponseDataVideos {
     */
     'comments'?: number;
     /**
-    * video session duration, in seconds
+    * Duration of the video, in seconds.
     */
     'duration'?: number;
     /**
@@ -43,7 +43,7 @@ export class Analytics202511GetBestsellingVideosResponseDataVideos {
     */
     'productInfos'?: Array<Analytics202511GetBestsellingVideosResponseDataVideosProductInfos>;
     /**
-    * Publish time of the video, unix timestamp GMT (UTC+00:00).
+    * The time when the video was published, as a Unix timestamp in seconds (UTC).
     */
     'publishTime'?: number;
     /**

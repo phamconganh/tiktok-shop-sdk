@@ -15,7 +15,7 @@ export declare class Order202309GetOrderListResponseDataOrdersRecipientAddressDi
     */
     'addressLevel'?: string;
     /**
-    * The name of administrative division that can be used by the seller for shipping. e.g. state/county/city/district/town/etc.
+    * The type of administrative division at this level, such as country, state, county, city, district, or town. Sellers can use it with `address_name` when preparing the shipping address.
     */
     'addressLevelName'?: string;
     /**

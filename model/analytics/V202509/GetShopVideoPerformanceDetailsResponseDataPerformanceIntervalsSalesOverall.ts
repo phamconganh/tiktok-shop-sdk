@@ -16,14 +16,20 @@ import { Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceInt
 
 export class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverall {
     /**
-    * The number of product clicks from the video / The number of impressions of all video products
+    * Ratio of product clicks from the video to impressions of all products in the video, expressed as a decimal fraction.
     */
     'ctr'?: string;
     /**
     * The total number of customers who placed orders directly from the shoppable video.
     */
     'customers'?: number;
+    /**
+    * The total amount paid for orders placed directly from the shoppable video, including returns and refunds.
+    */
     'gmv'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGmv;
+    /**
+    * The avg. video GPM is the average GMV generated from 1,000 impressions of the Video.
+    */
     'gpm'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesOverallGpm;
     /**
     * The total number of items sold directly from the shoppable video.

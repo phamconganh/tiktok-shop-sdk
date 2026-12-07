@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseData = void 0;
-class AffiliatePartner202411SearchTapAffiliateOrdersResponseData {
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseData = void 0;
+class AffiliatePartner202411SearchTAPAffiliateOrdersResponseData {
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseData.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseData.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseData = AffiliatePartner202411SearchTapAffiliateOrdersResponseData;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseData.discriminator = undefined;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseData.attributeTypeMap = [
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseData = AffiliatePartner202411SearchTAPAffiliateOrdersResponseData;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseData.discriminator = undefined;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseData.attributeTypeMap = [
     {
         "name": "nextPageToken",
         "baseName": "next_page_token",
@@ -28,7 +28,7 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseData.attributeTypeMap = [
     {
         "name": "orders",
         "baseName": "orders",
-        "type": "Array<AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders>"
+        "type": "Array<AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders>"
     },
     {
         "name": "totalCount",
@@ -36,4 +36,4 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseData.attributeTypeMap = [
         "type": "number"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseData.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseData.js.map

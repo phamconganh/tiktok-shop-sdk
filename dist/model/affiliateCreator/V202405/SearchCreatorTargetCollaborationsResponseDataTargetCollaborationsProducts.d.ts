@@ -11,6 +11,9 @@
  */
 import { AffiliateCreator202405SearchCreatorTargetCollaborationsResponseDataTargetCollaborationsProductsCommission } from './SearchCreatorTargetCollaborationsResponseDataTargetCollaborationsProductsCommission';
 export declare class AffiliateCreator202405SearchCreatorTargetCollaborationsResponseDataTargetCollaborationsProducts {
+    /**
+    * The commission rate and estimated commission amount for the product in this target collaboration.
+    */
     'commission'?: AffiliateCreator202405SearchCreatorTargetCollaborationsResponseDataTargetCollaborationsProductsCommission;
     /**
     * The product identifier.

@@ -18,7 +18,7 @@ export class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanc
     */
     'gender'?: string;
     /**
-    * Percentage of the corresponding gender.
+    * Proportion for the corresponding gender within this viewer profile, expressed as a decimal fraction.
     */
     'percentage'?: string;
 

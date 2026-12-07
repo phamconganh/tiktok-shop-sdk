@@ -16,8 +16,17 @@ import { AffiliateCreator202405GetShowcaseProductsResponseDataProductsPricePlatf
 import { AffiliateCreator202405GetShowcaseProductsResponseDataProductsPriceSellerDiscountPrice } from './GetShowcaseProductsResponseDataProductsPriceSellerDiscountPrice';
 
 export class AffiliateCreator202405GetShowcaseProductsResponseDataProductsPrice {
+    /**
+    * The original price of the product.
+    */
     'originalPrice'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsPriceOriginalPrice;
+    /**
+    * An object including data about the product platform discount price.
+    */
     'platformDiscountPrice'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsPricePlatformDiscountPrice;
+    /**
+    * An object including data about the product discount price.
+    */
     'sellerDiscountPrice'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsPriceSellerDiscountPrice;
 
     static discriminator: string | undefined = undefined;

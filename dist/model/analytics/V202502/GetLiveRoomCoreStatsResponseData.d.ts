@@ -11,6 +11,9 @@
  */
 import { Analytics202502GetLiveRoomCoreStatsResponseDataStats } from './GetLiveRoomCoreStatsResponseDataStats';
 export declare class Analytics202502GetLiveRoomCoreStatsResponseData {
+    /**
+    * The stats of the live room
+    */
     'stats'?: Analytics202502GetLiveRoomCoreStatsResponseDataStats;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

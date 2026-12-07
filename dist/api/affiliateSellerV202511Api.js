@@ -74,7 +74,7 @@ class AffiliateSellerV202511Api {
      * @summary UploadMessageImage
      * @param xTtsAccessToken
      * @param contentType Allowed type: multipart/form-data
-     * @param data The format of the image must be jpg, gif, webp, or png. The size of the image must not exceed 10MB.
+     * @param data The format of the image must be jpg, gif, webp, or png. The size of the image must not exceed 10MB. Zero-byte files are rejected.
      */
     async ImagesUploadPost(xTtsAccessToken, contentType, data, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202511/images/upload';

@@ -21,6 +21,16 @@ exports.Analytics202605GetShopVideoPerformanceListResponseDataVideos = Analytics
 Analytics202605GetShopVideoPerformanceListResponseDataVideos.discriminator = undefined;
 Analytics202605GetShopVideoPerformanceListResponseDataVideos.attributeTypeMap = [
     {
+        "name": "advertisable",
+        "baseName": "advertisable",
+        "type": "boolean"
+    },
+    {
+        "name": "attributedGmv",
+        "baseName": "attributed_gmv",
+        "type": "Analytics202605GetShopVideoPerformanceListResponseDataVideosAttributedGmv"
+    },
+    {
         "name": "avgCustomers",
         "baseName": "avg_customers",
         "type": "number"
@@ -31,9 +41,19 @@ Analytics202605GetShopVideoPerformanceListResponseDataVideos.attributeTypeMap = 
         "type": "string"
     },
     {
+        "name": "comments",
+        "baseName": "comments",
+        "type": "number"
+    },
+    {
         "name": "creator",
         "baseName": "creator",
         "type": "Analytics202605GetShopVideoPerformanceListResponseDataVideosCreator"
+    },
+    {
+        "name": "ctor",
+        "baseName": "ctor",
+        "type": "string"
     },
     {
         "name": "duration",
@@ -61,14 +81,49 @@ Analytics202605GetShopVideoPerformanceListResponseDataVideos.attributeTypeMap = 
         "type": "string"
     },
     {
+        "name": "indirectGmv",
+        "baseName": "indirect_gmv",
+        "type": "Analytics202605GetShopVideoPerformanceListResponseDataVideosIndirectGmv"
+    },
+    {
         "name": "itemsSold",
         "baseName": "items_sold",
+        "type": "number"
+    },
+    {
+        "name": "likes",
+        "baseName": "likes",
+        "type": "number"
+    },
+    {
+        "name": "newFollowers",
+        "baseName": "new_followers",
+        "type": "number"
+    },
+    {
+        "name": "productClicks",
+        "baseName": "product_clicks",
+        "type": "number"
+    },
+    {
+        "name": "productImpressions",
+        "baseName": "product_impressions",
         "type": "number"
     },
     {
         "name": "products",
         "baseName": "products",
         "type": "Array<Analytics202605GetShopVideoPerformanceListResponseDataVideosProducts>"
+    },
+    {
+        "name": "reviewType",
+        "baseName": "review_type",
+        "type": "string"
+    },
+    {
+        "name": "shares",
+        "baseName": "shares",
+        "type": "number"
     },
     {
         "name": "skuOrders",
@@ -83,6 +138,21 @@ Analytics202605GetShopVideoPerformanceListResponseDataVideos.attributeTypeMap = 
     {
         "name": "username",
         "baseName": "username",
+        "type": "string"
+    },
+    {
+        "name": "vToLClicks",
+        "baseName": "v_to_l_clicks",
+        "type": "number"
+    },
+    {
+        "name": "vToLRate",
+        "baseName": "v_to_l_rate",
+        "type": "string"
+    },
+    {
+        "name": "videoFinishRate",
+        "baseName": "video_finish_rate",
         "type": "string"
     },
     {

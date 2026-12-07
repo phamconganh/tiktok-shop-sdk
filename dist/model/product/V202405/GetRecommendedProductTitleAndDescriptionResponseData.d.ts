@@ -12,7 +12,7 @@
 import { Product202405GetRecommendedProductTitleAndDescriptionResponseDataProducts } from './GetRecommendedProductTitleAndDescriptionResponseDataProducts';
 export declare class Product202405GetRecommendedProductTitleAndDescriptionResponseData {
     /**
-    * The list of requested products and the corresponding suggestions.
+    * Returned products and their title and description suggestions. A requested product might not appear in the response. For a returned product, an empty `items` list for `TITLE` or `DESCRIPTION` means that no optimized text is available for that field.
     */
     'products'?: Array<Product202405GetRecommendedProductTitleAndDescriptionResponseDataProducts>;
     static discriminator: string | undefined;

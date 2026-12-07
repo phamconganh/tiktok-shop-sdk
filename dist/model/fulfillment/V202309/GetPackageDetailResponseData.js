@@ -116,6 +116,11 @@ Fulfillment202309GetPackageDetailResponseData.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "shippingInfoList",
+        "baseName": "shipping_info_list",
+        "type": "Array<Fulfillment202309GetPackageDetailResponseDataShippingInfoList>"
+    },
+    {
         "name": "shippingProviderId",
         "baseName": "shipping_provider_id",
         "type": "string"
@@ -144,6 +149,11 @@ Fulfillment202309GetPackageDetailResponseData.attributeTypeMap = [
         "name": "updateTime",
         "baseName": "update_time",
         "type": "number"
+    },
+    {
+        "name": "warehouseId",
+        "baseName": "warehouse_id",
+        "type": "string"
     },
     {
         "name": "weight",

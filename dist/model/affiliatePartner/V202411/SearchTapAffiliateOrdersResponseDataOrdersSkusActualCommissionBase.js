@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase = void 0;
-class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase {
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase = void 0;
+class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase {
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase = AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.discriminator = undefined;
-AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.attributeTypeMap = [
+exports.AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase = AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.discriminator = undefined;
+AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.attributeTypeMap = [
     {
         "name": "amount",
         "baseName": "amount",
@@ -31,4 +31,4 @@ AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommis
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataOrdersSkusActualCommissionBase.js.map

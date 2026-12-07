@@ -12,7 +12,7 @@
 import { Product202309DeactivateProductsResponseDataErrors } from './DeactivateProductsResponseDataErrors';
 export declare class Product202309DeactivateProductsResponseData {
     /**
-    * The list of errors that occurred.
+    * The errors for individual products that could not be deactivated. Check this list even when the top-level `code` is `0`.
     */
     'errors'?: Array<Product202309DeactivateProductsResponseDataErrors>;
     static discriminator: string | undefined;

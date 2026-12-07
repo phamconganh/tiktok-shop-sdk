@@ -16,7 +16,7 @@ export declare class Event202309GetShopWebhooksResponseData {
     */
     'totalCount'?: number;
     /**
-    * The list of webhooks configured for the shop.
+    * The list of enabled webhooks configured for the shop.
     */
     'webhooks'?: Array<Event202309GetShopWebhooksResponseDataWebhooks>;
     static discriminator: string | undefined;

@@ -22,7 +22,7 @@ export class AffiliateCreator202412SearchCreatorSampleApplicationsResponseDataSa
     */
     'skuId'?: string;
     /**
-    * The SKU property value name.
+    * The names of the SKU\'s sale property values.
     */
     'skuSalePropertyValueNames'?: Array<string>;
 

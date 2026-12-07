@@ -11,7 +11,7 @@
  */
 export declare class Order202309GetOrderListResponseDataOrdersLineItemsSubItemInfoItemTax {
     /**
-    * Tax amount.
+    * The tax amount for this sub-item tax entry, in the currency specified by the enclosing sub-item\'s `currency`.
     */
     'taxAmount'?: string;
     /**

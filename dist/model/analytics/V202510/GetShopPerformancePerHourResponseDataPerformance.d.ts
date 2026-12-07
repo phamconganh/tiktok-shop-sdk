@@ -20,6 +20,9 @@ export declare class Analytics202510GetShopPerformancePerHourResponseDataPerform
     * The latest time when the data is ready, as a UNIX timestamp.
     */
     'latestAvailableTimestamp'?: number;
+    /**
+    * Aggregated shop performance metrics for the requested date.
+    */
     'overall'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceOverall;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

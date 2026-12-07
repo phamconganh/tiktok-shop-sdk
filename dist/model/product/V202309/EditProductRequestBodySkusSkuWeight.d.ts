@@ -11,7 +11,7 @@
  */
 export declare class Product202309EditProductRequestBodySkusSkuWeight {
     /**
-    * The unit for the package weight. Possible values based on region: - US: KILOGRAM, POUND - BR, JP, MX: KILOGRAM, GRAM - Other countries: KILOGRAM  Note: You must use the same system of measurement (metric system or imperial system) for package_weight and package_dimensions. In other words, if you are using KILOGRAM for the weight, you must use CENTIMETER for the dimensions.
+    * The unit for the SKU weight. Possible values based on region: - US: KILOGRAM, POUND - BR, JP, MX: KILOGRAM, GRAM - Other countries: KILOGRAM  Note: You must use the same system of measurement (metric system or imperial system) for sku_weight and sku_dimensions. In other words, if you are using KILOGRAM for the weight, you must use CENTIMETER for the dimensions.
     */
     'unit'?: string;
     /**

@@ -15,7 +15,7 @@ import { Logistics202309GetWarehouseListResponseDataWarehouses } from './GetWare
 
 export class Logistics202309GetWarehouseListResponseData {
     /**
-    * All the warehouses associated with the seller.
+    * Warehouses returned for the seller. This field is omitted when the result contains no warehouse.
     */
     'warehouses'?: Array<Logistics202309GetWarehouseListResponseDataWarehouses>;
 

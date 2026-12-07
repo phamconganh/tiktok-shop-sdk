@@ -14,19 +14,27 @@ import { RequestFile } from '../../models';
 
 export class Analytics202605GetShopVideoPerformanceListResponseDataVideosCreator {
     /**
-    * The creator\'s user type. This is an enumerated type with values: OFFICIAL, CHANNEL, AFFILIATE
+    * Creator account type.
     */
     'authorType'?: string;
     /**
-    * Creator handle.
+    * Country or region of the creator.
+    */
+    'creatorCountry'?: string;
+    /**
+    * The creator ID.
+    */
+    'creatorId'?: string;
+    /**
+    * Creator nickname.
     */
     'nickName'?: string;
     /**
-    * Creator\'s open id, use this open id to identify a creator.
+    * The creator open ID.
     */
     'openId'?: string;
     /**
-    * Creator user name.
+    * Creator username (handle).
     */
     'userName'?: string;
 
@@ -36,6 +44,16 @@ export class Analytics202605GetShopVideoPerformanceListResponseDataVideosCreator
         {
             "name": "authorType",
             "baseName": "author_type",
+            "type": "string"
+        },
+        {
+            "name": "creatorCountry",
+            "baseName": "creator_country",
+            "type": "string"
+        },
+        {
+            "name": "creatorId",
+            "baseName": "creator_id",
             "type": "string"
         },
         {

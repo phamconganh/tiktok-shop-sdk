@@ -16,7 +16,7 @@ export declare class Promotion202309SearchPromotionActivitiesResponseDataActivit
     */
     'giftInfos'?: Array<Promotion202309SearchPromotionActivitiesResponseDataActivitiesDiscountGiftDiscountGiftInfos>;
     /**
-    * The receiving type of gift. Currently only supports one type: `ALL_RECEIVE` -`ALL_RECEIVE`: All gifts configured in the promotion can be collected.
+    * The receiving type of gift. Currently only one type is supported: - `ALL_RECEIVE`: All gifts configured in the promotion can be collected.
     */
     'giftReceivingType'?: string;
     static discriminator: string | undefined;

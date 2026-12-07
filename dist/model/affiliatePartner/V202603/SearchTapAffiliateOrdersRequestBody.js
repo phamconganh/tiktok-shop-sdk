@@ -11,15 +11,15 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202603SearchTapAffiliateOrdersRequestBody = void 0;
-class AffiliatePartner202603SearchTapAffiliateOrdersRequestBody {
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody = void 0;
+class AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody {
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersRequestBody.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202603SearchTapAffiliateOrdersRequestBody = AffiliatePartner202603SearchTapAffiliateOrdersRequestBody;
-AffiliatePartner202603SearchTapAffiliateOrdersRequestBody.discriminator = undefined;
-AffiliatePartner202603SearchTapAffiliateOrdersRequestBody.attributeTypeMap = [
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody = AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody;
+AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody.discriminator = undefined;
+AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody.attributeTypeMap = [
     {
         "name": "campaignId",
         "baseName": "campaign_id",
@@ -36,4 +36,4 @@ AffiliatePartner202603SearchTapAffiliateOrdersRequestBody.attributeTypeMap = [
         "type": "number"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersRequestBody.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersRequestBody.js.map

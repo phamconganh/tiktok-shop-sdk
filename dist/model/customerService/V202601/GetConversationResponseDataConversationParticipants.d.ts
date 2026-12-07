@@ -23,7 +23,7 @@ export declare class CustomerService202601GetConversationResponseDataConversatio
     */
     'nickname'?: string;
     /**
-    * Which platform is the buyer from. This field will only be returned when the role is `BUYER` and the region is Indonesia. Possible enumerations: - TIKTOK_SHOP - TOKOPEDIA You cannot send platform-specific content to the buyer from a different platform. For example, when you send a product card to the Tokopedia buyer, you must ensure the product is listed on Tokopedia.
+    * Platform the buyer is from. This field is returned only when the participant role is `BUYER` and the shop region is Indonesia. Possible values: - `TIKTOK_SHOP` - `TOKOPEDIA` You cannot send platform-specific content to a buyer from another platform. For example, when sending a product card to a Tokopedia buyer, ensure that the product is listed on Tokopedia.
     */
     'platform'?: string;
     /**

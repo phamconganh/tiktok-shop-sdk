@@ -20,18 +20,24 @@ export class ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineIt
     * Order line ID.
     */
     'orderLineItemId'?: string;
+    /**
+    * Product image information.
+    */
     'productImage'?: ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsProductImage;
     /**
     * Product name.
     */
     'productName'?: string;
+    /**
+    * Refund amount details.
+    */
     'refundAmount'?: ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsRefundAmount;
     /**
     * Return order line ID.
     */
     'returnLineItemId'?: string;
     /**
-    * Return sub order lines items. Sub items represent skus that belong to a \"virtual bundle\" that has been defined by a seller. The sub_items will include all relevant information about each item that is a part of the virtual bundle.
+    * Return sub-order line items. These items represent SKUs that belong to a \"virtual bundle\" defined by a seller. This field includes all relevant information about each item in the virtual bundle.
     */
     'returnSubLineItems'?: Array<ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnLineItemsReturnSubLineItems>;
     /**

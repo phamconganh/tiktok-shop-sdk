@@ -21,6 +21,11 @@ exports.Order202507GetOrderDetailResponseDataOrders = Order202507GetOrderDetailR
 Order202507GetOrderDetailResponseDataOrders.discriminator = undefined;
 Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
     {
+        "name": "authenticationRequired",
+        "baseName": "authentication_required",
+        "type": "boolean"
+    },
+    {
         "name": "autoCombineGroupId",
         "baseName": "auto_combine_group_id",
         "type": "string"
@@ -146,6 +151,11 @@ Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "fastCollectionSlaTime",
+        "baseName": "fast_collection_sla_time",
+        "type": "number"
+    },
+    {
         "name": "fastDeliveryProgram",
         "baseName": "fast_delivery_program",
         "type": "string"
@@ -153,6 +163,11 @@ Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
     {
         "name": "fastDispatchSlaTime",
         "baseName": "fast_dispatch_sla_time",
+        "type": "number"
+    },
+    {
+        "name": "fastRtsSlaTime",
+        "baseName": "fast_rts_sla_time",
         "type": "number"
     },
     {
@@ -181,6 +196,11 @@ Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "instorePickupSlaTime",
+        "baseName": "instore_pickup_sla_time",
+        "type": "number"
+    },
+    {
         "name": "isBuyerRequestCancel",
         "baseName": "is_buyer_request_cancel",
         "type": "boolean"
@@ -198,6 +218,11 @@ Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
     {
         "name": "isOnHoldOrder",
         "baseName": "is_on_hold_order",
+        "type": "boolean"
+    },
+    {
+        "name": "isRefundableSample",
+        "baseName": "is_refundable_sample",
         "type": "boolean"
     },
     {
@@ -229,6 +254,11 @@ Order202507GetOrderDetailResponseDataOrders.attributeTypeMap = [
         "name": "orderRights",
         "baseName": "order_rights",
         "type": "Array<number>"
+    },
+    {
+        "name": "orderTag",
+        "baseName": "order_tag",
+        "type": "Array<string>"
     },
     {
         "name": "orderType",

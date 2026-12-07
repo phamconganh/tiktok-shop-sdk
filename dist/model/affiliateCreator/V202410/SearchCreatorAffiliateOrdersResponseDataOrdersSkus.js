@@ -126,6 +126,11 @@ AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkus.attribu
         "type": "string"
     },
     {
+        "name": "isCarousel",
+        "baseName": "is_carousel",
+        "type": "boolean"
+    },
+    {
         "name": "isr",
         "baseName": "isr",
         "type": "AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrdersSkusIsr"

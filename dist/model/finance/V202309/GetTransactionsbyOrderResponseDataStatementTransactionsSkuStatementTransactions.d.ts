@@ -203,7 +203,7 @@ export declare class Finance202309GetTransactionsbyOrderResponseDataStatementTra
     */
     'settlementAmount'?: string;
     /**
-    * The final shipping fees. Applicable only for local sellers in UK and US.  Formula: fbm_shipping_cost_amount + fbt_shipping_cost_amount + signature_confirmation_fee_amount + customer_paid_shipping_fee_amount + customer_paid_shipping_fee_refund_amount + shipping_cost_discount_amount + refund_shipping_cost_discount_amount + shipping_fee_subsidy_amount + return_shipping_fee_amount + shipping_insurance_amount + customer_shipping_fee_offset_amount + fbt_fulfillment_fee_amount + promo_shipping_incentive_amount.
+    * The final shipping fees. Applicable only for local sellers in UK and US.  Formula: fbm_shipping_cost_amount + fbt_shipping_cost_amount + signature_confirmation_fee_amount + customer_paid_shipping_fee_amount + customer_paid_shipping_fee_refund_amount + shipping_cost_discount_amount + refund_shipping_cost_discount_amount + shipping_fee_subsidy_amount + return_shipping_fee_amount + shipping_insurance_fee_amount + customer_shipping_fee_offset_amount + fbt_fulfillment_fee_amount + promo_shipping_incentive_amount.
     */
     'shippingCostAmount'?: string;
     /**

@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Product202309SearchProductsResponseDataProductsScheduledSale {
     /**
-    * Whether scheduled listing is enabled for this product. If true, scheduled_sale_time must be provided.
+    * Whether scheduled listing is enabled for this product. - `true`: Scheduled listing is enabled. `schedule_sale_time` contains the scheduled listing time. - `false`: Scheduled listing is not enabled.
     */
     'isEnabledScheduledSale'?: boolean;
     /**
-    * Scheduled listing time, expressed as a Unix timestamp in milliseconds; must be later than the current time and within 90 days, and is required when is_enabled_scheduled_sale is true.
+    * The scheduled listing time stored for the product, expressed as a Unix timestamp in milliseconds.
     */
     'scheduleSaleTime'?: number;
 

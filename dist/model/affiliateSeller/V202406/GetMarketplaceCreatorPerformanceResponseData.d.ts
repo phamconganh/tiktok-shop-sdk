@@ -11,6 +11,9 @@
  */
 import { AffiliateSeller202406GetMarketplaceCreatorPerformanceResponseDataCreator } from './GetMarketplaceCreatorPerformanceResponseDataCreator';
 export declare class AffiliateSeller202406GetMarketplaceCreatorPerformanceResponseData {
+    /**
+    * Data associated with the creator\'s TikTok profile.
+    */
     'creator'?: AffiliateSeller202406GetMarketplaceCreatorPerformanceResponseDataCreator;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

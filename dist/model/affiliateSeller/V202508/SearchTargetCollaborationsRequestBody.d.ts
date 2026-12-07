@@ -16,17 +16,20 @@ export declare class AffiliateSeller202508SearchTargetCollaborationsRequestBody 
     */
     'collaborationStatus'?: string;
     /**
-    * Filtering by acceptance status of creators who are invited to target collaborations. You can query based on: - \"ACCEPT\", it means creators have already added the products to the showcase - \"ALL\"\"\", it means regardless of whether the creator adds the product to the Showcase. By default, the target collaborations will be searched by \"ALL\" status.
+    * Filter target collaborations by the acceptance status of invited creators. Allowed values: - ACCEPT: The creators have added the products to their showcases. - ALL: Do not filter by whether the creators have added the products to their showcases. Default: ALL.
     */
     'creatorAcceptStatus'?: string;
     /**
-    * Creators\' TikTok User Open ID.[More details](https://partner.tiktokshop.com/docv2/page/3obfokj6)  - CREATOR_OPEN_ID: If you use CREATOR_OPEN_ID  to search, you can search for target collaboration information for a specified creator ID.
+    * The creator\'s TikTok User Open ID. Provide this field to filter target collaborations for the specified creator. [More details](https://partner.tiktokshop.com/docv2/page/3obfokj6)
     */
     'creatorUserOpenId'?: string;
     /**
     * Filtering by target collaborations\' free sample setting. You can query based on: - \"WITH_FREE_SAMPLE\" - \"ALL\" By default, the target collaborations will be searched by \"ALL\" setting.
     */
     'freeSampleSetting'?: string;
+    /**
+    * Search criteria for target collaborations. When this object is provided, provide both keyword_type and keyword.
+    */
     'searchParam'?: AffiliateSeller202508SearchTargetCollaborationsRequestBodySearchParam;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

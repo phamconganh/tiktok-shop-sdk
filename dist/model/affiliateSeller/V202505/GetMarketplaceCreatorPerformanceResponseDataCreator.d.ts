@@ -28,11 +28,17 @@ import { AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreato
 import { AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorVideoGpm } from './GetMarketplaceCreatorPerformanceResponseDataCreatorVideoGpm';
 import { AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorVideoGpmRange } from './GetMarketplaceCreatorPerformanceResponseDataCreatorVideoGpmRange';
 export declare class AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreator {
+    /**
+    * Metadata and data associated with the creator\'s TikTok profile avatar.
+    */
     'avatar'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorAvatar;
     /**
     * The average commission rate in hundredths of a percent. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
     */
     'avgCommissionRate'?: number;
+    /**
+    * The range of average commission rates associated with the creator. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'avgCommissionRateRange'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorAvgCommissionRateRange;
     /**
     * Average e-commerce live stream comments.
@@ -66,7 +72,13 @@ export declare class AffiliateSeller202505GetMarketplaceCreatorPerformanceRespon
     * Average e-commerce video shares.
     */
     'avgEcVideoShareCount'?: number;
+    /**
+    * Average GMV per buyer metadata and data associated with the creator. Note that this property is included if the target market is `US` only. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'avgGmvPerBuyer'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorAvgGmvPerBuyer;
+    /**
+    * The range of average GMV per buyer associated with the creator. Note that this property is included if the target market is `US` only. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'avgGmvPerBuyerRange'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorAvgGmvPerBuyerRange;
     /**
     * The biography description associated with the creator.
@@ -89,7 +101,7 @@ export declare class AffiliateSeller202505GetMarketplaceCreatorPerformanceRespon
     */
     'contentGmvDistribution'?: Array<AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorContentGmvDistribution>;
     /**
-    * The number of e-commerce livestreams associated with the creator.
+    * The number of the creator\'s e-commerce livestreams in the last 30 days.
     */
     'ecLiveCount'?: number;
     /**
@@ -97,35 +109,59 @@ export declare class AffiliateSeller202505GetMarketplaceCreatorPerformanceRespon
     */
     'ecLiveEngagementRate'?: string;
     /**
-    * The number of e-commerce video posts associated with the creator.
+    * The number of e-commerce videos published by the creator in the last 30 days.
     */
     'ecVideoCount'?: number;
     /**
     * The creator\'s follower count.
     */
     'followerCount'?: number;
+    /**
+    * Gross merchandise value (GMV) metadata and data associated with the creator. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'gmv'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorGmv;
+    /**
+    * The range of GMV values associated with this creator. Note that this property is included if the target market is `US` only. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'gmvRange'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorGmvRange;
+    /**
+    * GMV per mille (GPM) metadata and data associated with the creator. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'gpm'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorGpm;
+    /**
+    * The range of GPM values associated with the creator. Note that this property is included if the target market is `US`. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'gpmRange'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorGpmRange;
+    /**
+    * Livestream GMV metadata and data associated with the creator. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'liveGmv'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorLiveGmv;
+    /**
+    * Livestream GMV per mille (GPM) metadata and data associated with the creator. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'liveGpm'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorLiveGpm;
+    /**
+    * The range of livestream GPM values associted with the creator. Note that this property is included if the target market is `US` only. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'liveGpmRange'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorLiveGpmRange;
     /**
     * TikTok nickname.
     */
     'nickname'?: string;
+    /**
+    * The range of original prices for products promoted by the creator in the last 30 days.
+    */
     'productOriginalPriceRange'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorProductOriginalPriceRange;
     /**
-    * The URL for the creator\'s TikTok profile page.
+    * The TikTok app URI for the creator\'s profile page.
     */
     'profileTtUri'?: string;
     /**
-    * The number of promoted products associated with the creator.
+    * The number of products promoted by the creator in the last 30 days.
     */
     'promotedProductNum'?: number;
     /**
-    * The region associated with the creator.
+    * The region where the creator selects products to promote.
     */
     'selectionRegion'?: string;
     /**
@@ -136,13 +172,25 @@ export declare class AffiliateSeller202505GetMarketplaceCreatorPerformanceRespon
     * The total number of units sold. Units are indexed to SKU. Note that if the creator has not given permission for precise data sharing, this property will not be present.
     */
     'unitsSold'?: number;
+    /**
+    * The range of minimum number of units sold to maximum number of units sold over the lifetime of the creator account. Note that this property is included if the target market is `US` only. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'unitsSoldRange'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorUnitsSoldRange;
     /**
     * TikTok user name.
     */
     'username'?: string;
+    /**
+    * The video GMV metadata and data associated with the creator. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'videoGmv'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorVideoGmv;
+    /**
+    * Video GMV per mille (GPM) metadata and data associated with the creator. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'videoGpm'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorVideoGpm;
+    /**
+    * The range of video GPM values associted with the creator. Note that this property is included if the target market is `US`. Note that if the creator has not given permission for precise data sharing, these properties will not be present.
+    */
     'videoGpmRange'?: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponseDataCreatorVideoGpmRange;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

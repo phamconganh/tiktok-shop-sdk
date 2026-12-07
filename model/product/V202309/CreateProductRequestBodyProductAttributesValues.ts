@@ -11,12 +11,17 @@
  */
 
 import { RequestFile } from '../../models';
+import { Product202309CreateProductRequestBodyProductAttributesValuesMetricStandardInfo } from './CreateProductRequestBodyProductAttributesValuesMetricStandardInfo';
 
 export class Product202309CreateProductRequestBodyProductAttributesValues {
     /**
     * The ID of a built-in product attribute value, retrieved from the [Get Attributes API](https://partner.tiktokshop.com/docv2/page/6509c5784a0bb702c0561cc8). 
     */
     'id'?: string;
+    /**
+    * Defines the measurement template information used to describe the measurement standards and metric values configured for the product.
+    */
+    'metricStandardInfo'?: Product202309CreateProductRequestBodyProductAttributesValuesMetricStandardInfo;
     /**
     * A self-defined custom product attribute value if the built-in values do not satisfy your needs. The system will auto-generate an ID after listing.  **Note**:  - No duplicates allowed under the same attribute. - Max length: 2000 characters
     */
@@ -29,6 +34,11 @@ export class Product202309CreateProductRequestBodyProductAttributesValues {
             "name": "id",
             "baseName": "id",
             "type": "string"
+        },
+        {
+            "name": "metricStandardInfo",
+            "baseName": "metric_standard_info",
+            "type": "Product202309CreateProductRequestBodyProductAttributesValuesMetricStandardInfo"
         },
         {
             "name": "name",

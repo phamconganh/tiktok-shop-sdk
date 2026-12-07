@@ -15,10 +15,10 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliateSeller202507SellerReviewSampleApplicationsRequestBody } from '../model/affiliateSeller/V202507/SellerReviewSampleApplicationsRequestBody';
-import { AffiliateSeller202507SellerReviewSampleApplicationsResponse } from '../model/affiliateSeller/V202507/SellerReviewSampleApplicationsResponse';
-import { AffiliateSeller202507SellerSearchSampleApplicationsRequestBody } from '../model/affiliateSeller/V202507/SellerSearchSampleApplicationsRequestBody';
-import { AffiliateSeller202507SellerSearchSampleApplicationsResponse } from '../model/affiliateSeller/V202507/SellerSearchSampleApplicationsResponse';
+import { AffiliateSeller202507ReviewaSampleApplicationRequestBody } from '../model/affiliateSeller/V202507/ReviewaSampleApplicationRequestBody';
+import { AffiliateSeller202507ReviewaSampleApplicationResponse } from '../model/affiliateSeller/V202507/ReviewaSampleApplicationResponse';
+import { AffiliateSeller202507SearchSampleApplicationsRequestBody } from '../model/affiliateSeller/V202507/SearchSampleApplicationsRequestBody';
+import { AffiliateSeller202507SearchSampleApplicationsResponse } from '../model/affiliateSeller/V202507/SearchSampleApplicationsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -92,15 +92,15 @@ export class AffiliateSellerV202507Api {
     }
 
     /**
-     * This API allows the seller to approve or reject the creator\'s sample application in an open collaboration. When rejecting an application, the seller must provide a specific reason. This API facilitates the management of sample applications by giving sellers the ability to review and update applications according to their criteria and requirements.
-     * @summary SellerReviewSampleApplications
+     * This API allows the seller to approve or reject a creator\'s sample application in an open collaboration. Only applications in the PENDING status can be approved or rejected. When rejecting an application, the seller must provide a supported rejection reason.
+     * @summary ReviewaSampleApplication
      * @param applicationId The unique id of sample request application ID
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
-     * @param SellerReviewSampleApplicationsRequestBody 
+     * @param ReviewaSampleApplicationRequestBody 
      */
-    public async SampleApplicationsApplicationIdReviewPost (applicationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, SellerReviewSampleApplicationsRequestBody?: AffiliateSeller202507SellerReviewSampleApplicationsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202507SellerReviewSampleApplicationsResponse;  }> {
+    public async SampleApplicationsApplicationIdReviewPost (applicationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, ReviewaSampleApplicationRequestBody?: AffiliateSeller202507ReviewaSampleApplicationRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202507ReviewaSampleApplicationResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_seller/202507/sample_applications/{application_id}/review'
             .replace('{' + 'application_id' + '}', encodeURIComponent(String(applicationId)));
         let localVarQueryParameters: any = {};
@@ -146,7 +146,7 @@ export class AffiliateSellerV202507Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(SellerReviewSampleApplicationsRequestBody, "AffiliateSeller202507SellerReviewSampleApplicationsRequestBody")
+            body: ObjectSerializer.serialize(ReviewaSampleApplicationRequestBody, "AffiliateSeller202507ReviewaSampleApplicationRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -165,13 +165,13 @@ export class AffiliateSellerV202507Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202507SellerReviewSampleApplicationsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202507ReviewaSampleApplicationResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202507SellerReviewSampleApplicationsResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202507ReviewaSampleApplicationResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -183,15 +183,15 @@ export class AffiliateSellerV202507Api {
     }
     /**
      * This API is provided for sellers to query sample applications based on various criteria such as products, creators, or application statuses. By using this API, sellers can retrieve detailed information about sample application records, including the creator\'s information and the specifics of each application.
-     * @summary SellerSearchSampleApplications
+     * @summary SearchSampleApplications
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken The pagination token from the previous response. Omit this parameter or leave it empty when requesting the first page. For each subsequent request, keep the search filters unchanged and pass the previous response\&#39;s next_page_token as page_token. You can query only the latest 10,000 sample applications. When you reach this boundary, narrow the search criteria instead of continuing pagination.
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 50.
      * @param shopCipher 
-     * @param SellerSearchSampleApplicationsRequestBody 
+     * @param SearchSampleApplicationsRequestBody 
      */
-    public async SampleApplicationsSearchPost (xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SellerSearchSampleApplicationsRequestBody?: AffiliateSeller202507SellerSearchSampleApplicationsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202507SellerSearchSampleApplicationsResponse;  }> {
+    public async SampleApplicationsSearchPost (xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SearchSampleApplicationsRequestBody?: AffiliateSeller202507SearchSampleApplicationsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202507SearchSampleApplicationsResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_seller/202507/sample_applications/search';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -239,7 +239,7 @@ export class AffiliateSellerV202507Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(SellerSearchSampleApplicationsRequestBody, "AffiliateSeller202507SellerSearchSampleApplicationsRequestBody")
+            body: ObjectSerializer.serialize(SearchSampleApplicationsRequestBody, "AffiliateSeller202507SearchSampleApplicationsRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -258,13 +258,13 @@ export class AffiliateSellerV202507Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202507SellerSearchSampleApplicationsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202507SearchSampleApplicationsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202507SellerSearchSampleApplicationsResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202507SearchSampleApplicationsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

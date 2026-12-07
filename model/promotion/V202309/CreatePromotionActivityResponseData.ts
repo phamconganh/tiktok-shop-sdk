@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Promotion202309CreatePromotionActivityResponseData {
     /**
-    * A unique ID that identifies different activities.
+    * On success, the ID of the created activity. Use it as `activity_id` when adding products or SKUs with [Update Activity Product](https://partner.tiktokshop.com/docv2/page/650d32c42aaa3602b86ccb5c).
     */
     'activityId'?: string;
     /**

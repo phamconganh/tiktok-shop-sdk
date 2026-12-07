@@ -11,7 +11,7 @@
  */
 export declare class Product202309CreateProductResponseDataWarnings {
     /**
-    * A warning message for any critical problems/blockers. Please respond in a timely manner.
+    * A warning message that the API caller should review and address when applicable. Its presence does not by itself mean the Create Product operation failed.
     */
     'message'?: string;
     static discriminator: string | undefined;

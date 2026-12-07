@@ -23,7 +23,13 @@ export class Analytics202512GetShopLIVEProductsPerformanceListResponseDataProduc
     * Product name
     */
     'name'?: string;
+    /**
+    * Sales performance for the product in the LIVE session, including average price, orders, customers, GMV, and items sold.
+    */
     'sales'?: Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsSales;
+    /**
+    * Traffic performance for the product in the LIVE session, including add-to-cart, click-to-order, CTR, GPM, product impressions, and product clicks.
+    */
     'traffic'?: Analytics202512GetShopLIVEProductsPerformanceListResponseDataProductsTraffic;
 
     static discriminator: string | undefined = undefined;

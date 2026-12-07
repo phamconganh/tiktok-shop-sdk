@@ -70,16 +70,16 @@ class ProductV202602Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Retrieve a list of product recommended packages. (Only available in BR and MX)
-     * @summary GetRecommendedProductPackage
+     * Retrieve recommended weight and dimension ranges for product packages. Only available in BR and MX.
+     * @summary GetProductPackageRecommendations
      * @param pageSize The number of results to be returned per page. Valid range: [1-100]
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param shopCipher
-     * @param GetRecommendedProductPackageRequestBody
+     * @param GetProductPackageRecommendationsRequestBody
      */
-    async PackagesRecommendPost(pageSize, xTtsAccessToken, contentType, pageToken, shopCipher, GetRecommendedProductPackageRequestBody, options = { headers: {} }) {
+    async PackagesRecommendPost(pageSize, xTtsAccessToken, contentType, pageToken, shopCipher, GetProductPackageRecommendationsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/product/202602/packages/recommend';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -124,7 +124,7 @@ class ProductV202602Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(GetRecommendedProductPackageRequestBody, "Product202602GetRecommendedProductPackageRequestBody")
+            body: models_1.ObjectSerializer.serialize(GetProductPackageRecommendationsRequestBody, "Product202602GetProductPackageRecommendationsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -148,7 +148,7 @@ class ProductV202602Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Product202602GetRecommendedProductPackageResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Product202602GetProductPackageRecommendationsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

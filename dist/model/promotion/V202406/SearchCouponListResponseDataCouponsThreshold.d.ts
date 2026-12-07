@@ -11,6 +11,9 @@
  */
 import { Promotion202406SearchCouponListResponseDataCouponsThresholdMinSpend } from './SearchCouponListResponseDataCouponsThresholdMinSpend';
 export declare class Promotion202406SearchCouponListResponseDataCouponsThreshold {
+    /**
+    * When `threshold.type == \'MIN_SPEND\'`, a customer must purchase products from the range defined by `product_scope` with a monetary amount greater than or equal to this value, or the customer cannot use the coupon.
+    */
     'minSpend'?: Promotion202406SearchCouponListResponseDataCouponsThresholdMinSpend;
     /**
     * The type of purchase criteria. Possible enumerations are: - `NONE`: No minimum purchase criteria. - `MIN_SPEND`: Buyer must meet or exceed the minimum spend criteria with eligible products.

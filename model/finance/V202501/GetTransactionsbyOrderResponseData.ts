@@ -15,7 +15,7 @@ import { Finance202501GetTransactionsbyOrderResponseDataSkuTransactions } from '
 
 export class Finance202501GetTransactionsbyOrderResponseData {
     /**
-    * The three-digit currency code in ISO 4217 format. 
+    * The three-letter currency code in ISO 4217 format.
     */
     'currency'?: string;
     /**
@@ -23,7 +23,7 @@ export class Finance202501GetTransactionsbyOrderResponseData {
     */
     'feeAndTaxAmount'?: string;
     /**
-    * The creation time of the order. Unix timestamp.
+    * The creation time of the order, as a Unix timestamp in seconds.
     */
     'orderCreateTime'?: number;
     /**

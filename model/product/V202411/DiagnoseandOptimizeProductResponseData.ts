@@ -19,6 +19,9 @@ export class Product202411DiagnoseandOptimizeProductResponseData {
     * Product diagnosis and optimization information.
     */
     'diagnoses'?: Array<Product202411DiagnoseandOptimizeProductResponseDataDiagnoses>;
+    /**
+    * Product listing quality information.
+    */
     'listingQuality'?: Product202411DiagnoseandOptimizeProductResponseDataListingQuality;
 
     static discriminator: string | undefined = undefined;

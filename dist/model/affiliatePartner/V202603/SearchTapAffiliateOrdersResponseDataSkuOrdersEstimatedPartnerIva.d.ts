@@ -9,9 +9,9 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-export declare class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva {
+export declare class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva {
     /**
-    * Tax amount, such as Rp 1000
+    * The estimated IVA tax amount without a currency symbol. Use `currency` to identify the currency.
     */
     'amount'?: string;
     /**

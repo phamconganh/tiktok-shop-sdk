@@ -19,13 +19,20 @@ export class AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCo
     */
     'contentCreatorCount'?: number;
     /**
+    * Unix timestamp, in seconds, when the target collaboration was created.
+    */
+    'createTime'?: number;
+    /**
     * The count of creators invited in the target collaboration.
     */
     'creatorInivitedCount'?: number;
     /**
-    * The end time of the target collaboration.
+    * Unix timestamp, in seconds, when the target collaboration ends.
     */
     'endTime'?: number;
+    /**
+    * The free sample rules set by the seller in the target collaboration.
+    */
     'freeSampleRule'?: AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborationsFreeSampleRule;
     /**
     * Target collaboration ID.
@@ -44,11 +51,11 @@ export class AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCo
     */
     'productCount'?: number;
     /**
-    * This field indicates the number of creators who added the product to the showcase from target collaboration.
+    * The number of creators in the target collaboration who added at least one of its products to their showcase.
     */
     'showcaseCreatorCount'?: number;
     /**
-    * The start time of the target collaboration. 
+    * Unix timestamp, in seconds, when the target collaboration starts.
     */
     'startTime'?: number;
     /**
@@ -56,7 +63,7 @@ export class AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCo
     */
     'type'?: string;
     /**
-    * The update time of the target collaboration.
+    * Unix timestamp, in seconds, when the target collaboration was last updated.
     */
     'updateTime'?: number;
 
@@ -66,6 +73,11 @@ export class AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCo
         {
             "name": "contentCreatorCount",
             "baseName": "content_creator_count",
+            "type": "number"
+        },
+        {
+            "name": "createTime",
+            "baseName": "create_time",
             "type": "number"
         },
         {

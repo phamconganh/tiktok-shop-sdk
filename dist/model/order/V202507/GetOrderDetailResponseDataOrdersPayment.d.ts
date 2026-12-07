@@ -15,7 +15,7 @@ export declare class Order202507GetOrderDetailResponseDataOrdersPayment {
     */
     'buyerServiceFee'?: string;
     /**
-    * Currency for payment.
+    * The ISO 4217 currency code for monetary amounts in this payment object.
     */
     'currency'?: string;
     /**
@@ -51,7 +51,7 @@ export declare class Order202507GetOrderDetailResponseDataOrdersPayment {
     */
     'paymentDiscountServiceFee'?: string;
     /**
-    * Discount applied to the order funded by a payment platform
+    * The portion of `platform_discount` funded by a payment platform. This amount is already included in `platform_discount`.
     */
     'paymentPlatformDiscount'?: string;
     /**

@@ -15,7 +15,7 @@ import { Logistics202309GetWarehouseDeliveryOptionsResponseDataDeliveryOptions }
 
 export class Logistics202309GetWarehouseDeliveryOptionsResponseData {
     /**
-    * List of deliver options available through the seller\'s warehouse, and the respective carriers and attribute restrictions depending on the commodity.
+    * Delivery options available for the seller\'s warehouse or assignable to a product, depending on `scope`. Each option identifies its supported platforms. Options returned for `WAREHOUSE` may also include applicable weight and dimension limits.
     */
     'deliveryOptions'?: Array<Logistics202309GetWarehouseDeliveryOptionsResponseDataDeliveryOptions>;
 

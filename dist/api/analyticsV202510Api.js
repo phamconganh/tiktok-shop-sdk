@@ -75,8 +75,8 @@ class AnalyticsV202510Api {
      * @param liveId TTS LIVE session ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Page token, indicating the current position. The page_token is empty by default, indicating first position.
-     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
+     * @param pageToken Token that identifies the page to retrieve. Omit it for the first page; for later pages, pass the next_page_token returned by the previous response.
+     * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered. If omitted, the shop\&#39;s local currency is used.
      * @param shopCipher
      */
     async ShopLivesLiveIdPerformancePerMinutesGet(liveId, xTtsAccessToken, contentType, pageToken, currency, shopCipher, options = { headers: {} }) {

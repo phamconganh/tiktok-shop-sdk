@@ -15,7 +15,7 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Fulfillment202508TTSTrackingValidationResponse } from '../model/fulfillment/V202508/TTSTrackingValidationResponse';
+import { Fulfillment202508CheckTikTokShippingandCollectionbyTikTokCoverageResponse } from '../model/fulfillment/V202508/CheckTikTokShippingandCollectionbyTikTokCoverageResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,13 +90,13 @@ export class FulfillmentV202508Api {
 
     /**
      * Enables a seller or warehouse to validate whether a tracking number is covered by TikTok Shipping (TTS) or Collection by TikTok (CBT).   Available only in the **US Market**.
-     * @summary TTSTrackingValidation
+     * @summary CheckTikTokShippingandCollectionbyTikTokCoverage
      * @param trackingNumber The tracking number provided by shipping provider
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
      */
-    public async TtsTrackingValidationGet (trackingNumber: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Fulfillment202508TTSTrackingValidationResponse;  }> {
+    public async TtsTrackingValidationGet (trackingNumber: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Fulfillment202508CheckTikTokShippingandCollectionbyTikTokCoverageResponse;  }> {
         const localVarPath = this.basePath + '/fulfillment/202508/tts_tracking_validation';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -163,13 +163,13 @@ export class FulfillmentV202508Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Fulfillment202508TTSTrackingValidationResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Fulfillment202508CheckTikTokShippingandCollectionbyTikTokCoverageResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Fulfillment202508TTSTrackingValidationResponse");
+                            body = ObjectSerializer.deserialize(body, "Fulfillment202508CheckTikTokShippingandCollectionbyTikTokCoverageResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

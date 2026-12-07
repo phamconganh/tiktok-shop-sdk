@@ -11,11 +11,11 @@
  */
 export declare class Fulfillment202309BatchShipPackagesRequestBodyPackagesPickupSlot {
     /**
-    * The end date and time of the package pickup time slot. Unix timestamp.
+    * The end of the package pickup time slot, as a Unix timestamp in seconds.
     */
     'endTime'?: number;
     /**
-    * The start date and time of the package pickup time slot. Unix timestamp.
+    * The start of the package pickup time slot, as a Unix timestamp in seconds.
     */
     'startTime'?: number;
     static discriminator: string | undefined;

@@ -31,6 +31,11 @@ Product202507ReplicateProductRequestBodyReplicateTargetSkus.attributeTypeMap = [
         "type": "Product202507ReplicateProductRequestBodyReplicateTargetSkusPrice"
     },
     {
+        "name": "sellerSku",
+        "baseName": "seller_sku",
+        "type": "string"
+    },
+    {
         "name": "sourceSkuId",
         "baseName": "source_sku_id",
         "type": "string"

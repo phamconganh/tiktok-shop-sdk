@@ -11,7 +11,7 @@
  */
 export declare class ReturnRefund202601GetDecisionEligibilityResponseDataDecisionsAvailableRejectReasons {
     /**
-    * The reject reason name seller can use to reject buyer\'s return or cancellation request.
+    * The machine-readable name of the rejection reason.
     */
     'name'?: string;
     /**

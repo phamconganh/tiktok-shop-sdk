@@ -90,7 +90,7 @@ export class FulfillmentV202512Api {
     }
 
     /**
-     * Use this API to ship orders (purchase labels). This API is region specific to the US and JP. The shipping fee and delivery time is an estimate only and is based on the package dimensions and weight you provided. Based on the package attributes, options listed below may differ from your shipping subscriptions.
+     * Use this API to ship orders (purchase labels). We recommend using the latest version of this API 202512, which is available in the US, UK, EMEA, and JP regions. Version 202309 is available for the US region only. The shipping fee and delivery time is an estimate only and is based on the package dimensions and weight you provided.
      * @summary CreatePackages
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json

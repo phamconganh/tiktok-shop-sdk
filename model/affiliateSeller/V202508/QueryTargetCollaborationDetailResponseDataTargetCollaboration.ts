@@ -30,9 +30,12 @@ export class AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTarg
     */
     'creators'?: Array<AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationCreators>;
     /**
-    * The end time of the target collaboration.
+    * The end time of the target collaboration, as a Unix timestamp in seconds.
     */
     'endTime'?: number;
+    /**
+    * The free sample rules set by the seller in the target collaboration.
+    */
     'freeSampleRule'?: AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationFreeSampleRule;
     /**
     * Target collaboration ID.
@@ -54,13 +57,20 @@ export class AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTarg
     * The information of products in the target collaboration.
     */
     'products'?: Array<AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationProducts>;
+    /**
+    * Sample fulfillment content type of the target collaboration. Valid values: NO_PREFERENCE, SHOPPABLE_LIVE. Target collaborations created before this change return NO_PREFERENCE.
+    */
+    'sampleFulfillmentContentType'?: string;
+    /**
+    * Contact information for the seller in the target collaboration.
+    */
     'sellerContactInfo'?: AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationSellerContactInfo;
     /**
     * This field indicates the number of creators who added the product to the showcase from target collaboration. The count will only include the NORMAL state.
     */
     'showcaseCreatorCount'?: number;
     /**
-    * The start time of the target collaboration.
+    * The start time of the target collaboration, as a Unix timestamp in seconds.
     */
     'startTime'?: number;
     /**
@@ -68,7 +78,7 @@ export class AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTarg
     */
     'type'?: string;
     /**
-    * The update time of the target collaboration.
+    * The update time of the target collaboration, as a Unix timestamp in seconds.
     */
     'updateTime'?: number;
 
@@ -124,6 +134,11 @@ export class AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTarg
             "name": "products",
             "baseName": "products",
             "type": "Array<AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaborationProducts>"
+        },
+        {
+            "name": "sampleFulfillmentContentType",
+            "baseName": "sample_fulfillment_content_type",
+            "type": "string"
         },
         {
             "name": "sellerContactInfo",

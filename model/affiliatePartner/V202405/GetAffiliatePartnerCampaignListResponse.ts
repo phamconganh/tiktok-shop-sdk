@@ -18,6 +18,9 @@ export class AffiliatePartner202405GetAffiliatePartnerCampaignListResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: AffiliatePartner202405GetAffiliatePartnerCampaignListResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

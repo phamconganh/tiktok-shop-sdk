@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliateCreator202504CreatorGeneratePublisherLinkRequestBody } from '../model/affiliateCreator/V202504/CreatorGeneratePublisherLinkRequestBody';
-import { AffiliateCreator202504CreatorGeneratePublisherLinkResponse } from '../model/affiliateCreator/V202504/CreatorGeneratePublisherLinkResponse';
+import { AffiliateCreator202504GeneratePublisherSharingLinksinBatchRequestBody } from '../model/affiliateCreator/V202504/GeneratePublisherSharingLinksinBatchRequestBody';
+import { AffiliateCreator202504GeneratePublisherSharingLinksinBatchResponse } from '../model/affiliateCreator/V202504/GeneratePublisherSharingLinksinBatchResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -91,13 +91,13 @@ export class AffiliateCreatorV202504Api {
 
     /**
      * You can use this API to generate material sharing links for a specific publisher. After that, you can share the link with the publisher. Right now, the material type must be `PRODUCT`. Please ensure that the material is included in the campaign by using [Generate Multi Affiliate Partner Campaign Product Links](generate-multi-affiliate-partner-campaign-product-links).
-     * @summary CreatorGeneratePublisherLink
+     * @summary GeneratePublisherSharingLinksinBatch
      * @param publisherId The publisher id in partner\&#39;s system
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param CreatorGeneratePublisherLinkRequestBody 
+     * @param GeneratePublisherSharingLinksinBatchRequestBody 
      */
-    public async AffiliateSharingLinksPublisherPublisherIdGenerateBatchPost (publisherId: string, xTtsAccessToken: string, contentType: string, CreatorGeneratePublisherLinkRequestBody?: AffiliateCreator202504CreatorGeneratePublisherLinkRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202504CreatorGeneratePublisherLinkResponse;  }> {
+    public async AffiliateSharingLinksPublisherPublisherIdGenerateBatchPost (publisherId: string, xTtsAccessToken: string, contentType: string, GeneratePublisherSharingLinksinBatchRequestBody?: AffiliateCreator202504GeneratePublisherSharingLinksinBatchRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202504GeneratePublisherSharingLinksinBatchResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_creator/202504/affiliate_sharing_links/publisher/{publisher_id}/generate_batch'
             .replace('{' + 'publisher_id' + '}', encodeURIComponent(String(publisherId)));
         let localVarQueryParameters: any = {};
@@ -139,7 +139,7 @@ export class AffiliateCreatorV202504Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(CreatorGeneratePublisherLinkRequestBody, "AffiliateCreator202504CreatorGeneratePublisherLinkRequestBody")
+            body: ObjectSerializer.serialize(GeneratePublisherSharingLinksinBatchRequestBody, "AffiliateCreator202504GeneratePublisherSharingLinksinBatchRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -158,13 +158,13 @@ export class AffiliateCreatorV202504Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202504CreatorGeneratePublisherLinkResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202504GeneratePublisherSharingLinksinBatchResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202504CreatorGeneratePublisherLinkResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202504GeneratePublisherSharingLinksinBatchResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

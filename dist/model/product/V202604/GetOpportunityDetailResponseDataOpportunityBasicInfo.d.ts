@@ -39,7 +39,7 @@ export declare class Product202604GetOpportunityDetailResponseDataOpportunityBas
     */
     'categoryNameLevel3'?: string;
     /**
-    * Opportunity creation timestamp, second-level timestamp
+    * The opportunity creation time as a Unix timestamp in seconds (UTC).
     */
     'createTime'?: number;
     /**
@@ -47,7 +47,11 @@ export declare class Product202604GetOpportunityDetailResponseDataOpportunityBas
     */
     'expireTime'?: number;
     /**
-    * Type of opportunity: PRODUCT（品线索）/ KEYWORD（词线索）/ CATEGORY（类目线索）
+    * Product ID on the reference source.
+    */
+    'externalProductId'?: string;
+    /**
+    * The opportunity type. Possible values: - PRODUCT: A product opportunity. - KEYWORD: A keyword opportunity. - CATEGORY: A category opportunity.
     */
     'opportunityType'?: string;
     /**
@@ -59,17 +63,29 @@ export declare class Product202604GetOpportunityDetailResponseDataOpportunityBas
     */
     'referenceImages'?: Array<string>;
     /**
-    * Reference price of the product to list.
+    * The reference price for the product to list, formatted with the applicable currency symbol and three decimal places. If both price boundaries are available, the value is returned as a range; if one is available, a single price is returned; if neither is available, an empty string is returned.
     */
     'referencePrice'?: string;
     /**
-    * Rewards that sellers can gain by listing products as required.
+    * The reference platform code, returned only when `external_product_id` is present. Possible values: - `1`: SHOPEE - `2`: AMAZON - `3`: LOOKFANTASTIC - `4`: WALMART - `5`: TTS - `6`: ASOS - `7`: UNIVERSAL_PRODUCT - `8`: DTCNEXUS - `9`: TEMU - `10`: SHOPIFY - `11`: NEXUS_SHOPIFY - `12`: SHEIN - `13`: PIXEL - `14`: SHOPIFY_NON_1P - `15`: MIRAVIA - `16`: RAKUTEN - `17`: EBAY - `18`: ONBUY - `19`: MERCADO_LIBRE - `20`: ALLEGRO - `21`: BOL - `22`: DTC
+    */
+    'referenceSource'?: string;
+    /**
+    * Comma-separated descriptions of rewards that sellers can gain by listing products as required. Values are localized when a translation is available; otherwise, the configured reward description is returned.
     */
     'rewardInfo'?: string;
     /**
     * Opportunity status: ACTIVE / EXPIRED / FULFILLED(已提报)
     */
     'status'?: string;
+    /**
+    * Tag codes for the opportunity. The available codes depend on seller and market configuration. Examples for Latam include `core_product` and `top_product`.
+    */
+    'tagCodes'?: Array<string>;
+    /**
+    * Comma-separated display values for the opportunity tags. Each value is localized when a translation is available; otherwise, the configured tag description or tag code is returned.
+    */
+    'tags'?: string;
     /**
     * Opportunity title.
     */

@@ -16,28 +16,31 @@ export declare class AffiliatePartner202405EditAffiliatePartnerCampaignRequestBo
     */
     'campaignEndTime'?: number;
     /**
-    * The scheduled start time in Unix epoch time format for the campaign. Note that this field can be updated when the campaign status is set to `READY` or `UPCOMING` only.
+    * The scheduled campaign start time as a Unix timestamp in seconds. This field can be updated only when the campaign status is `READY` or `UPCOMING`.
     */
     'campaignStartTime'?: number;
     /**
-    * The total commission rate in hundreds of a percent (0.01%) units proposed by the affiliate partner for display to sellers. Commission rate must be greater than 100 and less than 8000.
+    * The total commission rate, in units of 0.01%, proposed by the affiliate partner for display to sellers. The value must be between 100 and 8000, inclusive.
     */
     'commissionRate'?: number;
+    /**
+    * The partner\'s contact information.
+    */
     'contactInfo'?: AffiliatePartner202405EditAffiliatePartnerCampaignRequestBodyContactInfo;
     /**
-    * The campaign description. The campaign description must be less than 1000 characters.
+    * The campaign description. It must contain 1 to 1000 characters and must not start with a space.
     */
     'description'?: string;
     /**
-    * The campaign name. The campaign name must be less than 50 characters.
+    * The campaign name. It must contain 1 to 50 characters and must not start with a space.
     */
     'name'?: string;
     /**
-    * The scheduled end time in Unix epoch time format for seller product registration. This field is no longer editable when the campaign status is set to `CLOSED`.
+    * The scheduled end time for seller product registration, as a Unix timestamp in seconds. This field is no longer editable when the campaign status is `CLOSED`.
     */
     'registrationEndTime'?: number;
     /**
-    * The scheduled start time in Unix epoch format for seller product registration. Note that this field can be updated when the campaign status is set to `READY` or `UPCOMING` only.
+    * The scheduled start time for seller product registration, as a Unix timestamp in seconds. This field can be updated only when the campaign status is `READY` or `UPCOMING`.
     */
     'registrationStartTime'?: number;
     /**

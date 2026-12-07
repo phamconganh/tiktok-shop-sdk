@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { ReturnRefund202602CalculateRefundResponseDataOrderRefundAmount } from './CalculateRefundResponseDataOrderRefundAmount';
 
 export class ReturnRefund202602CalculateRefundResponseData {
+    /**
+    * Refund amount to buyer.
+    */
     'orderRefundAmount'?: ReturnRefund202602CalculateRefundResponseDataOrderRefundAmount;
 
     static discriminator: string | undefined = undefined;

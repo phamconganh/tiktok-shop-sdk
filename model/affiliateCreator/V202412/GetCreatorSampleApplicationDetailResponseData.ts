@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { AffiliateCreator202412GetCreatorSampleApplicationDetailResponseDataSampleApplication } from './GetCreatorSampleApplicationDetailResponseDataSampleApplication';
 
 export class AffiliateCreator202412GetCreatorSampleApplicationDetailResponseData {
+    /**
+    * The sample application information.
+    */
     'sampleApplication'?: AffiliateCreator202412GetCreatorSampleApplicationDetailResponseDataSampleApplication;
 
     static discriminator: string | undefined = undefined;

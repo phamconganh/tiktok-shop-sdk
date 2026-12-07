@@ -11,7 +11,7 @@
  */
 export declare class Promotion202309UpdatePromotionActivityRequestBodyParticipationLimit {
     /**
-    * Determines whether the promotion activity limits the number of times each buyer can receive its benefit. e.g.: - `BUYER_NO_LIMIT`: No limit for buyer​s. Buyers can benefit from this promotion across multiple orders. - `BUYER_LIMIT_ONLY_ONE`: Buyers can benefit from this promotion activity for no more than one order. ​Default: `BUYER_NO_LIMIT`
+    * Determines whether the promotion limits how many orders each buyer can receive the benefit from. - `BUYER_NO_LIMIT`: Buyers can receive the benefit across multiple orders. - `BUYER_LIMIT_ONLY_ONE`: Each buyer can receive the benefit for no more than one order.
     */
     'type'?: string;
     static discriminator: string | undefined;

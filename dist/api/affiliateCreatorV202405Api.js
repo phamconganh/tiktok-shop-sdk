@@ -71,16 +71,16 @@ class AffiliateCreatorV202405Api {
     }
     /**
      * This API is used to search the information of products with open collaboration by category, commission rate, and keywords. It will return all products on the TikTok Shop Affiliate Product Marketplace that are in an open collaboration. Creators can only search for open collaboration within the regions they are registered in the affiliate.
-     * @summary CreatorSearchOpenCollaborationProduct
+     * @summary SearchOpenCollaborationProducts
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 20.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken Pagination token. Leave this parameter empty in the first request. To retrieve the next page, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same &#x60;category&#x60;, &#x60;commission_rate_range&#x60;, &#x60;sales_price_range&#x60;, &#x60;title_keywords&#x60;, &#x60;sort_field&#x60;, &#x60;sort_order&#x60;, and &#x60;page_size&#x60; values. An empty &#x60;next_page_token&#x60; means there are no more pages.
      * @param sortField The returned results are sorted by the specified field.   Possible values: - commission_rate - product_sales_price - commission - units_sold  Specify the sort order using the &#x60;sort_order&#x60; parameter.
      * @param sortOrder The sort order for the objects in the response. Default: ASC Possible values: - ASC: Ascending order - DESC: Descending order
-     * @param CreatorSearchOpenCollaborationProductRequestBody
+     * @param SearchOpenCollaborationProductsRequestBody
      */
-    async OpenCollaborationsProductsSearchPost(pageSize, xTtsAccessToken, contentType, pageToken, sortField, sortOrder, CreatorSearchOpenCollaborationProductRequestBody, options = { headers: {} }) {
+    async OpenCollaborationsProductsSearchPost(pageSize, xTtsAccessToken, contentType, pageToken, sortField, sortOrder, SearchOpenCollaborationProductsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_creator/202405/open_collaborations/products/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -128,7 +128,7 @@ class AffiliateCreatorV202405Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(CreatorSearchOpenCollaborationProductRequestBody, "AffiliateCreator202405CreatorSearchOpenCollaborationProductRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchOpenCollaborationProductsRequestBody, "AffiliateCreator202405SearchOpenCollaborationProductsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -152,7 +152,7 @@ class AffiliateCreatorV202405Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateCreator202405CreatorSearchOpenCollaborationProductResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateCreator202405SearchOpenCollaborationProductsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -252,7 +252,7 @@ class AffiliateCreatorV202405Api {
         });
     }
     /**
-     * This API gets the creator profile information.
+     * This API gets profile information for the authenticated creator, who must have a configured sales region.
      * @summary GetCreatorProfile
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -324,7 +324,7 @@ class AffiliateCreatorV202405Api {
         });
     }
     /**
-     * This API adds the products to the creator\'s showcase. The platform will return the add status of the products, and error code and error message if the deletion fails.
+     * This API adds products to the authenticated creator\'s showcase. Global Shop users must have at least one selected region before calling this API. A successful API response can still contain `errors` for products that were not added; when there are no product-level addition errors, `errors` is omitted.
      * @summary AddShowcaseProducts
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -490,12 +490,12 @@ class AffiliateCreatorV202405Api {
         });
     }
     /**
-     * This API is used to search for creator\'s target collaborations and the products within these target collaborations.
+     * Searches for the authenticated creator\'s target collaborations and the products within them for the TikTok Shop specified by `shop_id`.
      * @summary SearchCreatorTargetCollaborations
      * @param pageSize The number of results to be returned per page. Valid range: [0-100].
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the next_page_token from a previous response. It is not needed for the first page.
+     * @param pageToken An opaque token used to retrieve the next page of a paginated result set. It is not needed for the first page. For each subsequent page, pass the previous response\&#39;s &#x60;next_page_token&#x60; unchanged as &#x60;page_token&#x60; and reuse the same &#x60;page_size&#x60;, &#x60;shop_id&#x60;, &#x60;keyword&#x60;, and &#x60;keyword_type&#x60; values, including whether optional &#x60;keyword&#x60; and &#x60;keyword_type&#x60; were omitted or provided.
      * @param SearchCreatorTargetCollaborationsRequestBody
      */
     async TargetCollaborationsSearchPost(pageSize, xTtsAccessToken, contentType, pageToken, SearchCreatorTargetCollaborationsRequestBody, options = { headers: {} }) {

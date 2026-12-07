@@ -15,7 +15,7 @@ export declare class Analytics202502GetLiveRoomUserPortraitsResponseDataAllFanIn
     */
     'type'?: string;
     /**
-    * The number of type
+    * The count for the corresponding follower-status indicator.
     */
     'value'?: string;
     static discriminator: string | undefined;

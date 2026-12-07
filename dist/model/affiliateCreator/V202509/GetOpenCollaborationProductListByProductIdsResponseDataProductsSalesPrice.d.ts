@@ -11,7 +11,7 @@
  */
 export declare class AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsSalesPrice {
     /**
-    * Currency symbol for sales area
+    * Currency code for the promotional price.
     */
     'currency'?: string;
     /**

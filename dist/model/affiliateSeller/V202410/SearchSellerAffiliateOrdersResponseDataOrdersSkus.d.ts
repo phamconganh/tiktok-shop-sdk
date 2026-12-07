@@ -21,25 +21,40 @@ import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusE
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission';
 import { AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice } from './SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice';
 export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus {
+    /**
+    * The portion of the actual creator bonus that you co-fund in commission boost.
+    */
     'actualCofundedCreatorBonusAmount'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCofundedCreatorBonusAmount;
+    /**
+    * The actual total sales value after deducting any refunds, used as a base for calculating commission. Formula: selling price * (order quantity - return/refund quantity)
+    */
     'actualCommissionBase'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualCommissionBase;
+    /**
+    * The actual commission that the seller will pay on sales. Formula: actual commission base * commission rate. This value is returned only when the order is generated directly by the seller\'s creator. For affiliate partner campaign orders, see `actual_paid_partner_commission`.
+    */
     'actualPaidCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidCommission;
+    /**
+    * The actual commission that a seller will pay on sales to affiliate partner. Formula: actual commission base * partner commission rate
+    */
     'actualPaidPartnerCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidPartnerCommission;
+    /**
+    * The actual Shop Ads commission the seller will pay on sales. Formula: actual commission base * Shop Ads commission rate
+    */
     'actualPaidShopAdsCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusActualPaidShopAdsCommission;
     /**
     * The ID of the TAP campaign in which the product is enrolled.
     */
     'campaignId'?: string;
     /**
-    * Determine order commission be calculated based on fixed commission model or tiering model
+    * The commission model selected for the SKU order. Possible values: - `Fixed commission`: The fixed commission model is selected. - `Tiered commission`: The tiered commission model is selected; see `commission_tier_setting` for any available tier settings.
     */
     'commissionModel'?: string;
     /**
-    * The commission rate established by the seller to be paid to creators involved in the collaboration, expressed in hundredths of a percent. For example, 1550 represents a commission rate of 15.50%. Please note that we only return the value when this order is directly generated from your creator. If you are working with partner, please refer to partner_commission_rate.
+    * The commission rate established by the seller for creators involved in the collaboration, expressed in hundredths of a percent. For example, 1550 represents a commission rate of 15.50%. This value is returned only when the order is generated directly by the seller\'s creator. For affiliate partner campaign orders, see `partner_commission_rate`.
     */
     'commissionRate'?: string;
     /**
-    * Between Seller & Creator percentagecommission. When tiering commission model applied, will return each tier\'s commission rate seller set.
+    * For `Tiered commission`, the creator commission rates configured by the seller, expressed as percentages in ascending threshold order and separated by ` OR `. Returns `-` when tiered commission does not apply or no tier is configured.
     */
     'commissionTierSetting'?: string;
     /**
@@ -51,18 +66,37 @@ export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDat
     */
     'contentType'?: string;
     /**
-    * The username of the creator that\'s participating in the specified open collaboration.
+    * The username of the creator attributed to the SKU order. This field is returned as an empty string for affiliate partner campaign orders.
     */
     'creatorUsername'?: string;
+    /**
+    * The portion of the estimated creator bonus that you co-fund in commission boost.
+    */
     'estimatedCofundedCreatorBonusAmount'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCofundedCreatorBonusAmount;
+    /**
+    * The estimated total sales value before deducting any refunds, used as a base for calculating commission. Formula: selling price * order quantity
+    */
     'estimatedCommissionBase'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedCommissionBase;
+    /**
+    * The estimated commission that the seller will pay on sales. Formula: estimated commission base * commission rate. This value is returned only when the order is generated directly by the seller\'s creator. For affiliate partner campaign orders, see `estimated_paid_partner_commission`.
+    */
     'estimatedPaidCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidCommission;
+    /**
+    * The estimated commission that a seller will pay on sales to affiliate partner. Formula: estimated commission base *  partner commission rate
+    */
     'estimatedPaidPartnerCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidPartnerCommission;
+    /**
+    * The estimated Shop Ads commission that a seller will pay on sales. Formula: estimated commission base * Shop Ads commission rate
+    */
     'estimatedPaidShopAdsCommission'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusEstimatedPaidShopAdsCommission;
     /**
-    * Return yes when this sku is fully returned/refunded. No commission given when full return/refund
+    * Indicates whether the entire SKU order was returned or refunded. Possible values: - `Yes`: The full quantity was returned or refunded, so no commission is paid. - `No`: The full quantity was not returned or refunded.
     */
     'fullyReturn'?: string;
+    /**
+    * Indicates whether the SKU order is attributed to carousel content. Carousel content may involve a commission rate discount. Returns `true` for a carousel-attributed SKU order and `false` otherwise.
+    */
+    'isCarousel'?: boolean;
     /**
     * The ID of the open collaboration in which the product is enrolled.
     */
@@ -71,35 +105,46 @@ export declare class AffiliateSeller202410SearchSellerAffiliateOrdersResponseDat
     * The commission rate established by the seller to be paid to affiliate partner involved in the collaboration, expressed in hundredths of a percent. For example, 1550 represents a commission rate of 15.50%.
     */
     'partnerCommissionRate'?: string;
+    /**
+    * The SKU selling price information.
+    */
     'price'?: AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkusPrice;
     /**
     * The product  ID in TikTok Shop.
     */
     'productId'?: string;
     /**
-    * The SKU quantity for the order.
+    * The number of units of the SKU in the order, including units that were later refunded.
     */
     'quantity'?: number;
     /**
-    * Field depreciated, no value return.please refer to fully_return.
+    * Deprecated. This field is not returned. Use `fully_return` to determine whether the SKU order was fully returned or refunded.
     */
     'refundedQuantity'?: number;
     /**
-    * Field depreciated, no value return.please refer to fully_return.
+    * Deprecated. This field is not returned. Use `fully_return` to determine whether the SKU order was fully returned or refunded.
     */
     'returnedQuantity'?: number;
+    /**
+    *  A unique identifier for this product, defined exclusively by the seller for their own use.
+    */
+    'sellerSku'?: string;
     /**
     * The current settlement status of the sku order. Possible options are: - Unknown: The status of the order is undefined. It might be updated later. - AWAITING PAYMENT：The order hasn\'t been paid by customer yet, only estimated commission is available - To-SETTLE：The order is waiting for settlement, only estimated commission is available - SETTLED: The commission of the order is already settled. - INELIGIBLE: The order has been returned/refunded/canceled by the buyer, and no commission will be settled.
     */
     'settlementStatus'?: string;
     /**
-    * The commission rate for orders generated through Shop Ads.
+    * The commission rate for orders generated through Shop Ads, expressed in hundredths of a percent. For example, 5000 represents 50.00%.
     */
     'shopAdsCommissionRate'?: string;
     /**
     * The ID of your SKU
     */
     'skuId'?: string;
+    /**
+    * The official display name and unique identifier for this product, defined and standardized by TikTok Shop.
+    */
+    'skuName'?: string;
     /**
     * The ID of the target collaboration in which the product is enrolled.
     */

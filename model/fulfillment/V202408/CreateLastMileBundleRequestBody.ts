@@ -18,6 +18,9 @@ export class Fulfillment202408CreateLastMileBundleRequestBody {
     * List of fulfillment Unit IDs included in the bundle. The length must not exceed `300`.
     */
     'fulfillmentUnitIds'?: Array<string>;
+    /**
+    * Last mile bundle
+    */
     'lastMileBundle'?: Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundle;
     /**
     * Logistics group id for biz

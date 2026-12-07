@@ -26,6 +26,9 @@ export class Fulfillment202309MarkPackageAsShippedResponseData {
     * Package ID.
     */
     'packageId'?: string;
+    /**
+    * Warning details returned with a successful shipment response when the caller should review an idempotency or tracking-number/provider verification condition.
+    */
     'warning'?: Fulfillment202309MarkPackageAsShippedResponseDataWarning;
 
     static discriminator: string | undefined = undefined;

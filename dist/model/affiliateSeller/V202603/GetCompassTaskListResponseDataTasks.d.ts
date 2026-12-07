@@ -15,7 +15,7 @@ export declare class AffiliateSeller202603GetCompassTaskListResponseDataTasks {
     */
     'fileName'?: string;
     /**
-    * The id of the task
+    * The ID of the offline report task. When the task status is `SUCCEEDED`, use this value as the `task_id` path parameter in `GET /affiliate_seller/202603/compass/offline_tasks/{task_id}/file` to download the completed export task\'s result file.
     */
     'id'?: string;
     /**

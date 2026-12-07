@@ -29,6 +29,11 @@ Product202309RecommendCategoryResponseData.attributeTypeMap = [
         "name": "leafCategoryId",
         "baseName": "leaf_category_id",
         "type": "string"
+    },
+    {
+        "name": "noneCategoryRecReasons",
+        "baseName": "none_category_rec_reasons",
+        "type": "Array<string>"
     }
 ];
 //# sourceMappingURL=RecommendCategoryResponseData.js.map

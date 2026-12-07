@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Fulfillment202601RedeemInfoCallbackRequestBody } from '../model/fulfillment/V202601/RedeemInfoCallbackRequestBody';
-import { Fulfillment202601RedeemInfoCallbackResponse } from '../model/fulfillment/V202601/RedeemInfoCallbackResponse';
+import { Fulfillment202601SubmitRedemptionInformationRequestBody } from '../model/fulfillment/V202601/SubmitRedemptionInformationRequestBody';
+import { Fulfillment202601SubmitRedemptionInformationResponse } from '../model/fulfillment/V202601/SubmitRedemptionInformationResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum FulfillmentV202601ApiApiKeys {
 }
@@ -35,20 +35,20 @@ export declare class FulfillmentV202601Api {
     setApiKey(key: FulfillmentV202601ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Send the redeem info related to the order to the TTS to complete the fulfillment.
-     * @summary RedeemInfoCallback
+     * Submit redemption information for one or more line items in a TikTok Shop order so TikTok Shop can fulfill those items.
+     * @summary SubmitRedemptionInformation
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param RedeemInfoCallbackRequestBody
+     * @param SubmitRedemptionInformationRequestBody
      */
-    RedeemInfoCallbackPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, RedeemInfoCallbackRequestBody?: Fulfillment202601RedeemInfoCallbackRequestBody, options?: {
+    RedeemInfoCallbackPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, SubmitRedemptionInformationRequestBody?: Fulfillment202601SubmitRedemptionInformationRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202601RedeemInfoCallbackResponse;
+        body: Fulfillment202601SubmitRedemptionInformationResponse;
     }>;
 }
 export declare const FulfillmentV202601ApiOperationNames: {

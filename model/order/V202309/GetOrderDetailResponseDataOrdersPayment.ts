@@ -54,7 +54,7 @@ export class Order202309GetOrderDetailResponseDataOrdersPayment {
     */
     'paymentDiscountServiceFee'?: string;
     /**
-    * Discount applied to the order funded by a payment platform
+    * The portion of `platform_discount` funded by a payment platform.
     */
     'paymentPlatformDiscount'?: string;
     /**

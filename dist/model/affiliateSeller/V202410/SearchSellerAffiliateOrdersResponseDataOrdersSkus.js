@@ -111,6 +111,11 @@ AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus.attribute
         "type": "string"
     },
     {
+        "name": "isCarousel",
+        "baseName": "is_carousel",
+        "type": "boolean"
+    },
+    {
         "name": "openCollaborationId",
         "baseName": "open_collaboration_id",
         "type": "string"
@@ -146,6 +151,11 @@ AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus.attribute
         "type": "number"
     },
     {
+        "name": "sellerSku",
+        "baseName": "seller_sku",
+        "type": "string"
+    },
+    {
         "name": "settlementStatus",
         "baseName": "settlement_status",
         "type": "string"
@@ -158,6 +168,11 @@ AffiliateSeller202410SearchSellerAffiliateOrdersResponseDataOrdersSkus.attribute
     {
         "name": "skuId",
         "baseName": "sku_id",
+        "type": "string"
+    },
+    {
+        "name": "skuName",
+        "baseName": "sku_name",
         "type": "string"
     },
     {

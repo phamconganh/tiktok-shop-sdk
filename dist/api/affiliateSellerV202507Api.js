@@ -70,15 +70,15 @@ class AffiliateSellerV202507Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * This API allows the seller to approve or reject the creator\'s sample application in an open collaboration. When rejecting an application, the seller must provide a specific reason. This API facilitates the management of sample applications by giving sellers the ability to review and update applications according to their criteria and requirements.
-     * @summary SellerReviewSampleApplications
+     * This API allows the seller to approve or reject a creator\'s sample application in an open collaboration. Only applications in the PENDING status can be approved or rejected. When rejecting an application, the seller must provide a supported rejection reason.
+     * @summary ReviewaSampleApplication
      * @param applicationId The unique id of sample request application ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param SellerReviewSampleApplicationsRequestBody
+     * @param ReviewaSampleApplicationRequestBody
      */
-    async SampleApplicationsApplicationIdReviewPost(applicationId, xTtsAccessToken, contentType, shopCipher, SellerReviewSampleApplicationsRequestBody, options = { headers: {} }) {
+    async SampleApplicationsApplicationIdReviewPost(applicationId, xTtsAccessToken, contentType, shopCipher, ReviewaSampleApplicationRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202507/sample_applications/{application_id}/review'
             .replace('{' + 'application_id' + '}', encodeURIComponent(String(applicationId)));
         let localVarQueryParameters = {};
@@ -118,7 +118,7 @@ class AffiliateSellerV202507Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SellerReviewSampleApplicationsRequestBody, "AffiliateSeller202507SellerReviewSampleApplicationsRequestBody")
+            body: models_1.ObjectSerializer.serialize(ReviewaSampleApplicationRequestBody, "AffiliateSeller202507ReviewaSampleApplicationRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -142,7 +142,7 @@ class AffiliateSellerV202507Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202507SellerReviewSampleApplicationsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202507ReviewaSampleApplicationResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -155,15 +155,15 @@ class AffiliateSellerV202507Api {
     }
     /**
      * This API is provided for sellers to query sample applications based on various criteria such as products, creators, or application statuses. By using this API, sellers can retrieve detailed information about sample application records, including the creator\'s information and the specifics of each application.
-     * @summary SellerSearchSampleApplications
+     * @summary SearchSampleApplications
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken The pagination token from the previous response. Omit this parameter or leave it empty when requesting the first page. For each subsequent request, keep the search filters unchanged and pass the previous response\&#39;s next_page_token as page_token. You can query only the latest 10,000 sample applications. When you reach this boundary, narrow the search criteria instead of continuing pagination.
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 50.
      * @param shopCipher
-     * @param SellerSearchSampleApplicationsRequestBody
+     * @param SearchSampleApplicationsRequestBody
      */
-    async SampleApplicationsSearchPost(xTtsAccessToken, contentType, pageToken, pageSize, shopCipher, SellerSearchSampleApplicationsRequestBody, options = { headers: {} }) {
+    async SampleApplicationsSearchPost(xTtsAccessToken, contentType, pageToken, pageSize, shopCipher, SearchSampleApplicationsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_seller/202507/sample_applications/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -204,7 +204,7 @@ class AffiliateSellerV202507Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(SellerSearchSampleApplicationsRequestBody, "AffiliateSeller202507SellerSearchSampleApplicationsRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchSampleApplicationsRequestBody, "AffiliateSeller202507SearchSampleApplicationsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -228,7 +228,7 @@ class AffiliateSellerV202507Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202507SellerSearchSampleApplicationsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliateSeller202507SearchSampleApplicationsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

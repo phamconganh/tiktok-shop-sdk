@@ -36,12 +36,12 @@ export declare class AffiliateSellerV202512Api {
     /**
      * Use this API to get a TikTok deeplink, use this deeplink to launch the TikTok app and land the user on the sample request page. - The seller can encode the deeplink into an QR code and send it to a creator via email.
      * @summary SellerGetSampleRequestDeeplink
-     * @param productId Product id
-     * @param skuId Sku id
+     * @param productId The ID of a product that belongs to the authenticated shop. If neither &#x60;campaign_id&#x60; nor &#x60;collaboration_id&#x60; is provided, the product must be in an active open collaboration.
+     * @param skuId The ID of a SKU that belongs to the product identified by &#x60;product_id&#x60;.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param campaignId If the product belongs to a TAP campaign, a campaign_id is required. only support campaign  type : - MY_CAMPAIGNS - SELLER_CAMPAIGNS
-     * @param collaborationId If the product belongs to a seller collaboration, a collaboration_id is required.
+     * @param campaignId If the product belongs to a TAP campaign, &#x60;campaign_id&#x60; is required. The specified campaign must be active and contain the product identified by &#x60;product_id&#x60;.  Supported campaign types: - &#x60;MY_CAMPAIGNS&#x60; - &#x60;SELLER_CAMPAIGNS&#x60;
+     * @param collaborationId If the product belongs to a seller collaboration, &#x60;collaboration_id&#x60; is required. Do not provide &#x60;collaboration_id&#x60; together with &#x60;campaign_id&#x60;.
      * @param validDays 7 days by default. 14 days maximum. 1 day minimum.
      * @param shopCipher
      */

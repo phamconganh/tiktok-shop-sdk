@@ -16,12 +16,21 @@ import { Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceInter
 import { Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm } from './GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm';
 
 export class Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversion {
+    /**
+    * Average direct GMV per main order. Also known as AOV (main order)
+    */
     'avgPrice'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionAvgPrice;
+    /**
+    * Click-to-order rate metrics for SKU orders and main orders within this LIVE interval.
+    */
     'clickToOrderRate'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionClickToOrderRate;
     /**
     * The number of SKU orders created by users from the LIVE
     */
     'createdSkuOrders'?: number;
+    /**
+    * GPM metrics for this LIVE interval, including GMV per 1,000 views and per 1,000 impressions.
+    */
     'gpm'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsConversionGpm;
     /**
     * Number of SKU orders from the LIVE divided by the impressions of the LIVE

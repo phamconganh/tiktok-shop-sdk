@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Order202309GetOrderListResponseDataOrdersLineItemsItemTax {
     /**
-    * Tax amount.
+    * The tax amount for this line-item tax entry, in the currency specified by the enclosing line item\'s `currency`.
     */
     'taxAmount'?: string;
     /**

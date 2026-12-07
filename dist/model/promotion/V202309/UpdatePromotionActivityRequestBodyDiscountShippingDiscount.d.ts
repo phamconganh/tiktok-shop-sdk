@@ -11,9 +11,12 @@
  */
 import { Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope } from './UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope';
 export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscount {
+    /**
+    * The (buyer\'s) geographical areas to which the promotion activity applies
+    */
     'areaScope'?: Promotion202309UpdatePromotionActivityRequestBodyDiscountShippingDiscountAreaScope;
     /**
-    * The inventory types to which the promotion activity applies: - `SELF_FULFILLED`: Only applies to Inventory fulfilled from seller warehouses - `FULFILLED_BY_TIKTOK`: Only applies to Inventory fulfilled by TikTok from FBT (Fulfilled by TikTok) warehouses. - `ALL`:  Applies to all inventory of eligible products. Default: `SELF_FULFILLED` `FULFILLED_BY_TIKTOK` and `ALL` can only be set when `product_level`==`SHOP` and `threshold_type=NO_THRESHOLD`.
+    * The inventory types to which the promotion activity applies:  - `SELF_FULFILLED`: Only applies to inventory fulfilled from seller warehouses  - `FULFILLED_BY_TIKTOK`: Only applies to inventory fulfilled by TikTok from FBT (Fulfilled by TikTok) warehouses.  - `ALL`: Applies to all inventory of eligible products.  For US shop-wide free-shipping promotions (`product_level` == `SHOP`), the default is `ALL`, and `inventory_type` cannot be set to only `SELF_FULFILLED` or only `FULFILLED_BY_TIKTOK`.  For other areas, the default is `SELF_FULFILLED`. `FULFILLED_BY_TIKTOK` and `ALL` can only be set when `product_level` == `SHOP` and `threshold_type` = `NO_THRESHOLD`.
     */
     'inventoryType'?: string;
     /**
@@ -25,15 +28,15 @@ export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscountSh
     */
     'thresholdType'?: string;
     /**
-    * The purchase threshold of the discount, based on the threshold type, e.g., \"3\". Determined by user. - When `threshold_type==NO_THRESHOLD`, this value is not required. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, buyer must purchase at least the specified number of eligible products (e.g. must purchase 3 or more eligible products to receive the benefit). If it represents a quantity, it must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, the eligible product subtotal for the buyer\'s order must meet or exceed the specified order value in local currency (e.g. buyer\'s order subtotal must be at least $3 to receive the benefit). If it represents an order value, it must be limited to two decimal places.
+    * The purchase threshold for the shipping discount, interpreted according to `threshold_type`. - When `threshold_type` is `NO_THRESHOLD`, this field is not required. - When `threshold_type` is `MINIMAL_ITEM_QUANTITY`, enter the minimum number of eligible products the buyer must purchase. The value must be an integer. - When `threshold_type` is `MINIMAL_ORDER_AMOUNT`, enter the minimum eligible-product subtotal in the shop\'s local currency, for example, 3 units of local currency. The value should have no more than two decimal places.
     */
     'thresholdValue'?: string;
     /**
-    * The type of benefit awarded by the promotion activity.  - `FREE_SHIPPING`, the buyer\'s cost of shipping is reduced to zero. ​- `DISCOUNT_SHIPPING_FEE`, the discount is reduced by the value specified in `shipping_discount.value`.
+    * The shipping benefit type. - `FREE_SHIPPING`: Reduces the buyer\'s shipping charge to zero. - `DISCOUNT_SHIPPING_FEE`: Reduces the buyer\'s shipping charge by up to the amount specified in `shipping_discount.value`.
     */
     'type'?: string;
     /**
-    * Value of the discount. - When `discount_type==FREE_SHIPPING`, this value is not required. - `discount_type==DISCOUNT_SHIPPING_FEE`, this value is the maximum amount deducted from the buyer\'s price of shipping in local currency.  The value should be limited to two decimal places.
+    * The shipping discount amount. - When `type` is `FREE_SHIPPING`, omit this field. - When `type` is `DISCOUNT_SHIPPING_FEE`, enter the maximum amount to deduct from the buyer\'s shipping charge in the shop\'s local currency. The value must have no more than two decimal places.
     */
     'value'?: string;
     static discriminator: string | undefined;

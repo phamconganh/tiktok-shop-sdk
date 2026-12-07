@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { ReturnRefund202604SearchReturnMerchandiseAuthorizationRequestBody } from '../model/returnRefund/V202604/SearchReturnMerchandiseAuthorizationRequestBody';
-import { ReturnRefund202604SearchReturnMerchandiseAuthorizationResponse } from '../model/returnRefund/V202604/SearchReturnMerchandiseAuthorizationResponse';
+import { ReturnRefund202604SearchReturnMerchandiseAuthorizationsRequestBody } from '../model/returnRefund/V202604/SearchReturnMerchandiseAuthorizationsRequestBody';
+import { ReturnRefund202604SearchReturnMerchandiseAuthorizationsResponse } from '../model/returnRefund/V202604/SearchReturnMerchandiseAuthorizationsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum ReturnRefundV202604ApiApiKeys {
 }
@@ -35,21 +35,21 @@ export declare class ReturnRefundV202604Api {
     setApiKey(key: ReturnRefundV202604ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Used to search for RMA request level data
-     * @summary SearchReturnMerchandiseAuthorization
+     * Searches return merchandise authorizations (RMAs) for the authorized shop. You can filter by identifiers, RMA status, and creation or update time. Use `whitelisted_data_fields` to include line items or SKU return requests for each RMA.
+     * @summary SearchReturnMerchandiseAuthorizations
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale The BCP-47 locale codes for displaying purposes. Default: &#x60;en&#x60; Refer to [Locale codes](https://partner.tiktokshop.com/docv2/page/678e3a47bae28f030a8c7523) for the list of supported locale codes.
      * @param shopCipher
-     * @param SearchReturnMerchandiseAuthorizationRequestBody
+     * @param SearchReturnMerchandiseAuthorizationsRequestBody
      */
-    RmaSearchPost(xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, SearchReturnMerchandiseAuthorizationRequestBody?: ReturnRefund202604SearchReturnMerchandiseAuthorizationRequestBody, options?: {
+    RmaSearchPost(xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, SearchReturnMerchandiseAuthorizationsRequestBody?: ReturnRefund202604SearchReturnMerchandiseAuthorizationsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: ReturnRefund202604SearchReturnMerchandiseAuthorizationResponse;
+        body: ReturnRefund202604SearchReturnMerchandiseAuthorizationsResponse;
     }>;
 }
 export declare const ReturnRefundV202604ApiOperationNames: {

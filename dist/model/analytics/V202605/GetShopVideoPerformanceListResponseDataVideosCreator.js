@@ -26,6 +26,16 @@ Analytics202605GetShopVideoPerformanceListResponseDataVideosCreator.attributeTyp
         "type": "string"
     },
     {
+        "name": "creatorCountry",
+        "baseName": "creator_country",
+        "type": "string"
+    },
+    {
+        "name": "creatorId",
+        "baseName": "creator_id",
+        "type": "string"
+    },
+    {
         "name": "nickName",
         "baseName": "nick_name",
         "type": "string"

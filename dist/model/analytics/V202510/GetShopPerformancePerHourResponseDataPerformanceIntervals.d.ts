@@ -9,12 +9,32 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgOrderValue } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgOrderValue';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgSkuOrderValue } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgSkuOrderValue';
 import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsLiveAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsLiveAttributedGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsProductCardAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsProductCardAttributedGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsVideoAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsVideoAttributedGmv';
 export declare class Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervals {
+    /**
+    * Average order value during the hour.
+    */
+    'avgOrderValue'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgOrderValue;
+    /**
+    * Average SKU order value during the hour.
+    */
+    'avgSkuOrderValue'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgSkuOrderValue;
     /**
     * The number of individual customers who made a purchase. This metric counts each customer once, even if they made multiple purchases.
     */
     'customers'?: number;
+    /**
+    * Number of unique users who paid for orders during the hour.
+    */
+    'customersCount'?: number;
+    /**
+    * GMV for this hourly interval.
+    */
     'gmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv;
     /**
     * hour index, 0-23. 0 means 00:00 - 00:59.
@@ -24,6 +44,42 @@ export declare class Analytics202510GetShopPerformancePerHourResponseDataPerform
     * The total number of individual items sold. Example: If a customer buys 3 units of SKU A and 2 units of SKU B, the items sold would be 5.
     */
     'itemsSold'?: number;
+    /**
+    * GMV attributed to live streams during the hour.
+    */
+    'liveAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsLiveAttributedGmv;
+    /**
+    * The number of paid orders during the hour.
+    */
+    'ordersCount'?: number;
+    /**
+    * GMV attributed to product cards during the hour.
+    */
+    'productCardAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsProductCardAttributedGmv;
+    /**
+    * Total number of product clicks during the hour.
+    */
+    'productClicks'?: number;
+    /**
+    * Total number of product impressions during the hour.
+    */
+    'productImpressions'?: number;
+    /**
+    * The number of distinct SKUs sold during the hour.
+    */
+    'skuOrdersCount'?: number;
+    /**
+    * Total number of unique product clicks during the hour.
+    */
+    'uniqueClicks'?: number;
+    /**
+    * Total number of unique product impressions during the hour.
+    */
+    'uniqueProductImpressions'?: number;
+    /**
+    * GMV attributed to videos during the hour.
+    */
+    'videoAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsVideoAttributedGmv;
     /**
     * Number of unique users who visited your product detail pages before the most recent update time.
     */

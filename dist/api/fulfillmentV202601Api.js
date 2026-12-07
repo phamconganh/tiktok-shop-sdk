@@ -70,14 +70,14 @@ class FulfillmentV202601Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Send the redeem info related to the order to the TTS to complete the fulfillment.
-     * @summary RedeemInfoCallback
+     * Submit redemption information for one or more line items in a TikTok Shop order so TikTok Shop can fulfill those items.
+     * @summary SubmitRedemptionInformation
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param RedeemInfoCallbackRequestBody
+     * @param SubmitRedemptionInformationRequestBody
      */
-    async RedeemInfoCallbackPost(xTtsAccessToken, contentType, shopCipher, RedeemInfoCallbackRequestBody, options = { headers: {} }) {
+    async RedeemInfoCallbackPost(xTtsAccessToken, contentType, shopCipher, SubmitRedemptionInformationRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/fulfillment/202601/redeem_info/callback';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -112,7 +112,7 @@ class FulfillmentV202601Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(RedeemInfoCallbackRequestBody, "Fulfillment202601RedeemInfoCallbackRequestBody")
+            body: models_1.ObjectSerializer.serialize(SubmitRedemptionInformationRequestBody, "Fulfillment202601SubmitRedemptionInformationRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -136,7 +136,7 @@ class FulfillmentV202601Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Fulfillment202601RedeemInfoCallbackResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Fulfillment202601SubmitRedemptionInformationResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

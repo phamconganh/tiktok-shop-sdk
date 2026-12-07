@@ -11,6 +11,9 @@
  */
 import { Promotion202309GetActivityResponseDataProductsSkusActivityPrice } from './GetActivityResponseDataProductsSkusActivityPrice';
 export declare class Promotion202309GetActivityResponseDataProductsSkus {
+    /**
+    * Activity price. Available only if `activity_type==FIXED_PRICE/FLASHSALE`.
+    */
     'activityPrice'?: Promotion202309GetActivityResponseDataProductsSkusActivityPrice;
     /**
     * Discount value. If the SKU is 10% off, the value is `10`. Available only if `activity_type==DIRECT_DISCOUNT`.

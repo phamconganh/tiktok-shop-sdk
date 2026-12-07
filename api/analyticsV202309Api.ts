@@ -16,7 +16,7 @@ import http from 'http';
 
 /* tslint:disable:no-unused-locals */
 import { Analytics202309GetLiveRoomCoreStatsResponse } from '../model/analytics/V202309/GetLiveRoomCoreStatsResponse';
-import { Analytics202309GetLiveRoomGMVTrendResponse } from '../model/analytics/V202309/GetLiveRoomGMVTrendResponse';
+import { Analytics202309GetLiveRoomGMVandOrderTrendsResponse } from '../model/analytics/V202309/GetLiveRoomGMVandOrderTrendsResponse';
 import { Analytics202309GetLiveRoomInteractiveTrendsResponse } from '../model/analytics/V202309/GetLiveRoomInteractiveTrendsResponse';
 import { Analytics202309GetLiveRoomProductStatsResponse } from '../model/analytics/V202309/GetLiveRoomProductStatsResponse';
 import { Analytics202309GetLiveRoomTrafficPerformanceResponse } from '../model/analytics/V202309/GetLiveRoomTrafficPerformanceResponse';
@@ -179,12 +179,12 @@ export class AnalyticsV202309Api {
     }
     /**
      * This API gets the trend points of gmv related information
-     * @summary GetLiveRoomGMVTrend
+     * @summary GetLiveRoomGMVandOrderTrends
      * @param liveRoomId live stream room id
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      */
-    public async LiveRoomsLiveRoomIdGmvTrendPerformancesGet (liveRoomId: string, xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202309GetLiveRoomGMVTrendResponse;  }> {
+    public async LiveRoomsLiveRoomIdGmvTrendPerformancesGet (liveRoomId: string, xTtsAccessToken: string, contentType: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Analytics202309GetLiveRoomGMVandOrderTrendsResponse;  }> {
         const localVarPath = this.basePath + '/analytics/202309/live_rooms/{live_room_id}/gmv_trend_performances'
             .replace('{' + 'live_room_id' + '}', encodeURIComponent(String(liveRoomId)));
         let localVarQueryParameters: any = {};
@@ -244,13 +244,13 @@ export class AnalyticsV202309Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Analytics202309GetLiveRoomGMVTrendResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Analytics202309GetLiveRoomGMVandOrderTrendsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Analytics202309GetLiveRoomGMVTrendResponse");
+                            body = ObjectSerializer.deserialize(body, "Analytics202309GetLiveRoomGMVandOrderTrendsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

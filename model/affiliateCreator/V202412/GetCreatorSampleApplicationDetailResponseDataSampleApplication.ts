@@ -23,6 +23,9 @@ export class AffiliateCreator202412GetCreatorSampleApplicationDetailResponseData
     * Sample application create time in seconds.
     */
     'createTime'?: number;
+    /**
+    * Fulfillment info for this sample application.
+    */
     'creatorFulfillment'?: AffiliateCreator202412GetCreatorSampleApplicationDetailResponseDataSampleApplicationCreatorFulfillment;
     /**
     * Sample application identifier.
@@ -32,6 +35,9 @@ export class AffiliateCreator202412GetCreatorSampleApplicationDetailResponseData
     * The sample order is generated after the sample application is approved by seller.
     */
     'mainOrderId'?: string;
+    /**
+    * The sample product information.
+    */
     'sampleProduct'?: AffiliateCreator202412GetCreatorSampleApplicationDetailResponseDataSampleApplicationSampleProduct;
     /**
     * The status of sample applications. The possible enumerated values are: - PENDING: The sample application is waiting for the seller\'s review. - AWAITING_SHIPMENT: The application is approved, and the seller needs to ship the sample. - SHIPPED: The sample has been shipped by the seller and is waiting for the creator to receive the package. - CONTENT_PENDING: The creator has received the sample package and is expected to create content. - REJECT_CANCELLED: The sample application has been rejected by the seller. - OVERDUE_CANCELLED: The sample application has expired due to being overdue. - UNFULFILL_CANCELLED: The creator did not fulfill the commitment to create content within the agreed timeframe. - SELLER_NOT_SHIP_CANCELLED: The seller did not ship the sample within the required timeframe. - WITHDRAW_CANCELLED: The creator withdrew the sample application before the seller approved it. - UNFULFILLABLE_CANCELLED: The application was cancelled due to reasons beyond the creator\'s control, making it impossible to create content. - OPS_CANCELLED: The application was manually cancelled by operations staff. - OPS_FAILED: The application was marked as failed by operations staff. - OPS_ COMPLETED: The application was manually marked as completed by operations staff. - COMPLETED: The application is complete, and the creator has posted the content. This field allows for tracking the status of a sample application throughout its lifecycle, providing visibility into each stage of the process for sellers and creators.

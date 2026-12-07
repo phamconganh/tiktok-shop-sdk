@@ -11,7 +11,7 @@
  */
 export declare class Product202309EditProductRequestBodyProductTagOperations {
     /**
-    * true,false
+    * Whether to add or remove the specified product tag when `selling_format` is omitted. `true` adds the tag; `false` removes it. If `selling_format` is provided, it takes precedence and `product_tag_operations` is ignored.
     */
     'enable'?: boolean;
     /**

@@ -19,6 +19,9 @@ export declare class Product202309GetProductResponseDataSkusGlobalListingPolicy 
     * A flag indicating whether the product price is synchronized.
     */
     'priceSync'?: boolean;
+    /**
+    * The source global listing product to synchronize from.
+    */
     'replicateSource'?: Product202309GetProductResponseDataSkusGlobalListingPolicyReplicateSource;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

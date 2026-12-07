@@ -40,7 +40,7 @@ export declare class AnalyticsV202512Api {
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param sortOrder Sort direction.  Available values: ASC, DESC  Default value: DESC  * ASC: ascending  * DESC: descending
-     * @param sortField Field to sort on. Default: gmv Available values: - direct_gmv - items_sold - customers - created_sku_orders - sku_orders - main_orders - product_impressions - produt_clicks
+     * @param sortField Field to sort on.  Available values: - gmv - items_sold - customers - created_sku_orders - sku_orders - main_orders - product_impressions - product_clicks  Default value: gmv
      * @param currency Currency for monetary values. Use USD for US dollars or LOCAL for the local currency where the shop is registered.
      * @param shopCipher
      */

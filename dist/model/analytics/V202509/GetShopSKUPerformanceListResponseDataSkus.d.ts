@@ -11,6 +11,9 @@
  */
 import { Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv } from './GetShopSKUPerformanceListResponseDataSkusGmv';
 export declare class Analytics202509GetShopSKUPerformanceListResponseDataSkus {
+    /**
+    * Overall Gross Merchandise Value (GMV) for the SKU.
+    */
     'gmv'?: Analytics202509GetShopSKUPerformanceListResponseDataSkusGmv;
     /**
     * The ID of the SKU in the returned SKU performance record.

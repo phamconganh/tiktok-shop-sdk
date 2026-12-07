@@ -11,15 +11,15 @@
  */
 export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscountBxgyDiscount {
     /**
-    * The quantity of item Y in a BXGY promotion. This value must be a positive integer.
+    * The maximum quantity of item Y that can receive the BXGY benefit per application. Enter a positive integer from 1 to 20.
     */
     'benefitMaxApplicableQuantity'?: string;
     /**
-    * Optional. The maximum number of times the BXGY benefit can be applied within a single order. This value must be a positive integer.
+    * Optional. The maximum number of times the BXGY benefit can be applied within a single order. Enter a positive integer from 1 to 50.
     */
     'benefitMaxApplicableTimes'?: string;
     /**
-    * The type of discount awarded as a benefit. The value of the discount is determined by `value`. Possible enumerations are: ​- `PERCENTAGE_OFF`​: Buyer will receive X% off the price of the eligible products. - `FREE`: Buyer will receive X eligible products for free. - `AMOUNT_OFF_EACH`: Buyer will receive X units of local currency off the price on each of eligible products.
+    * The type of discount awarded as a benefit. The discount amount or percentage is determined by `discount_value`. Possible values: - `PERCENTAGE_OFF`: The buyer receives the percentage specified by `discount_value` off eligible products. - `FREE`: The buyer receives the eligible products for free. - `AMOUNT_OFF_EACH`: The buyer receives the amount specified by `discount_value`, in the shop\'s local currency, off each eligible product.
     */
     'discountType'?: string;
     /**
@@ -27,11 +27,11 @@ export declare class Promotion202309UpdatePromotionActivityRequestBodyDiscountBx
     */
     'discountValue'?: string;
     /**
-    * The type of purchase criteria. Possible enumerations are: - `MINIMAL_ITEM_QUANTITY`: Buyer must meet or exceed the minimum spend criteria with eligible products.
+    * The purchase threshold type. Possible values: - `MINIMAL_ITEM_QUANTITY`: The buyer must purchase at least the specified number of eligible products. - `MINIMAL_ORDER_AMOUNT`: The eligible-product subtotal in the buyer\'s order must meet or exceed the specified amount in the shop\'s local currency.
     */
     'thresholdType'?: string;
     /**
-    * The purchase threshold of the discount, based on the `threshold_type`, e.g., \"3\". Determined by user. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, buyer must purchase at least the specified number of eligible products (e.g. must purchase 3 or more eligible products to receive the benefit). If it represents a quantity, it must be an integer.
+    * The purchase threshold for the discount, interpreted according to `threshold_type`. - When `threshold_type` is `MINIMAL_ITEM_QUANTITY`, enter the minimum number of eligible products the buyer must purchase. The value must be an integer from 1 to 10. - When `threshold_type` is `MINIMAL_ORDER_AMOUNT`, enter the minimum eligible-product subtotal in the shop\'s local currency. The value must be positive and have no more than two decimal places.
     */
     'thresholdValue'?: string;
     static discriminator: string | undefined;

@@ -22,7 +22,7 @@ export class Product202309GetProductResponseDataCategoryChains {
     */
     'isLeaf'?: boolean;
     /**
-    * The name of the category in the country where the shop operates.
+    * The category name in the requested locale.
     */
     'localName'?: string;
     /**

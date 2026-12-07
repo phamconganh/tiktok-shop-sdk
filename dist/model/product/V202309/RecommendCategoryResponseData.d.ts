@@ -12,13 +12,17 @@
 import { Product202309RecommendCategoryResponseDataCategories } from './RecommendCategoryResponseDataCategories';
 export declare class Product202309RecommendCategoryResponseData {
     /**
-    * Recommended category information.
+    * The category hierarchy for the recommended leaf category, ordered from the top-level category to the leaf category.
     */
     'categories'?: Array<Product202309RecommendCategoryResponseDataCategories>;
     /**
     * The recommended category ID. This is always a leaf category.
     */
     'leafCategoryId'?: string;
+    /**
+    * No category recommended reason description Possible values: - NON_MAIN_CATEGORY：recommended category not main categories of merchants - PROHIBITED_CATEGORY: recommended category  Prohibition of sale - PROHIBITED_PUBLISH_CATEGORY：recommended category  Prohibition of  publish - RECOMMEND_CATEGORY_RPC_ERROR: There is a problem with downstream services.
+    */
+    'noneCategoryRecReasons'?: Array<string>;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{
         name: string;

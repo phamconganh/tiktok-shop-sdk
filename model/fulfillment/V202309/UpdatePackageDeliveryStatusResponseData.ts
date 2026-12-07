@@ -15,7 +15,7 @@ import { Fulfillment202309UpdatePackageDeliveryStatusResponseDataErrors } from '
 
 export class Fulfillment202309UpdatePackageDeliveryStatusResponseData {
     /**
-    * Specific return information (returns multiple errors and reasons).
+    * Package-level failures from the batch request. Each entry identifies the affected package and contains the returned failure code and message fields. Check this list even when the top-level response code is `0`.
     */
     'errors'?: Array<Fulfillment202309UpdatePackageDeliveryStatusResponseDataErrors>;
 

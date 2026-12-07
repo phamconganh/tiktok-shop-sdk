@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Event202309DeleteShopWebhookRequestBody } from '../model/event/V202309/DeleteShopWebhookRequestBody';
-import { Event202309DeleteShopWebhookResponse } from '../model/event/V202309/DeleteShopWebhookResponse';
+import { Event202309DeleteWebhookforanEventRequestBody } from '../model/event/V202309/DeleteWebhookforanEventRequestBody';
+import { Event202309DeleteWebhookforanEventResponse } from '../model/event/V202309/DeleteWebhookforanEventResponse';
 import { Event202309GetShopWebhooksResponse } from '../model/event/V202309/GetShopWebhooksResponse';
 import { Event202309UpdateShopWebhookRequestBody } from '../model/event/V202309/UpdateShopWebhookRequestBody';
 import { Event202309UpdateShopWebhookResponse } from '../model/event/V202309/UpdateShopWebhookResponse';
@@ -93,14 +93,14 @@ export class EventV202309Api {
     }
 
     /**
-     * Deletes the shop\'s webhook URL for a specific event topic.  Regardless of whether webhook is configured or not, the result will return success.
-     * @summary DeleteShopWebhook
+     * Deletes the shop\'s webhook URL for the specified event topic. The request succeeds even if no webhook URL is currently configured for that topic.
+     * @summary DeleteWebhookforanEvent
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
-     * @param DeleteShopWebhookRequestBody 
+     * @param DeleteWebhookforanEventRequestBody 
      */
-    public async WebhooksDelete (xTtsAccessToken: string, contentType: string, shopCipher?: string, DeleteShopWebhookRequestBody?: Event202309DeleteShopWebhookRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Event202309DeleteShopWebhookResponse;  }> {
+    public async WebhooksDelete (xTtsAccessToken: string, contentType: string, shopCipher?: string, DeleteWebhookforanEventRequestBody?: Event202309DeleteWebhookforanEventRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Event202309DeleteWebhookforanEventResponse;  }> {
         const localVarPath = this.basePath + '/event/202309/webhooks';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -140,7 +140,7 @@ export class EventV202309Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(DeleteShopWebhookRequestBody, "Event202309DeleteShopWebhookRequestBody")
+            body: ObjectSerializer.serialize(DeleteWebhookforanEventRequestBody, "Event202309DeleteWebhookforanEventRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -159,13 +159,13 @@ export class EventV202309Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Event202309DeleteShopWebhookResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Event202309DeleteWebhookforanEventResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Event202309DeleteShopWebhookResponse");
+                            body = ObjectSerializer.deserialize(body, "Event202309DeleteWebhookforanEventResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -176,7 +176,7 @@ export class EventV202309Api {
         });
     }
     /**
-     * Retrieves a shop\'s webhooks and the corresponding webhook URLs.
+     * Retrieves the enabled webhooks configured for the shop and their corresponding webhook URLs.
      * @summary GetShopWebhooks
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json

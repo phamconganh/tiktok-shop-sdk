@@ -12,6 +12,9 @@
 import { Product202409SearchResponsiblePersonsResponseDataResponsiblePersonsAddress } from './SearchResponsiblePersonsResponseDataResponsiblePersonsAddress';
 import { Product202409SearchResponsiblePersonsResponseDataResponsiblePersonsPhoneNumber } from './SearchResponsiblePersonsResponseDataResponsiblePersonsPhoneNumber';
 export declare class Product202409SearchResponsiblePersonsResponseDataResponsiblePersons {
+    /**
+    * The residential address of the responsible person.
+    */
     'address'?: Product202409SearchResponsiblePersonsResponseDataResponsiblePersonsAddress;
     /**
     * The email address of the responsible person.
@@ -25,6 +28,9 @@ export declare class Product202409SearchResponsiblePersonsResponseDataResponsibl
     * The responsible person name. Max length: 200 characters
     */
     'name'?: string;
+    /**
+    * The phone number of the responsible person.
+    */
     'phoneNumber'?: Product202409SearchResponsiblePersonsResponseDataResponsiblePersonsPhoneNumber;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

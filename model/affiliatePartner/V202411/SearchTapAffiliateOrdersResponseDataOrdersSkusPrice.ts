@@ -12,9 +12,9 @@
 
 import { RequestFile } from '../../models';
 
-export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusPrice {
+export class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusPrice {
     /**
-    * Price amount for product, such as USD 1000
+    * The product price amount, in the currency specified by `currency`.
     */
     'amount'?: string;
     /**
@@ -37,7 +37,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSku
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusPrice.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusPrice.attributeTypeMap;
     }
 }
 

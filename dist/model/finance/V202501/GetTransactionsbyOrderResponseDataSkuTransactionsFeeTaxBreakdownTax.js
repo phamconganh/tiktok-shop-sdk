@@ -26,6 +26,16 @@ Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownTax
         "type": "string"
     },
     {
+        "name": "article22IncomeTaxWithheld",
+        "baseName": "article_22_income_tax_withheld",
+        "type": "string"
+    },
+    {
+        "name": "autoPostShoppableVideoSalesTax",
+        "baseName": "auto_post_shoppable_video_sales_tax",
+        "type": "string"
+    },
+    {
         "name": "cedularTax",
         "baseName": "cedular_tax",
         "type": "string"
@@ -66,6 +76,11 @@ Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownTax
         "type": "string"
     },
     {
+        "name": "newCustomerGrowthPackageFeeTax",
+        "baseName": "new_customer_growth_package_fee_tax",
+        "type": "string"
+    },
+    {
         "name": "pitAmount",
         "baseName": "pit_amount",
         "type": "string"
@@ -83,6 +98,16 @@ Finance202501GetTransactionsbyOrderResponseDataSkuTransactionsFeeTaxBreakdownTax
     {
         "name": "sstAmount",
         "baseName": "sst_amount",
+        "type": "string"
+    },
+    {
+        "name": "storeGmvGrowthPackageFeeSalesTax",
+        "baseName": "store_gmv_growth_package_fee_sales_tax",
+        "type": "string"
+    },
+    {
+        "name": "targetProductGmvGrowthPackageTax",
+        "baseName": "target_product_gmv_growth_package_tax",
         "type": "string"
     },
     {

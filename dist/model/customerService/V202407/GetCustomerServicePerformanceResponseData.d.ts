@@ -11,6 +11,9 @@
  */
 import { CustomerService202407GetCustomerServicePerformanceResponseDataPerformance } from './GetCustomerServicePerformanceResponseDataPerformance';
 export declare class CustomerService202407GetCustomerServicePerformanceResponseData {
+    /**
+    * The customer service performance metrics for the shop based on chat support sessions within the selected evaluation period.
+    */
     'performance'?: CustomerService202407GetCustomerServicePerformanceResponseDataPerformance;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

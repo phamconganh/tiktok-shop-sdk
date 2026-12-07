@@ -9,7 +9,7 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-export declare class AffiliatePartner202411SearchTapAffiliateOrdersRequestBody {
+export declare class AffiliatePartner202411SearchTAPAffiliateOrdersRequestBody {
     /**
     * Filter orders by a TAP campaign using its identifier.
     */
@@ -19,7 +19,7 @@ export declare class AffiliatePartner202411SearchTapAffiliateOrdersRequestBody {
     */
     'createTimeGe'?: number;
     /**
-    * Filter orders to show only those that are created before the specified date and time. Unix timestamp. Refer to notes in `create_time_ge` for more usage information.
+    * Filter orders to those created before this Unix timestamp, in seconds (UTC). See `create_time_ge` for the creation-time range defaults.
     */
     'createTimeLt'?: number;
     static discriminator: string | undefined;

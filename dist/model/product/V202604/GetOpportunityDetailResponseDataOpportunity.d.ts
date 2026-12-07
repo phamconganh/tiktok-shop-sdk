@@ -15,16 +15,28 @@ import { Product202604GetOpportunityDetailResponseDataOpportunityListingCriteria
 import { Product202604GetOpportunityDetailResponseDataOpportunityMarketData } from './GetOpportunityDetailResponseDataOpportunityMarketData';
 export declare class Product202604GetOpportunityDetailResponseDataOpportunity {
     /**
-    * Recommended action type: LIST_SAME（发同款）/ LIST_SIMILAR（发相似品）
+    * The recommended action. Possible values: - LIST_SAME: List the same product. - LIST_SIMILAR: List a similar product.
     */
     'actionType'?: string;
+    /**
+    * The detailed information of the opportunity.
+    */
     'basicInfo'?: Product202604GetOpportunityDetailResponseDataOpportunityBasicInfo;
+    /**
+    * The relevant data for the past 30 days.
+    */
     'contentData'?: Product202604GetOpportunityDetailResponseDataOpportunityContentData;
     /**
     * Unique ID of the opportunity
     */
     'id'?: string;
+    /**
+    * The criteria for products that match the opportunity lead.
+    */
     'listingCriteria'?: Product202604GetOpportunityDetailResponseDataOpportunityListingCriteria;
+    /**
+    * The relevant data for the past 30 days.
+    */
     'marketData'?: Product202604GetOpportunityDetailResponseDataOpportunityMarketData;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

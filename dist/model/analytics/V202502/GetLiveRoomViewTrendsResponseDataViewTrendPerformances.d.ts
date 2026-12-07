@@ -12,7 +12,7 @@
 import { Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints } from './GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints';
 export declare class Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformances {
     /**
-    * The data point of view trend
+    * Viewer count data points for the corresponding trend category.
     */
     'dataPoints'?: Array<Analytics202502GetLiveRoomViewTrendsResponseDataViewTrendPerformancesDataPoints>;
     /**

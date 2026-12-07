@@ -11,59 +11,59 @@
  * Do not edit the class manually.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders = void 0;
-class AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders {
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders = void 0;
+class AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders {
     static getAttributeTypeMap() {
-        return AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders.attributeTypeMap;
+        return AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders.attributeTypeMap;
     }
 }
-exports.AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders = AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders.discriminator = undefined;
-AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders.attributeTypeMap = [
+exports.AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders = AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders.discriminator = undefined;
+AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrders.attributeTypeMap = [
     {
         "name": "actualCommissionBase",
         "baseName": "actual_commission_base",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCommissionBase"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCommissionBase"
     },
     {
         "name": "actualCreatorShopAdsCommission",
         "baseName": "actual_creator_shop_ads_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorShopAdsCommission"
     },
     {
         "name": "actualCreatorStandardCommission",
         "baseName": "actual_creator_standard_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorStandardCommission"
     },
     {
         "name": "actualCreatorTapBonusCommission",
         "baseName": "actual_creator_tap_bonus_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualCreatorTapBonusCommission"
     },
     {
         "name": "actualPartnerIsr",
         "baseName": "actual_partner_isr",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIsr"
     },
     {
         "name": "actualPartnerIva",
         "baseName": "actual_partner_iva",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerIva"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerIva"
     },
     {
         "name": "actualPartnerShopAdsCommission",
         "baseName": "actual_partner_shop_ads_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerShopAdsCommission"
     },
     {
         "name": "actualPartnerStandardCommission",
         "baseName": "actual_partner_standard_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerStandardCommission"
     },
     {
         "name": "actualPartnerTapBonusCommission",
         "baseName": "actual_partner_tap_bonus_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersActualPartnerTapBonusCommission"
     },
     {
         "name": "campaignId",
@@ -113,47 +113,47 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders.attributeTyp
     {
         "name": "estimatedCommissionBase",
         "baseName": "estimated_commission_base",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCommissionBase"
     },
     {
         "name": "estimatedCreatorShopAdsCommission",
         "baseName": "estimated_creator_shop_ads_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorShopAdsCommission"
     },
     {
         "name": "estimatedCreatorStandardCommission",
         "baseName": "estimated_creator_standard_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorStandardCommission"
     },
     {
         "name": "estimatedCreatorTapBonusCommission",
         "baseName": "estimated_creator_tap_bonus_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedCreatorTapBonusCommission"
     },
     {
         "name": "estimatedPartnerIsr",
         "baseName": "estimated_partner_isr",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIsr"
     },
     {
         "name": "estimatedPartnerIva",
         "baseName": "estimated_partner_iva",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerIva"
     },
     {
         "name": "estimatedPartnerShopAdsCommission",
         "baseName": "estimated_partner_shop_ads_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerShopAdsCommission"
     },
     {
         "name": "estimatedPartnerStandardCommission",
         "baseName": "estimated_partner_standard_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerStandardCommission"
     },
     {
         "name": "estimatedPartnerTapBonusCommission",
         "baseName": "estimated_partner_tap_bonus_commission",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersEstimatedPartnerTapBonusCommission"
     },
     {
         "name": "fullyReturn",
@@ -164,6 +164,11 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders.attributeTyp
         "name": "id",
         "baseName": "id",
         "type": "string"
+    },
+    {
+        "name": "isCarousel",
+        "baseName": "is_carousel",
+        "type": "boolean"
     },
     {
         "name": "lastUpdateTime",
@@ -188,7 +193,7 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders.attributeTyp
     {
         "name": "price",
         "baseName": "price",
-        "type": "AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrdersPrice"
+        "type": "AffiliatePartner202603SearchTAPAffiliateOrdersResponseDataSkuOrdersPrice"
     },
     {
         "name": "productId",
@@ -221,4 +226,4 @@ AffiliatePartner202603SearchTapAffiliateOrdersResponseDataSkuOrders.attributeTyp
         "type": "string"
     }
 ];
-//# sourceMappingURL=SearchTapAffiliateOrdersResponseDataSkuOrders.js.map
+//# sourceMappingURL=SearchTAPAffiliateOrdersResponseDataSkuOrders.js.map

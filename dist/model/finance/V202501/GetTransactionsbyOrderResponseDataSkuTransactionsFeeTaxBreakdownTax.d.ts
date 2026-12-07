@@ -15,6 +15,14 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'antiDumpingDutyAmount'?: string;
     /**
+    * Article 22 Income Tax withheld by the platform under PMK 37/2025
+    */
+    'article22IncomeTaxWithheld'?: string;
+    /**
+    * The sales tax applied to the auto-post shoppable video commission fee.
+    */
+    'autoPostShoppableVideoSalesTax'?: string;
+    /**
     * The Mexican Guanajuato cedular tax
     */
     'cedularTax'?: string;
@@ -47,6 +55,10 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     */
     'localVatAmount'?: string;
     /**
+    * The sales tax applied to the New Customer Growth Package fee.
+    */
+    'newCustomerGrowthPackageFeeTax'?: string;
+    /**
     * The personal income tax (PIT) paid by the platform on the seller\'s behalf.
     */
     'pitAmount'?: string;
@@ -62,6 +74,14 @@ export declare class Finance202501GetTransactionsbyOrderResponseDataSkuTransacti
     * The sales and service tax (SST) collected and remitted to the tax authority by the platform for low-value goods imported into Malaysia, effective January 1, 2024.
     */
     'sstAmount'?: string;
+    /**
+    * The sales tax applied to the Shop GMV Growth Package fee.
+    */
+    'storeGmvGrowthPackageFeeSalesTax'?: string;
+    /**
+    * The sales tax applied to the Product GMV Growth Package fee.
+    */
+    'targetProductGmvGrowthPackageTax'?: string;
     /**
     * The VAT paid by the platform on the seller\'s behalf.  Applicable only for cross-border shop orders.
     */

@@ -15,7 +15,7 @@ import { Product202309RecoverProductsResponseDataErrors } from './RecoverProduct
 
 export class Product202309RecoverProductsResponseData {
     /**
-    * The list of errors that occurred.
+    * The errors for individual products that could not be recovered. Check this list even when the top-level `code` is `0`.
     */
     'errors'?: Array<Product202309RecoverProductsResponseDataErrors>;
 

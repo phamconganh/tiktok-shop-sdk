@@ -11,11 +11,11 @@
  */
 export declare class Product202309UpdateInventoryRequestBodySkusInventory {
     /**
-    * The `backorder_quantity` will automatically be converted to `quantity` once in-stock inventory is sold out. The fulfillment of this inventory follows the `handling_time` specified below.  Note: Any existing `backorder_quantity` will persist if no update is provided during API call.
+    * The `backorder_quantity` is automatically converted to `quantity` when in-stock inventory is sold out. Its fulfillment follows the specified `handling_time`.  **Note**: - Provide `backorder_quantity` and `handling_time` together. - If `backorder_quantity` is omitted, the existing backorder quantity remains unchanged.
     */
     'backorderQuantity'?: number;
     /**
-    * The estimated number of working days needed for a backorder to be shipped. Currently, different warehouses for the same SKU are not allowed to have different `handling_time`
+    * The estimated number of working days needed for a backorder to be shipped. Provide `handling_time` and `backorder_quantity` together. All warehouses for the same SKU must use the same `handling_time`.
     */
     'handlingTime'?: number;
     /**

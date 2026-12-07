@@ -40,7 +40,7 @@ export declare class AffiliateSellerV202410Api {
     /**
      * Use this API to get the status and the details of the sample rules for products under an open collaboration. With this API, you can efficiently review the sample distribution criteria for products within the open collaboration context.
      * @summary GetOpenCollaborationSampleRules
-     * @param productIds The product IDs to which the sample rules apply.
+     * @param productIds The product IDs whose sample rules to retrieve. Specify 1 to 200 product IDs per request.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher

@@ -70,14 +70,14 @@ class FulfillmentV202606Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Description of [POST]/fulfillment/:version/Get_Pod_Detail
-     * @summary GetPodDetail
+     * Retrieves the POD customization details for specified order lines in a TikTok Shop order.
+     * @summary GetPODCustomizationDetails
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param GetPodDetailRequestBody
+     * @param GetPODCustomizationDetailsRequestBody
      */
-    async PodDetailsGetPost(xTtsAccessToken, contentType, shopCipher, GetPodDetailRequestBody, options = { headers: {} }) {
+    async PodDetailsGetPost(xTtsAccessToken, contentType, shopCipher, GetPODCustomizationDetailsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/fulfillment/202606/pod_details/get';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -112,7 +112,7 @@ class FulfillmentV202606Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(GetPodDetailRequestBody, "Fulfillment202606GetPodDetailRequestBody")
+            body: models_1.ObjectSerializer.serialize(GetPODCustomizationDetailsRequestBody, "Fulfillment202606GetPODCustomizationDetailsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -136,7 +136,7 @@ class FulfillmentV202606Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Fulfillment202606GetPodDetailResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Fulfillment202606GetPODCustomizationDetailsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

@@ -12,7 +12,7 @@
 import { Fulfillment202502UploadInvoiceResponseDataErrors } from './UploadInvoiceResponseDataErrors';
 export declare class Fulfillment202502UploadInvoiceResponseData {
     /**
-    * The list of errors that occurred.
+    * Invoice-level upload errors. This list may be returned even when the top-level `code` is `0`; each entry identifies the affected package and order IDs.
     */
     'errors'?: Array<Fulfillment202502UploadInvoiceResponseDataErrors>;
     static discriminator: string | undefined;

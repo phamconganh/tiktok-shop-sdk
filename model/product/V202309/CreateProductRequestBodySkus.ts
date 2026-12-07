@@ -37,7 +37,7 @@ export class Product202309CreateProductRequestBodySkus {
     */
     'externalSkuId'?: string;
     /**
-    * A comma-delimited list of URLs for third-party product listing pages where consumers can place orders. Add this property if you have products listed on third-party sites other than TikTok Shop and would like to map them. Max string length: 500
+    * A list of URLs for third-party product listing pages where consumers can place orders. Add this property if you have products listed on third-party sites other than TikTok Shop and would like to map them. Max string length: 500
     */
     'externalUrls'?: Array<string>;
     /**
@@ -48,27 +48,45 @@ export class Product202309CreateProductRequestBodySkus {
     * The fees required for this product based on TikTok Shop policies. Fees are required only for certain product categories, retrieve the requirements from the [Get Category Rules API](https://partner.tiktokshop.com/docv2/page/6509c0febace3e02b74594a9). 
     */
     'fees'?: Array<Product202309CreateProductRequestBodySkusFees>;
+    /**
+    * A regulated identifier code assigned to a product based on international standardized regulations (e.g. GTIN) to ensure the product is universally identifiable across various platforms and systems.  **IMPORTANT**: This object and its values can only be modified when the product is in DRAFT status. Once submitted for review, changes are not allowed. Please define the values carefully.
+    */
     'identifierCode'?: Product202309CreateProductRequestBodySkusIdentifierCode;
     /**
     * SKU inventory information.
     */
     'inventory'?: Array<Product202309CreateProductRequestBodySkusInventory>;
+    /**
+    * The SKU\'s list price information. This is equivalent to the manufacturer\'s suggested retail price (MSRP), or the recommended retail price (RRP). Applicable only for the US market.  **Note**: This value may appear as the strikethrough price on the product page. However, whether the strikethrough price is shown and the amount shown are subject to the audit team\'s review and decision based on various pricing information.
+    */
     'listPrice'?: Product202309CreateProductRequestBodySkusListPrice;
+    /**
+    * SKU presale information, used to tag a product as a presale product based on its presale type. Omit this object if the product is a regular item.  Applicable only if `allowed_special_product_types` from [Get Category Rules](6509c0febace3e02b74594a9) is not empty.  **Rules for the US market**: - Regular / Preorder product: Once the product goes live, you cannot change the product type. - Made-to-order product: You can change it to a regular product at any time.
+    */
     'preSale'?: Product202309CreateProductRequestBodySkusPreSale;
+    /**
+    * SKU pricing information.
+    */
     'price'?: Product202309CreateProductRequestBodySkusPrice;
     /**
     * A list of attributes  (e.g. size, color, length) that define each variant of a product.  **Note**:  - You can omit this object if there is only 1 SKU. Otherwise, this is **required**. - You can only have up to 3 types of sales attributes per product. - Each SKU must include the same number and type of sales attributes. For example, you cannot have one SKU that has only a Color attribute, while another SKU has both Color and Size attributes. - Provide either a built-in ID or a custom name; if both are provided, the ID takes priority. - The `id/name` and `value_id/value_name` pairs must be unique in each SKU. For example, you cannot repeat `\"name\": \"Color\"`, `\"value_name\": \"Red\"` in different SKUs.
     */
     'salesAttributes'?: Array<Product202309CreateProductRequestBodySkusSalesAttributes>;
     /**
-    * An internal code/name for managing SKUs, not visible to buyers.   - Valid length: 1-50 characters - Format: Text without spaces
+    * An internal code/name for managing SKUs, not visible to buyers. Valid length: - DE, ES, FR, IT, PL, NL, BE, CZ, AT, GR, PT, HU, IE: 6-70 characters - Other regions: 1-50 characters Format: - DE, ES, FR, IT, PL, NL, BE, CZ, AT, GR, PT, HU, IE: Use letters, numbers, spaces, and these symbols only: . - _ @ # & * + / ( ) - Other regions: Text without spaces
     */
     'sellerSku'?: string;
+    /**
+    * The dimensions of the sku.  Note: - Provide the dimensions measured after packing the product. - These values impact the shipping cost, so it is important to ensure that dimensions are accurate. Any discrepancies in measurements may lead to additional shipping fees. - Optional for ID, TH, VN regions.
+    */
     'skuDimensions'?: Product202309CreateProductRequestBodySkusSkuDimensions;
     /**
     * The total quantity/volume of the product represented by the SKU. For example, if the SKU represents 500ml of water, this value would be 500 if the unit type is defined as ml. Valid range: [0.01, 99,999.9999]  Applicable only for the EU market.  **Note**:  - This is mainly used to calculate the unit price of the SKU, and is required only if you wish to display the unit price to facilitate easier price comparisons across different products and packaging sizes. - Unit price = Selling price/(SKU unit count/base unit count). Therefore if you want to obtain the unit price, you would also need to define the \"base unit count\" and the \"unit type\" product attributes. Retrieve the relevant information for these product attributes by using the [Get Attributes API](https://partner.tiktokshop.com/docv2/page/6509c5784a0bb702c0561cc8). The unit price would then be returned in the [Get Product API](https://partner.tiktokshop.com/docv2/page/6509d85b4a0bb702c057fdda).
     */
     'skuUnitCount'?: string;
+    /**
+    * The packaged weight of the SKU.  Note: - Provide the weight measured after packing the SKU. - Use the same measurement system for `sku_weight` and `sku_dimensions`; for example, use `KILOGRAM` with `CENTIMETER`. - SKU weight and SKU dimensions can affect shipping costs, so ensure both are accurate. If the fee based on SKU weight is higher than the fee based on SKU dimensions, the weight-based fee takes precedence.
+    */
     'skuWeight'?: Product202309CreateProductRequestBodySkusSkuWeight;
 
     static discriminator: string | undefined = undefined;

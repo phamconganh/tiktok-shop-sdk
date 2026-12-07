@@ -11,7 +11,7 @@
  */
 export declare class Fulfillment202309GetOrderSplitAttributesResponseDataSplitAttributesMustSplitReasons {
     /**
-    * If the value of reason.type is \"CATEGORY_ITEM_LIMITATION\", this field will return a value. If the value of reason.type is \"TOTAL_COUNT_LIMITATION\", this field will return no value
+    * The category ID associated with this split limitation. A value is returned when `type` is `CATEGORY_ITEM_LIMITATION`; no value is returned when `type` is `TOTAL_COUNT_LIMITATION`.
     */
     'categoryId'?: string;
     /**

@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Fulfillment202606GetPodDetailRequestBody } from '../model/fulfillment/V202606/GetPodDetailRequestBody';
-import { Fulfillment202606GetPodDetailResponse } from '../model/fulfillment/V202606/GetPodDetailResponse';
+import { Fulfillment202606GetPODCustomizationDetailsRequestBody } from '../model/fulfillment/V202606/GetPODCustomizationDetailsRequestBody';
+import { Fulfillment202606GetPODCustomizationDetailsResponse } from '../model/fulfillment/V202606/GetPODCustomizationDetailsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,14 +90,14 @@ export class FulfillmentV202606Api {
     }
 
     /**
-     * Description of [POST]/fulfillment/:version/Get_Pod_Detail
-     * @summary GetPodDetail
+     * Retrieves the POD customization details for specified order lines in a TikTok Shop order.
+     * @summary GetPODCustomizationDetails
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
-     * @param GetPodDetailRequestBody 
+     * @param GetPODCustomizationDetailsRequestBody 
      */
-    public async PodDetailsGetPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, GetPodDetailRequestBody?: Fulfillment202606GetPodDetailRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Fulfillment202606GetPodDetailResponse;  }> {
+    public async PodDetailsGetPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, GetPODCustomizationDetailsRequestBody?: Fulfillment202606GetPODCustomizationDetailsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Fulfillment202606GetPODCustomizationDetailsResponse;  }> {
         const localVarPath = this.basePath + '/fulfillment/202606/pod_details/get';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -137,7 +137,7 @@ export class FulfillmentV202606Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(GetPodDetailRequestBody, "Fulfillment202606GetPodDetailRequestBody")
+            body: ObjectSerializer.serialize(GetPODCustomizationDetailsRequestBody, "Fulfillment202606GetPODCustomizationDetailsRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -156,13 +156,13 @@ export class FulfillmentV202606Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Fulfillment202606GetPodDetailResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Fulfillment202606GetPODCustomizationDetailsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Fulfillment202606GetPodDetailResponse");
+                            body = ObjectSerializer.deserialize(body, "Fulfillment202606GetPODCustomizationDetailsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

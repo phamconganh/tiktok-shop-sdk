@@ -39,10 +39,10 @@ export declare class AnalyticsV202405Api {
      * Returns performance metrics at shop/seller level.
      * @summary GetShopPerformance
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date of the requested range in the shop\&#39;s registered timezone, in ISO 8601 &#x60;YYYY-MM-DD&#x60; format. This date is exclusive and must be later than &#x60;start_date_ge&#x60;.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param withComparison Whether previous period data is returned for comparison. Available values: true, false Default value: false The previous period has the same length and granularity as the current period with end time being the same as the start time of the current period. Example: If start_time_ge &#x3D; 2024-04-01 and end_time_lt &#x3D; 2024-04-08, the previous period data will be from 2024-03-25 to 2024-04-01.
+     * @param withComparison Whether previous period data is returned for comparison. Available values: true, false Default value: false The previous period has the same length and granularity as the current period with end time being the same as the start time of the current period. Example: If start_date_ge &#x3D; 2024-04-01 and end_date_lt &#x3D; 2024-04-08, the previous period data will be from 2024-03-25 to 2024-04-01.
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
      * @param shopCipher
@@ -59,7 +59,7 @@ export declare class AnalyticsV202405Api {
      * Returns a list of product performance metrics.
      * @summary GetShopProductPerformanceList
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. It must be later than start_date_ge. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageSize Number of products per page. Max value: 100 Default value: 10
@@ -80,12 +80,12 @@ export declare class AnalyticsV202405Api {
     /**
      * Returns performance metrics for a product.
      * @summary GetShopProductPerformanceDetail
-     * @param productId The unique identifier of the product whose performance metrics are being queried.
+     * @param productId The unique identifier of an existing product in the current shop whose performance metrics are being queried.
      * @param startDateGe Start date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;ge\&quot; refers to \&quot;greater than or equal to\&quot; (inclusive)
-     * @param endDateLt End date (ISO 8601 YYYY-MM-DD format) in shop registered timezone. In the parameter name, \&quot;lt\&quot; refers to \&quot;less than\&quot; (exclusive)
+     * @param endDateLt End date of the requested range in the shop\&#39;s registered timezone, in ISO 8601 &#x60;YYYY-MM-DD&#x60; format. This date is exclusive and must be later than &#x60;start_date_ge&#x60;.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param withComparison Whether previous period data is returned for comparison. Available values: true, false Default value: false The previous period has the same length and granularity as the current period with end time being the same as the start time of the current period. Example: If start_time_ge &#x3D; 2024-04-01 and end_time_lt &#x3D; 2024-04-08, the previous period data will be from 2024-03-25 to 2024-04-01.
+     * @param withComparison Whether to return data for the previous period for comparison. Available values: true, false Default value: false The previous period has the same length and granularity as the current period and ends where the current period starts. Example: If start_date_ge &#x3D; 2024-04-01 and end_date_lt &#x3D; 2024-04-08, the previous period is 2024-03-25 (inclusive) to 2024-04-01 (exclusive).
      * @param granularity Granularity of the data. Available values: ALL, 1D Default value: ALL * ALL: aggregate * 1D: daily
      * @param currency Currency. Available values: USD, LOCAL Default value: LOCAL * USD: US dollars * LOCAL: local currency where the shop is located
      * @param shopCipher

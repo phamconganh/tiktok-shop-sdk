@@ -149,8 +149,8 @@ class AnalyticsV202502Api {
     }
     /**
      * Returns GMV trend performance points for the specified live room, including GMV and created-order trend values.
-     * @summary GetLiveRoomGMVTrend
-     * @param liveRoomId live stream room id
+     * @summary GetLiveRoomGMVandOrderTrends
+     * @param liveRoomId The ID of a live room owned by the authenticated creator.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -214,7 +214,7 @@ class AnalyticsV202502Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202502GetLiveRoomGMVTrendResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202502GetLiveRoomGMVandOrderTrendsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -228,7 +228,7 @@ class AnalyticsV202502Api {
     /**
      * Returns interactive trend performance points for the specified live room, including watch, comment, and share counts.
      * @summary GetLiveRoomInteractiveTrends
-     * @param liveRoomId live stream room id
+     * @param liveRoomId The ID of the live room owned by the authenticated creator.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -304,7 +304,7 @@ class AnalyticsV202502Api {
         });
     }
     /**
-     * Returns the product list for the specified live room, including product IDs, names, GMV, unit price, inventory counts, and click counts.
+     * Returns product performance statistics for the specified live room, including product IDs, names, GMV, unit price, inventory counts, and click counts. The live room must belong to the creator associated with the access token.
      * @summary GetLiveRoomProductStats
      * @param liveRoomId live stream room id
      * @param xTtsAccessToken
@@ -382,7 +382,7 @@ class AnalyticsV202502Api {
         });
     }
     /**
-     * Returns traffic performance for the specified live room, including source and sub-source watch counts for distribution analysis.
+     * Returns traffic performance for a live room owned by the authenticated creator, including watch counts grouped by primary traffic source and sub-source for distribution analysis.
      * @summary GetLiveRoomTrafficPerformance
      * @param liveRoomId live stream room id
      * @param xTtsAccessToken
@@ -540,7 +540,7 @@ class AnalyticsV202502Api {
     /**
      * Returns viewer count trend data points for the specified live room, grouped by online, entering, and leaving viewers.
      * @summary GetLiveRoomViewTrends
-     * @param liveRoomId The ID of the live stream room whose viewer trend data is requested.
+     * @param liveRoomId The ID of the live streaming room whose viewer trend data is requested. The live room must be associated with the authorized creator.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */

@@ -12,6 +12,8 @@
 
 import { RequestFile } from '../../models';
 import { Product202309RecommendCategoryRequestBodyImages } from './RecommendCategoryRequestBodyImages';
+import { Product202309RecommendCategoryRequestBodyOriginPlatformCategory } from './RecommendCategoryRequestBodyOriginPlatformCategory';
+import { Product202309RecommendCategoryRequestBodyOriginPlatformProductMetaData } from './RecommendCategoryRequestBodyOriginPlatformProductMetaData';
 
 export class Product202309RecommendCategoryRequestBody {
     /**
@@ -31,6 +33,10 @@ export class Product202309RecommendCategoryRequestBody {
     */
     'includeProhibitedCategories'?: boolean;
     /**
+    * false — NORMAL products true — LIVE_QUICK products. Only seller with the required permissions can creat LIVE_QUICK products. Default: false
+    */
+    'isLiveQuick'?: boolean;
+    /**
     * Recommend categories that belong to the specified platform. Possible values: - TIKTOK_SHOP - TOKOPEDIA Default: TIKTOK_SHOP  Applicable only for sellers that migrated from Tokopedia.
     */
     'listingPlatform'?: string;
@@ -38,6 +44,26 @@ export class Product202309RecommendCategoryRequestBody {
     * The BCP-47 locale codes for displaying category information. Default: The default locale of your shop. Possible values: - `cs-CZ` - `de-AT` - `de-BE` - `de-DE` - `el-GR` - `en-GB` - `en-IE` - `en-US` - `es-ES` - `es-MX` - `fr-FR` - `fr-BE` - `hu-HU` - `id-ID` - `it-IT` - `ja-JP` - `ms-MY` - `nl-NL` - `nl-BE` - `pl-PL` - `pt-BR` - `pt-PT` - `th-TH` - `vi-VN` - `zh-CN`
     */
     'locale'?: string;
+    /**
+    * Category information assigned to the product on the source platform.
+    */
+    'originPlatformCategory'?: Product202309RecommendCategoryRequestBodyOriginPlatformCategory;
+    /**
+    * Additional product metadata provided by the source platform.
+    */
+    'originPlatformProductMetaData'?: Product202309RecommendCategoryRequestBodyOriginPlatformProductMetaData;
+    /**
+    * The product type defined on the source platform.
+    */
+    'originPlatformProductType'?: string;
+    /**
+    * Tags associated with the product on the source platform.
+    */
+    'originPlatformTags'?: Array<string>;
+    /**
+    * The product vendor or brand name on the source platform.
+    */
+    'originPlatformVendor'?: string;
     /**
     * The product title.  Title length: - DE, ES, FR, IE, IT, JP, UK, US: [1, 255]  - BR, MX: [1, 300] - Other regions: [25, 255]
     */
@@ -67,6 +93,11 @@ export class Product202309RecommendCategoryRequestBody {
             "type": "boolean"
         },
         {
+            "name": "isLiveQuick",
+            "baseName": "is_live_quick",
+            "type": "boolean"
+        },
+        {
             "name": "listingPlatform",
             "baseName": "listing_platform",
             "type": "string"
@@ -74,6 +105,31 @@ export class Product202309RecommendCategoryRequestBody {
         {
             "name": "locale",
             "baseName": "locale",
+            "type": "string"
+        },
+        {
+            "name": "originPlatformCategory",
+            "baseName": "origin_platform_category",
+            "type": "Product202309RecommendCategoryRequestBodyOriginPlatformCategory"
+        },
+        {
+            "name": "originPlatformProductMetaData",
+            "baseName": "origin_platform_product_meta_data",
+            "type": "Product202309RecommendCategoryRequestBodyOriginPlatformProductMetaData"
+        },
+        {
+            "name": "originPlatformProductType",
+            "baseName": "origin_platform_product_type",
+            "type": "string"
+        },
+        {
+            "name": "originPlatformTags",
+            "baseName": "origin_platform_tags",
+            "type": "Array<string>"
+        },
+        {
+            "name": "originPlatformVendor",
+            "baseName": "origin_platform_vendor",
             "type": "string"
         },
         {

@@ -16,7 +16,7 @@ import { ReturnRefund202602CancelOrderRequestBodySkus } from './CancelOrderReque
 
 export class ReturnRefund202602CancelOrderRequestBody {
     /**
-    * Reason to cancel the order  Please see \"Return API Overview\" for a list of reasons a seller can select to cancel the order. 
+    * Reason for canceling the order. To obtain a reason for this order, call `GET /return_refund/202602/orders/{order_id}/aftersale_eligibility` with the same `order_id`, `initiate_aftersale_user=SELLER`, and `request_types=CANCEL`. From the corresponding `data.sku_eligibility[].line_item_eligibility[]` result, pass an exact value from `available_reason_names` as `cancel_reason`. See \"Return API Overview\" for additional guidance on seller cancellation reasons.
     */
     'cancelReason'?: string;
     /**
@@ -24,11 +24,11 @@ export class ReturnRefund202602CancelOrderRequestBody {
     */
     'orderId'?: string;
     /**
-    * List of order line item ids to cancel. In the US and UK markets, when an item is out of stock, partial cancellation on the single item level is supported. To initiate a partial cancellation, specify the item\'s order line id. **Note:** This is a legacy field for any new integrations please use `order_line_items` field instead.
+    * List of order line item IDs to cancel. In the US and UK markets, when an item is out of stock, partial cancellation at the individual item level is supported. To initiate a partial cancellation, specify the item\'s order line ID. **Note:** This is a legacy field. For new integrations, use `order_line_list` instead. Do not provide non-empty values in both `order_line_item_ids` and `order_line_list` in the same request.
     */
     'orderLineItemIds'?: Array<string>;
     /**
-    * List of order-lines/sub order-lines to cancel. In the US and UK markets, when an item is out of stock, partial cancellation on the single item level is supported. **Note:** This field is completely backward compatible with the previous `order_line_items_ids` field.
+    * List of order lines or sub-order lines to cancel. In the US and UK markets, when an item is out of stock, partial cancellation at the individual item level is supported. **Note:** This field is completely backward compatible with the previous `order_line_item_ids` field. Do not provide non-empty values in both `order_line_list` and `order_line_item_ids` in the same request.
     */
     'orderLineList'?: Array<ReturnRefund202602CancelOrderRequestBodyOrderLineList>;
     /**

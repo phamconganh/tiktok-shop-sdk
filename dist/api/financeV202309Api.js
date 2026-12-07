@@ -157,7 +157,7 @@ class FinanceV202309Api {
      * @param sortField The returned results will be sorted by the specified field. Only supports &#x60;create_time&#x60;.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param createTimeLt Filter payments to show only those that occurred before the specified date and time. Unix timestamp. Refer to notes in &#x60;create_time_ge&#x60; for more usage information.
+     * @param createTimeLt Filter payments to show only those that occurred before the specified date and time. Provide a Unix timestamp in seconds. Refer to the notes in &#x60;create_time_ge&#x60; for more usage information.
      * @param pageSize The number of results to be returned per page.  Default: 20 Valid range: [1-100]
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param sortOrder The sort order for the &#x60;sort_field&#x60; parameter.  Default: ASC  Possible values: - ASC: Ascending order - DESC: Descending order
@@ -261,12 +261,12 @@ class FinanceV202309Api {
      * @param sortField The returned results will be sorted by the specified field. Only supports &#x60;statement_time&#x60;.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param statementTimeLt Filter statements to show only those that are generated before the specified date and time. Unix timestamp. Refer to notes in &#x60;statement_time_ge&#x60; for more usage information.
+     * @param statementTimeLt Filter statements to show only those generated before the specified date and time. Unix timestamp in seconds. Refer to the notes in &#x60;statement_time_ge&#x60; for more usage information.
      * @param paymentStatus Filter statements based on the payment status. Possible values: - PAID: Payment has been transferred to the seller. - FAILED: Payment transfer failed. - PROCESSING: Payment is currently being processed. Default: All statuses are returned.
      * @param pageSize The number of results to be returned per page.  Default: 20 Valid range: [1-100]
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param sortOrder The sort order for the &#x60;sort_field&#x60; parameter.  Default: ASC  Possible values: - ASC: Ascending order - DESC: Descending order
-     * @param statementTimeGe Filter statements to show only those that are generated on or after the specified date and time. Unix timestamp.  **Note:** &#x60;statement_time_ge&#x60; and &#x60;statement_time_le&#x60; together constitute the creation time filter condition. - If &#x60;statement_time_ge&#x60; is filled but &#x60;statement_time_lt&#x60; is empty, &#x60;statement_time_lt&#x60; will default to the current time. - If &#x60;statement_time_lt&#x60; is filled but &#x60;statement_time_ge&#x60; is empty, &#x60;statement_time_ge&#x60; will default to the earliest shop time.  **Example:** As statements are generated daily at 00:00 UTC, to retrieve statements for the period from Oct 5 to Oct 10, configure the parameters as follows: - Set &#x60;statement_time_ge&#x60; to 00:00 on Oct 6  or any time on Oct 5 (excluding 00:00). - Set &#x60;statement_time_lt&#x60; to any time on Oct 11 (excluding 00:00).
+     * @param statementTimeGe Filter statements to show only those generated on or after the specified date and time. Unix timestamp in seconds.  **Note:** &#x60;statement_time_ge&#x60; and &#x60;statement_time_lt&#x60; together define a half-open statement-generation time range: &#x60;statement_time_ge&#x60; is inclusive and &#x60;statement_time_lt&#x60; is exclusive. - If &#x60;statement_time_ge&#x60; is provided but &#x60;statement_time_lt&#x60; is omitted, &#x60;statement_time_lt&#x60; defaults to the current time. - If &#x60;statement_time_lt&#x60; is provided but &#x60;statement_time_ge&#x60; is omitted, &#x60;statement_time_ge&#x60; defaults to the earliest shop time.  **Example:** Statements are generated daily at 00:00 UTC and cover transactions from the previous day. To query the statement generated for transactions on April 28, 2026, use the exact statement-generation interval &#x60;[2026-04-29T00:00:00Z, 2026-04-30T00:00:00Z)&#x60;: - Set &#x60;statement_time_ge&#x60; to &#x60;1777420800&#x60; (inclusive). - Set &#x60;statement_time_lt&#x60; to &#x60;1777507200&#x60; (exclusive).
      * @param shopCipher
      */
     async StatementsGet(sortField, xTtsAccessToken, contentType, statementTimeLt, paymentStatus, pageSize, pageToken, sortOrder, statementTimeGe, shopCipher, options = { headers: {} }) {
@@ -370,7 +370,7 @@ class FinanceV202309Api {
      * @param sortField Only support: order_create_time
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken The default is empty string
+     * @param pageToken Pagination token. Pass the &#x60;next_page_token&#x60; returned by the previous response to retrieve the next page, and use the same &#x60;sort_order&#x60; as the previous request. Omit this parameter for the first page.
      * @param sortOrder The default is ASC, the developer can choose ASC or DESC
      * @param pageSize The default is 20. It must be a positive integer,the range is 1-100
      * @param shopCipher
@@ -466,14 +466,14 @@ class FinanceV202309Api {
         });
     }
     /**
-     * Get the list of the withdrawal records (when Seller\'s withdraw money from TikTokShop) based on the specified date range.
-     * @summary GetWithdrawals
-     * @param types The type of transaction. Possible values: - WITHDRAW：The action of the seller to receive the settlement amount to the bank card through the action of withdrawal - SETTLE：The platform settles the amount to the seller - TRANSFER：Platform subsidies or deductions due to platform policies - REVERSE：Withdrawal failure due to incorrect bank card
+     * Retrieves seller financial transaction records within an optional creation-time range, filtered by the required transaction types.
+     * @summary GetSellerFinancialTransactions
+     * @param types The transaction types to return. Possible values: - WITHDRAW: The seller withdraws the settlement amount to a bank card. - SETTLE: The platform settles the amount to the seller. - TRANSFER: A platform subsidy or deduction due to platform policies. - REVERSE: A withdrawal failure caused by incorrect bank card information. - PAYMENT: A payment transaction. - REFUND: A refund transaction.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param createTimeLt Unix timestamp representing the end of transactions time range one wants to request
      * @param pageSize The default is 20, it must be positive integer,the range is 1-100
-     * @param pageToken The next page token
+     * @param pageToken The &#x60;next_page_token&#x60; returned by the previous response. Omit this parameter when requesting the first page. When paginating, specify &#x60;create_time_ge&#x60; and &#x60;create_time_lt&#x60; in the first request, then reuse the same &#x60;types&#x60;, &#x60;create_time_ge&#x60;, and &#x60;create_time_lt&#x60; values for every page.
      * @param createTimeGe Unix timestamp representing the start of transactions time range one wants to request
      * @param shopCipher
      */
@@ -554,7 +554,7 @@ class FinanceV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Finance202309GetWithdrawalsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Finance202309GetSellerFinancialTransactionsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

@@ -14,13 +14,16 @@ import { RequestFile } from '../../models';
 import { Authorization202405GetAuthorizedCategoryAssetsResponseDataCategoryAssetsCategory } from './GetAuthorizedCategoryAssetsResponseDataCategoryAssetsCategory';
 
 export class Authorization202405GetAuthorizedCategoryAssetsResponseDataCategoryAssets {
+    /**
+    * The business category information.
+    */
     'category'?: Authorization202405GetAuthorizedCategoryAssetsResponseDataCategoryAssetsCategory;
     /**
-    * An encrypted token used to securely identify a partner in API requests. There is no need for decryption on the receiving end.
+    * The encrypted category asset cipher for this authorized business category and target market. Use it as an input parameter in affiliate partner related APIs; you do not need to decrypt it.
     */
     'cipher'?: string;
     /**
-    * The target market of the business category.
+    * The target market associated with this authorized business category and its category asset cipher.
     */
     'targetMarket'?: string;
 

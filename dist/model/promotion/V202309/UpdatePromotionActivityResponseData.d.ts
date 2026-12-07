@@ -15,11 +15,11 @@ export declare class Promotion202309UpdatePromotionActivityResponseData {
     */
     'activityId'?: string;
     /**
-    * Activity name set by the seller.
+    * Activity name set by the seller. Returned on successful fixed-price, direct-discount, flash-sale, BMSM, GWP, and BXGY updates. Not returned on successful shipping-discount updates.
     */
     'title'?: string;
     /**
-    * Last update time. UNIX timestamp.
+    * Last update time as a Unix timestamp in seconds.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

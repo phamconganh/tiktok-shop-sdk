@@ -18,8 +18,8 @@ import http from 'http';
 import { AffiliateSeller202505GetConversationListRequestBody } from '../model/affiliateSeller/V202505/GetConversationListRequestBody';
 import { AffiliateSeller202505GetConversationListResponse } from '../model/affiliateSeller/V202505/GetConversationListResponse';
 import { AffiliateSeller202505GetMarketplaceCreatorPerformanceResponse } from '../model/affiliateSeller/V202505/GetMarketplaceCreatorPerformanceResponse';
-import { AffiliateSeller202505SellerSearchCreatoronMarketplaceRequestBody } from '../model/affiliateSeller/V202505/SellerSearchCreatoronMarketplaceRequestBody';
-import { AffiliateSeller202505SellerSearchCreatoronMarketplaceResponse } from '../model/affiliateSeller/V202505/SellerSearchCreatoronMarketplaceResponse';
+import { AffiliateSeller202505SearchCreatorsinCreatorMarketplaceRequestBody } from '../model/affiliateSeller/V202505/SearchCreatorsinCreatorMarketplaceRequestBody';
+import { AffiliateSeller202505SearchCreatorsinCreatorMarketplaceResponse } from '../model/affiliateSeller/V202505/SearchCreatorsinCreatorMarketplaceResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -196,14 +196,15 @@ export class AffiliateSellerV202505Api {
         });
     }
     /**
-     * Get the Creator Affiliate\'s Marketplace information and performance metrics in the last 30 days. 
+     * Retrieves marketplace profile information and performance metrics for a creator affiliate. Some metrics cover the last 30 days, while `units_sold_range` covers the lifetime of the creator account.
      * @summary GetMarketplaceCreatorPerformance
      * @param creatorUserId Creators\&#39; TikTok User ID
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
+     * @param dataGroups Creator\&#39;s Data Group, get all group by default, which include:  - BASIC_CREATOR_INFORMATION - CONTENT_PERFORMANCE - FOLLOWER_INFORMATION - COLLABORATION - SALES_AND_GMV
      * @param shopCipher 
      */
-    public async MarketplaceCreatorsCreatorUserIdGet (creatorUserId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponse;  }> {
+    public async MarketplaceCreatorsCreatorUserIdGet (creatorUserId: string, xTtsAccessToken: string, contentType: string, dataGroups?: Array<string>, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202505GetMarketplaceCreatorPerformanceResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_seller/202505/marketplace_creators/{creator_user_id}'
             .replace('{' + 'creator_user_id' + '}', encodeURIComponent(String(creatorUserId)));
         let localVarQueryParameters: any = {};
@@ -230,6 +231,10 @@ export class AffiliateSellerV202505Api {
         // verify required parameter 'contentType' is not null or undefined
         if (contentType === null || contentType === undefined) {
             throw new Error('Required parameter contentType was null or undefined when calling MarketplaceCreatorsCreatorUserIdGet.');
+        }
+
+        if (dataGroups !== undefined) {
+            localVarQueryParameters['data_groups'] = ObjectSerializer.serialize(dataGroups, "Array<string>");
         }
 
         if (shopCipher !== undefined) {
@@ -285,15 +290,15 @@ export class AffiliateSellerV202505Api {
     }
     /**
      * This API is used by Sellers to search for Creators in the Creator Marketplace. Sellers can search based on filters such as GMV, keywords, and Creator follower demographics. All the data returned is for the last 30 days.
-     * @summary SellerSearchCreatoronMarketplace
+     * @summary SearchCreatorsinCreatorMarketplace
      * @param pageSize The value of \&quot;page_size\&quot; must be 12 or 20
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request
+     * @param pageToken Pagination token that determines where the next search page begins. Omit this parameter or leave it empty for the first request. For each subsequent page, pass the &#x60;next_page_token&#x60; returned by the previous response.
      * @param shopCipher 
-     * @param SellerSearchCreatoronMarketplaceRequestBody 
+     * @param SearchCreatorsinCreatorMarketplaceRequestBody 
      */
-    public async MarketplaceCreatorsSearchPost (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, SellerSearchCreatoronMarketplaceRequestBody?: AffiliateSeller202505SellerSearchCreatoronMarketplaceRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202505SellerSearchCreatoronMarketplaceResponse;  }> {
+    public async MarketplaceCreatorsSearchPost (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, SearchCreatorsinCreatorMarketplaceRequestBody?: AffiliateSeller202505SearchCreatorsinCreatorMarketplaceRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateSeller202505SearchCreatorsinCreatorMarketplaceResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_seller/202505/marketplace_creators/search';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -346,7 +351,7 @@ export class AffiliateSellerV202505Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(SellerSearchCreatoronMarketplaceRequestBody, "AffiliateSeller202505SellerSearchCreatoronMarketplaceRequestBody")
+            body: ObjectSerializer.serialize(SearchCreatorsinCreatorMarketplaceRequestBody, "AffiliateSeller202505SearchCreatorsinCreatorMarketplaceRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -365,13 +370,13 @@ export class AffiliateSellerV202505Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202505SellerSearchCreatoronMarketplaceResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateSeller202505SearchCreatorsinCreatorMarketplaceResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202505SellerSearchCreatoronMarketplaceResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateSeller202505SearchCreatorsinCreatorMarketplaceResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

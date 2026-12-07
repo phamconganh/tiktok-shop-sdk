@@ -70,8 +70,8 @@ class SellerV202309Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Retrieves the cross-border operations that a cross-border seller is permitted to perform. You can use this API prior to listing products to check whether a seller has the ability to list global products. Target seller: Cross-border sellers
-     * @summary GetSellerPermissions
+     * Retrieves whether a cross-border seller is permitted to manage global products. You can use this API before listing global products to check this permission.
+     * @summary GetGlobalProductPermission
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -130,7 +130,7 @@ class SellerV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Seller202309GetSellerPermissionsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Seller202309GetGlobalProductPermissionResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -142,7 +142,7 @@ class SellerV202309Api {
         });
     }
     /**
-     * Retrieves all active shops that belong to a seller.  You can use this API to check the activation status of shops. Target seller: All
+     * Retrieves all active shops associated with the authenticated seller account. The response includes each active shop\'s ID and region.  Target seller: All
      * @summary GetActiveShops
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

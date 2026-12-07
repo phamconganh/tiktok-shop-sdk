@@ -21,6 +21,16 @@ exports.Analytics202509GetShopVideoProductPerformanceListResponseDataProducts = 
 Analytics202509GetShopVideoProductPerformanceListResponseDataProducts.discriminator = undefined;
 Analytics202509GetShopVideoProductPerformanceListResponseDataProducts.attributeTypeMap = [
     {
+        "name": "ctr",
+        "baseName": "ctr",
+        "type": "string"
+    },
+    {
+        "name": "customers",
+        "baseName": "customers",
+        "type": "number"
+    },
+    {
         "name": "dailyAvgBuyers",
         "baseName": "daily_avg_buyers",
         "type": "string"
@@ -31,6 +41,11 @@ Analytics202509GetShopVideoProductPerformanceListResponseDataProducts.attributeT
         "type": "Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGmv"
     },
     {
+        "name": "gpm",
+        "baseName": "gpm",
+        "type": "Analytics202509GetShopVideoProductPerformanceListResponseDataProductsGpm"
+    },
+    {
         "name": "id",
         "baseName": "id",
         "type": "string"
@@ -39,6 +54,26 @@ Analytics202509GetShopVideoProductPerformanceListResponseDataProducts.attributeT
         "name": "name",
         "baseName": "name",
         "type": "string"
+    },
+    {
+        "name": "productClicks",
+        "baseName": "product_clicks",
+        "type": "number"
+    },
+    {
+        "name": "productDetailUrl",
+        "baseName": "product_detail_url",
+        "type": "string"
+    },
+    {
+        "name": "productImage",
+        "baseName": "product_image",
+        "type": "Analytics202509GetShopVideoProductPerformanceListResponseDataProductsProductImage"
+    },
+    {
+        "name": "productImpressions",
+        "baseName": "product_impressions",
+        "type": "number"
     },
     {
         "name": "unitsSold",

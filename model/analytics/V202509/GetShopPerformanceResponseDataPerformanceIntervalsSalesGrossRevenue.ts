@@ -16,9 +16,12 @@ import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesG
 
 export class Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenue {
     /**
-    * Revenue breakdowns.
+    * Gross revenue breakdowns. This field is omitted for shops in the United States and Japan, where gross revenue breakdowns are not applicable.
     */
     'breakdowns'?: Array<Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueBreakdowns>;
+    /**
+    * Overall gross revenue.
+    */
     'overall'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueOverall;
 
     static discriminator: string | undefined = undefined;

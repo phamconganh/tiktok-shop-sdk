@@ -15,7 +15,7 @@ import { Fulfillment202407CreateFirstMileBundleResponseDataErrors } from './Crea
 
 export class Fulfillment202407CreateFirstMileBundleResponseData {
     /**
-    * Specific return information (returns multiple errors and reasons)
+    * Errors associated with requested orders. An entry can indicate that the requested order could not be resolved, or that a package associated with the order could not be included in the bundle. Check this array and `first_mile_bundle_id` even when the top-level response code is `0`. A present `first_mile_bundle_id` identifies the created bundle; if it is absent, this response does not identify a created bundle.
     */
     'errors'?: Array<Fulfillment202407CreateFirstMileBundleResponseDataErrors>;
     /**

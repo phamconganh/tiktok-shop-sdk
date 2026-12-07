@@ -23,7 +23,13 @@ export class Fulfillment202309BatchShipPackagesRequestBodyPackages {
     * Package ID.
     */
     'id'?: string;
+    /**
+    * Package pickup time slot.
+    */
     'pickupSlot'?: Fulfillment202309BatchShipPackagesRequestBodyPackagesPickupSlot;
+    /**
+    * Only needed for seller shipping packages. Check the `delivery_option `field in [Get Package Detail](https://partner.tiktokshop.com/docv2/page/650aa39fbace3e02b75d8617?external_id=650aa39fbace3e02b75d8617) to see how to differentiate between TikTok shipping and seller shipping. Use the `shipping_provider_id` retrieved from the [Get Shipping Providers](https://partner.tiktokshop.com/docv2/page/650aa48d4a0bb702c06d85cd?external_id=650aa48d4a0bb702c06d85cd#Back%20To%20Top) API and upload the corresponding tracking number.
+    */
     'selfShipment'?: Fulfillment202309BatchShipPackagesRequestBodyPackagesSelfShipment;
 
     static discriminator: string | undefined = undefined;

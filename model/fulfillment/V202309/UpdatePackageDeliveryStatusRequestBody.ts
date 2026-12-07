@@ -15,7 +15,7 @@ import { Fulfillment202309UpdatePackageDeliveryStatusRequestBodyPackages } from 
 
 export class Fulfillment202309UpdatePackageDeliveryStatusRequestBody {
     /**
-    * The return list of packages.
+    * The packages to update. Provide at least one package.
     */
     'packages'?: Array<Fulfillment202309UpdatePackageDeliveryStatusRequestBodyPackages>;
 

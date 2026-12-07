@@ -33,7 +33,7 @@ export class ReturnRefund202602SearchCancellationsResponseDataCancellations {
     */
     'cancelReasonText'?: string;
     /**
-    * Order cancellation status. Possible values: - `CANCELLATION_REQUEST_PENDING` - `CANCELLATION_REQUEST_SUCCESS` - `CANCELLATION_REQUEST_CANCELLED` - `CANCELLATION_REQUEST_COMPLETE`
+    * Order cancellation status. Possible values: - `CANCELLATION_REQUEST_PENDING` - `CANCELLATION_REQUEST_SUCCESS` - `CANCELLATION_REQUEST_CANCEL` - `CANCELLATION_REQUEST_COMPLETE`
     */
     'cancelStatus'?: string;
     /**
@@ -41,16 +41,19 @@ export class ReturnRefund202602SearchCancellationsResponseDataCancellations {
     */
     'cancelType'?: string;
     /**
-    * Order cancellation create time. Unix timestamp.
+    * The time when the order cancellation was created. Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
-    * TikTok Shop order ID. Contains multiple order line item IDs.
+    * TikTok Shop order ID.
     */
     'orderId'?: string;
+    /**
+    * Refund amount information.
+    */
     'refundAmount'?: ReturnRefund202602SearchCancellationsResponseDataCancellationsRefundAmount;
     /**
-    * Order cancellation initiator. Possible values: - `BUYER` - `SELLER` - `SYSTEM`
+    * Order cancellation initiator. Possible values: - `BUYER` - `SELLER` - `OPERATOR` - `SYSTEM`
     */
     'role'?: string;
     /**
@@ -62,7 +65,7 @@ export class ReturnRefund202602SearchCancellationsResponseDataCancellations {
     */
     'shouldReplenishStock'?: boolean;
     /**
-    * Order cancellation update time. Unix timestamp.
+    * The time when the order cancellation was last updated. Unix timestamp in seconds.
     */
     'updateTime'?: number;
 

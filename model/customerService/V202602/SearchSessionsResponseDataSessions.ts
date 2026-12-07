@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class CustomerService202602SearchSessionsResponseDataSessions {
     /**
-    * The timestamp when the session began.
+    * The Unix timestamp, in seconds, when the session began.
     */
     'beginTime'?: number;
     /**

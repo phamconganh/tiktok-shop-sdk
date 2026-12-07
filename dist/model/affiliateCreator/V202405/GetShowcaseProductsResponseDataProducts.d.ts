@@ -17,8 +17,17 @@ import { AffiliateCreator202405GetShowcaseProductsResponseDataProductsPrice } fr
 import { AffiliateCreator202405GetShowcaseProductsResponseDataProductsShop } from './GetShowcaseProductsResponseDataProductsShop';
 import { AffiliateCreator202405GetShowcaseProductsResponseDataProductsStatus } from './GetShowcaseProductsResponseDataProductsStatus';
 export declare class AffiliateCreator202405GetShowcaseProductsResponseDataProducts {
+    /**
+    * An object including data about product images.
+    */
     'addition'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsAddition;
+    /**
+    * An object containing collaboration data for the product.
+    */
     'collaboration'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsCollaboration;
+    /**
+    * An object including data about commissions associated with the product.
+    */
     'commission'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsCommission;
     /**
     * The product detail page URL.
@@ -32,16 +41,25 @@ export declare class AffiliateCreator202405GetShowcaseProductsResponseDataProduc
     * A list of product images.
     */
     'mainImages'?: Array<AffiliateCreator202405GetShowcaseProductsResponseDataProductsMainImages>;
+    /**
+    * An object including data about the product price.
+    */
     'price'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsPrice;
     /**
     * A list of regions in which the product is offered for sale.
     */
     'saleRegions'?: Array<string>;
+    /**
+    * Data and metadata associated with the Seller\'s TikTok Shop.
+    */
     'shop'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsShop;
     /**
     * The product source. This is an enumerated type with values: - THIRD_PARTY - AFFILIATE - TIKTOK_STORE
     */
     'source'?: string;
+    /**
+    * An object including product status information.
+    */
     'status'?: AffiliateCreator202405GetShowcaseProductsResponseDataProductsStatus;
     /**
     * The off-TikTok Shop product detail page URL.

@@ -18,19 +18,19 @@ export class Promotion202309UpdatePromotionActivityRequestBodyDiscountBmsmDiscou
     */
     'thresholdType'?: string;
     /**
-    * The purchase threshold of the discount, based on the `threshold_type`, e.g., \"3\". Determined by user. - When `threshold_type==NO_THRESHOLD`, this value is not required. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, buyer must purchase at least the specified number of eligible products (e.g. must purchase 3 or more eligible products to receive the benefit). If it represents a quantity, it must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, the eligible product subtotal for the buyer\'s order must meet or exceed the specified order value in local currency (e.g. buyer\'s order subtotal must be at least $3 to receive the benefit). If it represents an order value, it must be limited to two decimal places.  
+    * The purchase threshold for the discount, based on `threshold_type`. - When `threshold_type` is `MINIMAL_ITEM_QUANTITY`, enter the minimum number of eligible products the buyer must purchase. The value must be a positive integer. - When `threshold_type` is `MINIMAL_ORDER_AMOUNT`, enter the minimum eligible-product subtotal in the shop\'s local currency. The value must be positive and have no more than two decimal places.
     */
     'thresholdValue'?: string;
     /**
-    * `tier` uses 1-based indexing, i.e. the first and second tiers are counted \"1, 2\", not \"0, 1\". `threshold_value` and `discount_value` for a given tier must be greater than that of the previous tier.  E.g. If `tier`==1 has `threshold_value`==`20` and `discount_value`== `15`, `tier`==2 must have `threshold_value` > `20` and `discount_value`>`15`.
+    * The 1-based tier number. Use `1` for the first tier and `2` for the second tier. For each tier after the first, both `threshold_value` and `value` must be greater than the corresponding values in the previous tier.
     */
     'tier'?: number;
     /**
-    * The type of discount awarded as a benefit. The value of the discount is determined by `value`. Possible enumerations are: ​- `PERCENTAGE_OFF`​: Buyer will receive X% off the price of the eligible products. - `AMOUNT_OFF`: Buyer will receive X units of local currency off the price of eligible products.
+    * The type of discount awarded as a benefit. The value of the discount is determined by `value`. Possible enumerations are: - `PERCENTAGE_OFF`: Buyer will receive X% off the price of the eligible products. - `AMOUNT_OFF`: Buyer will receive X units of local currency off the price of eligible products.
     */
     'type'?: string;
     /**
-    * Value of the discount. - When `type`==`PERCENTAGE_OFF`, the buyer will receive X% off the price of eligible products. If the value represents a percentage, it should be an integer. - `type`==`AMOUNT_OFF`, the buyer will receive X units of local currency off the price of eligible products. If the value represents a monetary amount, it should be limited to two decimal places.
+    * The positive discount value, interpreted according to `type`. - When `type` is `PERCENTAGE_OFF`, enter the percentage off eligible products as a positive integer. - When `type` is `AMOUNT_OFF`, enter the positive amount to deduct from eligible products in the shop\'s local currency, with no more than two decimal places.
     */
     'value'?: string;
 

@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsCommission {
     /**
-    * The commission for this product is calculated by multiplying the promotional price with the commission rate for each promotional order. The currency symbol is same as the currency symbol in price
+    * The commission amount calculated from the product\'s promotional price and commission rate. When both minimum and maximum promotional prices are available, the value is formatted as `<minimum commission> - <maximum commission>`; otherwise, it contains the available commission amount. If neither price is available, the value is `0`. The currency is specified by `commission.currency`.
     */
     'amount'?: string;
     /**
-    * Currency symbol
+    * Currency code for the commission amount.
     */
     'currency'?: string;
     /**

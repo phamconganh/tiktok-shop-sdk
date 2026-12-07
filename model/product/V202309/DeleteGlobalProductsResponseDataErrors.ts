@@ -18,6 +18,9 @@ export class Product202309DeleteGlobalProductsResponseDataErrors {
     * The error code.
     */
     'code'?: number;
+    /**
+    * The details of the error.
+    */
     'detail'?: Product202309DeleteGlobalProductsResponseDataErrorsDetail;
     /**
     * The error message.

@@ -14,19 +14,19 @@ import { RequestFile } from '../../models';
 
 export class Order202605UpdateTheBlindBoxOpeningResultsRequestBodyBlindBatchBoxResultsBlindBoxOrderLineList {
     /**
-    * Unboxing timestamp. Only UNIX format is accepted.
+    * Unix timestamp in milliseconds indicating when the blind box was opened.
     */
     'blindOpenTime'?: number;
     /**
-    * Unboxing results corresponding to TikTok Shop product id.
+    * The TikTok Shop product ID revealed for this item in the batch unboxing result.
     */
     'blindResultProductId'?: string;
     /**
-    * Unboxing results corresponding to TikTok Shop sku id.
+    * The TikTok Shop SKU ID revealed for this item in the batch unboxing result.
     */
     'blindResultSkuId'?: string;
     /**
-    * Unboxing product type. Possible values: - `NORMAL` (`0`): A normal unboxed product. - `GIFT` (`1`): A gift unboxed product.
+    * Unboxing product type. Possible values: - `NORMAL`: A normal unboxed product. - `GIFT`: A gift unboxed product.
     */
     'productType'?: string;
 

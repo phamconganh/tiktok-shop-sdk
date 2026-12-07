@@ -149,7 +149,7 @@ class AnalyticsV202309Api {
     }
     /**
      * This API gets the trend points of gmv related information
-     * @summary GetLiveRoomGMVTrend
+     * @summary GetLiveRoomGMVandOrderTrends
      * @param liveRoomId live stream room id
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -214,7 +214,7 @@ class AnalyticsV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202309GetLiveRoomGMVTrendResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Analytics202309GetLiveRoomGMVandOrderTrendsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

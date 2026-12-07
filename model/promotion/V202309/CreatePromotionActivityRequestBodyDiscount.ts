@@ -17,9 +17,21 @@ import { Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscount }
 import { Promotion202309CreatePromotionActivityRequestBodyDiscountShippingDiscount } from './CreatePromotionActivityRequestBodyDiscountShippingDiscount';
 
 export class Promotion202309CreatePromotionActivityRequestBodyDiscount {
+    /**
+    * Configurations related to Buy More Save More (BMSM) promotions
+    */
     'bmsmDiscount'?: Promotion202309CreatePromotionActivityRequestBodyDiscountBmsmDiscount;
+    /**
+    * Configurations related to Buy X Get Y (BXGY) promotions. Only needs to be configured for BXGY promotions.
+    */
     'bxgyDiscount'?: Promotion202309CreatePromotionActivityRequestBodyDiscountBxgyDiscount;
+    /**
+    * Configurations related to Gift With Purchase (GWP) promotions. Only needs to be configured for GWP promotions.
+    */
     'giftDiscount'?: Promotion202309CreatePromotionActivityRequestBodyDiscountGiftDiscount;
+    /**
+    * Configurations for the shipping discount, including purchase criteria, discount value, shipping method, inventory type, and area scope.
+    */
     'shippingDiscount'?: Promotion202309CreatePromotionActivityRequestBodyDiscountShippingDiscount;
 
     static discriminator: string | undefined = undefined;

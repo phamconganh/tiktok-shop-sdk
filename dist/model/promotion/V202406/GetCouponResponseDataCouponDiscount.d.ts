@@ -12,11 +12,17 @@
 import { Promotion202406GetCouponResponseDataCouponDiscountMaxDiscount } from './GetCouponResponseDataCouponDiscountMaxDiscount';
 import { Promotion202406GetCouponResponseDataCouponDiscountReductionAmount } from './GetCouponResponseDataCouponDiscountReductionAmount';
 export declare class Promotion202406GetCouponResponseDataCouponDiscount {
+    /**
+    * Optional monetary upper limit of the total discount amount when `type == \"PERCENT_OFF\"`.
+    */
     'maxDiscount'?: Promotion202406GetCouponResponseDataCouponDiscountMaxDiscount;
     /**
     * The discount offered by the coupon, in percentage points. Will appear when `type == \'PERCENT_OFF\'`.
     */
     'percentage'?: string;
+    /**
+    * Will appear when `type == \'AMOUNT_OFF\'`.
+    */
     'reductionAmount'?: Promotion202406GetCouponResponseDataCouponDiscountReductionAmount;
     /**
     * The type of discount offered by the coupon. Possible enumerations are: - `AMOUNT_OFF`: Reduces the final price of the item by the specified `reduction_amount` - `PERCENT_OFF`: Reduces the final price by the specified `percentage`.

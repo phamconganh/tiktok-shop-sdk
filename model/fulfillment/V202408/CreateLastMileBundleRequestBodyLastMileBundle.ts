@@ -15,6 +15,9 @@ import { Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundleDimension
 import { Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundleWeight } from './CreateLastMileBundleRequestBodyLastMileBundleWeight';
 
 export class Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundle {
+    /**
+    * Bundle dimensions
+    */
     'dimensions'?: Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundleDimensions;
     /**
     * Bundle ID in your order management system
@@ -28,6 +31,9 @@ export class Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundle {
     * UNIX timestamp of outbounding from your warehouse in milliseconds.
     */
     'outboundTime'?: number;
+    /**
+    * Bundle weight
+    */
     'weight'?: Fulfillment202408CreateLastMileBundleRequestBodyLastMileBundleWeight;
 
     static discriminator: string | undefined = undefined;

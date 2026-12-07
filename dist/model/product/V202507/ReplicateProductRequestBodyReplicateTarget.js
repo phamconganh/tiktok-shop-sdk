@@ -21,14 +21,34 @@ exports.Product202507ReplicateProductRequestBodyReplicateTarget = Product202507R
 Product202507ReplicateProductRequestBodyReplicateTarget.discriminator = undefined;
 Product202507ReplicateProductRequestBodyReplicateTarget.attributeTypeMap = [
     {
+        "name": "certifications",
+        "baseName": "certifications",
+        "type": "Array<Product202507ReplicateProductRequestBodyReplicateTargetCertifications>"
+    },
+    {
         "name": "inventoryMode",
         "baseName": "inventory_mode",
         "type": "string"
     },
     {
+        "name": "manufacturerIds",
+        "baseName": "manufacturer_ids",
+        "type": "Array<string>"
+    },
+    {
+        "name": "productAttributes",
+        "baseName": "product_attributes",
+        "type": "Array<Product202507ReplicateProductRequestBodyReplicateTargetProductAttributes>"
+    },
+    {
         "name": "region",
         "baseName": "region",
         "type": "string"
+    },
+    {
+        "name": "responsiblePersonIds",
+        "baseName": "responsible_person_ids",
+        "type": "Array<string>"
     },
     {
         "name": "skus",

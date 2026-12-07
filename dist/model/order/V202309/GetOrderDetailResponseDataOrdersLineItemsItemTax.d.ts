@@ -11,7 +11,7 @@
  */
 export declare class Order202309GetOrderDetailResponseDataOrdersLineItemsItemTax {
     /**
-    * Tax amount.
+    * The tax amount for the line item, in the currency specified by the line item\'s `currency` field.
     */
     'taxAmount'?: string;
     /**

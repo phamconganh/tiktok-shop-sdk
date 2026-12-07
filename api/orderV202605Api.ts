@@ -90,7 +90,7 @@ export class OrderV202605Api {
     }
 
     /**
-     * After the merchant completes blind box opening in a live room, use this callback to send blind box and batch box opening results for an order back to the platform. Buyers can then view the unboxing results in the order details.
+     * After the merchant completes blind box opening in a live room, use this callback to send the opening results for an order back to the platform. The request supports two result shapes: `blind_box_results` contains one unboxed product per item, while `blind_batch_box_results` groups one or more unboxed products under an order line. If `blind_batch_box_results` is non-empty, the platform processes it and ignores `blind_box_results`. Buyers can then view the unboxing results in the order details.
      * @summary UpdateTheBlindBoxOpeningResults
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json

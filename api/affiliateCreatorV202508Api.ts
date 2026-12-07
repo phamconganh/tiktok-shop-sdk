@@ -89,7 +89,7 @@ export class AffiliateCreatorV202508Api {
     }
 
     /**
-     * This API gets the creator profile information.
+     * Retrieves profile information for the creator associated with the access token. The creator must have a configured sales region; otherwise, the request fails with a precondition error.
      * @summary GetCreatorProfile
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json

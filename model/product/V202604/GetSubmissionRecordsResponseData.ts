@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { Product202604GetSubmissionRecordsResponseDataData } from './GetSubmissionRecordsResponseDataData';
 
 export class Product202604GetSubmissionRecordsResponseData {
+    /**
+    * The submission records and pagination information returned for this request.
+    */
     'data'?: Product202604GetSubmissionRecordsResponseDataData;
 
     static discriminator: string | undefined = undefined;

@@ -9,9 +9,9 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkusPrice {
+export declare class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkusPrice {
     /**
-    * Price amount for product, such as USD 1000
+    * The product price amount, in the currency specified by `currency`.
     */
     'amount'?: string;
     /**

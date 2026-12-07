@@ -11,11 +11,11 @@
  */
 
 import { RequestFile } from '../../models';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus } from './SearchTapAffiliateOrdersResponseDataOrdersSkus';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus } from './SearchTAPAffiliateOrdersResponseDataOrdersSkus';
 
-export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders {
+export class AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders {
     /**
-    * Time and date of order created, UTC+0 timing
+    * The order creation time as a Unix timestamp in seconds (UTC).
     */
     'createTime'?: number;
     /**
@@ -26,7 +26,10 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders {
     * Transaction main order ID
     */
     'id'?: string;
-    'skus'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus;
+    /**
+    * The SKU details for this SKU order entry.
+    */
+    'skus'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus;
     /**
     * Status order for product sales The order status. Possible values: 1. \"ALL\" 2. \"PROCESSING\" 3. \"COMPLETED\" 4. \"CANCELLED\" 5. \"FROZEN\" 6. \"DEDUCTED\"
     */
@@ -53,7 +56,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders {
         {
             "name": "skus",
             "baseName": "skus",
-            "type": "AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrdersSkus"
+            "type": "AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrdersSkus"
         },
         {
             "name": "status",
@@ -62,7 +65,7 @@ export class AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders {
         }    ];
 
     static getAttributeTypeMap() {
-        return AffiliatePartner202411SearchTapAffiliateOrdersResponseDataOrders.attributeTypeMap;
+        return AffiliatePartner202411SearchTAPAffiliateOrdersResponseDataOrders.attributeTypeMap;
     }
 }
 

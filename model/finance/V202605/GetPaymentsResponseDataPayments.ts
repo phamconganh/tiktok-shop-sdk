@@ -16,13 +16,16 @@ import { Finance202605GetPaymentsResponseDataPaymentsPaymentAmountBeforeExchange
 import { Finance202605GetPaymentsResponseDataPaymentsSettlementAmount } from './GetPaymentsResponseDataPaymentsSettlementAmount';
 
 export class Finance202605GetPaymentsResponseDataPayments {
+    /**
+    * The final payment amount after currency exchange.
+    */
     'amount'?: Finance202605GetPaymentsResponseDataPaymentsAmount;
     /**
     * The seller\'s bank account number masked, revealing only the last 4 digits for privacy.
     */
     'bankAccount'?: string;
     /**
-    * The time when the payment was initiated in TikTok Shop. Unix timestamp.
+    * The time when the payment was initiated in TikTok Shop, as a Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -34,10 +37,16 @@ export class Finance202605GetPaymentsResponseDataPayments {
     */
     'id'?: string;
     /**
-    * The time when the payment was successfully processed. Unix timestamp.
+    * The time when payment processing finished in TikTok Shop, as a Unix timestamp in seconds. Returns `0` when no finish time is available.
     */
     'paidTime'?: number;
+    /**
+    * The original payment amount before currency exchange.
+    */
     'paymentAmountBeforeExchange'?: Finance202605GetPaymentsResponseDataPaymentsPaymentAmountBeforeExchange;
+    /**
+    * The settlement amount before currency exchange.
+    */
     'settlementAmount'?: Finance202605GetPaymentsResponseDataPaymentsSettlementAmount;
     /**
     * The payment status, indicating whether payment has been transferred to the seller\'s bank account. Possible values: - PAID: Payment has been transferred to the seller. - FAILED: Payment transfer failed. - PROCESSING: Payment is currently being processed.

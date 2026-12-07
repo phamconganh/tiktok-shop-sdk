@@ -18,7 +18,7 @@ import { ReturnRefund202602SearchReturnsResponseDataReturnOrdersSellerNextAction
 import { ReturnRefund202602SearchReturnsResponseDataReturnOrdersShippingFeeAmount } from './SearchReturnsResponseDataReturnOrdersShippingFeeAmount';
 export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     /**
-    * List of arbitration statuses.  Available values: - `IN_PROGRESS`: The TikTok Shop platform operator is processing arbitration. Platform may request additional information from the seller.   - `SUPPORT_BUYER`: The platform operator supports buyer. - `SUPPORT_SELLER`: The platform operator supports seller. - `CLOSED`: Arbitration is closed
+    * Arbitration status. Available values: - `IN_PROGRESS`: The TikTok Shop platform operator is processing arbitration and may request additional information from the seller. - `SUPPORT_BUYER`: The platform operator supports the buyer. - `SUPPORT_SELLER`: The platform operator supports the seller. - `CLOSED`: Arbitration is closed.
     */
     'arbitrationStatus'?: string;
     /**
@@ -26,7 +26,7 @@ export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     */
     'buyerRejectedPartialRefund'?: boolean;
     /**
-    * Whether buyer can keep the item(s) in a return or replacement process.
+    * Indicates whether the buyer may keep the item(s). This field is returned as `true` for replacement requests and is omitted for other return types.
     */
     'canBuyerKeepItem'?: boolean;
     /**
@@ -34,7 +34,7 @@ export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     */
     'combinedReturnId'?: string;
     /**
-    * Return create time. Unix timestamp.
+    * The time when the return was created, as a Unix timestamp in seconds.
     */
     'createTime'?: number;
     /**
@@ -58,14 +58,20 @@ export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     */
     'nextReturnId'?: string;
     /**
-    * TikTok Shop order ID. Contains multiple order line item IDs.
+    * TikTok Shop order ID.
     */
     'orderId'?: string;
+    /**
+    * Partial refund details.
+    */
     'partialRefund'?: ReturnRefund202602SearchReturnsResponseDataReturnOrdersPartialRefund;
     /**
     * The previous return ID the current return order is edited from.
     */
     'preReturnId'?: string;
+    /**
+    * Total refund amount to buyer.
+    */
     'refundAmount'?: ReturnRefund202602SearchReturnsResponseDataReturnOrdersRefundAmount;
     /**
     * The identifier of a specific return.
@@ -88,7 +94,7 @@ export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     */
     'returnProviderName'?: string;
     /**
-    * Reason for return.
+    * Machine-readable reason code for the return. Use `return_reason_text` for localized display text.
     */
     'returnReason'?: string;
     /**
@@ -100,7 +106,7 @@ export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     */
     'returnShippingDocumentType'?: string;
     /**
-    * Return status. Available values: - `RETURN_OR_REFUND_REQUEST_PENDING`: Buyer has initiated a return or refund request. The request is pending review by seller or platform.  - `REFUND_OR_RETURN_REQUEST_REJECT`: The return or refund request was rejected.  - `AWAITING_BUYER_SHIP`: The return request was approved. The seller is waiting for the buyer to ship the approved items to the seller. If the buyer doesn\'t ship the items to the seller before the deadline, the platform will close the request. - `BUYER_SHIPPED_ITEM`: Buyer has shipped the approved items to seller. - `REJECT_RECEIVE_PACKAGE`: Seller inspected the returned items and rejected the return package.  - `RETURN_OR_REFUND_REQUEST_SUCCESS`: The return/refund request was approved. The buyer will be refunded. - `RETURN_OR_REFUND_REQUEST_CANCEL`: The request has been cancelled by the buyer or system.  - `RETURN_OR_REFUND_REQUEST_COMPLETE`: The return/refund was processed successfully. The buyer has been refunded. - `REPLACEMENT_REQUEST_PENDING`: Buyer has initiated a replacement request. The request is pending review by seller. - `REPLACEMENT_REQUEST_REJECT`: Seller reject the buyer replacement request. - `REPLACEMENT_REQUEST_REFUND_SUCCESS`: Buyer\'s replacement request was resolved by refund due to insufficient inventory. - `REPLACEMENT_REQUEST_CANCEL`: Buyer canceled the replacement request. - `REPLACEMENT_REQUEST_COMPLETE`: Seller has approved the buyer\'s replacement request, platform will generate a new order for seller to fulfill. - `AWAITING_BUYER_RESPONSE`: Seller offer another return type to the buyer, and waiting buyer response. Seller proposed return type can check the `seller_proposed_return_type`.
+    * Return status. Available values: - `RETURN_OR_REFUND_REQUEST_PENDING`: Buyer has initiated a return or refund request. The request is pending review by seller or platform.  - `REFUND_OR_RETURN_REQUEST_REJECT`: The return or refund request was rejected.  - `AWAITING_BUYER_SHIP`: The return request was approved. The seller is waiting for the buyer to ship the approved items to the seller. If the buyer doesn\'t ship the items to the seller before the deadline, the platform will close the request. - `BUYER_SHIPPED_ITEM`: Buyer has shipped the approved items to seller. - `REJECT_RECEIVE_PACKAGE`: Seller inspected the returned items and rejected the return package.  - `RETURN_OR_REFUND_REQUEST_SUCCESS`: The return/refund request was approved. The buyer will be refunded. - `RETURN_OR_REFUND_REQUEST_CANCEL`: The request has been cancelled by the buyer or system.  - `RETURN_OR_REFUND_REQUEST_COMPLETE`: The return/refund was processed successfully. The buyer has been refunded. - `REPLACEMENT_REQUEST_PENDING`: Buyer has initiated a replacement request. The request is pending review by seller. - `REPLACEMENT_REQUEST_REJECT`: Seller reject the buyer replacement request. - `REPLACEMENT_REQUEST_REFUND_SUCCESS`: Buyer\'s replacement request was resolved by refund due to insufficient inventory. - `REPLACEMENT_REQUEST_CANCEL`: Buyer canceled the replacement request. - `REPLACEMENT_REQUEST_COMPLETE`: Seller has approved the buyer\'s replacement request, platform will generate a new order for seller to fulfill. - `AWAITING_BUYER_RESPONSE`: Seller offer another return type to the buyer, and waiting buyer response. Seller proposed return type can check the `seller_proposed_return_type`. - `EXCHANGE_REQUEST_PENDING`: Buyer has initiated an exchange request. The request is pending review by seller. - `EXCHANGE_REQUEST_REFUND_SUCCESS`: Buyer\'s exchange request was resolved by refund due to insufficient inventory. - `EXCHANGE_REQUEST_CANCEL`: Buyer canceled the exchange request. - `EXCHANGE_REQUEST_COMPLETE`: Seller has approved the buyer\'s exchange request, platform will generate a new order for seller to fulfill.
     */
     'returnStatus'?: string;
     /**
@@ -108,9 +114,12 @@ export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     */
     'returnTrackingNumber'?: string;
     /**
-    * Return type. Available values: - `REFUND`: Seller will issue a refund without return. The buyer is not required to send the item(s) back to the seller. - `RETURN_AND_REFUND`: Buyer is required to send the item(s) back to the seller. The seller will need to review the condition of the returned item(s) before a refund can be issued to the buyer.  - `REPLACEMENT`: The buyer requires the seller to replace the item(s).
+    * Return type. Available values: - `REFUND`: Seller will issue a refund without return. The buyer is not required to send the item(s) back to the seller. - `RETURN_AND_REFUND`: Buyer is required to send the item(s) back to the seller. The seller will need to review the condition of the returned item(s) before a refund can be issued to the buyer.  - `REPLACEMENT`: The buyer requires the seller to replace the item(s). - `EXCHANGE`: The buyer requires the seller to exchange the item(s).
     */
     'returnType'?: string;
+    /**
+    * The return warehouse address details provided by the seller.
+    */
     'returnWarehouseAddress'?: ReturnRefund202602SearchReturnsResponseDataReturnOrdersReturnWarehouseAddress;
     /**
     * Return initiation role. Available values: - `BUYER` - `SELLER` - `OPERATOR` : TikTok Shop platform operator. - `SYSTEM`:  TikTok Shop system. Please see \"API overview\" to learn more about roles.
@@ -125,7 +134,7 @@ export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     */
     'sellerProposedReturnType'?: string;
     /**
-    * The shipment method the buyer selected to send the item(s) back to seller Available values: - `PLATFORM`: Buyer will use TikTok Shop\'s shipping service to send the items back to seller. Use the `handover_method` field to see which handover method the buyer is using, `drop_off` or `pickup`.  - `BUYER_ARRANGE`: Buyer will arrange shipment to send the item(s) back to seller.
+    * The shipment method selected by the buyer for sending the item(s) back to the seller. Available values: - `PLATFORM`: The buyer uses TikTok Shop\'s shipping service. See `handover_method` for whether the buyer uses `DROP_OFF` or `PICKUP`. - `BUYER_ARRANGE`: The buyer arranges the return shipment.
     */
     'shipmentType'?: string;
     /**
@@ -133,7 +142,7 @@ export declare class ReturnRefund202602SearchReturnsResponseDataReturnOrders {
     */
     'shippingFeeAmount'?: Array<ReturnRefund202602SearchReturnsResponseDataReturnOrdersShippingFeeAmount>;
     /**
-    * Return update time. Unix timestamp.
+    * The time when the return was last updated, as a Unix timestamp in seconds.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

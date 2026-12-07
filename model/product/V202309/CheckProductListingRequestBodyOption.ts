@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class Product202309CheckProductListingRequestBodyOption {
     /**
-    * Asynchronous Verification ID: When \"Asynchronous Acquisition of Product Information Verification Result = Yes\", the asynchronous verification ID needs to be provided, and the verification result of abnormal product information will be obtained based on this ID subsequently
+    * A caller-provided session ID for asynchronous product information verification. This asynchronous workflow is available only to enabled sellers in the US. Provide a nonempty session ID when you trigger asynchronous verification, then reuse the same session ID on later calls to this API with the same product information to retrieve any completed findings in `pre_check_results`. This API does not generate or return a new session ID for you.
     */
     'gneAsyncCheckSessionId'?: string;
     /**
-    * Asynchronous Product Information Verification: If you need to obtain the product information verification result asynchronously, select this field
+    * Whether to trigger asynchronous product information verification. This asynchronous workflow is available only to enabled sellers in the US. Set this field to `true` together with a nonempty `gne_async_check_session_id` to start new asynchronous checks. To retry retrieval with the same session ID without creating new asynchronous tasks, set this field to `false`; any completed findings are returned in `pre_check_results`.
     */
     'needTriggerGneAsyncCheck'?: boolean;
 

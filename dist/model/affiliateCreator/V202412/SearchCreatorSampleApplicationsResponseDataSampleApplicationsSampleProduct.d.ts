@@ -19,7 +19,7 @@ export declare class AffiliateCreator202412SearchCreatorSampleApplicationsRespon
     */
     'skuId'?: string;
     /**
-    * The SKU property value name.
+    * The names of the SKU\'s sale property values.
     */
     'skuSalePropertyValueNames'?: Array<string>;
     static discriminator: string | undefined;

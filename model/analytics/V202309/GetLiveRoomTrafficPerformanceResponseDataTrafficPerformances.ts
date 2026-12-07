@@ -15,6 +15,9 @@ import { Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerforma
 import { Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources } from './GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSubSources';
 
 export class Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances {
+    /**
+    * The source of traffic performances within the live room
+    */
     'source'?: Analytics202309GetLiveRoomTrafficPerformanceResponseDataTrafficPerformancesSource;
     /**
     * The sub source of the source 

@@ -11,6 +11,9 @@
  */
 import { ReturnRefund202309CalculateRefundResponseDataOrderRefundAmount } from './CalculateRefundResponseDataOrderRefundAmount';
 export declare class ReturnRefund202309CalculateRefundResponseData {
+    /**
+    * Refund amount to buyer.
+    */
     'orderRefundAmount'?: ReturnRefund202309CalculateRefundResponseDataOrderRefundAmount;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -44,7 +44,13 @@ export declare class Analytics202502GetLiveRoomProductStatsResponseDataProductSt
     * If the item is currently on sale in the livestream room
     */
     'isLive'?: boolean;
+    /**
+    * The revenue of products using local currency
+    */
     'localGmv'?: Analytics202502GetLiveRoomProductStatsResponseDataProductStatsLocalGmv;
+    /**
+    * The average price of the units sold using local currency
+    */
     'localUnitPrice'?: Analytics202502GetLiveRoomProductStatsResponseDataProductStatsLocalUnitPrice;
     /**
     * The main image of product URL

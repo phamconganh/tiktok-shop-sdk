@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class CustomerService202309UpdateAgentSettingsRequestBody {
     /**
-    * If true, the agent will receive auto-assigned chats. The agent can manually select chats to respond.  If false, the agent will receive manually assigned chats only. When using IM API, we recommend setting this field to true.
+    * Whether the shop owner\'s customer service account can accept auto-assigned chats.  - `true`: The agent receives auto-assigned chats and can also manually select chats to respond to. - `false`: The agent receives only manually assigned chats.  For a shop with only one customer service agent, set this field to `true`; `false` is rejected. When using the IM API, `true` is recommended.
     */
     'canAcceptChat'?: boolean;
 

@@ -14,6 +14,10 @@ import { RequestFile } from '../../models';
 
 export class Product202309GetProductResponseDataAudit {
     /**
+    * The reasons why the product has not been submitted for TikTok Shop audit. Applicable only when `audit.status=NONE` and the product cannot be submitted for audit because the shop has not met one or more listing prerequisites; otherwise, an empty array is returned.  Possible values: - PAYMENT_ACCOUNT_NOT_LINKED: No payment account is linked to the shop. - SHOP_INACTIVE: The shop is inactive. - W8_NOT_CONFIGURED: The required W-8 tax information has not been provided for the shop. Applicable only to US shops.
+    */
+    'notSubmittedReasons'?: Array<string>;
+    /**
     * The reason why the product is pre-approved.  Applicable only if `audit.status=PRE_APPROVED`, otherwise returns an empty array.  Possible values: - KYC_PENDING: The seller\'s onboarding (KYC - Know Your Customer information) is incomplete or awaiting processing. - RESTRICTED_CATEGORY_PENDING: The product is in a restricted category, and category approval is still pending. To request access, submit an application through the Qualification Center on TikTok Shop Seller Center. Applicable only for the US market.
     */
     'preApprovedReasons'?: Array<string>;
@@ -25,6 +29,11 @@ export class Product202309GetProductResponseDataAudit {
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "notSubmittedReasons",
+            "baseName": "not_submitted_reasons",
+            "type": "Array<string>"
+        },
         {
             "name": "preApprovedReasons",
             "baseName": "pre_approved_reasons",

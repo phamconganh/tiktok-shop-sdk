@@ -17,12 +17,11 @@ import { AffiliateSeller202405CreateTargetCollaborationRequestBody } from '../mo
 import { AffiliateSeller202405CreateTargetCollaborationResponse } from '../model/affiliateSeller/V202405/CreateTargetCollaborationResponse';
 import { AffiliateSeller202405EditOpenCollaborationSettingsRequestBody } from '../model/affiliateSeller/V202405/EditOpenCollaborationSettingsRequestBody';
 import { AffiliateSeller202405EditOpenCollaborationSettingsResponse } from '../model/affiliateSeller/V202405/EditOpenCollaborationSettingsResponse';
-import { AffiliateSeller202405GenerateAffiliateProductPromotionLinkResponse } from '../model/affiliateSeller/V202405/GenerateAffiliateProductPromotionLinkResponse';
-import { AffiliateSeller202405RemoveCreatorFromOpenCollaborationRequestBody } from '../model/affiliateSeller/V202405/RemoveCreatorFromOpenCollaborationRequestBody';
-import { AffiliateSeller202405RemoveCreatorFromOpenCollaborationResponse } from '../model/affiliateSeller/V202405/RemoveCreatorFromOpenCollaborationResponse';
+import { AffiliateSeller202405RemoveCreatorFromOpenCollaborationProductRequestBody } from '../model/affiliateSeller/V202405/RemoveCreatorFromOpenCollaborationProductRequestBody';
+import { AffiliateSeller202405RemoveCreatorFromOpenCollaborationProductResponse } from '../model/affiliateSeller/V202405/RemoveCreatorFromOpenCollaborationProductResponse';
 import { AffiliateSeller202405SearchSellerAffiliateOrdersResponse } from '../model/affiliateSeller/V202405/SearchSellerAffiliateOrdersResponse';
-import { AffiliateSeller202405SellerSearchAffiliateOpenCollaborationProductRequestBody } from '../model/affiliateSeller/V202405/SellerSearchAffiliateOpenCollaborationProductRequestBody';
-import { AffiliateSeller202405SellerSearchAffiliateOpenCollaborationProductResponse } from '../model/affiliateSeller/V202405/SellerSearchAffiliateOpenCollaborationProductResponse';
+import { AffiliateSeller202405SellerSearchOpenCollaborationProductsRequestBody } from '../model/affiliateSeller/V202405/SellerSearchOpenCollaborationProductsRequestBody';
+import { AffiliateSeller202405SellerSearchOpenCollaborationProductsResponse } from '../model/affiliateSeller/V202405/SellerSearchOpenCollaborationProductsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliateSellerV202405ApiApiKeys {
 }
@@ -62,20 +61,20 @@ export declare class AffiliateSellerV202405Api {
     }>;
     /**
      * This API is used to remove creators from open collaboration. Please note, due to current platform design, creators can still rejoin an open collaboration after removal. Partners/Sellers can call this API again to remove the creator again.
-     * @summary RemoveCreatorFromOpenCollaboration
+     * @summary RemoveCreatorFromOpenCollaborationProduct
      * @param openCollaborationId Open collaboration ID. This API is only applicable to the seller removing creators from open collaboration.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param RemoveCreatorFromOpenCollaborationRequestBody
+     * @param RemoveCreatorFromOpenCollaborationProductRequestBody
      */
-    OpenCollaborationsOpenCollaborationIdRemoveCreatorPost(openCollaborationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, RemoveCreatorFromOpenCollaborationRequestBody?: AffiliateSeller202405RemoveCreatorFromOpenCollaborationRequestBody, options?: {
+    OpenCollaborationsOpenCollaborationIdRemoveCreatorPost(openCollaborationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, RemoveCreatorFromOpenCollaborationProductRequestBody?: AffiliateSeller202405RemoveCreatorFromOpenCollaborationProductRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202405RemoveCreatorFromOpenCollaborationResponse;
+        body: AffiliateSeller202405RemoveCreatorFromOpenCollaborationProductResponse;
     }>;
     /**
      * This API allows the seller to create an open collaboration. You create an open collaboration by selecting products and setting a commission rate.
@@ -94,8 +93,8 @@ export declare class AffiliateSellerV202405Api {
         body: AffiliateSeller202405CreateOpenCollaborationResponse;
     }>;
     /**
-     * This API is used to search the information of products with open collaboration by category, commission rate, and keywords. It will return all products on the TikTok Shop Affiliate Product Marketplace that are in an open collaboration. Sellers can only search for open collaboration within the regions they are registered to sell in.
-     * @summary SellerSearchAffiliateOpenCollaborationProduct
+     * Searches for open-collaboration products on the TikTok Shop Affiliate Product Marketplace within the regions where the seller is registered to sell. Category, commission rate, sales price, and title keyword filters are optional. When multiple filter groups are supplied, a product must match every supplied group. When none of these filter groups is supplied, no filter from these groups is applied; results remain scoped to eligible open-collaboration products in the seller\'s registered regions and are returned through pagination.
+     * @summary SellerSearchOpenCollaborationProducts
      * @param pageSize The number of results to be returned per page. Valid range: [1-20].
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -103,15 +102,15 @@ export declare class AffiliateSellerV202405Api {
      * @param sortField The returned results will be sorted by the specified field. See the description of the field values in the request body for more information about each field. Default: commission_rate Possible values: - commission_rate - product_sales_price - commission - units_sold
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the next_page_token from a previous response. It is not needed for the first page.
      * @param shopCipher
-     * @param SellerSearchAffiliateOpenCollaborationProductRequestBody
+     * @param SellerSearchOpenCollaborationProductsRequestBody
      */
-    OpenCollaborationsProductsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, sortOrder?: string, sortField?: string, pageToken?: string, shopCipher?: string, SellerSearchAffiliateOpenCollaborationProductRequestBody?: AffiliateSeller202405SellerSearchAffiliateOpenCollaborationProductRequestBody, options?: {
+    OpenCollaborationsProductsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, sortOrder?: string, sortField?: string, pageToken?: string, shopCipher?: string, SellerSearchOpenCollaborationProductsRequestBody?: AffiliateSeller202405SellerSearchOpenCollaborationProductsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202405SellerSearchAffiliateOpenCollaborationProductResponse;
+        body: AffiliateSeller202405SellerSearchOpenCollaborationProductsResponse;
     }>;
     /**
      * This API allows the partner to retrieve a list of affiliate orders (orders which are affiliate-commission eligible) generated by a seller, returning the order ID and the product ID. Using this, the partner can track their affiliate-conversions on behalf of a seller, using the order ID. For now, this API returns all historical Affiliate Orders. We do not provide any filtering mechanisms (based on timestamp) at this time. We will provide this functionality in a future iteration. Thus this API is technically a \"Get Affiliate Orders List\" at this stage, but it will be improved in the future to be a search based API (with robust filtering).
@@ -130,22 +129,6 @@ export declare class AffiliateSellerV202405Api {
     }): Promise<{
         response: http.IncomingMessage;
         body: AffiliateSeller202405SearchSellerAffiliateOrdersResponse;
-    }>;
-    /**
-     * The user of this API is a partner developer, on behalf of Sellers. This API is used to generate affiliate exclusive product link based on all open collaboration products available within the TikTok Shop Affiliate Product Marketplace. This API generates a link, at the product ID level (which belongs to a Seller). This link, can be distributed to creators, by the partner developer(the user of this API). The creator adds this product to the creators\' showcase through this url. This link, represents an affiliate partner\'s ability to bring higher matchmaking effectiveness on behalf of a seller. If a creator does indeed add the product to showcase through this link, then the downstream consumer purchases will be able to be attributed to this partner due to the link generation capabilities.
-     * @summary GenerateAffiliateProductPromotionLink
-     * @param productId The product identifier.
-     * @param xTtsAccessToken
-     * @param contentType Allowed type: application/json
-     * @param shopCipher
-     */
-    ProductsProductIdPromotionLinkGeneratePost(productId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options?: {
-        headers: {
-            [name: string]: string;
-        };
-    }): Promise<{
-        response: http.IncomingMessage;
-        body: AffiliateSeller202405GenerateAffiliateProductPromotionLinkResponse;
     }>;
     /**
      * This API is used to create a target collaboration. A target collaboration is a collaboration between a seller selected set of products (including a commission payout) and a set of creators the seller has added (invited) to the collaboration. Target collaborations are private and not visible in the Creator Marketplace to all creators; they are only visible to those that have been added to the collaboration.
@@ -170,7 +153,6 @@ export declare const AffiliateSellerV202405ApiOperationNames: {
     readonly OpenCollaborationsPost: "OpenCollaborationsPost";
     readonly OpenCollaborationsProductsSearchPost: "OpenCollaborationsProductsSearchPost";
     readonly OrdersSearchPost: "OrdersSearchPost";
-    readonly ProductsProductIdPromotionLinkGeneratePost: "ProductsProductIdPromotionLinkGeneratePost";
     readonly TargetCollaborationsPost: "TargetCollaborationsPost";
 };
 export type AffiliateSellerV202405ApiOperationTypes = {
@@ -179,6 +161,5 @@ export type AffiliateSellerV202405ApiOperationTypes = {
     OpenCollaborationsPost: AffiliateSellerV202405Api['OpenCollaborationsPost'];
     OpenCollaborationsProductsSearchPost: AffiliateSellerV202405Api['OpenCollaborationsProductsSearchPost'];
     OrdersSearchPost: AffiliateSellerV202405Api['OrdersSearchPost'];
-    ProductsProductIdPromotionLinkGeneratePost: AffiliateSellerV202405Api['ProductsProductIdPromotionLinkGeneratePost'];
     TargetCollaborationsPost: AffiliateSellerV202405Api['TargetCollaborationsPost'];
 };

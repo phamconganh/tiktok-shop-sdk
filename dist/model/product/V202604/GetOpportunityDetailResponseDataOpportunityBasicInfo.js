@@ -66,6 +66,11 @@ Product202604GetOpportunityDetailResponseDataOpportunityBasicInfo.attributeTypeM
         "type": "number"
     },
     {
+        "name": "externalProductId",
+        "baseName": "external_product_id",
+        "type": "string"
+    },
+    {
         "name": "opportunityType",
         "baseName": "opportunity_type",
         "type": "string"
@@ -86,6 +91,11 @@ Product202604GetOpportunityDetailResponseDataOpportunityBasicInfo.attributeTypeM
         "type": "string"
     },
     {
+        "name": "referenceSource",
+        "baseName": "reference_source",
+        "type": "string"
+    },
+    {
         "name": "rewardInfo",
         "baseName": "reward_info",
         "type": "string"
@@ -93,6 +103,16 @@ Product202604GetOpportunityDetailResponseDataOpportunityBasicInfo.attributeTypeM
     {
         "name": "status",
         "baseName": "status",
+        "type": "string"
+    },
+    {
+        "name": "tagCodes",
+        "baseName": "tag_codes",
+        "type": "Array<string>"
+    },
+    {
+        "name": "tags",
+        "baseName": "tags",
         "type": "string"
     },
     {

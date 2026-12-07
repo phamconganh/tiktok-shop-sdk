@@ -16,11 +16,17 @@ export declare class Analytics202509GetShopVideoPerformanceDetailsResponseDataPe
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Sale performance data.
+    */
     'sales'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSales;
     /**
     * Start date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.
     */
     'startDate'?: string;
+    /**
+    * Traffic performance of the video.
+    */
     'traffic'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsTraffic;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

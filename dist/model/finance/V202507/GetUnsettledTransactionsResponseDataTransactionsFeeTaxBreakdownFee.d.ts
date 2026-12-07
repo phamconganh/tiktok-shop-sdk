@@ -27,6 +27,14 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'affiliatePartnerCommissionAmount'?: string;
     /**
+    * The marketing cost charged for using AI Business Autopilot.
+    */
+    'aiBusinessAutopilotMarketingCost'?: string;
+    /**
+    * The commission fee charged to the seller for orders attributed to the AI-generated, auto-post shoppable videos.
+    */
+    'autoPostShoppableVideoCommissionFee'?: string;
+    /**
     * The service fee charged for participation in the bonus cashback program.
     */
     'bonusCashbackServiceFeeAmount'?: string;
@@ -67,6 +75,14 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'failedDeliveryShippingFee'?: string;
     /**
+    * The service fee charged for participation in flash sales.
+    */
+    'flashSalesServiceFeeAmount'?: string;
+    /**
+    * Amount deducted to correct an overpaid insurance claim.
+    */
+    'insuranceClaimAdjustmentAmount'?: string;
+    /**
     * Premium charged per order for insurance coverage
     */
     'insuranceFee'?: string;
@@ -78,6 +94,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     * The service fee charged for using TikTok Shop Mall.
     */
     'mallServiceFeeAmount'?: string;
+    /**
+    * Fee for using the New Customer Growth Package to offer discounts that attract new customers to your shop.
+    */
+    'newCustomerGrowthPackageFee'?: string;
     /**
     * The creator\'s personal income tax withholding amount, deducted from the affiliate ads commission. Sellers are responsible for declaration and remittance to the tax authority, as well as providing finalized personal income tax documentation to creators. Applicable only for SEA markets.
     */
@@ -99,7 +119,7 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     */
     'refundAdministrationFeeAmount'?: string;
     /**
-    * The final retail delivery fee for deliveries in Colorado, US. For more information, see [Colorado Retail Delivery Fee FAQ](https://seller-us.tiktok.com/university/essay?knowledge_id=2459780628350762&default_language=en&identity=1).  Formula: retail_delivery_fee_payment + retail_delivery_fee_refund
+    * The final retail delivery fee for deliveries in Colorado, US. For more information, see [Colorado Retail Delivery Fee FAQ](https://seller-us.tiktok.com/university/essay?knowledge_id=2459780628350762&default_language=en&identity=1).  Formula: retail_delivery_fee_payment_amount + retail_delivery_fee_refund_amount
     */
     'retailDeliveryFeeAmount'?: string;
     /**
@@ -110,6 +130,10 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     * The retail delivery fee subsidy by the platform for losses due to returns, refunds, or other issues in Colorado, US.
     */
     'retailDeliveryFeeRefundAmount'?: string;
+    /**
+    * Service fee charged for seller-funded user S-Points issued to shoppers. Calculated based on the order\'s actual payment amount and refunded if the order is later returned.
+    */
+    'sellerFundedUserSpointServiceFee'?: string;
     /**
     * A fee charged on each successful order to provide Bonus Cashback and other growth benefits.
     */
@@ -126,6 +150,18 @@ export declare class Finance202507GetUnsettledTransactionsResponseDataTransactio
     * This fee includes funds from TikTok Shop to help provide promotions to customers
     */
     'smartPromotionFeeAmount'?: string;
+    /**
+    * The service fee for participating in the Smart Shipping program.
+    */
+    'smartShippingFeeAmount'?: string;
+    /**
+    * Fee for using the Shop GMV Growth Package to offer store-wide discounts and grow your overall sales.
+    */
+    'storeGmvGrowthPackageFee'?: string;
+    /**
+    * Fee for using the Product GMV Growth Package to offer discounts on selected products and increase their sales.
+    */
+    'targetProductGmvGrowthPackageFee'?: string;
     /**
     * The transaction fee charged for processing successful orders.
     */

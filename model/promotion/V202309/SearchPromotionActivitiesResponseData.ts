@@ -19,11 +19,11 @@ export class Promotion202309SearchPromotionActivitiesResponseData {
     */
     'activities'?: Array<Promotion202309SearchPromotionActivitiesResponseDataActivities>;
     /**
-    * Page cursor for the next request. The last page returns `\"\"`.
+    * Page cursor for the next request. Pass a non-empty returned token as `page_token` to retrieve the next page. Stop when `next_page_token` is omitted or empty.
     */
     'nextPageToken'?: string;
     /**
-    * Total activity count.
+    * Total number of activities matching the supplied filters. This value can be greater than the number of entries in activities.
     */
     'totalCount'?: number;
 

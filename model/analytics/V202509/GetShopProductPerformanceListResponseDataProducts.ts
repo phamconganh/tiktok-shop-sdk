@@ -18,6 +18,9 @@ export class Analytics202509GetShopProductPerformanceListResponseDataProducts {
     * The ID of the product in the returned product performance record.
     */
     'id'?: string;
+    /**
+    * Product overall sales performance
+    */
     'overallPerformance'?: Analytics202509GetShopProductPerformanceListResponseDataProductsOverallPerformance;
 
     static discriminator: string | undefined = undefined;

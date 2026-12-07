@@ -15,7 +15,7 @@ export declare class AffiliateSeller202406GetMarketplaceCreatorPerformanceRespon
     */
     'contentType'?: string;
     /**
-    * Content GMV distribution value in hundredths of a percent.
+    * The proportion of the creator\'s GMV associated with this content type, expressed as a decimal from 0 to 1. For example, `0.3035` represents 30.35%.
     */
     'value'?: string;
     static discriminator: string | undefined;

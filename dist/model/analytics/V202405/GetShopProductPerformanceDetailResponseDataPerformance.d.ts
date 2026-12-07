@@ -13,7 +13,7 @@ import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceCo
 import { Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervals } from './GetShopProductPerformanceDetailResponseDataPerformanceIntervals';
 export declare class Analytics202405GetShopProductPerformanceDetailResponseDataPerformance {
     /**
-    * Same structure as \"intervals\" It contains data for the previous time range with the same range length and granularity of the current time range Example, if current time range (represented in start_time_ge and end_time_lt) is from 2024-04-01 to 2024-04-08) with granularity \"ALL\", the previous_intervals will contain data from 2024-03-25 to 2024-04-01 with granularity \"ALL\"
+    * Performance data for the previous period when with_comparison is true. Each item has the same structure as an item in intervals. The previous period has the same length and granularity as the current period and ends where the current period starts. When with_comparison is false or omitted (default false), comparison_intervals is omitted from the response. Example: If start_date_ge is 2024-04-01, end_date_lt is 2024-04-08, and granularity is ALL, comparison_intervals contains data from 2024-03-25 (inclusive) to 2024-04-01 (exclusive) with granularity ALL.
     */
     'comparisonIntervals'?: Array<Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceComparisonIntervals>;
     /**

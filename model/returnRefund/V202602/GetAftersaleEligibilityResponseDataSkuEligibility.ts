@@ -15,7 +15,7 @@ import { ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLine
 
 export class ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibility {
     /**
-    * The eligible aftersale options based on order line item.
+    * Eligibility results for order line items in this SKU, grouped by aftersale request type. A request type can include separate entries for eligible and ineligible order line items. Eligible entries can include available_reason_names, while ineligible entries include ineligible_code and ineligible_reason.
     */
     'lineItemEligibility'?: Array<ReturnRefund202602GetAftersaleEligibilityResponseDataSkuEligibilityLineItemEligibility>;
     /**

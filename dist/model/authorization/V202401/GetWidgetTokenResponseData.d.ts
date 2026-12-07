@@ -11,6 +11,9 @@
  */
 import { Authorization202401GetWidgetTokenResponseDataWidgetToken } from './GetWidgetTokenResponseDataWidgetToken';
 export declare class Authorization202401GetWidgetTokenResponseData {
+    /**
+    * widget token related info
+    */
     'widgetToken'?: Authorization202401GetWidgetTokenResponseDataWidgetToken;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

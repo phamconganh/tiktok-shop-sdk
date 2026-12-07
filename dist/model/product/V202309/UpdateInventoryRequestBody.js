@@ -21,6 +21,11 @@ exports.Product202309UpdateInventoryRequestBody = Product202309UpdateInventoryRe
 Product202309UpdateInventoryRequestBody.discriminator = undefined;
 Product202309UpdateInventoryRequestBody.attributeTypeMap = [
     {
+        "name": "skuWarehouseStockUpdateMode",
+        "baseName": "sku_warehouse_stock_update_mode",
+        "type": "string"
+    },
+    {
         "name": "skus",
         "baseName": "skus",
         "type": "Array<Product202309UpdateInventoryRequestBodySkus>"

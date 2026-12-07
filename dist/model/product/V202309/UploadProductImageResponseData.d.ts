@@ -23,7 +23,7 @@ export declare class Product202309UploadProductImageResponseData {
     */
     'url'?: string;
     /**
-    * The usage scenario specified during upload. Possible values: - MAIN_IMAGE - ATTRIBUTE_IMAGE - DESCRIPTION_IMAGE - CERTIFICATION_IMAGE - SIZE_CHART_IMAGE
+    * The usage scenario specified during upload. Possible values: - MAIN_IMAGE - ATTRIBUTE_IMAGE - DESCRIPTION_IMAGE - CERTIFICATION_IMAGE - SIZE_CHART_IMAGE - CUSTOMIZATION_IMAGE
     */
     'useCase'?: string;
     /**

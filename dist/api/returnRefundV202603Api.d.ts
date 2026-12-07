@@ -11,12 +11,12 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { ReturnRefund202603ReviewAftersalesRequestBody } from '../model/returnRefund/V202603/ReviewAftersalesRequestBody';
-import { ReturnRefund202603ReviewAftersalesResponse } from '../model/returnRefund/V202603/ReviewAftersalesResponse';
-import { ReturnRefund202603SearchAftersalesRequestRequestBody } from '../model/returnRefund/V202603/SearchAftersalesRequestRequestBody';
-import { ReturnRefund202603SearchAftersalesRequestResponse } from '../model/returnRefund/V202603/SearchAftersalesRequestResponse';
-import { ReturnRefund202603SearchReturnMerchandiseAuthorizationRequestBody } from '../model/returnRefund/V202603/SearchReturnMerchandiseAuthorizationRequestBody';
-import { ReturnRefund202603SearchReturnMerchandiseAuthorizationResponse } from '../model/returnRefund/V202603/SearchReturnMerchandiseAuthorizationResponse';
+import { ReturnRefund202603ReviewAftersalesRequestsRequestBody } from '../model/returnRefund/V202603/ReviewAftersalesRequestsRequestBody';
+import { ReturnRefund202603ReviewAftersalesRequestsResponse } from '../model/returnRefund/V202603/ReviewAftersalesRequestsResponse';
+import { ReturnRefund202603SearchAftersalesRequestsRequestBody } from '../model/returnRefund/V202603/SearchAftersalesRequestsRequestBody';
+import { ReturnRefund202603SearchAftersalesRequestsResponse } from '../model/returnRefund/V202603/SearchAftersalesRequestsResponse';
+import { ReturnRefund202603SearchReturnMerchandiseAuthorizationsRequestBody } from '../model/returnRefund/V202603/SearchReturnMerchandiseAuthorizationsRequestBody';
+import { ReturnRefund202603SearchReturnMerchandiseAuthorizationsResponse } from '../model/returnRefund/V202603/SearchReturnMerchandiseAuthorizationsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum ReturnRefundV202603ApiApiKeys {
 }
@@ -39,54 +39,54 @@ export declare class ReturnRefundV202603Api {
     setApiKey(key: ReturnRefundV202603ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * API used to review (approve, reject, or offer alternatives to) a buyer\'s return request.
-     * @summary ReviewAftersales
+     * Reviews buyer aftersales requests by approving or rejecting them, or by offering alternative resolutions.
+     * @summary ReviewAftersalesRequests
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param ReviewAftersalesRequestBody
+     * @param ReviewAftersalesRequestsRequestBody
      */
-    AftersalesReviewPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, ReviewAftersalesRequestBody?: ReturnRefund202603ReviewAftersalesRequestBody, options?: {
+    AftersalesReviewPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, ReviewAftersalesRequestsRequestBody?: ReturnRefund202603ReviewAftersalesRequestsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: ReturnRefund202603ReviewAftersalesResponse;
+        body: ReturnRefund202603ReviewAftersalesRequestsResponse;
     }>;
     /**
-     * Used to search for aftersales request level data.
-     * @summary SearchAftersalesRequest
+     * Searches aftersales requests for the authorized shop. You can filter by aftersales request, buyer, or main order IDs, aftersales request status, return type, and creation or update time. Use `whitelisted_data_fields` to include line items, SKU return requests, or return merchandise authorizations in each result.
+     * @summary SearchAftersalesRequests
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale The BCP-47 locale codes for displaying purposes. Default: &#x60;en&#x60; Refer to [Locale codes](https://partner.tiktokshop.com/docv2/page/678e3a47bae28f030a8c7523) for the list of supported locale codes.
      * @param shopCipher
-     * @param SearchAftersalesRequestRequestBody
+     * @param SearchAftersalesRequestsRequestBody
      */
-    AftersalesSearchPost(xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, SearchAftersalesRequestRequestBody?: ReturnRefund202603SearchAftersalesRequestRequestBody, options?: {
+    AftersalesSearchPost(xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, SearchAftersalesRequestsRequestBody?: ReturnRefund202603SearchAftersalesRequestsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: ReturnRefund202603SearchAftersalesRequestResponse;
+        body: ReturnRefund202603SearchAftersalesRequestsResponse;
     }>;
     /**
      * Used to search for RMA request level data
-     * @summary SearchReturnMerchandiseAuthorization
+     * @summary SearchReturnMerchandiseAuthorizations
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param locale The BCP-47 locale codes for displaying purposes. Default: &#x60;en&#x60; Refer to [Locale codes](678e3a47bae28f030a8c7523) for the list of supported locale codes.
      * @param shopCipher
-     * @param SearchReturnMerchandiseAuthorizationRequestBody
+     * @param SearchReturnMerchandiseAuthorizationsRequestBody
      */
-    RmaSearchPost(xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, SearchReturnMerchandiseAuthorizationRequestBody?: ReturnRefund202603SearchReturnMerchandiseAuthorizationRequestBody, options?: {
+    RmaSearchPost(xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, SearchReturnMerchandiseAuthorizationsRequestBody?: ReturnRefund202603SearchReturnMerchandiseAuthorizationsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: ReturnRefund202603SearchReturnMerchandiseAuthorizationResponse;
+        body: ReturnRefund202603SearchReturnMerchandiseAuthorizationsResponse;
     }>;
 }
 export declare const ReturnRefundV202603ApiOperationNames: {

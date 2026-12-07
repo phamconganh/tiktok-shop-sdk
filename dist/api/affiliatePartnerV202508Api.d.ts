@@ -13,6 +13,7 @@
 import http from 'http';
 import { AffiliatePartner202508GetAffiliateCampaignCreatorProductContentStatisticsResponse } from '../model/affiliatePartner/V202508/GetAffiliateCampaignCreatorProductContentStatisticsResponse';
 import { AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatusResponse } from '../model/affiliatePartner/V202508/GetAffiliateCampaignCreatorProductSampleStatusResponse';
+import { AffiliatePartner202508GetCreatorPerformanceForCampaignProductResponse } from '../model/affiliatePartner/V202508/GetCreatorPerformanceForCampaignProductResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliatePartnerV202508ApiApiKeys {
 }
@@ -35,15 +36,15 @@ export declare class AffiliatePartnerV202508Api {
     setApiKey(key: AffiliatePartnerV202508ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get statistics on creator\'s marketing video content
+     * Retrieves performance statistics for a creator\'s video or live-room content associated with an affiliate campaign product.
      * @summary GetAffiliateCampaignCreatorProductContentStatistics
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
      * @param creatorTempId Creator Open ID. [More details](https://partner.tiktokshop.com/docv2/page/3obfokj6)
-     * @param affiliateProductId The affiliate product identifier to be included in the response. Refer to &#x60;promotion_creators.affiliate_product_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
+     * @param affiliateProductId The affiliate product identifier used to filter the returned content statistics.
      * @param xTtsAccessToken
      * @param contentType2 Allowed type: application/json
-     * @param contentType Content type.Identify content as video or live. - 1: VIDEO - 2: LIVE_ROOM
+     * @param contentType Content type. Use &#x60;VIDEO&#x60; for video content or &#x60;LIVE_ROOM&#x60; for live-room content.
      */
     CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet(campaignId: string, productId: string, creatorTempId: string, affiliateProductId: string, xTtsAccessToken: string, contentType2: string, contentType?: string, options?: {
         headers: {
@@ -54,7 +55,7 @@ export declare class AffiliatePartnerV202508Api {
         body: AffiliatePartner202508GetAffiliateCampaignCreatorProductContentStatisticsResponse;
     }>;
     /**
-     * Get progress on creator\'s sample status
+     * Retrieves delivery and tracking details for a creator\'s product sample in an affiliate campaign. The creator must have applied for a sample of the specified product before calling this API.
      * @summary GetAffiliateCampaignCreatorProductSampleStatus
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
@@ -70,12 +71,32 @@ export declare class AffiliatePartnerV202508Api {
         response: http.IncomingMessage;
         body: AffiliatePartner202508GetAffiliateCampaignCreatorProductSampleStatusResponse;
     }>;
+    /**
+     * Returns a paginated list of creators associated with a product in an affiliate partner campaign, together with available collaboration and performance details such as commission, free-sample status, follower count, and video and live broadcast counts.
+     * @summary Get Creator Performance for Campaign Product
+     * @param campaignId
+     * @param productId
+     * @param xTtsAccessToken Authorization Token, provided for all eligible TikTok Shop Partner Developers.
+     * @param contentType Allowed type: application/json
+     * @param pageSize The number of results to be returned per page. Valid range: 1-50.
+     * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
+     */
+    oasPilotI6b1271155baa8708V202508X6b1271155babc708Get(campaignId: string, productId: string, xTtsAccessToken: string, contentType: string, pageSize?: number, pageToken?: string, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: AffiliatePartner202508GetCreatorPerformanceForCampaignProductResponse;
+    }>;
 }
 export declare const AffiliatePartnerV202508ApiOperationNames: {
     readonly CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet: "CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet";
     readonly CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsSampleStatusGet: "CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsSampleStatusGet";
+    readonly oasPilotI6b1271155baa8708V202508X6b1271155babc708Get: "oasPilotI6b1271155baa8708V202508X6b1271155babc708Get";
 };
 export type AffiliatePartnerV202508ApiOperationTypes = {
     CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet: AffiliatePartnerV202508Api['CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet'];
     CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsSampleStatusGet: AffiliatePartnerV202508Api['CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsSampleStatusGet'];
+    oasPilotI6b1271155baa8708V202508X6b1271155babc708Get: AffiliatePartnerV202508Api['oasPilotI6b1271155baa8708V202508X6b1271155babc708Get'];
 };

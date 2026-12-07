@@ -26,11 +26,11 @@ export class Analytics202509GetShopProductPerformanceDetailResponseDataPerforman
     */
     'ratings'?: Array<Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceRatings>;
     /**
-    * brief report of product related content within the choosen start_date_ge and end_date_ge. sorted by gmv, only return the top 100.
+    * Product-related content for the period from `start_date_ge` (inclusive) to `end_date_lt` (exclusive). Sorted by GMV; returns only the top 100.
     */
     'topContents'?: Array<Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContents>;
     /**
-    * brief report of product related creator within the choosen start_date_ge and end_date_ge. sorted by gmv, only return the top 100.
+    * Product-related creators for the period from `start_date_ge` (inclusive) to `end_date_lt` (exclusive). Sorted by GMV; returns only the top 100.
     */
     'topCreators'?: Array<Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopCreators>;
 

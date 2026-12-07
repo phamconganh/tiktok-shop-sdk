@@ -41,6 +41,11 @@ AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRules.attr
         "type": "string"
     },
     {
+        "name": "refundableSampleRule",
+        "baseName": "refundable_sample_rule",
+        "type": "AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRulesRefundableSampleRule"
+    },
+    {
         "name": "sampleQuota",
         "baseName": "sample_quota",
         "type": "number"

@@ -11,11 +11,11 @@
  */
 export declare class Analytics202502GetLiveRoomUserPortraitsResponseDataPaidAdsGenderIndicators {
     /**
-    * The stats_type describes the type of value below.  USER_PORTRAIT_GENDER_UNKNOWN: The user portrait of the unknown gender  USER_PORTRAIT_GENDER_M: The user portrait of the man  USER_PORTRAIT_GENDER_F: The user portrait of the female
+    * The gender category represented by this indicator. Possible values: - USER_PORTRAIT_GENDER_UNKNOWN: Unknown gender. - USER_PORTRAIT_GENDER_M: Male. - USER_PORTRAIT_GENDER_F: Female.
     */
     'type'?: string;
     /**
-    * The number of type
+    * The count for the corresponding paid-advertising gender indicator.
     */
     'value'?: string;
     static discriminator: string | undefined;

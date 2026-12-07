@@ -16,13 +16,20 @@ export declare class AffiliateSeller202508SearchTargetCollaborationsResponseData
     */
     'contentCreatorCount'?: number;
     /**
+    * Unix timestamp, in seconds, when the target collaboration was created.
+    */
+    'createTime'?: number;
+    /**
     * The count of creators invited in the target collaboration.
     */
     'creatorInivitedCount'?: number;
     /**
-    * The end time of the target collaboration.
+    * Unix timestamp, in seconds, when the target collaboration ends.
     */
     'endTime'?: number;
+    /**
+    * The free sample rules set by the seller in the target collaboration.
+    */
     'freeSampleRule'?: AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborationsFreeSampleRule;
     /**
     * Target collaboration ID.
@@ -41,11 +48,11 @@ export declare class AffiliateSeller202508SearchTargetCollaborationsResponseData
     */
     'productCount'?: number;
     /**
-    * This field indicates the number of creators who added the product to the showcase from target collaboration.
+    * The number of creators in the target collaboration who added at least one of its products to their showcase.
     */
     'showcaseCreatorCount'?: number;
     /**
-    * The start time of the target collaboration.
+    * Unix timestamp, in seconds, when the target collaboration starts.
     */
     'startTime'?: number;
     /**
@@ -53,7 +60,7 @@ export declare class AffiliateSeller202508SearchTargetCollaborationsResponseData
     */
     'type'?: string;
     /**
-    * The update time of the target collaboration.
+    * Unix timestamp, in seconds, when the target collaboration was last updated.
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

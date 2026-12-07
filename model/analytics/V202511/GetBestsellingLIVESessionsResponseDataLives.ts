@@ -42,7 +42,7 @@ export class Analytics202511GetBestsellingLIVESessionsResponseDataLives {
     */
     'rank'?: number;
     /**
-    * Start time of the LIVE, unix timestamp GMT (UTC+00:00).
+    * Start time of the LIVE session as a Unix timestamp in seconds (UTC+00:00).
     */
     'startTime'?: number;
     /**

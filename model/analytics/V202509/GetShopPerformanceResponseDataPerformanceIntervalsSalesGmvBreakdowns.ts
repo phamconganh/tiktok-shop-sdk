@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv } from './GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv';
 
 export class Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdowns {
+    /**
+    * Gross merchandise value: Total amount paid for orders during the selected period, including canceled and refunded orders.
+    */
     'gmv'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGmvBreakdownsGmv;
     /**
     * GMV breakdown type. Possible values: - VIDEO: Video content. - LIVE: Live stream content. - PRODUCT_CARD: Product card.

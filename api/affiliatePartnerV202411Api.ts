@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliatePartner202411SearchTapAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202411/SearchTapAffiliateOrdersRequestBody';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponse } from '../model/affiliatePartner/V202411/SearchTapAffiliateOrdersResponse';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202411/SearchTAPAffiliateOrdersRequestBody';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponse } from '../model/affiliatePartner/V202411/SearchTAPAffiliateOrdersResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -91,15 +91,15 @@ export class AffiliatePartnerV202411Api {
 
     /**
      * TAP can use this API to retrieve a list of affiliate orders and track the affiliate conversions. Note: This API will be depreciated on 2026.06.30, no data will be return after that.
-     * @summary SearchTapAffiliateOrders
-     * @param pageSize The default is 20, it must be positive integer, the range is 1-100
+     * @summary SearchTAPAffiliateOrders
+     * @param pageSize The number of SKU order entries to return per page. Range: 1-100.
      * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995). 
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param pageToken The next page token
-     * @param SearchTapAffiliateOrdersRequestBody 
+     * @param pageToken The &#x60;next_page_token&#x60; returned by the previous response. Omit this parameter when requesting the first page. When paginating, specify &#x60;create_time_ge&#x60; and &#x60;create_time_lt&#x60; in the first request, then reuse the same &#x60;category_asset_cipher&#x60;, &#x60;campaign_id&#x60; (if specified), &#x60;create_time_ge&#x60;, and &#x60;create_time_lt&#x60; values for every page.
+     * @param SearchTAPAffiliateOrdersRequestBody 
      */
-    public async OrdersSearchPost (pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchTapAffiliateOrdersRequestBody?: AffiliatePartner202411SearchTapAffiliateOrdersRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202411SearchTapAffiliateOrdersResponse;  }> {
+    public async OrdersSearchPost (pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchTAPAffiliateOrdersRequestBody?: AffiliatePartner202411SearchTAPAffiliateOrdersRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202411SearchTAPAffiliateOrdersResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_partner/202411/orders/search';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -157,7 +157,7 @@ export class AffiliatePartnerV202411Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(SearchTapAffiliateOrdersRequestBody, "AffiliatePartner202411SearchTapAffiliateOrdersRequestBody")
+            body: ObjectSerializer.serialize(SearchTAPAffiliateOrdersRequestBody, "AffiliatePartner202411SearchTAPAffiliateOrdersRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -176,13 +176,13 @@ export class AffiliatePartnerV202411Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202411SearchTapAffiliateOrdersResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202411SearchTAPAffiliateOrdersResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202411SearchTapAffiliateOrdersResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202411SearchTAPAffiliateOrdersResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

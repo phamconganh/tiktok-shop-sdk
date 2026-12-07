@@ -94,8 +94,8 @@ export class CustomerServiceV202601Api {
      * @param conversationId Conversation ID
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param needSessionId Set to true when session id is required.
-     * @param needSessionInfo Set to true when session info is required.
+     * @param needSessionId Set to &#x60;true&#x60; to request &#x60;cur_session_id&#x60;. The field is returned when current open session information is available; it can also be returned when &#x60;need_session_info&#x60; is &#x60;true&#x60;.
+     * @param needSessionInfo Set to &#x60;true&#x60; to request &#x60;cur_session&#x60; and &#x60;cur_session_id&#x60;. These fields are returned when current open session information is available.
      * @param shopCipher 
      */
     public async ConversationsConversationIdGet (conversationId: string, xTtsAccessToken: string, contentType: string, needSessionId?: boolean, needSessionInfo?: boolean, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: CustomerService202601GetConversationResponse;  }> {

@@ -12,7 +12,7 @@
 /// <reference types="node" />
 import http from 'http';
 import { Analytics202309GetLiveRoomCoreStatsResponse } from '../model/analytics/V202309/GetLiveRoomCoreStatsResponse';
-import { Analytics202309GetLiveRoomGMVTrendResponse } from '../model/analytics/V202309/GetLiveRoomGMVTrendResponse';
+import { Analytics202309GetLiveRoomGMVandOrderTrendsResponse } from '../model/analytics/V202309/GetLiveRoomGMVandOrderTrendsResponse';
 import { Analytics202309GetLiveRoomInteractiveTrendsResponse } from '../model/analytics/V202309/GetLiveRoomInteractiveTrendsResponse';
 import { Analytics202309GetLiveRoomProductStatsResponse } from '../model/analytics/V202309/GetLiveRoomProductStatsResponse';
 import { Analytics202309GetLiveRoomTrafficPerformanceResponse } from '../model/analytics/V202309/GetLiveRoomTrafficPerformanceResponse';
@@ -56,7 +56,7 @@ export declare class AnalyticsV202309Api {
     }>;
     /**
      * This API gets the trend points of gmv related information
-     * @summary GetLiveRoomGMVTrend
+     * @summary GetLiveRoomGMVandOrderTrends
      * @param liveRoomId live stream room id
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -67,7 +67,7 @@ export declare class AnalyticsV202309Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Analytics202309GetLiveRoomGMVTrendResponse;
+        body: Analytics202309GetLiveRoomGMVandOrderTrendsResponse;
     }>;
     /**
      * This API gets interactive performance trend data.

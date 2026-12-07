@@ -23,6 +23,9 @@ export class Product202506GetImageTranslationTasksResponseDataTranslationTasks {
     * The ID to identify the image translation task.
     */
     'id'?: string;
+    /**
+    * The original image to be translated.
+    */
     'originalImage'?: Product202506GetImageTranslationTasksResponseDataTranslationTasksOriginalImage;
     /**
     * The translation result. Possible values: - PROCESSING: Translation is underway and has not yet completed. - COMPLETED: Translation has completed and results are ready. - FAILED: Translation did not complete due to an error.
@@ -32,6 +35,9 @@ export class Product202506GetImageTranslationTasksResponseDataTranslationTasks {
     * The target language to translate the image into. Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT
     */
     'targetLanguage'?: string;
+    /**
+    * The translated image.
+    */
     'translatedImage'?: Product202506GetImageTranslationTasksResponseDataTranslationTasksTranslatedImage;
 
     static discriminator: string | undefined = undefined;

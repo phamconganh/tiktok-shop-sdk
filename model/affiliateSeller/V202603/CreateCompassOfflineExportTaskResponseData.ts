@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { AffiliateSeller202603CreateCompassOfflineExportTaskResponseDataTask } from './CreateCompassOfflineExportTaskResponseDataTask';
 
 export class AffiliateSeller202603CreateCompassOfflineExportTaskResponseData {
+    /**
+    * The task for creating downloadable files
+    */
     'task'?: AffiliateSeller202603CreateCompassOfflineExportTaskResponseDataTask;
 
     static discriminator: string | undefined = undefined;

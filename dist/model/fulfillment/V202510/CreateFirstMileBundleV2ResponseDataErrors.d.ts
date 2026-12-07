@@ -12,12 +12,15 @@
 import { Fulfillment202510CreateFirstMileBundleV2ResponseDataErrorsDetail } from './CreateFirstMileBundleV2ResponseDataErrorsDetail';
 export declare class Fulfillment202510CreateFirstMileBundleV2ResponseDataErrors {
     /**
-    * The success or failure status code returned in API response.
+    * The error code for the order.
     */
     'code'?: number;
+    /**
+    * Error detail
+    */
     'detail'?: Fulfillment202510CreateFirstMileBundleV2ResponseDataErrorsDetail;
     /**
-    * The success or failure messages returned in API response. Reasons of failure will be described in the message.
+    * The message explaining the error for the order.
     */
     'message'?: string;
     static discriminator: string | undefined;

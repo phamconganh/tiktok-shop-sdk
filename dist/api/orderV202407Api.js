@@ -71,7 +71,7 @@ class OrderV202407Api {
     }
     /**
      * Get the detailed pricing calculation information of an order or a line item, including vouchers, tax, etc.
-     * @summary GetPriceDetail
+     * @summary GetOrderPriceDetails
      * @param orderId Order ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -140,7 +140,7 @@ class OrderV202407Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Order202407GetPriceDetailResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Order202407GetOrderPriceDetailsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

@@ -11,6 +11,9 @@
  */
 import { AffiliateSeller202409GetOpenCollaborationSettingsResponseDataOpenCollaborationSettingsAutoAddProduct } from './GetOpenCollaborationSettingsResponseDataOpenCollaborationSettingsAutoAddProduct';
 export declare class AffiliateSeller202409GetOpenCollaborationSettingsResponseDataOpenCollaborationSettings {
+    /**
+    * Settings for automatically adding products to open collaboration.
+    */
     'autoAddProduct'?: AffiliateSeller202409GetOpenCollaborationSettingsResponseDataOpenCollaborationSettingsAutoAddProduct;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -12,7 +12,7 @@
 import { Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances } from './GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances';
 export declare class Analytics202502GetLiveRoomTrafficPerformanceResponseData {
     /**
-    * The traffic performances within the livestream room
+    * Traffic performance grouped by primary traffic source, including any available sub-source breakdowns.
     */
     'trafficPerformances'?: Array<Analytics202502GetLiveRoomTrafficPerformanceResponseDataTrafficPerformances>;
     static discriminator: string | undefined;

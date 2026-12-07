@@ -70,14 +70,14 @@ class OrderV202606Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Description of [POST]/order/:version/pod_details/search
-     * @summary PodDetails
+     * Search for POD customization details for the specified order lines.
+     * @summary SearchPODCustomizationDetails
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param PodDetailsRequestBody
+     * @param SearchPODCustomizationDetailsRequestBody
      */
-    async PodDetailsSearchPost(xTtsAccessToken, contentType, shopCipher, PodDetailsRequestBody, options = { headers: {} }) {
+    async PodDetailsSearchPost(xTtsAccessToken, contentType, shopCipher, SearchPODCustomizationDetailsRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/order/202606/pod_details/search';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -112,7 +112,7 @@ class OrderV202606Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(PodDetailsRequestBody, "Order202606PodDetailsRequestBody")
+            body: models_1.ObjectSerializer.serialize(SearchPODCustomizationDetailsRequestBody, "Order202606SearchPODCustomizationDetailsRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -136,7 +136,7 @@ class OrderV202606Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Order202606PodDetailsResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Order202606SearchPODCustomizationDetailsResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class AffiliatePartner202405GenerateAffiliatePartnerCampaignProductLinkRequestBody {
     /**
-    * The commission rate paid to a creator in hundredths of a percent (0.01%). The commission rate must be lower than or equal to the total commission rate set by the seller.
+    * The commission rate paid to a creator, in hundredths of a percent (0.01%). The value must be at least 100 (1%) and no greater than the total commission rate set by the seller.
     */
     'creatorCommissionRate'?: number;
 

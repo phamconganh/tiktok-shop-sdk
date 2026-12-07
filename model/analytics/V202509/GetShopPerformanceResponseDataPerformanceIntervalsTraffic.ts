@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsTraffic {
     /**
-    * The daily average percentage of unique users who paid for orders after viewing product detail pages during the selected period.
+    * The conversion rate for the interval, calculated as the daily average number of unique users who paid for orders after viewing product detail pages during the interval divided by the daily average number of unique users who visited product detail pages during the interval. The value is a decimal rounded to four decimal places; for example, `0.3342` represents 33.42%. An empty string may be returned when no conversion rate is available.
     */
     'avgConversationRate'?: string;
     /**

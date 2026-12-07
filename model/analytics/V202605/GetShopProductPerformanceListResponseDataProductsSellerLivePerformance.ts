@@ -27,7 +27,13 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsSel
     * Number of users who added to cart.
     */
     'addCartUsers'?: number;
+    /**
+    * Average order value.
+    */
     'aov'?: Analytics202605GetShopProductPerformanceListResponseDataProductsSellerLivePerformanceAov;
+    /**
+    * Attributed gross merchandise value.
+    */
     'attributedGmv'?: Analytics202605GetShopProductPerformanceListResponseDataProductsSellerLivePerformanceAttributedGmv;
     /**
     * Number of attributed orders.

@@ -9,13 +9,16 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponseData } from './SearchTapAffiliateOrdersResponseData';
-export declare class AffiliatePartner202411SearchTapAffiliateOrdersResponse {
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponseData } from './SearchTAPAffiliateOrdersResponseData';
+export declare class AffiliatePartner202411SearchTAPAffiliateOrdersResponse {
     /**
     * The success or failure status code returned in API response.
     */
     'code'?: number;
-    'data'?: AffiliatePartner202411SearchTapAffiliateOrdersResponseData;
+    /**
+    * Specific return information.
+    */
+    'data'?: AffiliatePartner202411SearchTAPAffiliateOrdersResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.
     */

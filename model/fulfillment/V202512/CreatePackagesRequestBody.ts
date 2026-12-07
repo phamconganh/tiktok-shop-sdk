@@ -16,9 +16,12 @@ import { Fulfillment202512CreatePackagesRequestBodyOrderLineItem } from './Creat
 import { Fulfillment202512CreatePackagesRequestBodyWeight } from './CreatePackagesRequestBodyWeight';
 
 export class Fulfillment202512CreatePackagesRequestBody {
+    /**
+    * Package dimensions. For `ship_type` `1` and `2`, each dimension must be between 0.01 and 999999 and have no more than two decimal places.
+    */
     'dimension'?: Fulfillment202512CreatePackagesRequestBodyDimension;
     /**
-    * TikTok Shop order ID. If ship_type=0&1,This is a required field;If ship_type=2,we will not use
+    * The TikTok Shop order ID. Required when `ship_type` is `1` or `2`; not used when `ship_type` is `3`.
     */
     'orderId'?: string;
     /**
@@ -26,7 +29,7 @@ export class Fulfillment202512CreatePackagesRequestBody {
     */
     'orderLineItem'?: Array<Fulfillment202512CreatePackagesRequestBodyOrderLineItem>;
     /**
-    * List of order line item IDs. If ship_type=3,This is a required field;If ship_type=1&2,we will not use this field
+    * The TikTok Shop order IDs to combine into one package. Required when `ship_type` is `3`; provide at least two order IDs.
     */
     'orderListIds'?: Array<string>;
     /**
@@ -37,6 +40,13 @@ export class Fulfillment202512CreatePackagesRequestBody {
     * Specify the shipping service used.  If not specified, use the default service obtained from [Get Eligible Shipping Service](https://partner.tiktokshop.com/docv2/page/650aa6b2bace3e02b75dda4e).
     */
     'shippingServiceId'?: string;
+    /**
+    * Only use for US local-to-local orders. If you need to modify the shipping warehouse, you can edit warehouse ID; The address associated with this ID will be used to generate shipping labels, and it has no impact on inventory. Note: We only support warehouse IDs in the enabled status. Passing in repository IDs with other statuses will result in shipment failure.
+    */
+    'warehouseId'?: string;
+    /**
+    * Package weight. For `ship_type` `1` and `2`, the value must be between 0.01 and 999999 and have no more than two decimal places.
+    */
     'weight'?: Fulfillment202512CreatePackagesRequestBodyWeight;
 
     static discriminator: string | undefined = undefined;
@@ -70,6 +80,11 @@ export class Fulfillment202512CreatePackagesRequestBody {
         {
             "name": "shippingServiceId",
             "baseName": "shipping_service_id",
+            "type": "string"
+        },
+        {
+            "name": "warehouseId",
+            "baseName": "warehouse_id",
             "type": "string"
         },
         {

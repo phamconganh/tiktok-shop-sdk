@@ -12,20 +12,23 @@
 import { Product202509PartialEditGlobalProductRequestBodySkusSalesAttributesSkuImg } from './PartialEditGlobalProductRequestBodySkusSalesAttributesSkuImg';
 export declare class Product202509PartialEditGlobalProductRequestBodySkusSalesAttributes {
     /**
-    * The ID of the sales attribute. This is either a built-in sales attribute ID from the [Get Global Attributes API](https://partner.tiktokshop.com/docv2/page/650a0483c16ffe02b8dfc80a) or a custom attribute ID returned after calling [Create Global Product API(https://partner.tiktokshop.com/docv2/page/6509de61bace3e02b7489cba).
+    * The ID of the sales attribute. This is either a built-in sales attribute ID from the [Get Global Attributes API](https://partner.tiktokshop.com/docv2/page/650a0483c16ffe02b8dfc80a) or a custom attribute ID returned by the [Create Global Product API](https://partner.tiktokshop.com/docv2/page/6509de61bace3e02b7489cba).
     */
     'id'?: string;
     /**
-    * A self-defined custom sales attribute name if the built-in attributes do not satisfy your needs. The system will auto-generate an ID after listing.  **Note**:  - Do not include sensitive characters. - Max length: 20 characters
+    * A self-defined custom sales attribute name if the built-in attributes do not satisfy your needs. TikTok Shop generates an ID when the partial edit succeeds and returns it in `data.global_skus[].sales_attributes[].id`.  **Note**:  - Do not include sensitive characters. - Max length: 20 characters
     */
     'name'?: string;
+    /**
+    * An image to display for the SKU.  You can attach images to only 1 type of sales attribute, and you must attach an image for each value of the chosen attribute. For example, if a product has 2 colors and 3 sizes, you can choose to attach images for either the Color sales attribute or the Size sales attribute. If you choose to attach images for Color, you must attach 2 images, one for each color.
+    */
     'skuImg'?: Product202509PartialEditGlobalProductRequestBodySkusSalesAttributesSkuImg;
     /**
-    * The ID of the sales attribute value. This is either a built-in sales attribute value ID from the [Get Global Attributes API](https://partner.tiktokshop.com/docv2/page/650a0483c16ffe02b8dfc80a) or a custom sales attribute value ID returned after calling [Create Global Product API(https://partner.tiktokshop.com/docv2/page/6509de61bace3e02b7489cba).
+    * The ID of the sales attribute value. This is either a built-in sales attribute value ID from the [Get Global Attributes API](https://partner.tiktokshop.com/docv2/page/650a0483c16ffe02b8dfc80a) or a custom sales attribute value ID returned by the [Create Global Product API](https://partner.tiktokshop.com/docv2/page/6509de61bace3e02b7489cba).
     */
     'valueId'?: string;
     /**
-    * A self-defined custom sales attribute value if the built-in values do not satisfy your needs. The system will auto-generate an ID after listing.  **Note**: - No duplicates allowed under the same attribute. - Max length: 50 characters. - Supports only alphabets and numbers.
+    * A self-defined custom sales attribute value if the built-in values do not satisfy your needs. TikTok Shop generates an ID when the partial edit succeeds and returns it in `data.global_skus[].sales_attributes[].value_id`.  **Note**: - No duplicates allowed under the same attribute. - Max length: 50 characters. - Supports only alphabets and numbers.
     */
     'valueName'?: string;
     static discriminator: string | undefined;

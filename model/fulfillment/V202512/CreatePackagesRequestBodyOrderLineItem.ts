@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Fulfillment202512CreatePackagesRequestBodyOrderLineItem {
     /**
-    * List of order line item IDs. If ship_type=2,This is a required field;If ship_type=1&3,we will not use this field
+    * The TikTok Shop order line item ID.
     */
     'orderLineId'?: string;
     /**

@@ -19,11 +19,17 @@ export class Analytics202509GetShopPerformanceResponseDataPerformanceIntervals {
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Sales performance within the interval.
+    */
     'sales'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSales;
     /**
     * Start date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.
     */
     'startDate'?: string;
+    /**
+    * Traffic data for the interval, including average page views, average visitors, and average conversion rate.
+    */
     'traffic'?: Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsTraffic;
 
     static discriminator: string | undefined = undefined;

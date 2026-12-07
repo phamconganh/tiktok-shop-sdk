@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Product202309CheckProductListingRequestBodyProductTagOperations {
     /**
-    * ture,false
+    * Whether to enable the specified product tag. Set to `true` to enable the `AUCTION` tag or `false` to disable it.
     */
     'enable'?: boolean;
     /**

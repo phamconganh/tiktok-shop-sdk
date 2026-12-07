@@ -23,7 +23,7 @@ export class AffiliateSeller202508SearchTargetCollaborationsResponseData {
     */
     'targetCollaborations'?: Array<AffiliateSeller202508SearchTargetCollaborationsResponseDataTargetCollaborations>;
     /**
-    * The total count of target collaboration returned by this query.
+    * Total number of target collaborations that match the request across all pages.
     */
     'totalCount'?: number;
 

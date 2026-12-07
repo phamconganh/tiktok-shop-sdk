@@ -12,7 +12,7 @@
 import { AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProducts } from './GetOpenCollaborationProductListByProductIdsResponseDataProducts';
 export declare class AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseData {
     /**
-    * These are the searched products.
+    * Products found for the requested product IDs. The response may contain fewer products than requested.
     */
     'products'?: Array<AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProducts>;
     static discriminator: string | undefined;

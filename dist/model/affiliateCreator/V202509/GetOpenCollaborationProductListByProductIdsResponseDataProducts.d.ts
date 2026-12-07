@@ -20,6 +20,9 @@ export declare class AffiliateCreator202509GetOpenCollaborationProductListByProd
     * The categories of this product. Return to the top three categories at most
     */
     'categoryChains'?: Array<AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsCategoryChains>;
+    /**
+    * The commission of this product.
+    */
     'commission'?: AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsCommission;
     /**
     * Product\'s detail link which is used to get product details on mobile clients.
@@ -37,20 +40,32 @@ export declare class AffiliateCreator202509GetOpenCollaborationProductListByProd
     * The product image url.
     */
     'mainImageUrl'?: string;
+    /**
+    * The product\'s original price
+    */
     'originalPrice'?: AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsOriginalPrice;
     /**
     * The region represents the areas where the product can be sold.
     */
     'saleRegion'?: string;
+    /**
+    * Sales price information of the product
+    */
     'salesPrice'?: AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsSalesPrice;
+    /**
+    * The product\'s shop information.
+    */
     'shop'?: AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsShop;
+    /**
+    * The ads commission rate applies only to orders generated from ads. If a creator’s video is used as an ad without this rate being set, the resulting orders will instead earn either: - The Shop Ads commission you configured in open collaboration, or - The standard commission defined in this invitation.
+    */
     'shopAdsCommission'?: AffiliateCreator202509GetOpenCollaborationProductListByProductIdsResponseDataProductsShopAdsCommission;
     /**
     * Product\'s name.
     */
     'title'?: string;
     /**
-    * The total sales of this product.
+    * The total number of units sold for this product.
     */
     'unitsSold'?: number;
     static discriminator: string | undefined;

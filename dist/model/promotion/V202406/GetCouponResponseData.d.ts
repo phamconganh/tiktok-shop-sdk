@@ -11,6 +11,9 @@
  */
 import { Promotion202406GetCouponResponseDataCoupon } from './GetCouponResponseDataCoupon';
 export declare class Promotion202406GetCouponResponseData {
+    /**
+    * The coupon detail object, including identity, display settings, status, claim and redemption durations, discount, threshold, product scope, usage limits, usage stats, and live tasks.
+    */
     'coupon'?: Promotion202406GetCouponResponseDataCoupon;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

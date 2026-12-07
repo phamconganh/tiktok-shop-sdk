@@ -16,21 +16,27 @@ import { Product202309CheckListingPrerequisitesResponseDataShopLogistics } from 
 
 export class Product202309CheckListingPrerequisitesResponseDataShop {
     /**
-    * Listing Prerequisites check: Whether the shop has configured a bank account. If it is not prepared, return a check failure and the product will not be sent to audition.  Detailed explanation of JSON return results： - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met, and the detailed failure reasons will be returned through the \"fail_reasons\" field.
+    * Checks whether the shop has configured a bank account. If it has not, the prerequisite fails and the product will not be sent to audition.
     */
     'bankAccount'?: string;
     /**
-    * Listing Prerequisites check: Whether the shop has provided contact info. If it is not prepared, return a check failure and the product will not be created.  Detailed explanation of JSON return results： - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met, and the detailed failure reasons will be returned through the \"fail_reasons\" field.
+    * Checks whether the shop has provided contact information. If it has not, the prerequisite fails and the product cannot be created.
     */
     'contactInfo'?: string;
+    /**
+    * Listing Prerequisites related to the GNE(Governance and Experience) strategy.
+    */
     'gne'?: Product202309CheckListingPrerequisitesResponseDataShopGne;
+    /**
+    * Listing Prerequisites check related to logistics.
+    */
     'logistics'?: Product202309CheckListingPrerequisitesResponseDataShopLogistics;
     /**
-    * Listing Prerequisites check: Whether the shop status allows normal publishing. If the shop status is abnormal, return a check failure and do not allow publishing\" Detailed explanation of JSON return results： - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met
+    * Checks whether the shop status allows normal publishing. If the shop status is abnormal, the prerequisite fails and publishing is not allowed.
     */
     'status'?: string;
     /**
-    *  Listing Prerequisites check: Whether the shop has configured tax-related information. In some regions, if it is not prepared, return a check failure and do not allow listing product. In the US, if it is not prepared, return a check failure and the product will not be sent to audition. Detailed explanation of JSON return results： - \"check_result\" returns the result of the prerequisite check.  - If \"is_failed\" is true, it indicates that the requirements for listing have not been met, and the detailed failure reasons will be returned through the \"fail_reasons\" field.
+    * Checks whether the shop has configured tax-related information. In some regions, missing tax information causes the prerequisite to fail and prevents the product from being listed. In the US, it causes the prerequisite to fail and prevents the product from being sent to audition.
     */
     'taxInfo'?: string;
 

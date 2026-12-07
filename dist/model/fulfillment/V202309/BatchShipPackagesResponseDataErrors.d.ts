@@ -15,6 +15,9 @@ export declare class Fulfillment202309BatchShipPackagesResponseDataErrors {
     * The failure reason code.
     */
     'code'?: number;
+    /**
+    * Error detail.
+    */
     'detail'?: Fulfillment202309BatchShipPackagesResponseDataErrorsDetail;
     /**
     * The failure reason message.

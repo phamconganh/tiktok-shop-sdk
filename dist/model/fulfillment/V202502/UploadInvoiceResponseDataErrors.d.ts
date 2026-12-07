@@ -15,6 +15,9 @@ export declare class Fulfillment202502UploadInvoiceResponseDataErrors {
     * The error code.
     */
     'code'?: number;
+    /**
+    * The details of the error.
+    */
     'detail'?: Fulfillment202502UploadInvoiceResponseDataErrorsDetail;
     /**
     * The error message.

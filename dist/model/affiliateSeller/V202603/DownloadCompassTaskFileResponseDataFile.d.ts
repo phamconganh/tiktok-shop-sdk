@@ -11,7 +11,7 @@
  */
 export declare class AffiliateSeller202603DownloadCompassTaskFileResponseDataFile {
     /**
-    * the task\'s file with base64 string
+    * The Base64-encoded contents of the export result file.
     */
     'base64'?: string;
     static discriminator: string | undefined;

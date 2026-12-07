@@ -11,21 +11,21 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliateSeller202508CreateConversationwithcreatorRequestBody } from '../model/affiliateSeller/V202508/CreateConversationwithcreatorRequestBody';
-import { AffiliateSeller202508CreateConversationwithcreatorResponse } from '../model/affiliateSeller/V202508/CreateConversationwithcreatorResponse';
 import { AffiliateSeller202508CreateTargetCollaborationRequestBody } from '../model/affiliateSeller/V202508/CreateTargetCollaborationRequestBody';
 import { AffiliateSeller202508CreateTargetCollaborationResponse } from '../model/affiliateSeller/V202508/CreateTargetCollaborationResponse';
 import { AffiliateSeller202508GetMarketplaceCreatorPerformanceResponse } from '../model/affiliateSeller/V202508/GetMarketplaceCreatorPerformanceResponse';
-import { AffiliateSeller202508GetOpenCollaborationCreatorContentDetailResponse } from '../model/affiliateSeller/V202508/GetOpenCollaborationCreatorContentDetailResponse';
+import { AffiliateSeller202508GetOpenCollaborationCreatorContentDetailsResponse } from '../model/affiliateSeller/V202508/GetOpenCollaborationCreatorContentDetailsResponse';
+import { AffiliateSeller202508GetorCreateCreatorConversationRequestBody } from '../model/affiliateSeller/V202508/GetorCreateCreatorConversationRequestBody';
+import { AffiliateSeller202508GetorCreateCreatorConversationResponse } from '../model/affiliateSeller/V202508/GetorCreateCreatorConversationResponse';
 import { AffiliateSeller202508QueryTargetCollaborationDetailResponse } from '../model/affiliateSeller/V202508/QueryTargetCollaborationDetailResponse';
-import { AffiliateSeller202508RemoveCreatorFromOpenCollaborationRequestBody } from '../model/affiliateSeller/V202508/RemoveCreatorFromOpenCollaborationRequestBody';
-import { AffiliateSeller202508RemoveCreatorFromOpenCollaborationResponse } from '../model/affiliateSeller/V202508/RemoveCreatorFromOpenCollaborationResponse';
+import { AffiliateSeller202508RemoveCreatorFromOpenCollaborationProductRequestBody } from '../model/affiliateSeller/V202508/RemoveCreatorFromOpenCollaborationProductRequestBody';
+import { AffiliateSeller202508RemoveCreatorFromOpenCollaborationProductResponse } from '../model/affiliateSeller/V202508/RemoveCreatorFromOpenCollaborationProductResponse';
+import { AffiliateSeller202508SearchCreatorsinCreatorMarketplaceRequestBody } from '../model/affiliateSeller/V202508/SearchCreatorsinCreatorMarketplaceRequestBody';
+import { AffiliateSeller202508SearchCreatorsinCreatorMarketplaceResponse } from '../model/affiliateSeller/V202508/SearchCreatorsinCreatorMarketplaceResponse';
+import { AffiliateSeller202508SearchSampleApplicationsRequestBody } from '../model/affiliateSeller/V202508/SearchSampleApplicationsRequestBody';
+import { AffiliateSeller202508SearchSampleApplicationsResponse } from '../model/affiliateSeller/V202508/SearchSampleApplicationsResponse';
 import { AffiliateSeller202508SearchTargetCollaborationsRequestBody } from '../model/affiliateSeller/V202508/SearchTargetCollaborationsRequestBody';
 import { AffiliateSeller202508SearchTargetCollaborationsResponse } from '../model/affiliateSeller/V202508/SearchTargetCollaborationsResponse';
-import { AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody } from '../model/affiliateSeller/V202508/SellerSearchCreatoronMarketplaceRequestBody';
-import { AffiliateSeller202508SellerSearchCreatoronMarketplaceResponse } from '../model/affiliateSeller/V202508/SellerSearchCreatoronMarketplaceResponse';
-import { AffiliateSeller202508SellerSearchSampleApplicationsRequestBody } from '../model/affiliateSeller/V202508/SellerSearchSampleApplicationsRequestBody';
-import { AffiliateSeller202508SellerSearchSampleApplicationsResponse } from '../model/affiliateSeller/V202508/SellerSearchSampleApplicationsResponse';
 import { AffiliateSeller202508UpdateTargetCollaborationRequestBody } from '../model/affiliateSeller/V202508/UpdateTargetCollaborationRequestBody';
 import { AffiliateSeller202508UpdateTargetCollaborationResponse } from '../model/affiliateSeller/V202508/UpdateTargetCollaborationResponse';
 import { Authentication, Interceptor } from '../model/models';
@@ -50,30 +50,31 @@ export declare class AffiliateSellerV202508Api {
     setApiKey(key: AffiliateSellerV202508ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get the existing conversation or create a new conversation with the specified TikTok creator for later communication.
-     * @summary CreateConversationwithcreator
+     * Get the existing conversation or create a new conversation with the specified TikTok creator. To send a message in the conversation, pass the returned `data.conversation_id` as the `conversation_id` path parameter of Send IM Message (`POST /affiliate_seller/202412/conversations/{conversation_id}/messages`).
+     * @summary GetorCreateCreatorConversation
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param CreateConversationwithcreatorRequestBody
+     * @param GetorCreateCreatorConversationRequestBody
      */
-    ConversationsPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, CreateConversationwithcreatorRequestBody?: AffiliateSeller202508CreateConversationwithcreatorRequestBody, options?: {
+    ConversationsPost(xTtsAccessToken: string, contentType: string, shopCipher?: string, GetorCreateCreatorConversationRequestBody?: AffiliateSeller202508GetorCreateCreatorConversationRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202508CreateConversationwithcreatorResponse;
+        body: AffiliateSeller202508GetorCreateCreatorConversationResponse;
     }>;
     /**
-     * Get the Creator Affiliate\'s Marketplace information and performance metrics in the last 30 days.
+     * Get a creator affiliate\'s Marketplace profile information and performance metrics. These metrics do not all use the same reporting period.
      * @summary GetMarketplaceCreatorPerformance
-     * @param creatorUserId Creator Open ID. [More details](https://partner.tiktokshop.com/docv2/page/3obfokj6)
+     * @param creatorUserId The creator\&#39;s Open ID (&#x60;open_id&#x60;), not a user ID, creator ID, or seller ID. [More details](https://partner.tiktokshop.com/docv2/page/3obfokj6)
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
+     * @param dataGroups The creator data groups to include in the response. Pass multiple values as a comma-separated string. If omitted, all five groups are selected. Individual field availability remains subject to the documented market, permission, and availability conditions for each field. - &#x60;BASIC_CREATOR_INFORMATION&#x60;: &#x60;username&#x60;, &#x60;nickname&#x60;, &#x60;avatar&#x60;, &#x60;selection_region&#x60;, &#x60;bio_description&#x60;, &#x60;follower_count&#x60;, &#x60;profile_tt_uri&#x60;, and &#x60;category_ids&#x60;. - &#x60;CONTENT_PERFORMANCE&#x60;: &#x60;ec_live_engagement_rate&#x60;, &#x60;ec_video_engagement_rate&#x60;, &#x60;avg_ec_live_view_count&#x60;, &#x60;avg_ec_video_play_count&#x60;, &#x60;ec_live_count&#x60;, &#x60;ec_video_count&#x60;, &#x60;avg_ec_live_like_count&#x60;, &#x60;avg_ec_live_comment_count&#x60;, &#x60;avg_ec_live_share_count&#x60;, &#x60;avg_ec_video_like_count&#x60;, &#x60;avg_ec_video_comment_count&#x60;, &#x60;avg_ec_video_share_count&#x60;, &#x60;pps&#x60;, &#x60;rating&#x60;, &#x60;post_rate&#x60;, and &#x60;promoted_product_num&#x60;. - &#x60;FOLLOWER_INFORMATION&#x60;: &#x60;follower_location&#x60;, &#x60;follower_age&#x60;, and &#x60;follower_gender&#x60;. - &#x60;COLLABORATION&#x60;: &#x60;top_collaborated_brand_ids&#x60;, &#x60;brand_collaboration_count&#x60;, &#x60;avg_commission_rate&#x60;, and &#x60;avg_commission_rate_range&#x60;. - &#x60;SALES_AND_GMV&#x60;: &#x60;units_sold&#x60;, &#x60;units_sold_range&#x60;, &#x60;gmv&#x60;, &#x60;video_gmv&#x60;, &#x60;live_gmv&#x60;, &#x60;gmv_range&#x60;, &#x60;category_gmv_distribution&#x60;, &#x60;content_gmv_distribution&#x60;, &#x60;product_original_price_range&#x60;, &#x60;gpm&#x60;, &#x60;live_gpm&#x60;, &#x60;video_gpm&#x60;, &#x60;gpm_range&#x60;, &#x60;video_gpm_range&#x60;, &#x60;live_gpm_range&#x60;, &#x60;avg_gmv_per_buyer&#x60;, and &#x60;avg_gmv_per_buyer_range&#x60;.
      * @param shopCipher
      */
-    MarketplaceCreatorsCreatorUserIdGet(creatorUserId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, options?: {
+    MarketplaceCreatorsCreatorUserIdGet(creatorUserId: string, xTtsAccessToken: string, contentType: string, dataGroups?: Array<string>, shopCipher?: string, options?: {
         headers: {
             [name: string]: string;
         };
@@ -83,30 +84,30 @@ export declare class AffiliateSellerV202508Api {
     }>;
     /**
      * This API is used by Sellers to search for Creators in the Creator Marketplace. Sellers can search based on filters such as GMV, keywords, and Creator follower demographics. All the data returned is for the last 30 days.
-     * @summary SellerSearchCreatoronMarketplace
+     * @summary SearchCreatorsinCreatorMarketplace
      * @param pageSize The value of \&quot;page_size\&quot; must be 12 or 20
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request
+     * @param pageToken Pagination token that determines where the search continues. Leave this parameter empty for the first request. For later pages, pass the &#x60;next_page_token&#x60; returned by the previous response.
      * @param shopCipher
-     * @param SellerSearchCreatoronMarketplaceRequestBody
+     * @param SearchCreatorsinCreatorMarketplaceRequestBody
      */
-    MarketplaceCreatorsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, SellerSearchCreatoronMarketplaceRequestBody?: AffiliateSeller202508SellerSearchCreatoronMarketplaceRequestBody, options?: {
+    MarketplaceCreatorsSearchPost(pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, SearchCreatorsinCreatorMarketplaceRequestBody?: AffiliateSeller202508SearchCreatorsinCreatorMarketplaceRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202508SellerSearchCreatoronMarketplaceResponse;
+        body: AffiliateSeller202508SearchCreatorsinCreatorMarketplaceResponse;
     }>;
     /**
-     * This API allows the seller to get the creator content details of specified open collaboration.
-     * @summary GetOpenCollaborationCreatorContentDetail
+     * This API allows a seller to retrieve creator profiles, content counts, and promotion details for a specified product in open collaboration.
+     * @summary GetOpenCollaborationCreatorContentDetails
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 100.
      * @param productId The product ID that needs to be queried.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when you raise your first request.
+     * @param pageToken Pagination token. Omit this parameter or pass an empty string for the first request. For subsequent requests, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same &#x60;product_id&#x60; and &#x60;page_size&#x60;.
      * @param shopCipher
      */
     OpenCollaborationsCreatorContentDetailsGet(pageSize: number, productId: string, xTtsAccessToken: string, contentType: string, pageToken?: string, shopCipher?: string, options?: {
@@ -115,42 +116,42 @@ export declare class AffiliateSellerV202508Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202508GetOpenCollaborationCreatorContentDetailResponse;
+        body: AffiliateSeller202508GetOpenCollaborationCreatorContentDetailsResponse;
     }>;
     /**
      * This API is used to remove creators from open collaboration. Please note, due to current platform design, creators can still rejoin an open collaboration after removal. Partners/Sellers can call this API again to remove the creator again.
-     * @summary RemoveCreatorFromOpenCollaboration
+     * @summary RemoveCreatorFromOpenCollaborationProduct
      * @param openCollaborationId Open collaboration ID. This API is only applicable to the seller removing creators from open collaboration.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param RemoveCreatorFromOpenCollaborationRequestBody
+     * @param RemoveCreatorFromOpenCollaborationProductRequestBody
      */
-    OpenCollaborationsOpenCollaborationIdRemoveCreatorPost(openCollaborationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, RemoveCreatorFromOpenCollaborationRequestBody?: AffiliateSeller202508RemoveCreatorFromOpenCollaborationRequestBody, options?: {
+    OpenCollaborationsOpenCollaborationIdRemoveCreatorPost(openCollaborationId: string, xTtsAccessToken: string, contentType: string, shopCipher?: string, RemoveCreatorFromOpenCollaborationProductRequestBody?: AffiliateSeller202508RemoveCreatorFromOpenCollaborationProductRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202508RemoveCreatorFromOpenCollaborationResponse;
+        body: AffiliateSeller202508RemoveCreatorFromOpenCollaborationProductResponse;
     }>;
     /**
      * This API is provided for sellers to query sample applications based on various criteria such as products, creators, or application statuses. By using this API, sellers can retrieve detailed information about sample application records, including the creator\'s information and the specifics of each application.
-     * @summary SellerSearchSampleApplications
+     * @summary SearchSampleApplications
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 50.
      * @param shopCipher
-     * @param SellerSearchSampleApplicationsRequestBody
+     * @param SearchSampleApplicationsRequestBody
      */
-    SampleApplicationsSearchPost(xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SellerSearchSampleApplicationsRequestBody?: AffiliateSeller202508SellerSearchSampleApplicationsRequestBody, options?: {
+    SampleApplicationsSearchPost(xTtsAccessToken: string, contentType: string, pageToken?: string, pageSize?: number, shopCipher?: string, SearchSampleApplicationsRequestBody?: AffiliateSeller202508SearchSampleApplicationsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateSeller202508SellerSearchSampleApplicationsResponse;
+        body: AffiliateSeller202508SearchSampleApplicationsResponse;
     }>;
     /**
      * This API is used to create a target collaboration. A target collaboration is a collaboration between a seller selected set of products (including a commission payout) and a set of creators the seller has added (invited) to the collaboration. Target collaborations are private and not visible in the Creator Marketplace to all creators; they are only visible to those that have been added to the collaboration.
@@ -174,7 +175,7 @@ export declare class AffiliateSellerV202508Api {
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param pageSize The value of \&quot;page_size\&quot; must be 20, 50 or 100.
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken Pagination token that specifies where to continue the search. Omit this parameter or leave it empty in the first request. For subsequent pages, pass the &#x60;next_page_token&#x60; returned by the previous response and reuse the same request-body filters and &#x60;page_size&#x60;.
      * @param shopCipher
      * @param SearchTargetCollaborationsRequestBody
      */
@@ -203,7 +204,7 @@ export declare class AffiliateSellerV202508Api {
         body: AffiliateSeller202508QueryTargetCollaborationDetailResponse;
     }>;
     /**
-     * This API is used by Seller to update STANDARD target collaboration.
+     * This API is used by sellers to update a STANDARD target collaboration. A successful response can still report creators or products that were not updated. Check `data.update_failed` and `data.target_collaboration_conflicts` before treating the update as complete.
      * @summary UpdateTargetCollaboration
      * @param targetCollaborationId The unique id of specific target collaboration.
      * @param xTtsAccessToken

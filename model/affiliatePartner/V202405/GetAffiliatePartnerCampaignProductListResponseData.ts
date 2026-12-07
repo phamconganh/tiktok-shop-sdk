@@ -15,7 +15,7 @@ import { AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseDat
 
 export class AffiliatePartner202405GetAffiliatePartnerCampaignProductListResponseData {
     /**
-    * An opaque token used to retrieve the next page of a paginated result set.
+    * An opaque token used to retrieve the next page of a paginated result set. When this value is non-empty, pass it as `page_token` in the next request and reuse the same `campaign_id`, `category_asset_cipher`, `page_size`, `review_status`, `product_name`, `product_id`, `shop_name`, and `category_id` values, including any omitted optional filters. An empty `next_page_token` means there are no more pages.
     */
     'nextPageToken'?: string;
     /**

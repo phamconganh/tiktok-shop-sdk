@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { Analytics202406GetShopSKUPerformanceListResponseDataSkusGmv } from './GetShopSKUPerformanceListResponseDataSkusGmv';
 
 export class Analytics202406GetShopSKUPerformanceListResponseDataSkus {
+    /**
+    * Overall Gross Merchandise Value (GMV) for the SKU.
+    */
     'gmv'?: Analytics202406GetShopSKUPerformanceListResponseDataSkusGmv;
     /**
     * SKU ID

@@ -18,12 +18,12 @@ import http from 'http';
 import { Product202604CreateGPAUpgradeTaskResponse } from '../model/product/V202604/CreateGPAUpgradeTaskResponse';
 import { Product202604GetOpportunityDetailResponse } from '../model/product/V202604/GetOpportunityDetailResponse';
 import { Product202604GetSubmissionRecordsResponse } from '../model/product/V202604/GetSubmissionRecordsResponse';
-import { Product202604ListOpportunityRequestBody } from '../model/product/V202604/ListOpportunityRequestBody';
-import { Product202604ListOpportunityResponse } from '../model/product/V202604/ListOpportunityResponse';
-import { Product202604SubmitAppealTaskRequestBody } from '../model/product/V202604/SubmitAppealTaskRequestBody';
-import { Product202604SubmitAppealTaskResponse } from '../model/product/V202604/SubmitAppealTaskResponse';
+import { Product202604ListOpportunitiesRequestBody } from '../model/product/V202604/ListOpportunitiesRequestBody';
+import { Product202604ListOpportunitiesResponse } from '../model/product/V202604/ListOpportunitiesResponse';
 import { Product202604SubmitProductviaOpportunityRequestBody } from '../model/product/V202604/SubmitProductviaOpportunityRequestBody';
 import { Product202604SubmitProductviaOpportunityResponse } from '../model/product/V202604/SubmitProductviaOpportunityResponse';
+import { Product202604SubmitSizeChartAppealRequestBody } from '../model/product/V202604/SubmitSizeChartAppealRequestBody';
+import { Product202604SubmitSizeChartAppealResponse } from '../model/product/V202604/SubmitSizeChartAppealResponse';
 import { Product202604UpdateStockOperationSettingsRequestBody } from '../model/product/V202604/UpdateStockOperationSettingsRequestBody';
 import { Product202604UpdateStockOperationSettingsResponse } from '../model/product/V202604/UpdateStockOperationSettingsResponse';
 
@@ -100,13 +100,13 @@ export class ProductV202604Api {
 
     /**
      * #### Appeal Size Chart Verification Initiates an appeal process for a product that was blocked during the listing phase due to a size chart verification failure. This API is used when a seller believes their product was incorrectly blocked by our automated size chart validation system. The validation checks for three potential issues: 1. Whether the size chart contains all mandatory dimensions. 2. Whether the size chart covers all Stock-Keeping Units (SKUs) for sale. 3. Whether the numerical values within the size chart are valid. If the validation system detects an issue, the product listing will be blocked. By using this API, sellers can submit an appeal. If the appeal is approved, the block will be lifted, and the seller can re-list the product. Use the `[Appeal Status Webhook]` to monitor the appeal\'s progress, or pass the `appeal_id` to the `[Get Appeal Status API]` to retrieve the current status. Note: - Please wait at least 5 minutes after submitting an appeal before checking its status via the API to ensure the data is synchronized. - You can submit up to 50 appeals per day. Any requests exceeding this limit will be rejected.
-     * @summary SubmitAppealTask
+     * @summary SubmitSizeChartAppeal
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
-     * @param SubmitAppealTaskRequestBody 
+     * @param SubmitSizeChartAppealRequestBody 
      */
-    public async AppealsSubmitPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, SubmitAppealTaskRequestBody?: Product202604SubmitAppealTaskRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202604SubmitAppealTaskResponse;  }> {
+    public async AppealsSubmitPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, SubmitSizeChartAppealRequestBody?: Product202604SubmitSizeChartAppealRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202604SubmitSizeChartAppealResponse;  }> {
         const localVarPath = this.basePath + '/product/202604/appeals/submit';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -146,7 +146,7 @@ export class ProductV202604Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(SubmitAppealTaskRequestBody, "Product202604SubmitAppealTaskRequestBody")
+            body: ObjectSerializer.serialize(SubmitSizeChartAppealRequestBody, "Product202604SubmitSizeChartAppealRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -165,13 +165,13 @@ export class ProductV202604Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Product202604SubmitAppealTaskResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Product202604SubmitSizeChartAppealResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Product202604SubmitAppealTaskResponse");
+                            body = ObjectSerializer.deserialize(body, "Product202604SubmitSizeChartAppealResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -182,7 +182,7 @@ export class ProductV202604Api {
         });
     }
     /**
-     * This API allows sellers to configure auto-replenishment settings for one or more SKUs in bulk. It is designed to be extensible for future inventory operation rules
+     * Configure auto-restock behavior for 1 to 500 SKUs in one request. For seller-fulfilled orders, this setting controls whether inventory reserved for a canceled order is returned to the SKU\'s available inventory.
      * @summary UpdateStockOperationSettings
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
@@ -270,7 +270,7 @@ export class ProductV202604Api {
      * @param opportunityId The unique ID of the opportunity lead generated by TikTok Shop.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param locale Expressed using {language_code}-{COUNTRY_CODE}, in accordance with the BCP-47 standard. 
+     * @param locale The locale used for localized opportunity content, expressed as &#x60;{language_code}-{COUNTRY_CODE}&#x60; in accordance with BCP 47. If omitted, the API uses the first configured locale for the authenticated shop\&#39;s region.
      * @param shopCipher 
      */
     public async OpportunitiesOpportunityIdGet (opportunityId: string, xTtsAccessToken: string, contentType: string, locale?: string, shopCipher?: string, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202604GetOpportunityDetailResponse;  }> {
@@ -358,9 +358,9 @@ export class ProductV202604Api {
         });
     }
     /**
-     * Submit an existing product (already listed on TikTok Shop) as a response to a specific opportunity lead. The product will be linked to the opportunity and enter the standard submission review flow. If you need to list a new product to meet the opportunity lead, you must first request the product release API to create the product_id , and then submit the product to link the opportunity lead.
+     * Submit an existing product as a response to a specific opportunity lead. The product must belong to the authorized shop and be in `ACTIVATE` status. It will be linked to the opportunity and enter the standard submission review flow.  If you need a new local product, call the [Create Product API](https://partner.tiktokshop.com/docv2/page/create-product-202309) with `save_mode=LISTING`, use the returned `data.product_id`, and wait until the product reaches `ACTIVATE`. A product saved with `save_mode=AS_DRAFT` is not yet eligible. For a global seller that has not migrated to local replication, first call the [Create Global Product API](https://partner.tiktokshop.com/docv2/page/6509de61bace3e02b7489cba) to get a `global_product_id`, then call the [Publish Global Product API](https://partner.tiktokshop.com/docv2/page/publish-global-product-202309). From `data.products`, select the local product `id` for the authorized shop and wait until that product reaches `ACTIVATE` before submitting it here.  After submission, use the [Get Submission Records API](https://partner.tiktokshop.com/docv2/page/get-submission-records-202604) and filter by `opportunity_id` or `product_id` to track the review outcome.
      * @summary SubmitProductviaOpportunity
-     * @param opportunityId The opportunity lead to respond to.
+     * @param opportunityId The opportunity lead to respond to. This API does not support opportunities whose &#x60;opportunity_type&#x60; is &#x60;CATEGORY&#x60;.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
@@ -449,16 +449,16 @@ export class ProductV202604Api {
     }
     /**
      * Search and retrieve a paginated list of opportunity leads available to the authorized seller, with optional filters by type, status, category, etc and ordered by the algorithm ranking model.
-     * @summary ListOpportunity
+     * @summary ListOpportunities
      * @param pageSize Number of results per page. Max: 100. Default: 20.
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param pageToken Pagination token from previous response. Omit for first page.
-     * @param locale Expressed using {language_code}-{COUNTRY_CODE}, in accordance with the BCP-47 standard. 
+     * @param locale The locale for localized category names, tags, and reward information, expressed as a BCP-47 language-country code, for example &#x60;en-US&#x60;. If omitted, the primary locale for the seller\&#39;s shop region is used.
      * @param shopCipher 
-     * @param ListOpportunityRequestBody 
+     * @param ListOpportunitiesRequestBody 
      */
-    public async OpportunitiesQueryPost (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, locale?: string, shopCipher?: string, ListOpportunityRequestBody?: Product202604ListOpportunityRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202604ListOpportunityResponse;  }> {
+    public async OpportunitiesQueryPost (pageSize: number, xTtsAccessToken: string, contentType: string, pageToken?: string, locale?: string, shopCipher?: string, ListOpportunitiesRequestBody?: Product202604ListOpportunitiesRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Product202604ListOpportunitiesResponse;  }> {
         const localVarPath = this.basePath + '/product/202604/opportunities/query';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -515,7 +515,7 @@ export class ProductV202604Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(ListOpportunityRequestBody, "Product202604ListOpportunityRequestBody")
+            body: ObjectSerializer.serialize(ListOpportunitiesRequestBody, "Product202604ListOpportunitiesRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -534,13 +534,13 @@ export class ProductV202604Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Product202604ListOpportunityResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Product202604ListOpportunitiesResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Product202604ListOpportunityResponse");
+                            body = ObjectSerializer.deserialize(body, "Product202604ListOpportunitiesResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -559,7 +559,7 @@ export class ProductV202604Api {
      * @param status Filter by submission status: PENDING_REVIEW / APPROVED / REJECTED. Leave empty to return all statuses.
      * @param opportunityId Filter by specific opportunity ID.
      * @param productId Filter by specific product ID.
-     * @param submitTimeGe Filter submissions created after this time, second-level timestamp
+     * @param submitTimeGe Return submissions created at or after this Unix timestamp, in seconds.
      * @param submitTimeLt Filter submissions created before this time, second-level timestamp
      * @param pageToken Pagination token from previous response. Omit for first page.
      * @param shopCipher 

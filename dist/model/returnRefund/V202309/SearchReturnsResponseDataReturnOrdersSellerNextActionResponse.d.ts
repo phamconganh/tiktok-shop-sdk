@@ -15,7 +15,7 @@ export declare class ReturnRefund202309SearchReturnsResponseDataReturnOrdersSell
     */
     'action'?: string;
     /**
-    * Indicates the deadline for when seller must perform the next action.
+    * The deadline for the seller to perform the specified action, as a Unix timestamp in seconds.
     */
     'deadline'?: number;
     static discriminator: string | undefined;

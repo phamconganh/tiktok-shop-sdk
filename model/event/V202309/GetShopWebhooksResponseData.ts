@@ -19,7 +19,7 @@ export class Event202309GetShopWebhooksResponseData {
     */
     'totalCount'?: number;
     /**
-    * The list of webhooks configured for the shop.
+    * The list of enabled webhooks configured for the shop.
     */
     'webhooks'?: Array<Event202309GetShopWebhooksResponseDataWebhooks>;
 

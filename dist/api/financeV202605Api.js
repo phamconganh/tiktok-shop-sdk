@@ -75,7 +75,7 @@ class FinanceV202605Api {
      * @param sortField The returned results will be sorted by the specified field. Only supports &#x60;create_time&#x60;.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param createTimeLt Filter payments to show only those that occurred before the specified date and time. Unix timestamp. Refer to notes in &#x60;create_time_ge&#x60; for more usage information.
+     * @param createTimeLt Filter payments to show only those initiated before the specified date and time. Unix timestamp in seconds. Refer to notes in &#x60;create_time_ge&#x60; for more usage information.
      * @param pageSize The number of results to be returned per page.  Default: 20 Valid range: [1-100]
      * @param pageToken An opaque token used to retrieve the next page of a paginated result set. Retrieve this value from the result of the &#x60;next_page_token&#x60; from a previous response. It is not needed for the first page.
      * @param sortOrder The sort order for the &#x60;sort_field&#x60; parameter.  Default: ASC  Possible values: - ASC: Ascending order - DESC: Descending order

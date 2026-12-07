@@ -16,7 +16,7 @@ export declare class Product202606GetProductSKPPDetailResponseDataTaskDetails {
     */
     'actionSuggestions'?: Array<Product202606GetProductSKPPDetailResponseDataTaskDetailsActionSuggestions>;
     /**
-    * Key for the scoring category.
+    * Key for the scoring category. Possible values: - COMMISSION_RATE - FULFILMENT - PRICING - FREE_SHIPING - FOLLOWER_BENEFITS - SAMPLING - ADS_SPEND - STOCK - SHOPPABLE_VIDEOS - INFORMATION_QUALITY - CRM_HOSTING
     */
     'category'?: string;
     /**
@@ -32,7 +32,7 @@ export declare class Product202606GetProductSKPPDetailResponseDataTaskDetails {
     */
     'passed'?: boolean;
     /**
-    * Value this dimension must reach to pass; same unit/format as current_value.
+    * The threshold this dimension must reach to pass. It uses the same unit as `current_value` and may include a leading comparison operator, such as `≥` or `≤`, to show the required direction.
     */
     'targetValue'?: string;
     static discriminator: string | undefined;

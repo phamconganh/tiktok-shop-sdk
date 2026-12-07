@@ -19,7 +19,7 @@ export declare class Promotion202309RemovePromotionActivityProductsResponseData 
     */
     'status'?: string;
     /**
-    * Activity update time, unix timestamp.
+    * The time when the response was generated, as a Unix timestamp in seconds (UTC).
     */
     'updateTime'?: number;
     static discriminator: string | undefined;

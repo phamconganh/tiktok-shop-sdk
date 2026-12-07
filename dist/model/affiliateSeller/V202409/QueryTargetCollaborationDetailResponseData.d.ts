@@ -11,6 +11,9 @@
  */
 import { AffiliateSeller202409QueryTargetCollaborationDetailResponseDataTargetCollaboration } from './QueryTargetCollaborationDetailResponseDataTargetCollaboration';
 export declare class AffiliateSeller202409QueryTargetCollaborationDetailResponseData {
+    /**
+    * Target Collaboration detail.
+    */
     'targetCollaboration'?: AffiliateSeller202409QueryTargetCollaborationDetailResponseDataTargetCollaboration;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

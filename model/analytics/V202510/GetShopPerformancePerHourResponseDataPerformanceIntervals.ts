@@ -11,13 +11,33 @@
  */
 
 import { RequestFile } from '../../models';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgOrderValue } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgOrderValue';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgSkuOrderValue } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgSkuOrderValue';
 import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsLiveAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsLiveAttributedGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsProductCardAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsProductCardAttributedGmv';
+import { Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsVideoAttributedGmv } from './GetShopPerformancePerHourResponseDataPerformanceIntervalsVideoAttributedGmv';
 
 export class Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervals {
+    /**
+    * Average order value during the hour.
+    */
+    'avgOrderValue'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgOrderValue;
+    /**
+    * Average SKU order value during the hour.
+    */
+    'avgSkuOrderValue'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgSkuOrderValue;
     /**
     * The number of individual customers who made a purchase. This metric counts each customer once, even if they made multiple purchases.
     */
     'customers'?: number;
+    /**
+    * Number of unique users who paid for orders during the hour.
+    */
+    'customersCount'?: number;
+    /**
+    * GMV for this hourly interval.
+    */
     'gmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsGmv;
     /**
     * hour index, 0-23. 0 means 00:00 - 00:59.
@@ -28,6 +48,42 @@ export class Analytics202510GetShopPerformancePerHourResponseDataPerformanceInte
     */
     'itemsSold'?: number;
     /**
+    * GMV attributed to live streams during the hour.
+    */
+    'liveAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsLiveAttributedGmv;
+    /**
+    * The number of paid orders during the hour.
+    */
+    'ordersCount'?: number;
+    /**
+    * GMV attributed to product cards during the hour.
+    */
+    'productCardAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsProductCardAttributedGmv;
+    /**
+    * Total number of product clicks during the hour.
+    */
+    'productClicks'?: number;
+    /**
+    * Total number of product impressions during the hour.
+    */
+    'productImpressions'?: number;
+    /**
+    * The number of distinct SKUs sold during the hour.
+    */
+    'skuOrdersCount'?: number;
+    /**
+    * Total number of unique product clicks during the hour.
+    */
+    'uniqueClicks'?: number;
+    /**
+    * Total number of unique product impressions during the hour.
+    */
+    'uniqueProductImpressions'?: number;
+    /**
+    * GMV attributed to videos during the hour.
+    */
+    'videoAttributedGmv'?: Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsVideoAttributedGmv;
+    /**
     * Number of unique users who visited your product detail pages before the most recent update time.
     */
     'visitors'?: number;
@@ -36,8 +92,23 @@ export class Analytics202510GetShopPerformancePerHourResponseDataPerformanceInte
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
         {
+            "name": "avgOrderValue",
+            "baseName": "avg_order_value",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgOrderValue"
+        },
+        {
+            "name": "avgSkuOrderValue",
+            "baseName": "avg_sku_order_value",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsAvgSkuOrderValue"
+        },
+        {
             "name": "customers",
             "baseName": "customers",
+            "type": "number"
+        },
+        {
+            "name": "customersCount",
+            "baseName": "customers_count",
             "type": "number"
         },
         {
@@ -54,6 +125,51 @@ export class Analytics202510GetShopPerformancePerHourResponseDataPerformanceInte
             "name": "itemsSold",
             "baseName": "items_sold",
             "type": "number"
+        },
+        {
+            "name": "liveAttributedGmv",
+            "baseName": "live_attributed_gmv",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsLiveAttributedGmv"
+        },
+        {
+            "name": "ordersCount",
+            "baseName": "orders_count",
+            "type": "number"
+        },
+        {
+            "name": "productCardAttributedGmv",
+            "baseName": "product_card_attributed_gmv",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsProductCardAttributedGmv"
+        },
+        {
+            "name": "productClicks",
+            "baseName": "product_clicks",
+            "type": "number"
+        },
+        {
+            "name": "productImpressions",
+            "baseName": "product_impressions",
+            "type": "number"
+        },
+        {
+            "name": "skuOrdersCount",
+            "baseName": "sku_orders_count",
+            "type": "number"
+        },
+        {
+            "name": "uniqueClicks",
+            "baseName": "unique_clicks",
+            "type": "number"
+        },
+        {
+            "name": "uniqueProductImpressions",
+            "baseName": "unique_product_impressions",
+            "type": "number"
+        },
+        {
+            "name": "videoAttributedGmv",
+            "baseName": "video_attributed_gmv",
+            "type": "Analytics202510GetShopPerformancePerHourResponseDataPerformanceIntervalsVideoAttributedGmv"
         },
         {
             "name": "visitors",

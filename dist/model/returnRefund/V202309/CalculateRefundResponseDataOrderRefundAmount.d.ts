@@ -19,7 +19,7 @@ export declare class ReturnRefund202309CalculateRefundResponseDataOrderRefundAmo
     */
     'refundShippingFee'?: string;
     /**
-    * Total price of item be returned.
+    * Subtotal amount included in the calculated refund.
     */
     'refundSubtotal'?: string;
     /**

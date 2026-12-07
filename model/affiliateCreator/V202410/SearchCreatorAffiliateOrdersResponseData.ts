@@ -15,7 +15,7 @@ import { AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrders } 
 
 export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseData {
     /**
-    * An opaque token used to retrieve the next page of a paginated result set.
+    * An opaque token used to retrieve the next page of results. Specify `create_time_ge` and `create_time_lt` in the first request and reuse the same values for every page. Pass a non-empty returned token as `page_token` in the next request. An empty value indicates the last page; stop requesting additional pages.
     */
     'nextPageToken'?: string;
     /**
@@ -23,7 +23,7 @@ export class AffiliateCreator202410SearchCreatorAffiliateOrdersResponseData {
     */
     'orders'?: Array<AffiliateCreator202410SearchCreatorAffiliateOrdersResponseDataOrders>;
     /**
-    * Total count of orders in the response.
+    * The total number of SKU orders that match the search criteria. `page_size` limits SKU-order rows before they are grouped into `orders`; because one order can contain multiple SKUs, the number of returned order objects can be less than `page_size`. Use `next_page_token` to continue pagination.
     */
     'totalCount'?: number;
 

@@ -22,11 +22,11 @@ export class Promotion202309GetActivityResponseDataDiscountBmsmDiscountDetails {
     */
     'thresholdValue'?: string;
     /**
-    * `tier` uses 1-based indexing, i.e. the first and second tiers are counted \"1, 2\", not \"0, 1\". `threshold_value` and `discount_value` for a given tier must be greater than that of the previous tier.  E.g. If `tier`==1 has `threshold_value`==`20` and `discount_value`== `15`, `tier`==2 must have `threshold_value` > `20` and `discount_value`>`15`.
+    * `tier` uses 1-based indexing, i.e. the first and second tiers are counted \"1, 2\", not \"0, 1\". `threshold_value` and `value` for a given tier must be greater than that of the previous tier.  E.g. If `tier`==1 has `threshold_value`==`20` and `value`== `15`, `tier`==2 must have `threshold_value` > `20` and `value`>`15`.
     */
     'tier'?: number;
     /**
-    * The type of discount awarded as a benefit. The value of the discount is determined by `value`. Possible enumerations are: ​- `PERCENTAGE_OFF`​: Buyer will receive X% off the price of the eligible products. - `AMOUNT_OFF`: Buyer will receive X units of local currency off the price of eligible products.
+    * The type of discount awarded as a benefit. The value of the discount is determined by `value`. Possible enumerations are: - `PERCENTAGE_OFF`: Buyer will receive X% off the price of the eligible products. - `AMOUNT_OFF`: Buyer will receive X units of local currency off the price of eligible products.
     */
     'type'?: string;
     /**

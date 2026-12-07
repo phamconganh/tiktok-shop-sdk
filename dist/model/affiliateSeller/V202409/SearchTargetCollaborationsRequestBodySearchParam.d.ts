@@ -11,11 +11,11 @@
  */
 export declare class AffiliateSeller202409SearchTargetCollaborationsRequestBodySearchParam {
     /**
-    * Search Keyword.
+    * Value to search for. Use keyword_type to specify whether this value is a product ID, product name, target collaboration ID, or target collaboration name.
     */
     'keyword'?: string;
     /**
-    * Pass in the parameter type which you use to search for target collaborations.  You can query based on: - PRODUCT_ID：If you use PRODUCT_ID  to search, you can search for target collaboration information for a specified product ID. - PRODUCT_NAME: If you use PRODUCT_NAME to search, you can fuzzy search for target collaboration information involving related product names. - TARGET_COLLABORATION_ID: if you use Target_Collaboration_ID to search, you can search for target collaboration information for a specified target collaboration ID. - TARGET_COLLABORATION_NAME: If you use Target_Collaboration_NAME to search, you can fuzzy search for target collaboration information involving related target collaboration names.
+    * Type of value provided in keyword. Possible values: - PRODUCT_ID: Search for a specific product ID. - PRODUCT_NAME: Fuzzy-search by product name. - TARGET_COLLABORATION_ID: Search for a specific target collaboration ID. - TARGET_COLLABORATION_NAME: Fuzzy-search by target collaboration name.
     */
     'keywordType'?: string;
     static discriminator: string | undefined;

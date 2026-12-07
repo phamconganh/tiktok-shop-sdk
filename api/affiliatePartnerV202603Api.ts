@@ -15,8 +15,10 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliatePartner202603SearchTapAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202603/SearchTapAffiliateOrdersRequestBody';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponse } from '../model/affiliatePartner/V202603/SearchTapAffiliateOrdersResponse';
+import { AffiliatePartner202603SearchCAPAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202603/SearchCAPAffiliateOrdersRequestBody';
+import { AffiliatePartner202603SearchCAPAffiliateOrdersResponse } from '../model/affiliatePartner/V202603/SearchCAPAffiliateOrdersResponse';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202603/SearchTAPAffiliateOrdersRequestBody';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponse } from '../model/affiliatePartner/V202603/SearchTAPAffiliateOrdersResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,16 +92,119 @@ export class AffiliatePartnerV202603Api {
     }
 
     /**
-     * TAP can use this API to retrieve a list of affiliate orders and track the affiliate conversions.
-     * @summary SearchTapAffiliateOrders
+     * Search affiliate orders for an MCN (Creator Agency Partner) within the specified or default creation-time range. When multiple request-body filters are provided, `order_id`, `product_id`, `settle_status`, and the creation-time range are combined using AND semantics, so an order must match every supplied filter.
+     * @summary SearchCAPAffiliateOrders
      * @param pageSize The default is 20, it must be positive integer, the range is 1-100
      * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995). 
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param pageToken The next page token
-     * @param SearchTapAffiliateOrdersRequestBody 
+     * @param pageToken Pagination token returned in &#x60;next_page_token&#x60; from the previous response. The token contains only the search-after sort position; it does not preserve the search filters or &#x60;page_size&#x60;. Omit this parameter for the first page. For each subsequent page, pass the returned token, provide a valid &#x60;page_size&#x60;, and resend the same partner authorization context and request-body filters used for the first page. The &#x60;page_size&#x60; value can be set independently for each page. For stable pagination, explicitly provide the same fixed &#x60;create_time_ge&#x60; and &#x60;create_time_lt&#x60; values on every request instead of relying on the rolling default time range.
+     * @param SearchCAPAffiliateOrdersRequestBody 
      */
-    public async OrdersSearchPost (pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchTapAffiliateOrdersRequestBody?: AffiliatePartner202603SearchTapAffiliateOrdersRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202603SearchTapAffiliateOrdersResponse;  }> {
+    public async CapOrderSearchPost (pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchCAPAffiliateOrdersRequestBody?: AffiliatePartner202603SearchCAPAffiliateOrdersRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202603SearchCAPAffiliateOrdersResponse;  }> {
+        const localVarPath = this.basePath + '/affiliate_partner/202603/cap_order/search';
+        let localVarQueryParameters: any = {};
+        let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
+        const produces = ['application/json'];
+        // give precedence to 'application/json'
+        if (produces.indexOf('application/json') >= 0) {
+            localVarHeaderParams.Accept = 'application/json';
+        } else {
+            localVarHeaderParams.Accept = produces.join(',');
+        }
+        let localVarFormParams: any = {};
+
+        // verify required parameter 'pageSize' is not null or undefined
+        if (pageSize === null || pageSize === undefined) {
+            throw new Error('Required parameter pageSize was null or undefined when calling CapOrderSearchPost.');
+        }
+
+        // verify required parameter 'categoryAssetCipher' is not null or undefined
+        if (categoryAssetCipher === null || categoryAssetCipher === undefined) {
+            throw new Error('Required parameter categoryAssetCipher was null or undefined when calling CapOrderSearchPost.');
+        }
+
+        // verify required parameter 'xTtsAccessToken' is not null or undefined
+        if (xTtsAccessToken === null || xTtsAccessToken === undefined) {
+            throw new Error('Required parameter xTtsAccessToken was null or undefined when calling CapOrderSearchPost.');
+        }
+
+        // verify required parameter 'contentType' is not null or undefined
+        if (contentType === null || contentType === undefined) {
+            throw new Error('Required parameter contentType was null or undefined when calling CapOrderSearchPost.');
+        }
+
+        if (pageToken !== undefined) {
+            localVarQueryParameters['page_token'] = ObjectSerializer.serialize(pageToken, "string");
+        }
+
+        if (pageSize !== undefined) {
+            localVarQueryParameters['page_size'] = ObjectSerializer.serialize(pageSize, "number");
+        }
+
+        if (categoryAssetCipher !== undefined) {
+            localVarQueryParameters['category_asset_cipher'] = ObjectSerializer.serialize(categoryAssetCipher, "string");
+        }
+
+        localVarHeaderParams['x-tts-access-token'] = ObjectSerializer.serialize(xTtsAccessToken, "string");
+        localVarHeaderParams['Content-Type'] = ObjectSerializer.serialize(contentType, "string");
+        (<any>Object).assign(localVarHeaderParams, options.headers);
+
+        let localVarUseFormData = false;
+
+        let localVarRequestOptions: localVarRequest.Options = {
+            method: 'POST',
+            qs: localVarQueryParameters,
+            headers: localVarHeaderParams,
+            uri: localVarPath,
+            useQuerystring: this._useQuerystring,
+            json: true,
+            body: ObjectSerializer.serialize(SearchCAPAffiliateOrdersRequestBody, "AffiliatePartner202603SearchCAPAffiliateOrdersRequestBody")
+        };
+
+        let authenticationPromise = Promise.resolve();
+        authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
+
+        let interceptorPromise = authenticationPromise;
+        for (const interceptor of this.interceptors) {
+            interceptorPromise = interceptorPromise.then(() => interceptor(localVarRequestOptions));
+        }
+
+        return interceptorPromise.then(() => {
+            if (Object.keys(localVarFormParams).length) {
+                if (localVarUseFormData) {
+                    (<any>localVarRequestOptions).formData = localVarFormParams;
+                } else {
+                    localVarRequestOptions.form = localVarFormParams;
+                }
+            }
+            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202603SearchCAPAffiliateOrdersResponse;  }>((resolve, reject) => {
+                localVarRequest(localVarRequestOptions, (error, response, body) => {
+                    if (error) {
+                        reject(error);
+                    } else {
+                        if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
+                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202603SearchCAPAffiliateOrdersResponse");
+                            resolve({ response: response, body: body });
+                        } else {
+                            reject(new HttpError(response, body, response.statusCode));
+                        }
+                    }
+                });
+            });
+        });
+    }
+    /**
+     * TAP can use this API to retrieve a list of affiliate orders and track the affiliate conversions.
+     * @summary SearchTAPAffiliateOrders
+     * @param pageSize The default is 20, it must be positive integer, the range is 1-100
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995). 
+     * @param xTtsAccessToken 
+     * @param contentType Allowed type: application/json
+     * @param pageToken The pagination token returned in &#x60;next_page_token&#x60; from the previous response. When paginating, provide &#x60;create_time_ge&#x60; and &#x60;create_time_lt&#x60; in the first request, then pass this token and reuse the same &#x60;campaign_id&#x60; (if specified), &#x60;create_time_ge&#x60;, and &#x60;create_time_lt&#x60; values in every subsequent request.
+     * @param SearchTAPAffiliateOrdersRequestBody 
+     */
+    public async OrdersSearchPost (pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchTAPAffiliateOrdersRequestBody?: AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliatePartner202603SearchTAPAffiliateOrdersResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_partner/202603/orders/search';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -157,7 +262,7 @@ export class AffiliatePartnerV202603Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(SearchTapAffiliateOrdersRequestBody, "AffiliatePartner202603SearchTapAffiliateOrdersRequestBody")
+            body: ObjectSerializer.serialize(SearchTAPAffiliateOrdersRequestBody, "AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -176,13 +281,13 @@ export class AffiliatePartnerV202603Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202603SearchTapAffiliateOrdersResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliatePartner202603SearchTAPAffiliateOrdersResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202603SearchTapAffiliateOrdersResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliatePartner202603SearchTAPAffiliateOrdersResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));
@@ -195,11 +300,11 @@ export class AffiliatePartnerV202603Api {
 }
 
 export const AffiliatePartnerV202603ApiOperationNames = {
-    OrdersSearchPost: 'OrdersSearchPost',
+    CapOrderSearchPost: 'CapOrderSearchPost',OrdersSearchPost: 'OrdersSearchPost',
 } as const
 
 
 export type AffiliatePartnerV202603ApiOperationTypes = {
-    OrdersSearchPost: AffiliatePartnerV202603Api['OrdersSearchPost'];
+    CapOrderSearchPost: AffiliatePartnerV202603Api['CapOrderSearchPost'];OrdersSearchPost: AffiliatePartnerV202603Api['OrdersSearchPost'];
 };
 

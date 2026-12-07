@@ -12,6 +12,9 @@
 import { Promotion202309GetActivityResponseDataProductsActivityPrice } from './GetActivityResponseDataProductsActivityPrice';
 import { Promotion202309GetActivityResponseDataProductsSkus } from './GetActivityResponseDataProductsSkus';
 export declare class Promotion202309GetActivityResponseDataProducts {
+    /**
+    * Activity price.
+    */
     'activityPrice'?: Promotion202309GetActivityResponseDataProductsActivityPrice;
     /**
     * Discount value. If the product is 10% off, the value is `10`. Available only if `activity_type==DIRECT_DISCOUNT` and `product_level==PRODUCT`.

@@ -18,7 +18,7 @@ export class Promotion202406SearchCouponListResponseDataCouponsDiscountReduction
     */
     'amount'?: string;
     /**
-    * Currency of the discount amount.
+    * Currency display value for the discount amount. This 202406 response may return a symbol such as $, Rp or £ instead of an ISO 4217 code. For Create Coupon and Update Coupon, use the authorized shop currency in ISO 4217 format.
     */
     'currency'?: string;
 

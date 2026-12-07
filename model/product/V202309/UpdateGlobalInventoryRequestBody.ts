@@ -15,7 +15,7 @@ import { Product202309UpdateGlobalInventoryRequestBodyGlobalSkus } from './Updat
 
 export class Product202309UpdateGlobalInventoryRequestBody {
     /**
-    * The list of global SKUs that need to be updated.
+    * A non-empty list of global SKUs whose inventory quantities you want to set.
     */
     'globalSkus'?: Array<Product202309UpdateGlobalInventoryRequestBodyGlobalSkus>;
 

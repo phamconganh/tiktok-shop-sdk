@@ -70,7 +70,7 @@ class SupplyChainV202309Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * This API enables a warehouse service provider to send package shipment information for an order. Only warehouse service providers who have been certified by the platform have permission to access this interface.
+     * Use this API to submit package shipment information. Only warehouse service providers certified by TikTok Shop can access this API. Packages are processed independently, so a request can partially succeed. Review both `success_packages` and `errors` when handling the response.
      * @summary ConfirmPackageShipment
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

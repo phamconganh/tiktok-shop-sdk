@@ -70,14 +70,14 @@ class EventV202309Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * Deletes the shop\'s webhook URL for a specific event topic.  Regardless of whether webhook is configured or not, the result will return success.
-     * @summary DeleteShopWebhook
+     * Deletes the shop\'s webhook URL for the specified event topic. The request succeeds even if no webhook URL is currently configured for that topic.
+     * @summary DeleteWebhookforanEvent
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param DeleteShopWebhookRequestBody
+     * @param DeleteWebhookforanEventRequestBody
      */
-    async WebhooksDelete(xTtsAccessToken, contentType, shopCipher, DeleteShopWebhookRequestBody, options = { headers: {} }) {
+    async WebhooksDelete(xTtsAccessToken, contentType, shopCipher, DeleteWebhookforanEventRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/event/202309/webhooks';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -112,7 +112,7 @@ class EventV202309Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(DeleteShopWebhookRequestBody, "Event202309DeleteShopWebhookRequestBody")
+            body: models_1.ObjectSerializer.serialize(DeleteWebhookforanEventRequestBody, "Event202309DeleteWebhookforanEventRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -136,7 +136,7 @@ class EventV202309Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Event202309DeleteShopWebhookResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Event202309DeleteWebhookforanEventResponse");
                             resolve({ response: response, body: body });
                         }
                         else {
@@ -148,7 +148,7 @@ class EventV202309Api {
         });
     }
     /**
-     * Retrieves a shop\'s webhooks and the corresponding webhook URLs.
+     * Retrieves the enabled webhooks configured for the shop and their corresponding webhook URLs.
      * @summary GetShopWebhooks
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json

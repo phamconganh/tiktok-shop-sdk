@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class AffiliateCreator202405SearchCreatorTargetCollaborationsRequestBody {
     /**
-    * Target collaborations in the response are restricted to the expressed name. 
+    * The target collaboration ID or name to search for, as specified by `keyword_type`. For `TARGET_COLLABORATIONS_ID`, provide a base-10 integer. For `TARGET_COLLABORATIONS_NAME`, provide a value shorter than 500 bytes.
     */
     'keyword'?: string;
     /**
-    * Target collaborations in the response are restricted to the the expressed type. This is an enumerated wtype with values: - TARGET_COLLABORATIONS_ID - TARGET_COLLABORATIONS_NAME  `TARGET_COLLABORATIONS_ID` returns target collaborations with state set to `LIVE`, `EXPIRED`, `DELETED`, and `ENDED`.   `TARGET_COLLABORATIONS_NAME` returns target collaborations with state set to `LIVE` only.
+    * The type of value specified in `keyword`. Provide `keyword` and `keyword_type` together to filter by ID or name. Omit both fields to search without an ID or name filter. Possible values: - `TARGET_COLLABORATIONS_ID`: Match by target collaboration ID and return matching collaborations in the `LIVE`, `EXPIRED`, `DELETED`, or `ENDED` state. - `TARGET_COLLABORATIONS_NAME`: Match by target collaboration name and return matching collaborations in the `LIVE` state only.
     */
     'keywordType'?: string;
     /**

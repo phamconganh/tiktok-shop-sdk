@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { AffiliateCreator202607TokoProductMapperV2RequestBody } from '../model/affiliateCreator/V202607/TokoProductMapperV2RequestBody';
-import { AffiliateCreator202607TokoProductMapperV2Response } from '../model/affiliateCreator/V202607/TokoProductMapperV2Response';
+import { AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsRequestBody } from '../model/affiliateCreator/V202607/GetTokopediaandTikTokShopProductIDMappingsRequestBody';
+import { AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsResponse } from '../model/affiliateCreator/V202607/GetTokopediaandTikTokShopProductIDMappingsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,13 +90,13 @@ export class AffiliateCreatorV202607Api {
     }
 
     /**
-     * This API for provide TikTok Shop format product id information by using Tokopedia format product id
-     * @summary TokoProductMapperV2
+     * Returns mappings from the specified Tokopedia product IDs to the corresponding TikTok Shop product IDs.
+     * @summary GetTokopediaandTikTokShopProductIDMappings
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param TokoProductMapperV2RequestBody 
+     * @param GetTokopediaandTikTokShopProductIDMappingsRequestBody 
      */
-    public async MapTokoProductPost (xTtsAccessToken: string, contentType: string, TokoProductMapperV2RequestBody?: AffiliateCreator202607TokoProductMapperV2RequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202607TokoProductMapperV2Response;  }> {
+    public async MapTokoProductPost (xTtsAccessToken: string, contentType: string, GetTokopediaandTikTokShopProductIDMappingsRequestBody?: AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_creator/202607/map_toko_product';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -132,7 +132,7 @@ export class AffiliateCreatorV202607Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(TokoProductMapperV2RequestBody, "AffiliateCreator202607TokoProductMapperV2RequestBody")
+            body: ObjectSerializer.serialize(GetTokopediaandTikTokShopProductIDMappingsRequestBody, "AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -151,13 +151,13 @@ export class AffiliateCreatorV202607Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202607TokoProductMapperV2Response;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202607TokoProductMapperV2Response");
+                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Fulfillment202309SearchCombinablePackagesResponseDataCombinablePackages {
     /**
-    * A set of pre-generated package IDs after calling the Search Draft Package API. These package IDs will be used when the package combine is confirmed.
+    * The pre-generated package ID obtained after calling the Search Draft Package API. Use this ID when confirming the package combination.
     */
     'id'?: string;
     /**

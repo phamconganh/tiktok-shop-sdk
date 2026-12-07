@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { AffiliateSeller202409GetOpenCollaborationSettingsResponseDataOpenCollaborationSettingsAutoAddProduct } from './GetOpenCollaborationSettingsResponseDataOpenCollaborationSettingsAutoAddProduct';
 
 export class AffiliateSeller202409GetOpenCollaborationSettingsResponseDataOpenCollaborationSettings {
+    /**
+    * Settings for automatically adding products to open collaboration.
+    */
     'autoAddProduct'?: AffiliateSeller202409GetOpenCollaborationSettingsResponseDataOpenCollaborationSettingsAutoAddProduct;
 
     static discriminator: string | undefined = undefined;

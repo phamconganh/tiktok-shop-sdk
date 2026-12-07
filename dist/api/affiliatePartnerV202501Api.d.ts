@@ -11,10 +11,10 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse } from '../model/affiliatePartner/V202501/GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse';
-import { AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusListResponse } from '../model/affiliatePartner/V202501/GetAffiliateCampaignCreatorFulfillmentStatusListResponse';
 import { AffiliatePartner202501GetAffiliateCampaignCreatorProductContentStatisticsResponse } from '../model/affiliatePartner/V202501/GetAffiliateCampaignCreatorProductContentStatisticsResponse';
 import { AffiliatePartner202501GetAffiliateCampaignCreatorProductSampleStatusResponse } from '../model/affiliatePartner/V202501/GetAffiliateCampaignCreatorProductSampleStatusResponse';
+import { AffiliatePartner202501GetCampaignProductPerformanceListResponse } from '../model/affiliatePartner/V202501/GetCampaignProductPerformanceListResponse';
+import { AffiliatePartner202501GetCreatorPerformanceforCampaignProductResponse } from '../model/affiliatePartner/V202501/GetCreatorPerformanceforCampaignProductResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliatePartnerV202501ApiApiKeys {
 }
@@ -37,8 +37,8 @@ export declare class AffiliatePartnerV202501Api {
     setApiKey(key: AffiliatePartnerV202501ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * This API offers the ability to get the product of the campaign fulfillment status for creators who added partner campaign products to their showcase. For details of a specified product involved in an affiliated campaign, use Get Affiliate Campaign Creator Fulfillment Status Info gateway.
-     * @summary GetAffiliateCampaignCreatorFulfillmentStatusList
+     * Retrieves a paginated list of product-level performance statistics for the specified partner campaign.
+     * @summary GetCampaignProductPerformanceList
      * @param campaignId the unique id of a campaign
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -51,18 +51,18 @@ export declare class AffiliatePartnerV202501Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusListResponse;
+        body: AffiliatePartner202501GetCampaignProductPerformanceListResponse;
     }>;
     /**
-     * Get statistics on creator\'s marketing video content
+     * Retrieves performance statistics for a creator\'s videos or LIVE rooms associated with a product in an affiliate campaign.
      * @summary GetAffiliateCampaignCreatorProductContentStatistics
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
-     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour. This identifier is valid to retrieve content performance data associated with the creator. Refer to &#x60;promotion_creators.creator.creator_temp_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
-     * @param affiliateProductId The affiliate product identifier to be included in the response. Refer to &#x60;promotion_creators.affiliate_product_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
+     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour and is used to retrieve the creator\&#39;s content performance data.
+     * @param affiliateProductId The affiliate product identifier used to filter the returned content statistics.
      * @param xTtsAccessToken
      * @param contentType2 Allowed type: application/json
-     * @param contentType Content type.Identify content as video or live. - 1: VIDEO - 2: LIVE_ROOM
+     * @param contentType Content type used to filter the returned statistics. Possible values: - &#x60;VIDEO&#x60;: Video content. - &#x60;LIVE_ROOM&#x60;: LIVE room content.
      */
     CampaignsCampaignIdProductsProductIdCreatorCreatorTempIdContentStatisticsGet(campaignId: string, productId: string, creatorTempId: string, affiliateProductId: string, xTtsAccessToken: string, contentType2: string, contentType?: string, options?: {
         headers: {
@@ -73,11 +73,11 @@ export declare class AffiliatePartnerV202501Api {
         body: AffiliatePartner202501GetAffiliateCampaignCreatorProductContentStatisticsResponse;
     }>;
     /**
-     * Get progress on creator\'s sample status
+     * Retrieves delivery and tracking details for a creator\'s product sample. Use this API after the creator has applied for the sample.
      * @summary GetAffiliateCampaignCreatorProductSampleStatus
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
-     * @param creatorTempId A time-limited identifier associated with the creator that is valid for one hour. This identifier is valid to retrieve content performance data associated with the creator.&#x60;promotion_creators.creator.creator_temp_id&#x60; in the response of Get Affiliate Campaign Creator Fulfillment Status Info gateway.
+     * @param creatorTempId A time-limited creator identifier that is valid for one hour.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -90,8 +90,8 @@ export declare class AffiliatePartnerV202501Api {
         body: AffiliatePartner202501GetAffiliateCampaignCreatorProductSampleStatusResponse;
     }>;
     /**
-     * This API offers the ability to get the product fulfillment status for creators who added partner campaign products to their showcase
-     * @summary GetAffiliateCampaignCreatorFulfillmentStatusInfo
+     * Returns a paginated list of creators associated with a product in an affiliate partner campaign, together with available collaboration and performance details such as commission, free-sample status, follower count, and video and live broadcast counts.
+     * @summary GetCreatorPerformanceforCampaignProduct
      * @param campaignId The campaign identifier.
      * @param productId The product identifier.
      * @param xTtsAccessToken
@@ -105,7 +105,7 @@ export declare class AffiliatePartnerV202501Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliatePartner202501GetAffiliateCampaignCreatorFulfillmentStatusInfoResponse;
+        body: AffiliatePartner202501GetCreatorPerformanceforCampaignProductResponse;
     }>;
 }
 export declare const AffiliatePartnerV202501ApiOperationNames: {

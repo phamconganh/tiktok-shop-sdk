@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Promotion202406SearchCouponListResponseDataCouponsUsageLimits {
     /**
-    * The number of times that a claimed coupon can be redeemed across all buyers. (Only available in ID, MY, PH, TH, SG, VN regions.) 
+    * Maximum redemptions across all buyers. Returned for PROMO_CODE in any supported region and for vouchers whose shop market and template expose redemption capacity. See Coupon rules by shop region in Create Coupon.
     */
     'redemptionLimit'?: number;
     /**
@@ -22,7 +22,7 @@ export class Promotion202406SearchCouponListResponseDataCouponsUsageLimits {
     */
     'singleBuyerClaimLimit'?: number;
     /**
-    * The total number of claims allowed for the coupon across all buyers.
+    * Maximum claims across all buyers. Returned when the shop market and coupon template expose claim capacity. A system-managed claim capacity is omitted. See Coupon rules by shop region in Create Coupon.
     */
     'totalClaimLimit'?: number;
 

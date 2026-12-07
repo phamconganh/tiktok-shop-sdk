@@ -51,7 +51,13 @@ export class Analytics202309GetLiveRoomCoreStatsResponseDataStats {
     * Viewers
     */
     'currentVisitorCount'?: number;
+    /**
+    * Revenue
+    */
     'localGmv'?: Analytics202309GetLiveRoomCoreStatsResponseDataStatsLocalGmv;
+    /**
+    * The average price of the units sold
+    */
     'localUnitPrice'?: Analytics202309GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice;
     /**
     * The number of SKU orders created and paid by users from the livestream

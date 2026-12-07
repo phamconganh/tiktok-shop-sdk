@@ -18,7 +18,7 @@ export class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanc
     */
     'countryCode'?: string;
     /**
-    * Percentage of the corresponding country.
+    * Proportion for the corresponding country within this viewer profile, expressed as a decimal fraction.
     */
     'percentage'?: string;
 

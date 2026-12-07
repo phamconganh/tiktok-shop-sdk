@@ -19,6 +19,9 @@ export declare class Product202309GetGlobalProductResponseDataSkusSalesAttribute
     * The sales attribute name.
     */
     'name'?: string;
+    /**
+    * An image to display for the SKU.
+    */
     'skuImg'?: Product202309GetGlobalProductResponseDataSkusSalesAttributesSkuImg;
     /**
     * The sales attribute value ID.

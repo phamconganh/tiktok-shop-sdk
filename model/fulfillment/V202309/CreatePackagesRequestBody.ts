@@ -16,6 +16,9 @@ import { Fulfillment202309CreatePackagesRequestBodyOrderLineList } from './Creat
 import { Fulfillment202309CreatePackagesRequestBodyWeight } from './CreatePackagesRequestBodyWeight';
 
 export class Fulfillment202309CreatePackagesRequestBody {
+    /**
+    * Package dimensions.
+    */
     'dimension'?: Fulfillment202309CreatePackagesRequestBodyDimension;
     /**
     * TikTok Shop order ID.
@@ -33,6 +36,13 @@ export class Fulfillment202309CreatePackagesRequestBody {
     * Specify the shipping service used.  If not specified, use the default service obtained from [Get Eligible Shipping Service](https://partner.tiktokshop.com/docv2/page/650aa6b2bace3e02b75dda4e).
     */
     'shippingServiceId'?: string;
+    /**
+    * Only use for US local-to-local orders. If you need to modify the shipping warehouse, you can edit warehouse ID; The address associated with this ID will be used to generate shipping labels, and it has no impact on inventory. Note: We only support warehouse IDs in the enabled status. Passing in repository IDs with other statuses will result in shipment failure.
+    */
+    'warehouseId'?: string;
+    /**
+    * Package weight.
+    */
     'weight'?: Fulfillment202309CreatePackagesRequestBodyWeight;
 
     static discriminator: string | undefined = undefined;
@@ -61,6 +71,11 @@ export class Fulfillment202309CreatePackagesRequestBody {
         {
             "name": "shippingServiceId",
             "baseName": "shipping_service_id",
+            "type": "string"
+        },
+        {
+            "name": "warehouseId",
+            "baseName": "warehouse_id",
             "type": "string"
         },
         {

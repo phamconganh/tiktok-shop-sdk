@@ -16,7 +16,13 @@ export declare class Fulfillment202309ShipPackageRequestBody {
     * Possible values: - `PICKUP`: A logistics carrier will pick up the package(s) from the seller\'s pickup address. - `DROP_OFF`: The seller will need to drop off the package(s) to a designated location.
     */
     'handoverMethod'?: string;
+    /**
+    * Pickup time slot.
+    */
     'pickupSlot'?: Fulfillment202309ShipPackageRequestBodyPickupSlot;
+    /**
+    * Only needed for merchant self-shipping packages. Check the `delivery_option` field of [Get Package Detail](https://partner.tiktokshop.com/docv2/page/650aa39fbace3e02b75d8617?external_id=650aa39fbace3e02b75d8617#Back%20To%20Top) to see how to differentiate platform-logistics and self-shipping. Use the `shipping_provider_id` retrieved from [Get Shipping Providers](https://partner.tiktokshop.com/docv2/page/650aa48d4a0bb702c06d85cd?external_id=650aa48d4a0bb702c06d85cd) and upload the corresponding `tracking_number`.
+    */
     'selfShipment'?: Fulfillment202309ShipPackageRequestBodySelfShipment;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

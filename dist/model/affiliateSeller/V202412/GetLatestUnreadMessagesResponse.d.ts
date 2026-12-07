@@ -15,6 +15,9 @@ export declare class AffiliateSeller202412GetLatestUnreadMessagesResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: AffiliateSeller202412GetLatestUnreadMessagesResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

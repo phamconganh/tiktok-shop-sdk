@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTargetCollaborationCreatorsAvatar } from './QueryTargetCollaborationDetailResponseDataTargetCollaborationCreatorsAvatar';
 
 export class AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTargetCollaborationCreators {
+    /**
+    * Data associated with the TikTok creator\'s profile avatar.
+    */
     'avatar'?: AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTargetCollaborationCreatorsAvatar;
     /**
     * The status of the creator in the current target cooperation. Field values: - NORMAL: The status of the creator in the current target collaboration is normal. - DELETING: The status of the creator in the current target collaboration is deleting.The creator\'s product promotion relationship in the DELETING status will end the delayed effectiveness status and flow to the DELETED status at 00:00 the next day. - DELETED: The status of the creator in the current target collaboration is deleted.
@@ -28,7 +31,7 @@ export class AffiliateSeller202412QueryTargetCollaborationDetailResponseDataTarg
     */
     'nickname'?: string;
     /**
-    * The effectiveness of the creators\' commissions and products. Field values: - EFFECTIVE_ALL: The current product commission is effective for all creators. - EFFECTIVE_PARTIALLY: The current product commission are effective for some creators. - EFFECTIVE_NONE: The current product commission is not effective for all creators. Normally, the commission rate for all products under Target Collaboration is effective. If the merchant participates in TOP_CREATOR_PROGRAM, and TOP_CREATOR_PROGRAM includes the current creator and some products, the commission rate will be based on TOP_CREATOR_PROGRAM. The products\' commission under the current Target Collaboration will only be partially effective for the creator, corresponding to EFFECTIVE_PARTIALLY status.
+    * The effectiveness of target collaboration product commissions for this creator. Field values: - EFFECTIVE_ALL: The target collaboration commission is effective for all products for this creator. - EFFECTIVE_PARTIALLY: The target collaboration commission is effective for some products for this creator. - EFFECTIVE_NONE: The target collaboration commission is not effective for any products for this creator. Normally, the target collaboration commission is effective for all products for the creator. If the seller participates in TOP_CREATOR_PROGRAM and the program includes this creator and some products, the TOP_CREATOR_PROGRAM commission rate applies to those products, so the target collaboration commission is only partially effective for this creator.
     */
     'productEffectiveStatus'?: string;
     /**

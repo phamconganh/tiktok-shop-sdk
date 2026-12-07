@@ -18,6 +18,7 @@ import { Product202309GetCategoryRulesResponseDataManufacturer } from './GetCate
 import { Product202309GetCategoryRulesResponseDataPackageDimension } from './GetCategoryRulesResponseDataPackageDimension';
 import { Product202309GetCategoryRulesResponseDataProductCertifications } from './GetCategoryRulesResponseDataProductCertifications';
 import { Product202309GetCategoryRulesResponseDataResponsiblePerson } from './GetCategoryRulesResponseDataResponsiblePerson';
+import { Product202309GetCategoryRulesResponseDataSellerSku } from './GetCategoryRulesResponseDataSellerSku';
 import { Product202309GetCategoryRulesResponseDataSizeChart } from './GetCategoryRulesResponseDataSizeChart';
 
 export class Product202309GetCategoryRulesResponseData {
@@ -25,19 +26,41 @@ export class Product202309GetCategoryRulesResponseData {
     * The list of special product types, excluding regular products, that your shop is allowed to list in this category.  Possible values based on the region: **US** - `PRE_ORDER`: The product is not yet available or released. Fulfillment can be extended by specifying a release date. - `MADE_TO_ORDER`: The product is produced only after the order is received. Fulfillment can be extended by specifying a duration. - `CUSTOM`: The product requires a fulfillment timeline that exceeds the standard due to other factors. Fulfillment can be extended by specifying a duration.  **UK and SEA** - `PRE_ORDER`: The product is not yet available or released. Fulfillment can be extended by specifying a duration.   **Note**: This field is omitted if you lack the permission to list special product types. Contact your account manager for assistance if you wish to list such products.
     */
     'allowedSpecialProductTypes'?: Array<string>;
+    /**
+    * Cash on Delivery (COD) related rules. Applicable only for the following markets: - Global sellers: MY, PH, SA, TH, VN - Local sellers: ID, MY, PH, SA, TH, VN
+    */
     'cod'?: Product202309GetCategoryRulesResponseDataCod;
+    /**
+    * Extended Producer Responsibility (EPR) related rules.
+    */
     'epr'?: Product202309GetCategoryRulesResponseDataEpr;
     /**
     * Product fees related rules.
     */
     'fees'?: Array<Product202309GetCategoryRulesResponseDataFees>;
+    /**
+    * Manufacturer related rules. Applicable only for the EU market.
+    */
     'manufacturer'?: Product202309GetCategoryRulesResponseDataManufacturer;
+    /**
+    * Package dimension related rules.
+    */
     'packageDimension'?: Product202309GetCategoryRulesResponseDataPackageDimension;
     /**
     * Certification related rules. As per TikTok Shop guidelines, certifications are required for certain restricted product categories. Refer to [TikTok Shop Restricted Products Policy](https://seller-us.tiktok.com/university/essay?identity=1&role=1&knowledge_id=3238037484275457&from=policy) for information on product category restrictions.  If this is empty, it means certifications are not required for this category.
     */
     'productCertifications'?: Array<Product202309GetCategoryRulesResponseDataProductCertifications>;
+    /**
+    * Responsible person (RP) related rules. Applicable only for the EU market.
+    */
     'responsiblePerson'?: Product202309GetCategoryRulesResponseDataResponsiblePerson;
+    /**
+    * Seller SKU related rules. Applicable only for cross-border POP shops in EU markets.
+    */
+    'sellerSku'?: Product202309GetCategoryRulesResponseDataSellerSku;
+    /**
+    * Size chart related rules.
+    */
     'sizeChart'?: Product202309GetCategoryRulesResponseDataSizeChart;
 
     static discriminator: string | undefined = undefined;
@@ -82,6 +105,11 @@ export class Product202309GetCategoryRulesResponseData {
             "name": "responsiblePerson",
             "baseName": "responsible_person",
             "type": "Product202309GetCategoryRulesResponseDataResponsiblePerson"
+        },
+        {
+            "name": "sellerSku",
+            "baseName": "seller_sku",
+            "type": "Product202309GetCategoryRulesResponseDataSellerSku"
         },
         {
             "name": "sizeChart",

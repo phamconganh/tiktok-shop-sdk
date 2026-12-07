@@ -18,11 +18,11 @@ export class Promotion202309SearchPromotionActivitiesRequestBody {
     */
     'activityTitle'?: string;
     /**
-    * The type of activities. If `activity_type` isn\'t passed, return activities of all types. Possible values: - `FIXED_PRICE`: product discount activity with fixed price. - `DIRECT_DISCOUNT`: product discount activities with percentage off. - `FLASHSALE`: flash sale activity. - `SHIPPING_DISCOUNT`: shipping fee discount. - `BUY_MORE_SAVE_MORE`: Buy more save more discount.
+    * The type of promotion activity to return. If `activity_type` is omitted, activities of all supported types are returned. Possible values: - `FIXED_PRICE`: Product discount activity with a fixed price. - `DIRECT_DISCOUNT`: Product discount activity with a percentage off. - `FLASHSALE`: Flash sale activity. - `SHIPPING_DISCOUNT`: Shipping fee discount activity. - `BUY_MORE_SAVE_MORE`: Buy More Save More activity. - `GIFT_WITH_PURCHASE`: Gift With Purchase activity. - `BUY_X_GET_Y`: Buy X Get Y activity.
     */
     'activityType'?: string;
     /**
-    * Page size. The range is `[0, 100]`. `50` by default.
+    * Number of activities to return per page. Range: 0 to 100. If omitted or set to 0, the effective page size is 10.
     */
     'pageSize'?: number;
     /**
@@ -30,7 +30,7 @@ export class Promotion202309SearchPromotionActivitiesRequestBody {
     */
     'pageToken'?: string;
     /**
-    * Activity status. Possible values: - DRAFT: Promotion activities with this status are not available to TikTok users. - NOT_START: Promotion activities with this status are not available to TikTok users until the set activity start time. - ONGOING: Promotion activities with this status are available to TikTok users. - EXPIRED: Promotion activities with this status are not available to TikTok users because it has expired. - DEACTIVATED: The activity has been deactivated by the seller and is not available to TikTok users. - NOT_EFFECTIVE:  The activity is terminated by the platform and is not available to TikTok users.
+    * Filter activities by status. If omitted, activities with `NOT_START`, `ONGOING`, `EXPIRED`, or `DEACTIVATED` status are returned. Possible values: - `NOT_START`: The activity is not available to TikTok users until its start time. - `ONGOING`: The activity is available to TikTok users. - `EXPIRED`: The activity is no longer available because it has expired. - `DEACTIVATED`: The activity was deactivated by the seller and is not available to TikTok users.
     */
     'status'?: string;
 

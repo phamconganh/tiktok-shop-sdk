@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Logistics202510GetAvailableShippingTemplateRequestBody } from '../model/logistics/V202510/GetAvailableShippingTemplateRequestBody';
-import { Logistics202510GetAvailableShippingTemplateResponse } from '../model/logistics/V202510/GetAvailableShippingTemplateResponse';
+import { Logistics202510GetShippingTemplateAvailabilityRequestBody } from '../model/logistics/V202510/GetShippingTemplateAvailabilityRequestBody';
+import { Logistics202510GetShippingTemplateAvailabilityResponse } from '../model/logistics/V202510/GetShippingTemplateAvailabilityResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum LogisticsV202510ApiApiKeys {
 }
@@ -36,19 +36,19 @@ export declare class LogisticsV202510Api {
     addInterceptor(interceptor: Interceptor): void;
     /**
      * get seller\'s available shipping template and return the reason  why the template is not available，this api is now only available for JP and UK market
-     * @summary GetAvailableShippingTemplate
+     * @summary GetShippingTemplateAvailability
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param GetAvailableShippingTemplateRequestBody
+     * @param GetShippingTemplateAvailabilityRequestBody
      */
-    SellerTemplatesGet(xTtsAccessToken: string, contentType: string, shopCipher?: string, GetAvailableShippingTemplateRequestBody?: Logistics202510GetAvailableShippingTemplateRequestBody, options?: {
+    SellerTemplatesGet(xTtsAccessToken: string, contentType: string, shopCipher?: string, GetShippingTemplateAvailabilityRequestBody?: Logistics202510GetShippingTemplateAvailabilityRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Logistics202510GetAvailableShippingTemplateResponse;
+        body: Logistics202510GetShippingTemplateAvailabilityResponse;
     }>;
 }
 export declare const LogisticsV202510ApiOperationNames: {

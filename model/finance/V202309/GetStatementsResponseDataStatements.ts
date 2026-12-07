@@ -38,7 +38,7 @@ export class Finance202309GetStatementsResponseDataStatements {
     */
     'paymentId'?: string;
     /**
-    * The payment status, indicating whether payment has been transferred to the seller\'s bank account. Possible values: - PAID: Payment has been transferred to the seller. - FAILED: Payment transfer failed. - PROCESSING: Payment is currently being processed.
+    * The payment status, indicating whether payment has been transferred to the seller\'s bank account or settled to the seller\'s account. Possible values: - PAID: Payment has been transferred to the seller. - FAILED: Payment transfer failed. - PROCESSING: Payment is currently being processed. - SETTLED: Funds have been settled to the seller\'s account.
     */
     'paymentStatus'?: string;
     /**
@@ -58,7 +58,7 @@ export class Finance202309GetStatementsResponseDataStatements {
     */
     'shippingCostAmount'?: string;
     /**
-    * The time when the statement was generated. Unix timestamp.  Statements are generated daily at 00:00 UTC, and it includes all transactions from the past day. 
+    * The time when the statement was generated, expressed as a Unix timestamp in seconds. Statements are generated daily at 00:00 UTC and include all transactions from the previous day.
     */
     'statementTime'?: number;
 

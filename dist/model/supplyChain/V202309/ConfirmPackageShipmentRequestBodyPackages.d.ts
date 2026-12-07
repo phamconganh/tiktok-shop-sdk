@@ -17,17 +17,20 @@ export declare class SupplyChain202309ConfirmPackageShipmentRequestBodyPackages 
     * Time when warehouse receives the order (Unix timestamp in milliseconds)
     */
     'createTimeMillis'?: number;
+    /**
+    * Package dimension information
+    */
     'dimension'?: SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesDimension;
     /**
     * Time when the order is handed over to the shipping provider (Unix timestamp in milliseconds)
     */
     'handoverTimeMillis'?: number;
     /**
-    * Package ID
+    * Package ID. The value must be a non-zero base-10 integer string no longer than 40 UTF-8 bytes.
     */
     'id'?: string;
     /**
-    * Warehouse code
+    * Warehouse code. Maximum: 40 UTF-8 bytes.
     */
     'providerWarehouseCode'?: string;
     /**
@@ -51,7 +54,7 @@ export declare class SupplyChain202309ConfirmPackageShipmentRequestBodyPackages 
     */
     'shippingProviderName'?: string;
     /**
-    * List of order SKUs
+    * List of order SKUs in the package. Provide at least one SKU.
     */
     'skus'?: Array<SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesSkus>;
     /**
@@ -66,6 +69,9 @@ export declare class SupplyChain202309ConfirmPackageShipmentRequestBodyPackages 
     * Tracking number
     */
     'trackingNumber'?: string;
+    /**
+    * Package weight information
+    */
     'weight'?: SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesWeight;
     /**
     * Warehouse Management System order number

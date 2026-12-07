@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaboration } from './QueryTargetCollaborationDetailResponseDataTargetCollaboration';
 
 export class AffiliateSeller202508QueryTargetCollaborationDetailResponseData {
+    /**
+    * Target Collaboration detail.
+    */
     'targetCollaboration'?: AffiliateSeller202508QueryTargetCollaborationDetailResponseDataTargetCollaboration;
 
     static discriminator: string | undefined = undefined;

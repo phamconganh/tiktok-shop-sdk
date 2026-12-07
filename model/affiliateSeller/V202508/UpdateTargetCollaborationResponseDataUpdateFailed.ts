@@ -20,7 +20,13 @@ export class AffiliateSeller202508UpdateTargetCollaborationResponseDataUpdateFai
     * The list of creators\' TikTok User Open IDs that have not been successfully added. More details:https://partner.tiktokshop.com/docv2/page/3obfokj6
     */
     'addCreatorOpenIds'?: Array<string>;
+    /**
+    * The list of products that have not been successfully added.
+    */
     'addProducts'?: AffiliateSeller202508UpdateTargetCollaborationResponseDataUpdateFailedAddProducts;
+    /**
+    * The list of commission information that has not been successfully changed.
+    */
     'changeCommissions'?: AffiliateSeller202508UpdateTargetCollaborationResponseDataUpdateFailedChangeCommissions;
     /**
     * The end time of the target collaboration, which has not been successfully updated.
@@ -46,6 +52,9 @@ export class AffiliateSeller202508UpdateTargetCollaborationResponseDataUpdateFai
     * The list of product ids that have not been successfully removed.
     */
     'removeProductIds'?: Array<string>;
+    /**
+    * Contact information for the seller in the target collaboration which has not been successfully updated.
+    */
     'sellerContactInfo'?: AffiliateSeller202508UpdateTargetCollaborationResponseDataUpdateFailedSellerContactInfo;
 
     static discriminator: string | undefined = undefined;

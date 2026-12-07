@@ -12,12 +12,15 @@
 import { Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformance } from './GetShopLIVEMinutePerformanceResponseDataPerformance';
 export declare class Analytics202510GetShopLIVEMinutePerformanceResponseData {
     /**
-    * Page token for the next page request.
+    * Page token for retrieving the next page. An empty value means there are no more pages.
     */
     'nextPageToken'?: string;
+    /**
+    * LIVE performance data, including minute-level intervals and overall totals.
+    */
     'performance'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformance;
     /**
-    * Total number of intervals.
+    * Total number of minute-level intervals across all pages.
     */
     'totalCount'?: number;
     static discriminator: string | undefined;

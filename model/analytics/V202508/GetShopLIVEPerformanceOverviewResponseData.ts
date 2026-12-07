@@ -18,6 +18,9 @@ export class Analytics202508GetShopLIVEPerformanceOverviewResponseData {
     * Latest date in local timezone where data is ready (ISO 8601 format).
     */
     'latestAvailableDate'?: string;
+    /**
+    * Overall performance data for livestream.
+    */
     'performance'?: Analytics202508GetShopLIVEPerformanceOverviewResponseDataPerformance;
 
     static discriminator: string | undefined = undefined;

@@ -11,6 +11,9 @@
  */
 import { Promotion202309GetActivityResponseDataDiscountShippingDiscountAreaScope } from './GetActivityResponseDataDiscountShippingDiscountAreaScope';
 export declare class Promotion202309GetActivityResponseDataDiscountShippingDiscount {
+    /**
+    * The (buyer\'s) geographical areas to which the promotion activity applies.
+    */
     'areaScope'?: Promotion202309GetActivityResponseDataDiscountShippingDiscountAreaScope;
     /**
     * The inventory types to which the promotion activity applies: - `SELF_FULFILLED`: Only applies to Inventory fulfilled from seller warehouses - `FULFILLED_BY_TIKTOK`: Only applies to Inventory fulfilled by TikTok from FBT (Fulfilled by TikTok) warehouses. - `ALL`:  Applies to all inventory of eligible products. Default: `SELF_FULFILLED` `FULFILLED_BY_TIKTOK` and `ALL` can only be set when `product_level`==`SHOP` and `threshold_type=NO_THRESHOLD`.
@@ -25,15 +28,15 @@ export declare class Promotion202309GetActivityResponseDataDiscountShippingDisco
     */
     'thresholdType'?: string;
     /**
-    * The purchase threshold of the discount, based on the threshold type, e.g., \"3\". Determined by user. - When `threshold_type==NO_THRESHOLD`, this value is not required. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, buyer must purchase at least the specified number of eligible products (e.g. must purchase 3 or more eligible products to receive the benefit). If it represents a quantity, it must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, the eligible product subtotal for the buyer\'s order must meet or exceed the specified order value in local currency (e.g. buyer\'s order subtotal must be at least $3 to receive the benefit). If it represents an order value, it must be limited to two decimal places.
+    * The purchase threshold returned for the shipping discount, based on `threshold_type`. - When `threshold_type==NO_THRESHOLD`, this value is not required. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, this is the number of eligible products the buyer must purchase and must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, this is the eligible-product subtotal the buyer must reach in local currency (for example, 3 units of local currency) and must have no more than two decimal places.
     */
     'thresholdValue'?: string;
     /**
-    * The type of benefit awarded by the promotion activity.  - `FREE_SHIPPING`, the buyer\'s cost of shipping is reduced to zero. ​- `DISCOUNT_SHIPPING_FEE`, the discount is reduced by the value specified in `shipping_discount.value`.
+    * The type of shipping discount returned for the promotion activity. - FREE_SHIPPING: The buyer\'s shipping charge is fully covered. - DISCOUNT_SHIPPING_FEE: The buyer\'s shipping charge is reduced by up to the amount in value.
     */
     'type'?: string;
     /**
-    * Value of the discount. - When `discount_type==FREE_SHIPPING`, this value is not required. - `discount_type==DISCOUNT_SHIPPING_FEE`, this value is the maximum amount deducted from the buyer\'s price of shipping in local currency.  The value should be limited to two decimal places.
+    * Value of the discount. - When `type==FREE_SHIPPING`, this value is not required. - `type==DISCOUNT_SHIPPING_FEE`, this value is the maximum amount deducted from the buyer\'s price of shipping in local currency.  The value should be limited to two decimal places.
     */
     'value'?: string;
     static discriminator: string | undefined;

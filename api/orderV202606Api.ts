@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Order202606PodDetailsRequestBody } from '../model/order/V202606/PodDetailsRequestBody';
-import { Order202606PodDetailsResponse } from '../model/order/V202606/PodDetailsResponse';
+import { Order202606SearchPODCustomizationDetailsRequestBody } from '../model/order/V202606/SearchPODCustomizationDetailsRequestBody';
+import { Order202606SearchPODCustomizationDetailsResponse } from '../model/order/V202606/SearchPODCustomizationDetailsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -90,14 +90,14 @@ export class OrderV202606Api {
     }
 
     /**
-     * Description of [POST]/order/:version/pod_details/search
-     * @summary PodDetails
+     * Search for POD customization details for the specified order lines.
+     * @summary SearchPODCustomizationDetails
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
-     * @param PodDetailsRequestBody 
+     * @param SearchPODCustomizationDetailsRequestBody 
      */
-    public async PodDetailsSearchPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, PodDetailsRequestBody?: Order202606PodDetailsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Order202606PodDetailsResponse;  }> {
+    public async PodDetailsSearchPost (xTtsAccessToken: string, contentType: string, shopCipher?: string, SearchPODCustomizationDetailsRequestBody?: Order202606SearchPODCustomizationDetailsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Order202606SearchPODCustomizationDetailsResponse;  }> {
         const localVarPath = this.basePath + '/order/202606/pod_details/search';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -137,7 +137,7 @@ export class OrderV202606Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(PodDetailsRequestBody, "Order202606PodDetailsRequestBody")
+            body: ObjectSerializer.serialize(SearchPODCustomizationDetailsRequestBody, "Order202606SearchPODCustomizationDetailsRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -156,13 +156,13 @@ export class OrderV202606Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Order202606PodDetailsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Order202606SearchPODCustomizationDetailsResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Order202606PodDetailsResponse");
+                            body = ObjectSerializer.deserialize(body, "Order202606SearchPODCustomizationDetailsResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

@@ -18,6 +18,9 @@ export class DataReconciliation202309OrderStatusDataExchangeResponseDataErrors {
     * Integartion err code
     */
     'code'?: string;
+    /**
+    * List of orders that failed to update
+    */
     'detail'?: DataReconciliation202309OrderStatusDataExchangeResponseDataErrorsDetail;
     /**
     * Integartion err message

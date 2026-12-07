@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { CustomerService202407GetCustomerServicePerformanceResponseDataPerformance } from './GetCustomerServicePerformanceResponseDataPerformance';
 
 export class CustomerService202407GetCustomerServicePerformanceResponseData {
+    /**
+    * The customer service performance metrics for the shop based on chat support sessions within the selected evaluation period.
+    */
     'performance'?: CustomerService202407GetCustomerServicePerformanceResponseDataPerformance;
 
     static discriminator: string | undefined = undefined;

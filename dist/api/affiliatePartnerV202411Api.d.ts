@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliatePartner202411SearchTapAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202411/SearchTapAffiliateOrdersRequestBody';
-import { AffiliatePartner202411SearchTapAffiliateOrdersResponse } from '../model/affiliatePartner/V202411/SearchTapAffiliateOrdersResponse';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202411/SearchTAPAffiliateOrdersRequestBody';
+import { AffiliatePartner202411SearchTAPAffiliateOrdersResponse } from '../model/affiliatePartner/V202411/SearchTAPAffiliateOrdersResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliatePartnerV202411ApiApiKeys {
 }
@@ -36,21 +36,21 @@ export declare class AffiliatePartnerV202411Api {
     addInterceptor(interceptor: Interceptor): void;
     /**
      * TAP can use this API to retrieve a list of affiliate orders and track the affiliate conversions. Note: This API will be depreciated on 2026.06.30, no data will be return after that.
-     * @summary SearchTapAffiliateOrders
-     * @param pageSize The default is 20, it must be positive integer, the range is 1-100
+     * @summary SearchTAPAffiliateOrders
+     * @param pageSize The number of SKU order entries to return per page. Range: 1-100.
      * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken The next page token
-     * @param SearchTapAffiliateOrdersRequestBody
+     * @param pageToken The &#x60;next_page_token&#x60; returned by the previous response. Omit this parameter when requesting the first page. When paginating, specify &#x60;create_time_ge&#x60; and &#x60;create_time_lt&#x60; in the first request, then reuse the same &#x60;category_asset_cipher&#x60;, &#x60;campaign_id&#x60; (if specified), &#x60;create_time_ge&#x60;, and &#x60;create_time_lt&#x60; values for every page.
+     * @param SearchTAPAffiliateOrdersRequestBody
      */
-    OrdersSearchPost(pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchTapAffiliateOrdersRequestBody?: AffiliatePartner202411SearchTapAffiliateOrdersRequestBody, options?: {
+    OrdersSearchPost(pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchTAPAffiliateOrdersRequestBody?: AffiliatePartner202411SearchTAPAffiliateOrdersRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliatePartner202411SearchTapAffiliateOrdersResponse;
+        body: AffiliatePartner202411SearchTAPAffiliateOrdersResponse;
     }>;
 }
 export declare const AffiliatePartnerV202411ApiOperationNames: {

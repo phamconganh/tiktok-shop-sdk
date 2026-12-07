@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliateCreator202504CreatorGeneratePublisherLinkRequestBody } from '../model/affiliateCreator/V202504/CreatorGeneratePublisherLinkRequestBody';
-import { AffiliateCreator202504CreatorGeneratePublisherLinkResponse } from '../model/affiliateCreator/V202504/CreatorGeneratePublisherLinkResponse';
+import { AffiliateCreator202504GeneratePublisherSharingLinksinBatchRequestBody } from '../model/affiliateCreator/V202504/GeneratePublisherSharingLinksinBatchRequestBody';
+import { AffiliateCreator202504GeneratePublisherSharingLinksinBatchResponse } from '../model/affiliateCreator/V202504/GeneratePublisherSharingLinksinBatchResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliateCreatorV202504ApiApiKeys {
 }
@@ -36,19 +36,19 @@ export declare class AffiliateCreatorV202504Api {
     addInterceptor(interceptor: Interceptor): void;
     /**
      * You can use this API to generate material sharing links for a specific publisher. After that, you can share the link with the publisher. Right now, the material type must be `PRODUCT`. Please ensure that the material is included in the campaign by using [Generate Multi Affiliate Partner Campaign Product Links](generate-multi-affiliate-partner-campaign-product-links).
-     * @summary CreatorGeneratePublisherLink
+     * @summary GeneratePublisherSharingLinksinBatch
      * @param publisherId The publisher id in partner\&#39;s system
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param CreatorGeneratePublisherLinkRequestBody
+     * @param GeneratePublisherSharingLinksinBatchRequestBody
      */
-    AffiliateSharingLinksPublisherPublisherIdGenerateBatchPost(publisherId: string, xTtsAccessToken: string, contentType: string, CreatorGeneratePublisherLinkRequestBody?: AffiliateCreator202504CreatorGeneratePublisherLinkRequestBody, options?: {
+    AffiliateSharingLinksPublisherPublisherIdGenerateBatchPost(publisherId: string, xTtsAccessToken: string, contentType: string, GeneratePublisherSharingLinksinBatchRequestBody?: AffiliateCreator202504GeneratePublisherSharingLinksinBatchRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateCreator202504CreatorGeneratePublisherLinkResponse;
+        body: AffiliateCreator202504GeneratePublisherSharingLinksinBatchResponse;
     }>;
 }
 export declare const AffiliateCreatorV202504ApiOperationNames: {

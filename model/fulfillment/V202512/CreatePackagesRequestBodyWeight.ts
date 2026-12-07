@@ -14,7 +14,7 @@ import { RequestFile } from '../../models';
 
 export class Fulfillment202512CreatePackagesRequestBodyWeight {
     /**
-    * The unit of measurement for the package weight.  Available values: - `GRAM` - `POUND`
+    * The unit of measurement for the package weight. Available values: - GRAM: Used in the UK, EMEA, and JP - POUND: Used in the US
     */
     'unit'?: string;
     /**

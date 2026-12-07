@@ -11,6 +11,9 @@
  */
 import { Product202604SubmitProductviaOpportunityResponseDataSubmission } from './SubmitProductviaOpportunityResponseDataSubmission';
 export declare class Product202604SubmitProductviaOpportunityResponseData {
+    /**
+    * The submission record that links the product to the opportunity.
+    */
     'submission'?: Product202604SubmitProductviaOpportunityResponseDataSubmission;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

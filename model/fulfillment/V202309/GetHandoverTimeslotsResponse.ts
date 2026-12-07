@@ -18,6 +18,9 @@ export class Fulfillment202309GetHandoverTimeslotsResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Fulfillment202309GetHandoverTimeslotsResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

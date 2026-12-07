@@ -12,7 +12,7 @@
 import { AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRules } from './GetOpenCollaborationSampleRulesResponseDataSampleRules';
 export declare class AffiliateSeller202410GetOpenCollaborationSampleRulesResponseData {
     /**
-    * Sample rules
+    * The sample rules for the requested products. Products whose sample rules have never been created or have been deleted are omitted.
     */
     'sampleRules'?: Array<AffiliateSeller202410GetOpenCollaborationSampleRulesResponseDataSampleRules>;
     static discriminator: string | undefined;

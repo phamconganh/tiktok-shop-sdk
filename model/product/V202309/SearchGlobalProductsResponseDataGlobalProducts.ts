@@ -27,7 +27,7 @@ export class Product202309SearchGlobalProductsResponseDataGlobalProducts {
     */
     'skus'?: Array<Product202309SearchGlobalProductsResponseDataGlobalProductsSkus>;
     /**
-    * The status of the global product. including PUBLISHED,UNPUBLISHED,DRAFT,DETELTED
+    * The status of the global product. Possible values: - `PUBLISHED` - `UNPUBLISHED` - `DRAFT` - `DELETED`
     */
     'status'?: string;
     /**

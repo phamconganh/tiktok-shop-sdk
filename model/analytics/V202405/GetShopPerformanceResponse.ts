@@ -18,6 +18,9 @@ export class Analytics202405GetShopPerformanceResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Analytics202405GetShopPerformanceResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

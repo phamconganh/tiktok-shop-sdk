@@ -70,15 +70,15 @@ class AffiliatePartnerV202505Api {
         this.interceptors.push(interceptor);
     }
     /**
-     * This API offers the ability to generate promotion links for multiple products in a campaign.
-     * @summary PartnerGenerateMultiAffiliateCampaignProductLink
+     * Generate promotion links for multiple products in an online campaign. For OPS or seller-initiated campaigns, use the joined campaign ID created after the partner joins the campaign, not the original campaign ID.
+     * @summary GenerateCampaignProductPromotionLinksinBatch
      * @param campaignId The ID of the campaign
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API] (https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
-     * @param PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param GenerateCampaignProductPromotionLinksinBatchRequestBody
      */
-    async CampaignsCampaignIdProductsPromotionLinksGenerateBatchPost(campaignId, xTtsAccessToken, contentType, categoryAssetCipher, PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody, options = { headers: {} }) {
+    async CampaignsCampaignIdProductsPromotionLinksGenerateBatchPost(campaignId, xTtsAccessToken, contentType, categoryAssetCipher, GenerateCampaignProductPromotionLinksinBatchRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/affiliate_partner/202505/campaigns/{campaign_id}/products/promotion_links/generate_batch'
             .replace('{' + 'campaign_id' + '}', encodeURIComponent(String(campaignId)));
         let localVarQueryParameters = {};
@@ -118,7 +118,7 @@ class AffiliatePartnerV202505Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody, "AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkRequestBody")
+            body: models_1.ObjectSerializer.serialize(GenerateCampaignProductPromotionLinksinBatchRequestBody, "AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -142,7 +142,7 @@ class AffiliatePartnerV202505Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "AffiliatePartner202505PartnerGenerateMultiAffiliateCampaignProductLinkResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "AffiliatePartner202505GenerateCampaignProductPromotionLinksinBatchResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

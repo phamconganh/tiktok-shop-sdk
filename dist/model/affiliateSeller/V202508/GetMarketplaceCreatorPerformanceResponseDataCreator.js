@@ -111,6 +111,11 @@ AffiliateSeller202508GetMarketplaceCreatorPerformanceResponseDataCreator.attribu
         "type": "Array<AffiliateSeller202508GetMarketplaceCreatorPerformanceResponseDataCreatorContentGmvDistribution>"
     },
     {
+        "name": "creatorLevel",
+        "baseName": "creator_level",
+        "type": "number"
+    },
+    {
         "name": "ecLiveCount",
         "baseName": "ec_live_count",
         "type": "number"

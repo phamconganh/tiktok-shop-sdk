@@ -11,7 +11,7 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliateCreator202412GetCreatorApplicableSampleLabelResponse } from '../model/affiliateCreator/V202412/GetCreatorApplicableSampleLabelResponse';
+import { AffiliateCreator202412CheckCreatorSampleEligibilityResponse } from '../model/affiliateCreator/V202412/CheckCreatorSampleEligibilityResponse';
 import { AffiliateCreator202412GetCreatorSampleApplicationDetailRequestBody } from '../model/affiliateCreator/V202412/GetCreatorSampleApplicationDetailRequestBody';
 import { AffiliateCreator202412GetCreatorSampleApplicationDetailResponse } from '../model/affiliateCreator/V202412/GetCreatorSampleApplicationDetailResponse';
 import { AffiliateCreator202412SearchCreatorSampleApplicationsRequestBody } from '../model/affiliateCreator/V202412/SearchCreatorSampleApplicationsRequestBody';
@@ -38,11 +38,11 @@ export declare class AffiliateCreatorV202412Api {
     setApiKey(key: AffiliateCreatorV202412ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * Get sample application list of creator.
+     * Search sample applications for the authenticated creator.
      * @summary SearchCreatorSampleApplications
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken Pagination offset determines where you begin to search for. It\&#39;s empty when raise your first request.
+     * @param pageToken The page token returned in &#x60;next_page_token&#x60; by the previous response. Omit this parameter for the first request. For subsequent pages, pass the returned token and reuse the same &#x60;application_statuses&#x60; value.
      * @param pageSize The value of \&quot;page_size\&quot; must be greater than 0 and less than or equal to 50. Default 20
      * @param SearchCreatorSampleApplicationsRequestBody
      */
@@ -71,7 +71,7 @@ export declare class AffiliateCreatorV202412Api {
     }>;
     /**
      * Check if a creator can apply for a sample of a specific product.
-     * @summary GetCreatorApplicableSampleLabel
+     * @summary CheckCreatorSampleEligibility
      * @param productId The TikTok Shop product identifier.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -82,7 +82,7 @@ export declare class AffiliateCreatorV202412Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateCreator202412GetCreatorApplicableSampleLabelResponse;
+        body: AffiliateCreator202412CheckCreatorSampleEligibilityResponse;
     }>;
 }
 export declare const AffiliateCreatorV202412ApiOperationNames: {

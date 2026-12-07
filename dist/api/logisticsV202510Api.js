@@ -71,13 +71,13 @@ class LogisticsV202510Api {
     }
     /**
      * get seller\'s available shipping template and return the reason  why the template is not available，this api is now only available for JP and UK market
-     * @summary GetAvailableShippingTemplate
+     * @summary GetShippingTemplateAvailability
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      * @param shopCipher
-     * @param GetAvailableShippingTemplateRequestBody
+     * @param GetShippingTemplateAvailabilityRequestBody
      */
-    async SellerTemplatesGet(xTtsAccessToken, contentType, shopCipher, GetAvailableShippingTemplateRequestBody, options = { headers: {} }) {
+    async SellerTemplatesGet(xTtsAccessToken, contentType, shopCipher, GetShippingTemplateAvailabilityRequestBody, options = { headers: {} }) {
         const localVarPath = this.basePath + '/logistics/202510/seller_templates';
         let localVarQueryParameters = {};
         let localVarHeaderParams = Object.assign({}, this._defaultHeaders);
@@ -112,7 +112,7 @@ class LogisticsV202510Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: models_1.ObjectSerializer.serialize(GetAvailableShippingTemplateRequestBody, "Logistics202510GetAvailableShippingTemplateRequestBody")
+            body: models_1.ObjectSerializer.serialize(GetShippingTemplateAvailabilityRequestBody, "Logistics202510GetShippingTemplateAvailabilityRequestBody")
         };
         let authenticationPromise = Promise.resolve();
         authenticationPromise = authenticationPromise.then(() => this.authentications.default.applyToRequest(localVarRequestOptions));
@@ -136,7 +136,7 @@ class LogisticsV202510Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Logistics202510GetAvailableShippingTemplateResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Logistics202510GetShippingTemplateAvailabilityResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

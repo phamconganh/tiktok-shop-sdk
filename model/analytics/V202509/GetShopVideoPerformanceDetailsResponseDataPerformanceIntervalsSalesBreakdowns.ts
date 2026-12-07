@@ -23,7 +23,13 @@ export class Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanc
     * The total number of customers who placed orders directly from the shoppable video.
     */
     'customers'?: number;
+    /**
+    * Gross merchandise value (GMV) for this product in the interval.
+    */
     'gmv'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGmv;
+    /**
+    * Average GMV generated for this product per 1,000 video impressions in the interval.
+    */
     'gpm'?: Analytics202509GetShopVideoPerformanceDetailsResponseDataPerformanceIntervalsSalesBreakdownsGpm;
     /**
     * The total number of items sold directly from the shoppable video.

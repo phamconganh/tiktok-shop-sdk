@@ -22,6 +22,9 @@ export class Analytics202409GetShopVideoPerformanceOverviewResponseDataPerforman
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for videos.
+    */
     'gmv'?: Analytics202409GetShopVideoPerformanceOverviewResponseDataPerformanceIntervalsGmv;
     /**
     * The total number of paid SKU orders placed directly from all shoppable videos.

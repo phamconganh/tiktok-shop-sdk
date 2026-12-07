@@ -24,15 +24,15 @@ export declare class Product202509PartialEditGlobalProductRequestBody {
     */
     'brandId'?: string;
     /**
-    * The ID of the category of this product.  - It must be a leaf category that corresponds to the category tree type specified in the `category_version` property.  - It must be a main category (`categories.permission_statuses=AVAILABLE` in [Get Global Categories API](650a03f8f1fd3102b91b338a)). **Note**: Refer to TikTok Shop Academy for information on product category restrictions.
+    * The product\'s current category ID. If provided, it must match the existing category; this API cannot change the product category. - It must be a leaf category that corresponds to the category tree type specified in the `category_version` property. - It must be a main category (`categories.permission_statuses=AVAILABLE` in [Get Global Categories API](650a03f8f1fd3102b91b338a)).  **Note**: Refer to TikTok Shop Academy for information on product category restrictions.
     */
     'categoryId'?: string;
     /**
-    * The category tree version to assign this product to. Possible values based on region: - US: `v2`, represents the 7-level category tree.   **Important**: If the seller account contains an active US shop, you must pass `v2` when using this API. - Other regions: `v1`, represents the 3-level category tree. Default: `v1`
+    * The category tree version used by `category_id`. Possible values based on region: - US: `v2`, represents the 7-level category tree.   **Important**: If the seller account contains an active US shop, you must pass `v2` when using this API. - Other regions: `v1`, represents the 3-level category tree. Default: `v1`
     */
     'categoryVersion'?: string;
     /**
-    * The list of certifications for your product. Max count: 10  As per TikTok Shop guidelines, certifications are required for certain restricted product categories. Retrieve the certification requirements for your product from the  [Get Global Category Rules API](https://partner.tiktokshop.com/docv2/page/650a056df1fd3102b91b5b8e). Refer to [TikTok Shop Restricted Products Policy](https://seller-us.tiktok.com/university/essay?identity=1&role=1&knowledge_id=3238037484275457&from=policy) for information on product category restrictions.
+    * The list of certifications for your product. If a non-empty list is provided, it replaces the existing certifications. If omitted or passed as an empty array, the existing certifications are retained. Max count: 10  As per TikTok Shop guidelines, certifications are required for certain restricted product categories. Retrieve the certification requirements for your product from the [Get Global Category Rules API](https://partner.tiktokshop.com/docv2/page/650a056df1fd3102b91b5b8e). Refer to [TikTok Shop Restricted Products Policy](https://seller-us.tiktok.com/university/essay?identity=1&role=1&knowledge_id=3238037484275457&from=policy) for information on product category restrictions.
     */
     'certifications'?: Array<Product202509PartialEditGlobalProductRequestBodyCertifications>;
     /**
@@ -47,21 +47,33 @@ export declare class Product202509PartialEditGlobalProductRequestBody {
     * A list of images to display in the product image gallery. - Max count: 9 - Arrange your image URIs in the sequence that they should appear on TikTok Shop. - Image dimensions: [300x300 px, 4000x4000 px]    **Recommendations**: - Use a minimum of 5 images. - The first image should have a white background. Use the [Optimize Images API](https://partner.tiktokshop.com/docv2/page/665692b35d39dc02deb49a97) to change the background to white.
     */
     'mainImages'?: Array<Product202509PartialEditGlobalProductRequestBodyMainImages>;
+    /**
+    * (**Deprecated**: This field is deprecated and will be removed in a future API version. Use `manufacturer_ids` instead.)  The product manufacturer\'s details.
+    */
     'manufacturer'?: Product202509PartialEditGlobalProductRequestBodyManufacturer;
     /**
-    * A comma-delimited list of manufacturer IDs. Retrieve the IDs from the [Search Manufacturers API](67066a580dcee902fa03ccf9). Default: The IDs provided when the global product was created.  **Note**: Applicable only for the EU market in certain categories. Use the [Get Global Category Rules API](650a056df1fd3102b91b5b8e) to check the requirements.
+    * A list of manufacturer IDs. Retrieve the IDs from the [Search Manufacturers API](67066a580dcee902fa03ccf9). If omitted, the manufacturer IDs already associated with the global product are retained. Pass an empty array to remove all existing manufacturer IDs.  **Note**: Applicable only for the EU market in certain categories. Use the [Get Global Category Rules API](650a056df1fd3102b91b5b8e) to check the requirements.
     */
     'manufacturerIds'?: Array<string>;
+    /**
+    * The dimensions of the product package.  **Note**: - Provide the dimensions measured after packing the product. - These values impact the shipping cost, so it is important to ensure that dimensions are accurate. Any discrepancies may lead to additional shipping fees.
+    */
     'packageDimensions'?: Product202509PartialEditGlobalProductRequestBodyPackageDimensions;
+    /**
+    * The weight of the product package.  **Note**: - Provide the weight measured after packing the product. - This value impacts the shipping cost, so it is important to ensure that the measurements are accurate. Any discrepancies may lead to additional shipping fees. - The package weight will take precedence over package dimensions in fee calculation if the fee based on weight is higher.
+    */
     'packageWeight'?: Product202509PartialEditGlobalProductRequestBodyPackageWeight;
     /**
-    * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant.  **Important**: The attributes available for use are determined by the system based on the product\'s assigned category, with some being mandatory. You must provide the product attributes marked as `is_required` in the response of the [Get Global Attributes API](650a0483c16ffe02b8dfc80a).
+    * A list of general attributes (e.g. manufacturer, country of origin, materials used) that describe the product as a whole, regardless of variant. If a non-empty list is provided, it replaces the existing product attributes. If omitted or passed as an empty array, the existing product attributes are retained.  **Important**: The attributes available for use are determined by the system based on the product\'s assigned category, with some being mandatory. You must provide the product attributes marked as `is_required` in the response of the [Get Global Attributes API](650a0483c16ffe02b8dfc80a).
     */
     'productAttributes'?: Array<Product202509PartialEditGlobalProductRequestBodyProductAttributes>;
     /**
-    * A comma-delimited list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1). Default: The IDs provided when the global product was created.  **Note**: Applicable only for the EU market in certain categories. Use the [Get Global Category Rules API](650a056df1fd3102b91b5b8e) to check the requirements.
+    * A list of responsible person IDs. Retrieve the IDs from the [Search Responsible Persons API](67066a55f17b7d02f95d2fb1). If omitted, the responsible person IDs already associated with the global product are retained. Pass an empty array to remove all existing responsible person IDs.  **Note**: Applicable only for the EU market in certain categories. Use the [Get Global Category Rules API](650a056df1fd3102b91b5b8e) to check the requirements.
     */
     'responsiblePersonIds'?: Array<string>;
+    /**
+    * The measurement details of the product to help buyers find the right size. If omitted, the existing size chart is retained. Pass an empty object to remove the existing size chart. Otherwise, the provided object replaces the existing size chart.  **Note**: - For certain product categories, size charts may be required or not supported. Use the [Get Global Category Rules API](https://partner.tiktokshop.com/docv2/page/650a056df1fd3102b91b5b8e) to check the requirements. - If size charts are not supported, even if you provide a size chart here, the size chart will not be saved. - Provide either a TikTok Shop size chart template ID or a size chart image; if both are provided, the ID takes priority.
+    */
     'sizeChart'?: Product202509PartialEditGlobalProductRequestBodySizeChart;
     /**
     * A list of global Stock Keeping Units (SKUs) used to identify distinct variants of the product.  **Note**: - Max SKUs for EU, JP, UK, US: 300 - Max SKUs for other regions: 100  **Recommendations**: Place the most important variant at the beginning of the array.
@@ -71,6 +83,9 @@ export declare class Product202509PartialEditGlobalProductRequestBody {
     * The product title.  Title length: - DE, ES, FR, IE, IT, JP, UK, US: [1, 255]  - MX:[1,300]  - Other regions: [25, 255]
     */
     'title'?: string;
+    /**
+    * A product introduction or promotion video to display for your product.  **Recommendations**: - Aspect ratio: 1:1  - Resolution: HD 720p or higher - Duration: 20 - 60 seconds
+    */
     'video'?: Product202509PartialEditGlobalProductRequestBodyVideo;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

@@ -12,11 +12,11 @@
 import { SupplyChain202309ConfirmPackageShipmentRequestBodyPackages } from './ConfirmPackageShipmentRequestBodyPackages';
 export declare class SupplyChain202309ConfirmPackageShipmentRequestBody {
     /**
-    * Package info list
+    * List of packages to confirm. Provide at least one package.
     */
     'packages'?: Array<SupplyChain202309ConfirmPackageShipmentRequestBodyPackages>;
     /**
-    * Warehouse provider ID, unique and provided by TikTok
+    * The unique warehouse provider ID assigned by TikTok Shop. The value must represent a positive base-10 integer.
     */
     'warehouseProviderId'?: string;
     static discriminator: string | undefined;

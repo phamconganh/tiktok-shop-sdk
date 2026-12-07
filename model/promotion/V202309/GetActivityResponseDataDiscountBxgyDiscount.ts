@@ -22,7 +22,7 @@ export class Promotion202309GetActivityResponseDataDiscountBxgyDiscount {
     */
     'benefitMaxApplicableTimes'?: string;
     /**
-    * The type of discount awarded as a benefit. The value of the discount is determined by `value`. Possible enumerations are: ​- `PERCENTAGE_OFF`​: Buyer will receive X% off the price of the eligible products. - `FREE`: Buyer will receive X eligible products for free. - `AMOUNT_OFF_EACH`: Buyer will receive X units of local currency off the price on each of eligible products.
+    * The type of discount awarded as a benefit. For PERCENTAGE_OFF and AMOUNT_OFF_EACH, the discount amount is determined by `discount_value`. Possible enumerations are: - `PERCENTAGE_OFF`: Buyer will receive X% off the price of the eligible products. - `FREE`: Buyer will receive X eligible products for free. - `AMOUNT_OFF_EACH`: Buyer will receive X units of local currency off the price of each eligible product.
     */
     'discountType'?: string;
     /**
@@ -30,11 +30,11 @@ export class Promotion202309GetActivityResponseDataDiscountBxgyDiscount {
     */
     'discountValue'?: string;
     /**
-    * The type of purchase criteria. Possible enumerations are: - `MINIMAL_ITEM_QUANTITY`: Buyer must meet or exceed the minimum spend criteria with eligible products.
+    * The purchase criterion returned for the activity. Possible values: - `MINIMAL_ITEM_QUANTITY`: The buyer must purchase at least the specified quantity of eligible products. - `MINIMAL_ORDER_AMOUNT`: The eligible-product subtotal must reach the specified amount.
     */
     'thresholdType'?: string;
     /**
-    * The purchase threshold of the discount, based on the `threshold_type`, e.g., \"3\". Determined by user. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, buyer must purchase at least the specified number of eligible products (e.g. must purchase 3 or more eligible products to receive the benefit). If it represents a quantity, it must be an integer. 
+    * The purchase threshold returned for the activity, based on `threshold_type`. - When `threshold_type==MINIMAL_ITEM_QUANTITY`, this is the number of eligible products the buyer must purchase and must be an integer. - When `threshold_type==MINIMAL_ORDER_AMOUNT`, this is the eligible-product subtotal the buyer must reach, in local currency.
     */
     'thresholdValue'?: string;
 

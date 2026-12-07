@@ -17,6 +17,9 @@ export declare class Fulfillment202309CreatePackagesResponseData {
     * The time when the product was created. Unix timestamp.
     */
     'createTime'?: number;
+    /**
+    * Package dimensions.
+    */
     'dimension'?: Fulfillment202309CreatePackagesResponseDataDimension;
     /**
     * TikTok Shop order ID.
@@ -30,7 +33,13 @@ export declare class Fulfillment202309CreatePackagesResponseData {
     * Package ID.
     */
     'packageId'?: string;
+    /**
+    * Information about the shipping service selected for the package.
+    */
     'shippingServiceInfo'?: Fulfillment202309CreatePackagesResponseDataShippingServiceInfo;
+    /**
+    * Package weight.
+    */
     'weight'?: Fulfillment202309CreatePackagesResponseDataWeight;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

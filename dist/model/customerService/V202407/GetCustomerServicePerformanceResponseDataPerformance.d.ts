@@ -19,7 +19,7 @@ export declare class CustomerService202407GetCustomerServicePerformanceResponseD
     */
     'csGuidedGmv'?: string;
     /**
-    * Currency Type. Three-letter code, see [Currency Codes](https://www.iso.org/iso-4217-currency-codes.html).
+    * The ISO 4217 three-letter currency code used for `cs_guided_gmv`. See [Currency Codes](https://www.iso.org/iso-4217-currency-codes.html).
     */
     'currency'?: string;
     /**

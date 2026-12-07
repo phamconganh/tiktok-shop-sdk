@@ -34,6 +34,9 @@ export class Analytics202605GetShopProductPerformanceListResponseDataProductsAff
     * Click-through rate from affiliate live.
     */
     'ctr'?: string;
+    /**
+    * GMV attributed from affiliate live.
+    */
     'liveAttributedGmv'?: Analytics202605GetShopProductPerformanceListResponseDataProductsAffiliateLivePerformanceLiveAttributedGmv;
     /**
     * Number of new live streams from affiliate.

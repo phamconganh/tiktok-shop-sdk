@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class SupplyChain202309ConfirmPackageShipmentRequestBodyPackagesSkus {
     /**
-    * TikTok Shop SKU ID
+    * The TikTok Shop SKU ID. The value must represent a positive base-10 integer.
     */
     'id'?: string;
     /**
-    * The quantity of each SKU
+    * Quantity of this SKU in the package. Must be greater than `0`.
     */
     'quantity'?: number;
 

@@ -16,6 +16,9 @@ export declare class AffiliateCreator202412SearchCreatorSampleApplicationsRespon
     * The sample activity identifier id(only for sample activity).
     */
     'activityId'?: string;
+    /**
+    *  Fulfillment info for this sample application.
+    */
     'creatorFulfillment'?: AffiliateCreator202412SearchCreatorSampleApplicationsResponseDataSampleApplicationsCreatorFulfillment;
     /**
     * The unique id of sample application.
@@ -25,6 +28,9 @@ export declare class AffiliateCreator202412SearchCreatorSampleApplicationsRespon
     * The sample order is generated after the sample application is approved by seller.
     */
     'mainOrderId'?: string;
+    /**
+    * The sample product information.
+    */
     'sampleProduct'?: AffiliateCreator202412SearchCreatorSampleApplicationsResponseDataSampleApplicationsSampleProduct;
     /**
     * The status of sample applications. The possible enumerated values are: - PENDING: The sample application is waiting for the seller\'s review. - AWAITING_SHIPMENT: The application is approved, and the seller needs to ship the sample. - SHIPPED: The sample has been shipped by the seller and is waiting for the creator to receive the package. - REJECT_CANCELLED: The sample application has been rejected by the seller. - OVERDUE_CANCELLED: The sample application has expired due to being overdue. - UNFULFILL_CANCELLED: The creator did not fulfill the commitment to create content within the agreed timeframe. - FULFILLMENT_SUSPEND: the application fulfillment was paused due to the product status being unpromotable. - DEL_OPEN_COLLAB: Open collaboration has been deleted. - SELLER_NOT_SHIP_CANCELLED: The seller did not ship the sample within the required timeframe. - WITHDRAW_CANCELLED: The creator withdrew the sample application before the seller approved it. - UNFULFILLABLE_CANCELLED: The application was cancelled due to reasons beyond the creator\'s control, making it impossible to create content. - OPS_CANCELLED: The application was manually cancelled by operations staff. - OPS_FAILED: The application was marked as failed by operations staff. - OPS_ COMPLETED: The application was manually marked as completed by operations staff. - COMPLETED: The application is complete, and the creator has posted the content. - TO_BE_POST: the creator has not posted videos/lives for this sample - POST_IN_REVIEW: the creator has posted videos/lives which have not satisfied fulfillment rules. - POST_FAILED: the creator has posted videos/lives and deleted them before completing sample fulfillment. - CANCELED: this application(order) has been canceled. This field allows tracking the status of a sample application throughout its lifecycle, providing visibility into each stage of the process for sellers and creators.

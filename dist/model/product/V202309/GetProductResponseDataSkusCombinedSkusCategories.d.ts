@@ -19,7 +19,7 @@ export declare class Product202309GetProductResponseDataSkusCombinedSkusCategori
     */
     'isLeaf'?: boolean;
     /**
-    * The name of the category in the country where the shop operates.
+    * The source product category name in the requested locale.
     */
     'localName'?: string;
     /**

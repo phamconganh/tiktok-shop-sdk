@@ -23,6 +23,9 @@ export declare class Analytics202409GetShopVideoPerformanceDetailsResponseDataPe
     * End date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, exclusive.
     */
     'endDate'?: string;
+    /**
+    * Overall Gross Merchandise Value (GMV) for the video.
+    */
     'gmv'?: Analytics202409GetShopVideoPerformanceDetailsResponseDataPerformanceComparisonIntervalsGmv;
     /**
     * Start date of the interval (ISO 8601 YYYY-MM-DD format) in shop registered timezone, inclusive.

@@ -12,7 +12,7 @@
 import { Order202511UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults } from './UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults';
 export declare class Order202511UpdateTheBlindBoxOpeningResultsRequestBody {
     /**
-    * Unboxing results for line items under orders.
+    * Unboxing results for one or more line items in the specified order.
     */
     'blindBoxResults'?: Array<Order202511UpdateTheBlindBoxOpeningResultsRequestBodyBlindBoxResults>;
     /**

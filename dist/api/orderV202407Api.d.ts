@@ -11,7 +11,7 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Order202407GetPriceDetailResponse } from '../model/order/V202407/GetPriceDetailResponse';
+import { Order202407GetOrderPriceDetailsResponse } from '../model/order/V202407/GetOrderPriceDetailsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum OrderV202407ApiApiKeys {
 }
@@ -35,7 +35,7 @@ export declare class OrderV202407Api {
     addInterceptor(interceptor: Interceptor): void;
     /**
      * Get the detailed pricing calculation information of an order or a line item, including vouchers, tax, etc.
-     * @summary GetPriceDetail
+     * @summary GetOrderPriceDetails
      * @param orderId Order ID
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -47,7 +47,7 @@ export declare class OrderV202407Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Order202407GetPriceDetailResponse;
+        body: Order202407GetOrderPriceDetailsResponse;
     }>;
 }
 export declare const OrderV202407ApiOperationNames: {

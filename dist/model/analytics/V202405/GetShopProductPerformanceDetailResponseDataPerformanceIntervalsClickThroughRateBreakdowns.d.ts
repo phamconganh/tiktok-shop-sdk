@@ -11,7 +11,7 @@
  */
 export declare class Analytics202405GetShopProductPerformanceDetailResponseDataPerformanceIntervalsClickThroughRateBreakdowns {
     /**
-    * Click through rate for the corresponding type.
+    * Click-through rate for the corresponding type, expressed as a decimal. Multiply the value by 100 to express it as a percentage.
     */
     'amount'?: string;
     /**

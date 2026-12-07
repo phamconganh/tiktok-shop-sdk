@@ -15,8 +15,8 @@ import localVarRequest from 'request';
 import http from 'http';
 
 /* tslint:disable:no-unused-locals */
-import { Logistics202510GetAvailableShippingTemplateRequestBody } from '../model/logistics/V202510/GetAvailableShippingTemplateRequestBody';
-import { Logistics202510GetAvailableShippingTemplateResponse } from '../model/logistics/V202510/GetAvailableShippingTemplateResponse';
+import { Logistics202510GetShippingTemplateAvailabilityRequestBody } from '../model/logistics/V202510/GetShippingTemplateAvailabilityRequestBody';
+import { Logistics202510GetShippingTemplateAvailabilityResponse } from '../model/logistics/V202510/GetShippingTemplateAvailabilityResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -91,13 +91,13 @@ export class LogisticsV202510Api {
 
     /**
      * get seller\'s available shipping template and return the reason  why the template is not available，this api is now only available for JP and UK market
-     * @summary GetAvailableShippingTemplate
+     * @summary GetShippingTemplateAvailability
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param shopCipher 
-     * @param GetAvailableShippingTemplateRequestBody 
+     * @param GetShippingTemplateAvailabilityRequestBody 
      */
-    public async SellerTemplatesGet (xTtsAccessToken: string, contentType: string, shopCipher?: string, GetAvailableShippingTemplateRequestBody?: Logistics202510GetAvailableShippingTemplateRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Logistics202510GetAvailableShippingTemplateResponse;  }> {
+    public async SellerTemplatesGet (xTtsAccessToken: string, contentType: string, shopCipher?: string, GetShippingTemplateAvailabilityRequestBody?: Logistics202510GetShippingTemplateAvailabilityRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: Logistics202510GetShippingTemplateAvailabilityResponse;  }> {
         const localVarPath = this.basePath + '/logistics/202510/seller_templates';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -137,7 +137,7 @@ export class LogisticsV202510Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(GetAvailableShippingTemplateRequestBody, "Logistics202510GetAvailableShippingTemplateRequestBody")
+            body: ObjectSerializer.serialize(GetShippingTemplateAvailabilityRequestBody, "Logistics202510GetShippingTemplateAvailabilityRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -156,13 +156,13 @@ export class LogisticsV202510Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: Logistics202510GetAvailableShippingTemplateResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: Logistics202510GetShippingTemplateAvailabilityResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "Logistics202510GetAvailableShippingTemplateResponse");
+                            body = ObjectSerializer.deserialize(body, "Logistics202510GetShippingTemplateAvailabilityResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

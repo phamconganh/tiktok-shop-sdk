@@ -24,9 +24,12 @@ export declare class Product202509PartialEditProductRequestBodyReplicatedProduct
     * SKU inventory information per warehouse. This field is mandatory for other regions. But when syncing products from the US to MX, the MX product inventory field is optional.
     */
     'inventory'?: Array<Product202509PartialEditProductRequestBodyReplicatedProductsSkusInventory>;
+    /**
+    * The SKU\'s **local display price** shown on the product page before any discounts
+    */
     'price'?: Product202509PartialEditProductRequestBodyReplicatedProductsSkusPrice;
     /**
-    * The seller_sku value of the source product above. - Valid length: 1-50 characters - Format: Text without spaces
+    * An internal code/name for managing SKUs, not visible to buyers. Valid length: - DE, ES, FR, IT, PL, NL, BE, CZ, AT, GR, PT, HU, IE: 6-70 characters - Other regions: 1-50 characters Format: - DE, ES, FR, IT, PL, NL, BE, CZ, AT, GR, PT, HU, IE: Use letters, numbers, spaces, and these symbols only: . - _ @ # & * + / ( ) - Other regions: Text without spaces
     */
     'sellerSku'?: string;
     static discriminator: string | undefined;

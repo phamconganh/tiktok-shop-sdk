@@ -11,8 +11,8 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliateCreator202607TokoProductMapperV2RequestBody } from '../model/affiliateCreator/V202607/TokoProductMapperV2RequestBody';
-import { AffiliateCreator202607TokoProductMapperV2Response } from '../model/affiliateCreator/V202607/TokoProductMapperV2Response';
+import { AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsRequestBody } from '../model/affiliateCreator/V202607/GetTokopediaandTikTokShopProductIDMappingsRequestBody';
+import { AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsResponse } from '../model/affiliateCreator/V202607/GetTokopediaandTikTokShopProductIDMappingsResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliateCreatorV202607ApiApiKeys {
 }
@@ -35,19 +35,19 @@ export declare class AffiliateCreatorV202607Api {
     setApiKey(key: AffiliateCreatorV202607ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * This API for provide TikTok Shop format product id information by using Tokopedia format product id
-     * @summary TokoProductMapperV2
+     * Returns mappings from the specified Tokopedia product IDs to the corresponding TikTok Shop product IDs.
+     * @summary GetTokopediaandTikTokShopProductIDMappings
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param TokoProductMapperV2RequestBody
+     * @param GetTokopediaandTikTokShopProductIDMappingsRequestBody
      */
-    MapTokoProductPost(xTtsAccessToken: string, contentType: string, TokoProductMapperV2RequestBody?: AffiliateCreator202607TokoProductMapperV2RequestBody, options?: {
+    MapTokoProductPost(xTtsAccessToken: string, contentType: string, GetTokopediaandTikTokShopProductIDMappingsRequestBody?: AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliateCreator202607TokoProductMapperV2Response;
+        body: AffiliateCreator202607GetTokopediaandTikTokShopProductIDMappingsResponse;
     }>;
 }
 export declare const AffiliateCreatorV202607ApiOperationNames: {

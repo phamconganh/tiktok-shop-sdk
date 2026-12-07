@@ -17,10 +17,10 @@ import http from 'http';
 /* tslint:disable:no-unused-locals */
 import { AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsRequestBody } from '../model/affiliateCreator/V202409/CreatorSearchSampleApplicationFulfillmentsRequestBody';
 import { AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsResponse } from '../model/affiliateCreator/V202409/CreatorSearchSampleApplicationFulfillmentsResponse';
+import { AffiliateCreator202409MoveShowcaseProductstotheTopRequestBody } from '../model/affiliateCreator/V202409/MoveShowcaseProductstotheTopRequestBody';
+import { AffiliateCreator202409MoveShowcaseProductstotheTopResponse } from '../model/affiliateCreator/V202409/MoveShowcaseProductstotheTopResponse';
 import { AffiliateCreator202409RemoveShowcaseProductsRequestBody } from '../model/affiliateCreator/V202409/RemoveShowcaseProductsRequestBody';
 import { AffiliateCreator202409RemoveShowcaseProductsResponse } from '../model/affiliateCreator/V202409/RemoveShowcaseProductsResponse';
-import { AffiliateCreator202409TopShowcaseProductsRequestBody } from '../model/affiliateCreator/V202409/TopShowcaseProductsRequestBody';
-import { AffiliateCreator202409TopShowcaseProductsResponse } from '../model/affiliateCreator/V202409/TopShowcaseProductsResponse';
 
 import { ObjectSerializer, Authentication, VoidAuth, Interceptor } from '../model/models';
 
@@ -99,7 +99,7 @@ export class AffiliateCreatorV202409Api {
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
      * @param sortOrder The sort order for the field specified in the sort_field parameter.  Default: ASC Possible values: ASC: Ascending order DESC: Descending order
-     * @param sortField Some sorting fields are as follows: - expired_time: sort by left time to fulfill. - create_time: sort by fulfillment content create time. Default value  is expired_time.
+     * @param sortField Possible values: - expired_time: Sort by the remaining time to fulfill. - create_time: Sort by the fulfillment record creation time. Default: expired_time.
      * @param CreatorSearchSampleApplicationFulfillmentsRequestBody 
      */
     public async SampleApplicationsFulfillmentsSearchPost (xTtsAccessToken: string, contentType: string, sortOrder?: string, sortField?: string, CreatorSearchSampleApplicationFulfillmentsRequestBody?: AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202409CreatorSearchSampleApplicationFulfillmentsResponse;  }> {
@@ -260,13 +260,13 @@ export class AffiliateCreatorV202409Api {
         });
     }
     /**
-     * Use this API to move products to the top in a creator\'s showcase. The platform will return the error code and error message if the pinning operation fails.
-     * @summary TopShowcaseProducts
+     * Use this API to move products to the top of the authenticated creator\'s showcase. The platform will return the error code and error message if the pinning operation fails.
+     * @summary MoveShowcaseProductstotheTop
      * @param xTtsAccessToken 
      * @param contentType Allowed type: application/json
-     * @param TopShowcaseProductsRequestBody 
+     * @param MoveShowcaseProductstotheTopRequestBody 
      */
-    public async ShowcasesProductsTopPost (xTtsAccessToken: string, contentType: string, TopShowcaseProductsRequestBody?: AffiliateCreator202409TopShowcaseProductsRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202409TopShowcaseProductsResponse;  }> {
+    public async ShowcasesProductsTopPost (xTtsAccessToken: string, contentType: string, MoveShowcaseProductstotheTopRequestBody?: AffiliateCreator202409MoveShowcaseProductstotheTopRequestBody, options: {headers: {[name: string]: string}} = {headers: {}}) : Promise<{ response: http.IncomingMessage; body: AffiliateCreator202409MoveShowcaseProductstotheTopResponse;  }> {
         const localVarPath = this.basePath + '/affiliate_creator/202409/showcases/products/top';
         let localVarQueryParameters: any = {};
         let localVarHeaderParams: any = (<any>Object).assign({}, this._defaultHeaders);
@@ -302,7 +302,7 @@ export class AffiliateCreatorV202409Api {
             uri: localVarPath,
             useQuerystring: this._useQuerystring,
             json: true,
-            body: ObjectSerializer.serialize(TopShowcaseProductsRequestBody, "AffiliateCreator202409TopShowcaseProductsRequestBody")
+            body: ObjectSerializer.serialize(MoveShowcaseProductstotheTopRequestBody, "AffiliateCreator202409MoveShowcaseProductstotheTopRequestBody")
         };
 
         let authenticationPromise = Promise.resolve();
@@ -321,13 +321,13 @@ export class AffiliateCreatorV202409Api {
                     localVarRequestOptions.form = localVarFormParams;
                 }
             }
-            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202409TopShowcaseProductsResponse;  }>((resolve, reject) => {
+            return new Promise<{ response: http.IncomingMessage; body: AffiliateCreator202409MoveShowcaseProductstotheTopResponse;  }>((resolve, reject) => {
                 localVarRequest(localVarRequestOptions, (error, response, body) => {
                     if (error) {
                         reject(error);
                     } else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202409TopShowcaseProductsResponse");
+                            body = ObjectSerializer.deserialize(body, "AffiliateCreator202409MoveShowcaseProductstotheTopResponse");
                             resolve({ response: response, body: body });
                         } else {
                             reject(new HttpError(response, body, response.statusCode));

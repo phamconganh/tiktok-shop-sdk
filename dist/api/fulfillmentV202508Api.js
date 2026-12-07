@@ -71,7 +71,7 @@ class FulfillmentV202508Api {
     }
     /**
      * Enables a seller or warehouse to validate whether a tracking number is covered by TikTok Shipping (TTS) or Collection by TikTok (CBT).   Available only in the **US Market**.
-     * @summary TTSTrackingValidation
+     * @summary CheckTikTokShippingandCollectionbyTikTokCoverage
      * @param trackingNumber The tracking number provided by shipping provider
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -142,7 +142,7 @@ class FulfillmentV202508Api {
                     }
                     else {
                         if (response.statusCode && response.statusCode >= 200 && response.statusCode <= 299) {
-                            body = models_1.ObjectSerializer.deserialize(body, "Fulfillment202508TTSTrackingValidationResponse");
+                            body = models_1.ObjectSerializer.deserialize(body, "Fulfillment202508CheckTikTokShippingandCollectionbyTikTokCoverageResponse");
                             resolve({ response: response, body: body });
                         }
                         else {

@@ -12,7 +12,7 @@
 /// <reference types="node" />
 import http from 'http';
 import { Analytics202502GetLiveRoomCoreStatsResponse } from '../model/analytics/V202502/GetLiveRoomCoreStatsResponse';
-import { Analytics202502GetLiveRoomGMVTrendResponse } from '../model/analytics/V202502/GetLiveRoomGMVTrendResponse';
+import { Analytics202502GetLiveRoomGMVandOrderTrendsResponse } from '../model/analytics/V202502/GetLiveRoomGMVandOrderTrendsResponse';
 import { Analytics202502GetLiveRoomInteractiveTrendsResponse } from '../model/analytics/V202502/GetLiveRoomInteractiveTrendsResponse';
 import { Analytics202502GetLiveRoomProductStatsResponse } from '../model/analytics/V202502/GetLiveRoomProductStatsResponse';
 import { Analytics202502GetLiveRoomTrafficPerformanceResponse } from '../model/analytics/V202502/GetLiveRoomTrafficPerformanceResponse';
@@ -56,8 +56,8 @@ export declare class AnalyticsV202502Api {
     }>;
     /**
      * Returns GMV trend performance points for the specified live room, including GMV and created-order trend values.
-     * @summary GetLiveRoomGMVTrend
-     * @param liveRoomId live stream room id
+     * @summary GetLiveRoomGMVandOrderTrends
+     * @param liveRoomId The ID of a live room owned by the authenticated creator.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -67,12 +67,12 @@ export declare class AnalyticsV202502Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Analytics202502GetLiveRoomGMVTrendResponse;
+        body: Analytics202502GetLiveRoomGMVandOrderTrendsResponse;
     }>;
     /**
      * Returns interactive trend performance points for the specified live room, including watch, comment, and share counts.
      * @summary GetLiveRoomInteractiveTrends
-     * @param liveRoomId live stream room id
+     * @param liveRoomId The ID of the live room owned by the authenticated creator.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */
@@ -85,7 +85,7 @@ export declare class AnalyticsV202502Api {
         body: Analytics202502GetLiveRoomInteractiveTrendsResponse;
     }>;
     /**
-     * Returns the product list for the specified live room, including product IDs, names, GMV, unit price, inventory counts, and click counts.
+     * Returns product performance statistics for the specified live room, including product IDs, names, GMV, unit price, inventory counts, and click counts. The live room must belong to the creator associated with the access token.
      * @summary GetLiveRoomProductStats
      * @param liveRoomId live stream room id
      * @param xTtsAccessToken
@@ -100,7 +100,7 @@ export declare class AnalyticsV202502Api {
         body: Analytics202502GetLiveRoomProductStatsResponse;
     }>;
     /**
-     * Returns traffic performance for the specified live room, including source and sub-source watch counts for distribution analysis.
+     * Returns traffic performance for a live room owned by the authenticated creator, including watch counts grouped by primary traffic source and sub-source for distribution analysis.
      * @summary GetLiveRoomTrafficPerformance
      * @param liveRoomId live stream room id
      * @param xTtsAccessToken
@@ -132,7 +132,7 @@ export declare class AnalyticsV202502Api {
     /**
      * Returns viewer count trend data points for the specified live room, grouped by online, entering, and leaving viewers.
      * @summary GetLiveRoomViewTrends
-     * @param liveRoomId The ID of the live stream room whose viewer trend data is requested.
+     * @param liveRoomId The ID of the live streaming room whose viewer trend data is requested. The live room must be associated with the authorized creator.
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
      */

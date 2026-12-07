@@ -15,6 +15,9 @@ export declare class Analytics202510GetShopLIVEMinutePerformanceResponseDataPerf
     * The total number of customers who placed orders within this interval, including customers who made returns or refunds.
     */
     'customers'?: number;
+    /**
+    * The total amount paid for orders placed directly within this interval, including returns and refunds.
+    */
     'gmv'?: Analytics202510GetShopLIVEMinutePerformanceResponseDataPerformanceIntervalsSalesGmv;
     /**
     * The number of items sold directly within this interval.

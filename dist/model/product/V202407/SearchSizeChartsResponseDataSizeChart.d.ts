@@ -10,11 +10,28 @@
  * Do not edit the class manually.
  */
 import { Product202407SearchSizeChartsResponseDataSizeChartImages } from './SearchSizeChartsResponseDataSizeChartImages';
+import { Product202407SearchSizeChartsResponseDataSizeChartSizeChartDatas } from './SearchSizeChartsResponseDataSizeChartSizeChartDatas';
 export declare class Product202407SearchSizeChartsResponseDataSizeChart {
     /**
     * The list of images included in a size chart.
     */
     'images'?: Array<Product202407SearchSizeChartsResponseDataSizeChartImages>;
+    /**
+    * Leaf category IDs applicable to this size chart.
+    */
+    'relatedCategoryIds'?: Array<string>;
+    /**
+    * Localized structured size chart data. Each item contains a locale and the structured data for that locale.
+    */
+    'sizeChartDatas'?: Array<Product202407SearchSizeChartsResponseDataSizeChartSizeChartDatas>;
+    /**
+    * Filter size charts by usage mode. Possible values: REUSABLE_TEMPLATE: A size chart template that can be reused across multiple products. PRODUCT_SCOPED: A size chart created for and used by a single product. If omitted, the existing search behavior is preserved.
+    */
+    'sizeChartMode'?: string;
+    /**
+    * Target country or market codes recorded for this size chart, used for localized content and images. The list may include historical targets. Omitted when no target regions are recorded; omission does not mean worldwide support. This field does not determine product publishing eligibility.
+    */
+    'targetRegions'?: Array<string>;
     /**
     * The size chart template ID.
     */

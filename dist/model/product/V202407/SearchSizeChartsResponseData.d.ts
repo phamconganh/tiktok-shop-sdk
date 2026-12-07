@@ -12,7 +12,7 @@
 import { Product202407SearchSizeChartsResponseDataSizeChart } from './SearchSizeChartsResponseDataSizeChart';
 export declare class Product202407SearchSizeChartsResponseData {
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the `page_token` parameter of your request if the current response does not return all the results.
+    * An opaque token used to retrieve the next page of a paginated result set. If this value is non-empty, pass it in the `page_token` parameter of the next request. An empty value means there are no more results.
     */
     'nextPageToken'?: string;
     /**

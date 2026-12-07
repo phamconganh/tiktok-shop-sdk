@@ -11,6 +11,9 @@
  */
 import { Product202604GetOpportunityDetailResponseDataOpportunity } from './GetOpportunityDetailResponseDataOpportunity';
 export declare class Product202604GetOpportunityDetailResponseData {
+    /**
+    * Detailed opportunity information, including basic details, market and content data, listing criteria, and the recommended action.
+    */
     'opportunity'?: Product202604GetOpportunityDetailResponseDataOpportunity;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

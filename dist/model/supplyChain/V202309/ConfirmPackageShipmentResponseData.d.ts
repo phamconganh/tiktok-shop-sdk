@@ -12,7 +12,7 @@
 import { SupplyChain202309ConfirmPackageShipmentResponseDataErrors } from './ConfirmPackageShipmentResponseDataErrors';
 export declare class SupplyChain202309ConfirmPackageShipmentResponseData {
     /**
-    * Error list
+    * List of packages that were not confirmed, with failure information for each package. This field is omitted when every package is confirmed.
     */
     'errors'?: Array<SupplyChain202309ConfirmPackageShipmentResponseDataErrors>;
     /**

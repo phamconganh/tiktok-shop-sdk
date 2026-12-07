@@ -11,8 +11,10 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { AffiliatePartner202603SearchTapAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202603/SearchTapAffiliateOrdersRequestBody';
-import { AffiliatePartner202603SearchTapAffiliateOrdersResponse } from '../model/affiliatePartner/V202603/SearchTapAffiliateOrdersResponse';
+import { AffiliatePartner202603SearchCAPAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202603/SearchCAPAffiliateOrdersRequestBody';
+import { AffiliatePartner202603SearchCAPAffiliateOrdersResponse } from '../model/affiliatePartner/V202603/SearchCAPAffiliateOrdersResponse';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody } from '../model/affiliatePartner/V202603/SearchTAPAffiliateOrdersRequestBody';
+import { AffiliatePartner202603SearchTAPAffiliateOrdersResponse } from '../model/affiliatePartner/V202603/SearchTAPAffiliateOrdersResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum AffiliatePartnerV202603ApiApiKeys {
 }
@@ -35,27 +37,47 @@ export declare class AffiliatePartnerV202603Api {
     setApiKey(key: AffiliatePartnerV202603ApiApiKeys, value: string): void;
     addInterceptor(interceptor: Interceptor): void;
     /**
-     * TAP can use this API to retrieve a list of affiliate orders and track the affiliate conversions.
-     * @summary SearchTapAffiliateOrders
+     * Search affiliate orders for an MCN (Creator Agency Partner) within the specified or default creation-time range. When multiple request-body filters are provided, `order_id`, `product_id`, `settle_status`, and the creation-time range are combined using AND semantics, so an order must match every supplied filter.
+     * @summary SearchCAPAffiliateOrders
      * @param pageSize The default is 20, it must be positive integer, the range is 1-100
      * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
-     * @param pageToken The next page token
-     * @param SearchTapAffiliateOrdersRequestBody
+     * @param pageToken Pagination token returned in &#x60;next_page_token&#x60; from the previous response. The token contains only the search-after sort position; it does not preserve the search filters or &#x60;page_size&#x60;. Omit this parameter for the first page. For each subsequent page, pass the returned token, provide a valid &#x60;page_size&#x60;, and resend the same partner authorization context and request-body filters used for the first page. The &#x60;page_size&#x60; value can be set independently for each page. For stable pagination, explicitly provide the same fixed &#x60;create_time_ge&#x60; and &#x60;create_time_lt&#x60; values on every request instead of relying on the rolling default time range.
+     * @param SearchCAPAffiliateOrdersRequestBody
      */
-    OrdersSearchPost(pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchTapAffiliateOrdersRequestBody?: AffiliatePartner202603SearchTapAffiliateOrdersRequestBody, options?: {
+    CapOrderSearchPost(pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchCAPAffiliateOrdersRequestBody?: AffiliatePartner202603SearchCAPAffiliateOrdersRequestBody, options?: {
         headers: {
             [name: string]: string;
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: AffiliatePartner202603SearchTapAffiliateOrdersResponse;
+        body: AffiliatePartner202603SearchCAPAffiliateOrdersResponse;
+    }>;
+    /**
+     * TAP can use this API to retrieve a list of affiliate orders and track the affiliate conversions.
+     * @summary SearchTAPAffiliateOrders
+     * @param pageSize The default is 20, it must be positive integer, the range is 1-100
+     * @param categoryAssetCipher The partner identifier used in API requests. Retrieve this value by using the [Get Authorized Category Assets API](https://partner.tiktokshop.com/docv2/page/666012dd609d4402cc3be995).
+     * @param xTtsAccessToken
+     * @param contentType Allowed type: application/json
+     * @param pageToken The pagination token returned in &#x60;next_page_token&#x60; from the previous response. When paginating, provide &#x60;create_time_ge&#x60; and &#x60;create_time_lt&#x60; in the first request, then pass this token and reuse the same &#x60;campaign_id&#x60; (if specified), &#x60;create_time_ge&#x60;, and &#x60;create_time_lt&#x60; values in every subsequent request.
+     * @param SearchTAPAffiliateOrdersRequestBody
+     */
+    OrdersSearchPost(pageSize: number, categoryAssetCipher: string, xTtsAccessToken: string, contentType: string, pageToken?: string, SearchTAPAffiliateOrdersRequestBody?: AffiliatePartner202603SearchTAPAffiliateOrdersRequestBody, options?: {
+        headers: {
+            [name: string]: string;
+        };
+    }): Promise<{
+        response: http.IncomingMessage;
+        body: AffiliatePartner202603SearchTAPAffiliateOrdersResponse;
     }>;
 }
 export declare const AffiliatePartnerV202603ApiOperationNames: {
+    readonly CapOrderSearchPost: "CapOrderSearchPost";
     readonly OrdersSearchPost: "OrdersSearchPost";
 };
 export type AffiliatePartnerV202603ApiOperationTypes = {
+    CapOrderSearchPost: AffiliatePartnerV202603Api['CapOrderSearchPost'];
     OrdersSearchPost: AffiliatePartnerV202603Api['OrdersSearchPost'];
 };

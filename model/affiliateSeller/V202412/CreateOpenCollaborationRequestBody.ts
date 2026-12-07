@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class AffiliateSeller202412CreateOpenCollaborationRequestBody {
     /**
-    * The desired commission rate for the open collaboration. The desired commission rate is expressed in hundredths of a percent. For example, `3587` is a commission rate of `35.87%`. This value must a minimum of `100`.
+    * The commission rate for the open collaboration, expressed in hundredths of a percent. For example, `3587` represents `35.87%`. The value must be from `100` to `8000`, inclusive.
     */
     'commissionRate'?: number;
     /**
-    * The product ID for adding to the affiliate open collaboration.
+    * The product ID to add to the affiliate open collaboration. Submit one product per request.
     */
     'productId'?: string;
 

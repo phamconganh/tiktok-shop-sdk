@@ -18,17 +18,29 @@ export declare class AffiliateCreator202501CreatorSelectAffiliateProductRequestB
     * The categories\' unique IDs of the searched product needed to be limited in this param Prerequisites: - The length of category_ids is less than 1000
     */
     'categoryIds'?: Array<string>;
+    /**
+    * The commission rate range of the searched product needed to be limited
+    */
     'commissionRateRange'?: AffiliateCreator202501CreatorSelectAffiliateProductRequestBodyFilterParamsCommissionRateRange;
     /**
     * The list of product pool IDs. A product pool is edited by the operations, corresponding to a bunch of product IDs. The product pool IDs will be provided by the operations offline.  Notice: Currently, if no title_keyword is given, only 1 pool_id is supported. So in this situation, the length of this field should be 1, otherwise we will only use the first pool.
     */
     'poolIds'?: Array<string>;
+    /**
+    * The sale price range of the searched product needed to be limited
+    */
     'priceRange'?: AffiliateCreator202501CreatorSelectAffiliateProductRequestBodyFilterParamsPriceRange;
     /**
     * The exact product IDs the search needs. If this field is not empty, we will ignore other fields Prereqsites: The length of product_ids should be less or equal than 50
     */
     'productIds'?: Array<string>;
+    /**
+    * The shop rating range of the searched product needed to be limited
+    */
     'shopRatingRange'?: AffiliateCreator202501CreatorSelectAffiliateProductRequestBodyFilterParamsShopRatingRange;
+    /**
+    * The sales volume range of the searched product needed to be limited
+    */
     'soldQuantityRange'?: AffiliateCreator202501CreatorSelectAffiliateProductRequestBodyFilterParamsSoldQuantityRange;
     /**
     * The keyword of product name, which will be used for fuzzy search on products. There is no limit to the language of product name Prerequisites: - A keyword must have at least 1 character and no more than 255 characters.

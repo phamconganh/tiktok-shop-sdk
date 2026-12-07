@@ -11,7 +11,7 @@
  */
 /// <reference types="node" />
 import http from 'http';
-import { Fulfillment202508TTSTrackingValidationResponse } from '../model/fulfillment/V202508/TTSTrackingValidationResponse';
+import { Fulfillment202508CheckTikTokShippingandCollectionbyTikTokCoverageResponse } from '../model/fulfillment/V202508/CheckTikTokShippingandCollectionbyTikTokCoverageResponse';
 import { Authentication, Interceptor } from '../model/models';
 export declare enum FulfillmentV202508ApiApiKeys {
 }
@@ -35,7 +35,7 @@ export declare class FulfillmentV202508Api {
     addInterceptor(interceptor: Interceptor): void;
     /**
      * Enables a seller or warehouse to validate whether a tracking number is covered by TikTok Shipping (TTS) or Collection by TikTok (CBT).   Available only in the **US Market**.
-     * @summary TTSTrackingValidation
+     * @summary CheckTikTokShippingandCollectionbyTikTokCoverage
      * @param trackingNumber The tracking number provided by shipping provider
      * @param xTtsAccessToken
      * @param contentType Allowed type: application/json
@@ -47,7 +47,7 @@ export declare class FulfillmentV202508Api {
         };
     }): Promise<{
         response: http.IncomingMessage;
-        body: Fulfillment202508TTSTrackingValidationResponse;
+        body: Fulfillment202508CheckTikTokShippingandCollectionbyTikTokCoverageResponse;
     }>;
 }
 export declare const FulfillmentV202508ApiOperationNames: {

@@ -13,11 +13,11 @@ import { Finance202501GetTransactionsbyStatementResponseDataTotalSettlementBreak
 import { Finance202501GetTransactionsbyStatementResponseDataTransactions } from './GetTransactionsbyStatementResponseDataTransactions';
 export declare class Finance202501GetTransactionsbyStatementResponseData {
     /**
-    * The time when the statement was generated. Unix timestamp.  Statements are generated daily at 00:00 UTC.
+    * The time when the statement was generated, as a Unix timestamp in seconds. Statements are generated daily at 00:00 UTC.
     */
     'createTime'?: number;
     /**
-    * The three-digit currency code in ISO 4217 format.
+    * The three-letter currency code in ISO 4217 format.
     */
     'currency'?: string;
     /**
@@ -25,7 +25,7 @@ export declare class Finance202501GetTransactionsbyStatementResponseData {
     */
     'id'?: string;
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the `page_token` parameter of your request if the current response does not return all the results.
+    * An opaque token used to retrieve the next page of a paginated result set. If this value is present and non-empty, provide it in the `page_token` parameter of your next request. If this value is absent or empty, there are no more results to retrieve.
     */
     'nextPageToken'?: string;
     /**
@@ -48,6 +48,9 @@ export declare class Finance202501GetTransactionsbyStatementResponseData {
     * The total settlement amount.  Formula: total_revenue_amount - total_shipping_cost_amount - total_fee_tax_amount - total_adjustment_amount
     */
     'totalSettlementAmount'?: string;
+    /**
+    * An object containing the amounts that directly contribute to `total_settlement_amount`.
+    */
     'totalSettlementBreakdown'?: Finance202501GetTransactionsbyStatementResponseDataTotalSettlementBreakdown;
     /**
     * The list of transaction records in the statement. Each transaction corresponds to an order, an adjustment, or a reserve-related transaction.

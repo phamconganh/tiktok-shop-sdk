@@ -39,7 +39,7 @@ export declare class AffiliateSellerV202511Api {
      * @summary UploadMessageImage
      * @param xTtsAccessToken
      * @param contentType Allowed type: multipart/form-data
-     * @param data The format of the image must be jpg, gif, webp, or png. The size of the image must not exceed 10MB.
+     * @param data The format of the image must be jpg, gif, webp, or png. The size of the image must not exceed 10MB. Zero-byte files are rejected.
      */
     ImagesUploadPost(xTtsAccessToken: string, contentType: string, data?: RequestFile, options?: {
         headers: {

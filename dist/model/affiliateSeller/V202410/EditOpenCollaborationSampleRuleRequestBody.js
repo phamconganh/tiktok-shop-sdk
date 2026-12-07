@@ -26,6 +26,11 @@ AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBody.attributeTypeMap
         "type": "string"
     },
     {
+        "name": "refundableSampleRule",
+        "baseName": "refundable_sample_rule",
+        "type": "AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodyRefundableSampleRule"
+    },
+    {
         "name": "sampleRule",
         "baseName": "sample_rule",
         "type": "AffiliateSeller202410EditOpenCollaborationSampleRuleRequestBodySampleRule"

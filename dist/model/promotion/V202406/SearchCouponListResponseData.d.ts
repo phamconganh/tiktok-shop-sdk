@@ -16,11 +16,11 @@ export declare class Promotion202406SearchCouponListResponseData {
     */
     'coupons'?: Array<Promotion202406SearchCouponListResponseDataCoupons>;
     /**
-    * Page cursor for next request. The last page returns \"\".
+    * Cursor for the next page. If this field is present and non-empty, pass its value as `page_token` in the next request. Stop pagination when this field is absent or empty.
     */
     'nextPageToken'?: string;
     /**
-    * Total coupon count.
+    * Total number of coupon records matching the supplied filters. This value can be greater than the number of entries in coupons.
     */
     'totalCount'?: number;
     static discriminator: string | undefined;

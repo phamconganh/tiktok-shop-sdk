@@ -51,6 +51,16 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
         "type": "string"
     },
     {
+        "name": "aiBusinessAutopilotMarketingCost",
+        "baseName": "ai_business_autopilot_marketing_cost",
+        "type": "string"
+    },
+    {
+        "name": "autoPostShoppableVideoCommissionFee",
+        "baseName": "auto_post_shoppable_video_commission_fee",
+        "type": "string"
+    },
+    {
         "name": "bonusCashbackServiceFeeAmount",
         "baseName": "bonus_cashback_service_fee_amount",
         "type": "string"
@@ -186,6 +196,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
         "type": "string"
     },
     {
+        "name": "insuranceClaimAdjustmentAmount",
+        "baseName": "insurance_claim_adjustment_amount",
+        "type": "string"
+    },
+    {
         "name": "insuranceFee",
         "baseName": "insurance_fee",
         "type": "string"
@@ -198,6 +213,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
     {
         "name": "mallServiceFeeAmount",
         "baseName": "mall_service_fee_amount",
+        "type": "string"
+    },
+    {
+        "name": "newCustomerGrowthPackageFee",
+        "baseName": "new_customer_growth_package_fee",
         "type": "string"
     },
     {
@@ -236,6 +256,11 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
         "type": "string"
     },
     {
+        "name": "sellerFundedUserSpointServiceFee",
+        "baseName": "seller_funded_user_spoint_service_fee",
+        "type": "string"
+    },
+    {
         "name": "sellerGrowthFeeAmount",
         "baseName": "seller_growth_fee_amount",
         "type": "string"
@@ -266,8 +291,23 @@ Finance202501GetTransactionsbyStatementResponseDataTransactionsFeeTaxBreakdownFe
         "type": "string"
     },
     {
+        "name": "smartShippingFeeAmount",
+        "baseName": "smart_shipping_fee_amount",
+        "type": "string"
+    },
+    {
+        "name": "storeGmvGrowthPackageFee",
+        "baseName": "store_gmv_growth_package_fee",
+        "type": "string"
+    },
+    {
         "name": "tapShopAdsCommission",
         "baseName": "tap_shop_ads_commission",
+        "type": "string"
+    },
+    {
+        "name": "targetProductGmvGrowthPackageFee",
+        "baseName": "target_product_gmv_growth_package_fee",
         "type": "string"
     },
     {

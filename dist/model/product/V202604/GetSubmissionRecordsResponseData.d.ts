@@ -11,6 +11,9 @@
  */
 import { Product202604GetSubmissionRecordsResponseDataData } from './GetSubmissionRecordsResponseDataData';
 export declare class Product202604GetSubmissionRecordsResponseData {
+    /**
+    * The submission records and pagination information returned for this request.
+    */
     'data'?: Product202604GetSubmissionRecordsResponseDataData;
     static discriminator: string | undefined;
     static attributeTypeMap: Array<{

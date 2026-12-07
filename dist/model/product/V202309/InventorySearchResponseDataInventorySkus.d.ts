@@ -20,6 +20,9 @@ export declare class Product202309InventorySearchResponseDataInventorySkus {
     * An internal code/name for managing SKUs, not visible to buyers.
     */
     'sellerSku'?: string;
+    /**
+    * The distribution of the total available inventory for the SKU across different channels.
+    */
     'totalAvailableInventoryDistribution'?: Product202309InventorySearchResponseDataInventorySkusTotalAvailableInventoryDistribution;
     /**
     * The total number of units available for ordering across all warehouses. It is the sum of the `warehouse_inventory.available_quantity` values in all warehouses.

@@ -9,11 +9,16 @@
  * https://openapi-generator.tech
  * Do not edit the class manually.
  */
+import { Product202509EditProductRequestBodyProductAttributesValuesMetricStandardInfo } from './EditProductRequestBodyProductAttributesValuesMetricStandardInfo';
 export declare class Product202509EditProductRequestBodyProductAttributesValues {
     /**
     * The ID of the product attribute value. This is either a built-in product attribute value ID from [Get Attributes API](https://partner.tiktokshop.com/docv2/page/6509c5784a0bb702c0561cc8) or a custom product attribute value ID returned after calling [Create Product API](https://partner.tiktokshop.com/docv2/page/6502fc8da57708028b42b18a).
     */
     'id'?: string;
+    /**
+    * Defines the measurement template information used to describe the measurement standards and metric values configured for the product.
+    */
+    'metricStandardInfo'?: Product202509EditProductRequestBodyProductAttributesValuesMetricStandardInfo;
     /**
     * A self-defined custom product attribute value if the built-in values do not satisfy your needs. The system will auto-generate an ID after editing.  **Note**:  - No duplicates allowed under the same attribute. - Max length: 2000 characters
     */

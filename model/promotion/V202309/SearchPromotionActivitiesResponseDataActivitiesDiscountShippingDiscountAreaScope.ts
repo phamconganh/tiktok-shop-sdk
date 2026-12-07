@@ -18,7 +18,7 @@ export class Promotion202309SearchPromotionActivitiesResponseDataActivitiesDisco
     */
     'specificAreas'?: Array<string>;
     /**
-    * The (buyer\'s) geographical area to which the promotion activity applies. ​- `WHOLE`: Promotion activity applies to all areas to which the seller offers fulfillment.  - `SPECIFIC_AREAS`: Only applies to specific fulfillment areas, as defined in `area_scope.specific_areas`
+    * The buyer\'s geographical area to which the promotion activity applies. - `WHOLE`: The promotion activity applies to all areas to which the seller offers fulfillment. - `SPECIFIC_AREAS`: The promotion activity applies only to fulfillment areas listed in `area_scope.specific_areas`.
     */
     'type'?: string;
 

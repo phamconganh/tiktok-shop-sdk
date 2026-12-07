@@ -46,6 +46,11 @@ Fulfillment202309CreatePackagesRequestBody.attributeTypeMap = [
         "type": "string"
     },
     {
+        "name": "warehouseId",
+        "baseName": "warehouse_id",
+        "type": "string"
+    },
+    {
         "name": "weight",
         "baseName": "weight",
         "type": "Fulfillment202309CreatePackagesRequestBodyWeight"

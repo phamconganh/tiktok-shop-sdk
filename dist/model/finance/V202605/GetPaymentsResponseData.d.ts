@@ -12,7 +12,7 @@
 import { Finance202605GetPaymentsResponseDataPayments } from './GetPaymentsResponseDataPayments';
 export declare class Finance202605GetPaymentsResponseData {
     /**
-    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the `page_token` parameter of your request if the current response does not return all the results.
+    * An opaque token used to retrieve the next page of a paginated result set. Provide this value in the `page_token` parameter of your request if the current response does not return all the results. An empty string means there is no next page.
     */
     'nextPageToken'?: string;
     /**

@@ -14,11 +14,11 @@ import { RequestFile } from '../../models';
 
 export class AffiliateSeller202508GetMarketplaceCreatorPerformanceResponseDataCreatorFollowerLocation {
     /**
-    * The location, use [TWO-LETTER STATE AND TERRITORY ABBREVIATIONS](https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/appendix_a.html)
+    * follower state‑level location
     */
     'key'?: string;
     /**
-    * The proportion of followers from this location, expressed as a decimal (e.g., 0.3705 = 37.05%).
+    * The proportion of followers from this location, expressed as a percentage value (e.g., 3705 = 37.05%).
     */
     'value'?: string;
 

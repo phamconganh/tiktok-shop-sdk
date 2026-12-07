@@ -11,31 +11,47 @@
  */
 
 import { RequestFile } from '../../models';
+import { Promotion202406GetCouponResponseDataCouponAutoRenewal } from './GetCouponResponseDataCouponAutoRenewal';
 import { Promotion202406GetCouponResponseDataCouponClaimDuration } from './GetCouponResponseDataCouponClaimDuration';
 import { Promotion202406GetCouponResponseDataCouponDiscount } from './GetCouponResponseDataCouponDiscount';
 import { Promotion202406GetCouponResponseDataCouponLiveTasks } from './GetCouponResponseDataCouponLiveTasks';
 import { Promotion202406GetCouponResponseDataCouponRedemptionDuration } from './GetCouponResponseDataCouponRedemptionDuration';
+import { Promotion202406GetCouponResponseDataCouponReviewRequirement } from './GetCouponResponseDataCouponReviewRequirement';
 import { Promotion202406GetCouponResponseDataCouponThreshold } from './GetCouponResponseDataCouponThreshold';
 import { Promotion202406GetCouponResponseDataCouponUsageLimits } from './GetCouponResponseDataCouponUsageLimits';
 import { Promotion202406GetCouponResponseDataCouponUsageStats } from './GetCouponResponseDataCouponUsageStats';
 
 export class Promotion202406GetCouponResponseDataCoupon {
+    /**
+    * Automatic-renewal configuration and linked coupons, when returned by the coupon detail. Omission does not imply that renewal is enabled. The linked coupon IDs identify separate coupons whose own details can be queried.
+    */
+    'autoRenewal'?: Promotion202406GetCouponResponseDataCouponAutoRenewal;
+    /**
+    * Claimable period of the coupon.
+    */
     'claimDuration'?: Promotion202406GetCouponResponseDataCouponClaimDuration;
     /**
-    * The UNIX timestamp of when the coupon was created.
+    * The UNIX timestamp, in milliseconds, when the coupon was created.
     */
     'createTime'?: number;
     /**
-    * The system where the coupon is created: - `SELLER_CENTER`: Created via the Promotions section of TikTok Seller Center. - `SELLER_APP`: Created via the TikTok Seller Mobile App. - `TTS_CRM`: Created via the TikTok Shop CRM.
+    * The system where the coupon is created: - `SELLER_CENTER`: Created via the Promotions section of TikTok Seller Center. - `SELLER_APP`: Created via the TikTok Seller Mobile App. - `TTS_CRM`: Created via the TikTok Shop CRM. - `OPENAPI`: Created through an Open API integration.
     */
     'creationSource'?: string;
+    /**
+    * Creator OpenID of the creator bound to a CREATOR_EXCLUSIVE coupon, encoded for the current application. Returned only when a canonical creator binding is available. Use the same application\'s OpenID when creating a coupon for this creator.
+    */
+    'creatorOpenId'?: string;
+    /**
+    * The coupon discount configuration, including type, reduction_amount, percentage, and max_discount.
+    */
     'discount'?: Promotion202406GetCouponResponseDataCouponDiscount;
     /**
-    * The channels in which the coupons can be displayed or distributed: - `ALL`: All channels. - `SHOPPING_CENTER`: Only in TikTok Shop shopping center. - `CHAT`: Only in TT chat. - `LIVE`: Only in TT live. - `PRIVATE`: For promotion code. TikTok users won\'t know the codes until you show them. - `VIDEO`: Only in short videos. - `SHOWCASE`: Only in showcases.
+    * The channels in which the coupons can be displayed or distributed: - `ALL`: All channels. - `SHOPPING_CENTER`: Only in TikTok Shop shopping center. - `CHAT`: Only in TT chat. - `LIVE`: Only in TT live. - `PRIVATE`: For promotion code. TikTok users won\'t know the codes until you show them. - `PRIVATE_WITH_ALLOW`: A private display-channel value returned for a regular coupon. - `VIDEO`: Only in short videos. - `SHOWCASE`: Only in showcases. For a REGULAR coupon, an empty list represents the Seller Center All channels setting. Create Coupon and Update Coupon accept only their documented configurable channel values.
     */
     'displayChannels'?: Array<string>;
     /**
-    * The display type of coupons. Values: - `REGULAR`: Regular coupons which are displayed to TikTok users across all display locations available in TTS, including PLPs, PDPs, TikTok Videos, LIVE Rooms, Creator Showcases, and may be shared via TTS Customer Support instant messages. Includes coupons which target select customer segments. - `LIVE`: Coupons which are only displayed to TikTok users in LIVE Rooms. - `CREATOR_EXCLUSIVE`: Coupons that can be claimed through the display channels of the specified creator, such as their LIVE Rooms, and their Creator Showcase. - `CHAT`: Exclusive coupons that may be sent to customers via TTS customer support chat messages, but are not displayed in other display locations. - `PROMO_CODE`: Promo codes do not have dedicated display locations on TikTok, but may be shared with customers in LIVEs, in TikTok videos, or other social media platforms. They can be claimed by customers entering a claim code at checkout or by customers that use a custom promo code landing page URL.   
+    * The display type of coupons. Values: - `REGULAR`: Regular coupons which are displayed to TikTok users across all display locations available in TTS, including PLPs, PDPs, TikTok Videos, LIVE Rooms, Creator Showcases, and may be shared via TTS Customer Support instant messages. Includes coupons which target select customer segments. - `LIVE`: Coupons which are only displayed to TikTok users in LIVE Rooms. - `CREATOR_EXCLUSIVE`: Coupons that can be claimed through the display channels of the specified creator, such as their LIVE Rooms, and their Creator Showcase. - `CHAT`: Exclusive coupons that may be sent to customers via TTS customer support chat messages, but are not displayed in other display locations. - `PROMO_CODE`: Promo codes do not have dedicated display locations on TikTok, but may be shared with customers in LIVEs, in TikTok videos, or other social media platforms. They can be claimed by customers entering a claim code at checkout or by customers that use a custom promo code landing page URL. - `FOLLOWER`: Coupons whose claim eligibility requires following the shop. - `REVIEW`: Coupons awarded for meeting the configured product-review requirement.
     */
     'displayType'?: string;
     /**
@@ -43,7 +59,11 @@ export class Promotion202406GetCouponResponseDataCoupon {
     */
     'id'?: string;
     /**
-    * The tasks which the shopper must fulfill before claiming the coupon distributed in TikTok live. Only exists for LIVE coupons in the US and the UK.
+    * Claim eligibility for an interactive LIVE coupon. ALL: all eligible viewers. FOLLOWERS: viewers who follow the LIVE host. WINNERS: viewers selected as winners of the LIVE interaction. Task-based LIVE coupons use live_tasks instead; this field is omitted for them.
+    */
+    'liveEligibility'?: string;
+    /**
+    * Tasks a shopper must fulfill before claiming a task-based LIVE coupon, where supported by the shop market. Interactive LIVE coupons expose live_eligibility separately.
     */
     'liveTasks'?: Array<Promotion202406GetCouponResponseDataCouponLiveTasks>;
     /**
@@ -55,37 +75,58 @@ export class Promotion202406GetCouponResponseDataCoupon {
     */
     'productScope'?: string;
     /**
-    * Promotion code. The string contains only Unicode letters or digits. The length of the string is in the range of `[6, 12]`.
+    * Promotion code. Returned only when `display_type == \'PROMO_CODE\'`. The string contains only Unicode letters or digits. The length of the string is in the range of `[6, 12]`.
     */
     'promoCode'?: string;
+    /**
+    * Period during which the coupon can be redeemed (i.e. applied to an order).
+    */
     'redemptionDuration'?: Promotion202406GetCouponResponseDataCouponRedemptionDuration;
+    /**
+    * Product-review eligibility for a REVIEW coupon, when returned. This describes which purchased products must be reviewed; the coupon redemption scope remains defined by product_scope and product_ids on the coupon.
+    */
+    'reviewRequirement'?: Promotion202406GetCouponResponseDataCouponReviewRequirement;
     /**
     * Custom terms & conditions optionally uploaded by the seller when configuring the coupon.
     */
     'sellerTnc'?: string;
     /**
-    * Coupon\'s promotion status. Values: - `NOT_START`: Not available to TikTok users until the coupon\'s configured start time. - `ONGOING`: Available to TikTok users. - `EXPIRED`: Not available to TikTok users because it has expired. - `DEACTIVATED`: Deactivated by the seller and is not available to TikTok users.    
+    * Coupon\'s promotion status. Values: - `NOT_START`: Not available to TikTok users until the coupon\'s configured start time. - `ONGOING`: Available to TikTok users. - `EXPIRED`: Not available to TikTok users because it has expired. - `DEACTIVATED`: Deactivated by the seller and is not available to TikTok users.
     */
     'status'?: string;
     /**
-    * The target buyer segment of the coupon. Possible enumerations are: - `ALL`: May be discovered and claimed by all TTS buyers. - `NEW`:Customers who have never purchased from your shop. - `REPEAT_CUSTOMERS`: People who have previously placed orders in your shop and made another purchase within certain days(30 days for non-US and 90 days for US). - `RECENT_CUSTOMERS`: People who have made their first purchase in your shop in the past certain days(30 days for non-US and 90 days for US). - `FREQUENT_CUSTOMERS`: Customers with more than 1 purchase within the last 90 days. - `LAPSED_CUSTOMERS`: Customers with at least 1 purchase in the past 365 days but no purchases within the last certain days(90 days for non-US and 30 days for US). - `NEW_FOLLOWERS`: People who started following the TikTok account of your shop in the past 30 days. - `EXISTING_ACTIVE_FOLLOWERS`: People who followed the TikTok account of your shop and engaged with your shop through LIVE, short videos or product cards in the past 30 days. 
+    * The target buyer segment of the coupon. Possible enumerations are: - `ALL`: May be discovered and claimed by all TTS buyers. - `NEW`:Customers who have never purchased from your shop. - `PURCHASE_CUSTOMERS`: Customers who have previously purchased from the shop, using the existing coupon audience qualification for the shop market. - `REPEAT_CUSTOMERS`: People who have previously placed orders in your shop and made another purchase within certain days(30 days for non-US and 90 days for US). - `RECENT_CUSTOMERS`: People who have made their first purchase in your shop in the past certain days(30 days for non-US and 90 days for US). - `FREQUENT_CUSTOMERS`: Customers with more than 1 purchase within the last 90 days. - `LAPSED_CUSTOMERS`: Customers with at least 1 purchase in the past 365 days but no purchases within the last certain days(90 days for non-US and 30 days for US). - `NEW_FOLLOWERS`: People who started following the TikTok account of your shop in the past 30 days. - `EXISTING_ACTIVE_FOLLOWERS`: People who followed the TikTok account of your shop and engaged with your shop through LIVE, short videos or product cards in the past 30 days.
     */
     'targetBuyerSegment'?: string;
+    /**
+    * Optional minimum purchase criteria that must be met in order to receive the coupon\'s discount.
+    */
     'threshold'?: Promotion202406GetCouponResponseDataCouponThreshold;
     /**
     * Seller-specified title of the coupon.
     */
     'title'?: string;
     /**
-    * The UNIX timestamp of when the coupon was updated.
+    * The UNIX timestamp, in milliseconds, when the coupon was last updated.
     */
     'updateTime'?: number;
+    /**
+    * Claim and redemption limits projected according to the shop market and coupon template. The two quantities keep distinct meanings; a system-managed or unavailable quantity is omitted. Use the matching merchant-exposed quantity when creating or updating a coupon.
+    */
     'usageLimits'?: Promotion202406GetCouponResponseDataCouponUsageLimits;
+    /**
+    * Usage statistics
+    */
     'usageStats'?: Promotion202406GetCouponResponseDataCouponUsageStats;
 
     static discriminator: string | undefined = undefined;
 
     static attributeTypeMap: Array<{name: string, baseName: string, type: string}> = [
+        {
+            "name": "autoRenewal",
+            "baseName": "auto_renewal",
+            "type": "Promotion202406GetCouponResponseDataCouponAutoRenewal"
+        },
         {
             "name": "claimDuration",
             "baseName": "claim_duration",
@@ -99,6 +140,11 @@ export class Promotion202406GetCouponResponseDataCoupon {
         {
             "name": "creationSource",
             "baseName": "creation_source",
+            "type": "string"
+        },
+        {
+            "name": "creatorOpenId",
+            "baseName": "creator_open_id",
             "type": "string"
         },
         {
@@ -119,6 +165,11 @@ export class Promotion202406GetCouponResponseDataCoupon {
         {
             "name": "id",
             "baseName": "id",
+            "type": "string"
+        },
+        {
+            "name": "liveEligibility",
+            "baseName": "live_eligibility",
             "type": "string"
         },
         {
@@ -145,6 +196,11 @@ export class Promotion202406GetCouponResponseDataCoupon {
             "name": "redemptionDuration",
             "baseName": "redemption_duration",
             "type": "Promotion202406GetCouponResponseDataCouponRedemptionDuration"
+        },
+        {
+            "name": "reviewRequirement",
+            "baseName": "review_requirement",
+            "type": "Promotion202406GetCouponResponseDataCouponReviewRequirement"
         },
         {
             "name": "sellerTnc",

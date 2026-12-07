@@ -16,17 +16,20 @@ export declare class Product202409PartialEditManufacturerRequestBody {
     */
     'address'?: string;
     /**
-    * The email address of the manufacturer.
+    * The manufacturer\'s email address. Use a valid email format such as `name@example.com`.
     */
     'email'?: string;
     /**
-    * The BCP-47 locale code representing the language used for specifying the responsible person information. Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT Default: The locale of the seller\'s registered business address.  **Note**: The information provided will be automatically translated into all EU languages supported by TikTok Shop. Ensure the locale matches the language used in field values to avoid inaccurate translations.
+    * The BCP-47 locale code representing the language of the manufacturer information to update. Possible values: - de-DE - en-IE - es-ES - fr-FR - it-IT Default: The locale of the seller\'s registered business address.  **Note**: Only the language version selected by this locale is updated; other language versions remain unchanged. Ensure the locale matches the language used in the supplied field values.
     */
     'locale'?: string;
     /**
     * The manufacturer name. Max length: 255 characters
     */
     'name'?: string;
+    /**
+    * The phone number of the manufacturer.
+    */
     'phoneNumber'?: Product202409PartialEditManufacturerRequestBodyPhoneNumber;
     /**
     * The registered trade name of the manufacturer. Max length: 200 characters

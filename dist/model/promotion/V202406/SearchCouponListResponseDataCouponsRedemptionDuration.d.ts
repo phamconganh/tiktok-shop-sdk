@@ -11,7 +11,7 @@
  */
 export declare class Promotion202406SearchCouponListResponseDataCouponsRedemptionDuration {
     /**
-    * The UNIX timestamp at which the redemption period ends, if `type == \'ABSOLUTE\'`.
+    * The Unix timestamp, in seconds, at which the redemption period ends when `type == \'ABSOLUTE\'`.
     */
     'endTime'?: number;
     /**
@@ -19,7 +19,7 @@ export declare class Promotion202406SearchCouponListResponseDataCouponsRedemptio
     */
     'relativeTime'?: number;
     /**
-    * The UNIX timestamp at which the redemption period starts, if `type == \'ABSOLUTE\'`.
+    * The Unix timestamp, in seconds, at which the redemption period starts when `type == \'ABSOLUTE\'`.
     */
     'startTime'?: number;
     /**

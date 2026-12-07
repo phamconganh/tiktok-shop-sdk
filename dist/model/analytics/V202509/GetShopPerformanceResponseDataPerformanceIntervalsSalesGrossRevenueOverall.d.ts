@@ -11,7 +11,7 @@
  */
 export declare class Analytics202509GetShopPerformanceResponseDataPerformanceIntervalsSalesGrossRevenueOverall {
     /**
-    * GMV amount in the corresponding currency.
+    * Gross revenue amount in the corresponding currency.
     */
     'amount'?: string;
     /**

@@ -14,6 +14,9 @@ import { RequestFile } from '../../models';
 import { AffiliateCreator202508GetCreatorProfileResponseDataAvatar } from './GetCreatorProfileResponseDataAvatar';
 
 export class AffiliateCreator202508GetCreatorProfileResponseData {
+    /**
+    * Data associated with the TikTok creator\'s profile avatar.
+    */
     'avatar'?: AffiliateCreator202508GetCreatorProfileResponseDataAvatar;
     /**
     * Creator Open ID. [More details](https://partner.tiktokshop.com/docv2/page/3obfokj6)
@@ -28,7 +31,7 @@ export class AffiliateCreator202508GetCreatorProfileResponseData {
     */
     'registerRegion'?: string;
     /**
-    * The regions in which the creator is eligible to promote products in showcases, videos, and live streams.
+    * The region in which the creator is eligible to promote products in showcases, videos, and live streams.
     */
     'selectionRegion'?: string;
     /**

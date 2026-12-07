@@ -45,10 +45,16 @@ export declare class Analytics202502GetLiveRoomCoreStatsResponseDataStats {
     */
     'createdOrderCount'?: number;
     /**
-    * Viewers
+    * The number of viewers currently watching the livestream.
     */
     'currentVisitorCount'?: number;
+    /**
+    * The gross merchandise value (GMV) generated from the livestream, expressed in the local currency.
+    */
     'localGmv'?: Analytics202502GetLiveRoomCoreStatsResponseDataStatsLocalGmv;
+    /**
+    * The average price of the units sold
+    */
     'localUnitPrice'?: Analytics202502GetLiveRoomCoreStatsResponseDataStatsLocalUnitPrice;
     /**
     * The number of SKU orders created and paid by users from the livestream

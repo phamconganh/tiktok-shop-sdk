@@ -18,6 +18,9 @@ export class Product202312SearchGlobalProductsResponse {
     * The success or failure status code returned in API response.
     */
     'code'?: number;
+    /**
+    * Specific return information.
+    */
     'data'?: Product202312SearchGlobalProductsResponseData;
     /**
     * The success or failure messages returned in API response. Reasons of failure will be described in the message.

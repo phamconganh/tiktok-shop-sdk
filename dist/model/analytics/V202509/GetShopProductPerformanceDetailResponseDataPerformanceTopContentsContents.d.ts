@@ -15,6 +15,9 @@ export declare class Analytics202509GetShopProductPerformanceDetailResponseDataP
     * LIVE session ID or video ID
     */
     'contentId'?: string;
+    /**
+    * Gross merchandise value.
+    */
     'gmv'?: Analytics202509GetShopProductPerformanceDetailResponseDataPerformanceTopContentsContentsGmv;
     /**
     * Number of items sold in the corresponding content.
